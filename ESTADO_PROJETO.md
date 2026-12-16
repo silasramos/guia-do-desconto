@@ -13,28 +13,26 @@ metadata:
 - **Site:** Achou Baratou
 - **Versão do Astro:** 5.x
 - **Estilo adotado:** CSS escopado (nativo Astro)
-- **Backup/commit de referência:** 5688385 (initial commit)
-- **Etapa atual:** 1.3 — Cabeçalho, rodapé e navegação ✓ CONCLUÍDA
+- **Backup/commit de referência:** 446f692 (feat: extract Header and Footer components)
+- **Etapa atual:** 2.1 — Content Collections: Produtos e Reviews ✓ CONCLUÍDA
 
 ## Pronto
-- Header.astro criado com navegação responsiva (desktop + mobile)
-- Footer.astro criado com layout grid adaptativo
-- Header e Footer integrados em todas as páginas (Home, Reviews, Categorias, Sobre, 404)
-- Código duplicado de footer removido de 5 páginas
-- JavaScript do menu mobile funcional (toggle, fechamento com Escape)
+- Content Collections configuradas em `src/content/config.ts` com schemas Zod completos
+- Coleção `produtos` (Vitrine): 6 itens de exemplo criados com frontmatter validado
+- Coleção `reviews`: 2 reviews completos de exemplo criados com frontmatter validado
+- Componente `CardProduto.astro` criado com suporte a loja (ML/Shopee), preço e badges
+- Componente `CardReview.astro` criado com estrelas de avaliação e botões para lojas
+- Home (`index.astro`) integrada com `getCollection('produtos')` e `getCollection('reviews')`
+- Reviews listagem (`reviews/index.astro`) integrada com `getCollection('reviews')`
 - Build passando sem erros (`npm run build`)
-- Type check passando (`npx astro check` - 0 errors)
-- Componentes acessíveis (aria-label, aria-pressed, screen reader text)
+- Type check passando (`npx astro check` - 0 errors, 0 warnings)
 
 ## Falta
-- 1.2 Layout base e identidade visual (refinar BaseLayout, componentes Header/Footer)
-- 2.1 Content Collections: Produtos e Reviews
-- 2.2 Componentes reutilizáveis de UI
-- 2.3 Conteúdo inicial (placeholders)
-- 3.1 Home completa
-- 3.2 Página Reviews/Blog (listagem)
-- 3.3 Página interna de Review
-- 3.4 Página Categorias
+- 2.2 Componentes reutilizáveis de UI adicionais (`Botao`, `CaixaOferta`, `BadgeLoja`, etc.)
+- 3.1 Home completa (refinar estilos, filtro interativo com cards reais)
+- 3.2 Página Reviews/Blog (busca e filtro com cards reais)
+- 3.3 Página interna de Review (`/reviews/[slug]`)
+- 3.4 Página Categorias (dinâmica por categoria)
 - 3.5 Página Sobre & Transparência
 - 4.1 Responsividade e acessibilidade
 - 4.2 SEO
@@ -44,17 +42,19 @@ metadata:
 - 5.2 Lista objetiva de pendências do cliente
 
 ## Arquivos criados
-- `src/components/Header.astro` — navegação com toggle mobile
-- `src/components/Footer.astro` — rodapé reutilizável
+- `src/content/config.ts` — schemas Zod para produtos e reviews
+- `src/content/produtos/*.md` (6 arquivos) — dados da vitrine com placeholders
+- `src/content/reviews/*.md` (2 arquivos) — dados dos reviews com placeholders
+- `src/components/CardProduto.astro` — card de produto da vitrine
+- `src/components/CardReview.astro` — card de review com estrelas e links
 
 ## Arquivos alterados
-- `src/pages/index.astro` — import Header/Footer, removido código duplicado
-- `src/pages/reviews/index.astro` — import Header/Footer, removido código duplicado
-- `src/pages/categorias/index.astro` — import Header/Footer, removido código duplicado
-- `src/pages/sobre/index.astro` — import Header/Footer, removido código duplicado
-- `src/pages/404.astro` — import Header/Footer, removido código duplicado
+- `astro.config.mjs` — integrando collections
+- `src/pages/index.astro` — renderizando dados reais de produtos e reviews via `getCollection`
+- `src/pages/reviews/index.astro` — renderizando reviews via `getCollection`
+- `ESTADO_PROJETO.md` — atualizado para refletir conclusão da etapa 2.1
 
 ## Decisões de design
-- Header: navegação fixa no topo, toggle hamburger para mobile
-- Footer: grid 3-colunas em desktop, stack em mobile
-- Badge ML amarelo (#FFE600), Badge Shopee vermelho (#EE4D2D)
+- Coleções utilizam formato `.md` padrão compatível com o glob loader do Astro 5
+- Cards mantêm acessibilidade com textos alternativos e ARIA labels
+- Badges de loja consistentes: Mercado Livre (#FFE600 / escuro) e Shopee (#EE4D2D / branco)

@@ -1,0 +1,42 @@
+import { defineCollection, z } from 'astro:content';
+
+// Coleção de Produtos (Vitrine)
+const produtos = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    categoria: z.enum(['casa-cozinha', 'ferramentas', 'eletronicos', 'utilidades']),
+    precoMedio: z.number().optional(),
+    unidade: z.string().optional(),
+    loja: z.enum(['mercadolivre', 'shopee']),
+    imagem: z.string().optional(),
+    imagemAlt: z.string().optional(),
+    destaque: z.boolean().optional(),
+    tags: z.array(z.string()).optional(),
+    linkMl: z.string().optional(),
+    linkShopee: z.string().optional(),
+  }),
+});
+
+// Coleção de Reviews
+const reviews = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    categoria: z.enum(['casa-cozinha', 'ferramentas', 'eletronicos', 'utilidades']),
+    produtoNome: z.string(),
+    produtoMarca: z.string().optional(),
+    precoAtual: z.number().optional(),
+    avaliacao: z.number().min(1).max(5).optional(),
+    pros: z.array(z.string()),
+    contras: z.array(z.string()),
+    linkMl: z.string().optional(),
+    linkShopee: z.string().optional(),
+    tag: z.string().optional(),
+    imagens: z.array(z.string()).optional(),
+  }),
+});
+
+export const collections = { produtos, reviews };

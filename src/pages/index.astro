@@ -2,6 +2,12 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import CardProduto from '../components/CardProduto.astro';
+import CardReview from '../components/CardReview.astro';
+import { getCollection } from 'astro:content';
+
+const produtos = await getCollection('produtos');
+const reviews = await getCollection('reviews');
 ---
 
 <BaseLayout
@@ -35,8 +41,9 @@ import Footer from '../components/Footer.astro';
           <button class="filter-btn" data-categoria="utilidades" aria-pressed="false">Utilidades</button>
         </div>
         <div class="produtos-grid" id="produtos-grid">
-          <!-- Produtos serão inseridos via Content Collection na etapa 3.1 -->
-          <p class="placeholder-text">Produtos de exemplo serão carregados na etapa 2.3</p>
+          {produtos && produtos.map((produto) => (
+            <CardProduto {...produto.data} linkAfiliado={produto.data.linkMl || '#'} />
+          ))}
         </div>
       </div>
     </section>
@@ -48,8 +55,9 @@ import Footer from '../components/Footer.astro';
           <p>Análises detalhadas com prós, contras e veredito honesto</p>
         </header>
         <div class="reviews-grid" id="reviews-grid">
-          <!-- Reviews serão inseridos via Content Collection na etapa 3.1 -->
-          <p class="placeholder-text">Reviews de exemplo serão carregados na etapa 2.3</p>
+          {reviews && reviews.slice(0, 3).map((review) => (
+            <CardReview {...review.data} />
+          ))}
         </div>
         <a href="/reviews/" class="btn btn-primary btn-full">Ver Todos os Reviews</a>
       </div>

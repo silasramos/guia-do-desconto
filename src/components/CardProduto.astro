@@ -1,0 +1,169 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  categoria: string;
+  precoMedio?: number;
+  unidade?: string;
+  loja: 'mercadolivre' | 'shopee';
+  imagem?: string;
+  imagemAlt?: string;
+  destaque?: boolean;
+  tags?: string[];
+  linkAfiliado?: string;
+}
+const {
+  title,
+  description,
+  categoria,
+  precoMedio,
+  unidade,
+  loja,
+  imagem,
+  imagemAlt = title,
+  destaque = false,
+  tags = [],
+  linkAfiliado,
+} = Astro.props;
+
+const lojaBadge = {
+  mercadolivre: { label: 'Mercado Livre', bg: 'var(--color-badge-ml-bg)', color: 'var(--color-badge-ml-text)' },
+  shopee: { label: 'Shopee', bg: 'var(--color-badge-shopee-bg)', color: 'var(--color-badge-shopee-text)' },
+};
+---
+
+<article class="card-produto" data-categoria={categoria}>
+  <div class="card-imagem">
+    {imagem && (
+      <img src={imagem} alt={imagemAlt} loading="lazy" />
+    )}
+    {!imagem && (
+      <div class="imagem-placeholder" aria-label={imagemAlt}>
+        {title.split(' ')[0]}
+      </div>
+    )}
+  </div>
+
+  <div class="card-conteudo">
+    <div class="card-header">
+      <span class="badge-loja" style={`background-color: ${lojaBadge[loja].bg}; color: ${lojaBadge[loja].color};`}>
+        {lojaBadge[loja].label}
+      </span>
+      {destaque && <span class="badge-destaque">Destaques</span>}
+    </div>
+
+    <h3 class="card-titulo">{title}</h3>
+    <p class="card-descricao">{description}</p>
+
+    <div class="card-info">
+      {precoMedio && (
+        <span class="card-preco">R$ {precoMedio.toFixed(2)} {unidade && `(${unidade})`}</span>
+      )}
+    </div>
+
+    <a href={linkAfiliado} class="btn btn-primary btn-acesso" target="_blank" rel="noopener noreferrer">
+      Ver preço
+    </a>
+  </div>
+</article>
+
+<style>
+  .card-produto {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .card-produto:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
+  }
+
+  .card-imagem {
+    aspect-ratio: 4/3;
+    background: var(--color-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .card-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .imagem-placeholder {
+    font-size: 1.5rem;
+    color: var(--color-text-light);
+    font-family: var(--font-heading);
+    font-weight: 600;
+  }
+
+  .card-conteudo {
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .card-header {
+    display: flex;
+    gap: var(--space-2);
+    align-items: center;
+  }
+
+  .badge-loja {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-sm);
+  }
+
+  .badge-destaque {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-text);
+    background: var(--color-primary);
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-sm);
+  }
+
+  .card-titulo {
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+  }
+
+  .card-descricao {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .card-info {
+    font-size: 0.9375rem;
+    color: var(--color-text);
+    font-weight: 600;
+  }
+
+  .btn-acesso {
+    width: 100%;
+    justify-content: center;
+    margin-top: var(--space-2);
+  }
+
+  @media (max-width: 768px) {
+    .card-conteudo {
+      padding: var(--space-4);
+    }
+  }
+</style>

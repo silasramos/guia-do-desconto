@@ -1,0 +1,142 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  categoria: string;
+  produtoNome: string;
+  avaliacao?: number;
+  pros?: string[];
+  contras?: string[];
+  verdito?: string;
+  imagemFundo?: string;
+  linkMl?: string;
+  linkShopee?: string;
+}
+const {
+  title,
+  description,
+  categoria,
+  produtoNome,
+  avaliacao,
+  pros = [],
+  contras = [],
+  verdito = '',
+  imagemFundo,
+  linkMl,
+  linkShopee,
+} = Astro.props;
+
+// Calculate star rating
+const stars = avaliacao || 0;
+const fullStars = Math.floor(stars);
+const hasHalf = stars % 1 >= 0.5;
+---
+
+<article class="card-review" data-categoria={categoria}>
+  <div class="card-review-header">
+    <h3 class="card-review-titulo">{title}</h3>
+    <div class="card-review-rating" aria-label={`Avaliação: ${stars} de 5 estrelas`}>
+      {Array.from({ length: 5 }).map((_, i) => (
+        <span class={`star ${i < fullStars ? 'full' : i < stars ? 'half' : 'empty'}`} aria-hidden="true">
+          {i < fullStars ? '★' : i < stars ? '☆' : '☆'}
+        </span>
+      ))}
+    </div>
+  </div>
+
+  <p class="card-review-resumo">{description}</p>
+
+  <a href={linkMl || '#'} class="btn btn-outline btn-ml" target="_blank" rel="noopener noreferrer">
+    Ver no Mercado Livre
+  </a>
+  {linkShopee && (
+    <a href={linkShopee} class="btn btn-outline btn-shopee" target="_blank" rel="noopener noreferrer">
+      Ver na Shopee
+    </a>
+  )}
+</article>
+
+<style>
+  .card-review {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .card-review:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
+  }
+
+  .card-review-header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .card-review-titulo {
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+  }
+
+  .card-review-rating {
+    display: flex;
+    gap: 0.125rem;
+  }
+
+  .star {
+    font-size: 1rem;
+    color: #cbd5e1;
+  }
+
+  .star.full {
+    color: #f59e0b;
+  }
+
+  .star.half {
+    color: #f59e0b;
+  }
+
+  .card-review-resumo {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .btn-ml {
+    border-color: #FFD700;
+    color: #FFD700;
+    background: transparent;
+  }
+
+  .btn-ml:hover {
+    background: #FFD700;
+    color: #0F172A;
+  }
+
+  .btn-shopee {
+    border-color: #EE4D2D;
+    color: #EE4D2D;
+    background: transparent;
+  }
+
+  .btn-shopee:hover {
+    background: #EE4D2D;
+    color: white;
+  }
+
+  @media (max-width: 768px) {
+    .card-review {
+      padding: var(--space-4);
+    }
+  }
+</style>

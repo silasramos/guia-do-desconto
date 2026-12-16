@@ -2,6 +2,10 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import CardReview from '../../components/CardReview.astro';
+import { getCollection } from 'astro:content';
+
+const reviews = await getCollection('reviews');
 ---
 
 <BaseLayout
@@ -37,8 +41,9 @@ import Footer from '../../components/Footer.astro';
         </div>
 
         <div class="reviews-grid" id="reviews-grid">
-          <!-- Reviews serão inseridos via Content Collection na etapa 2.3 -->
-          <p class="placeholder-text">Reviews de exemplo serão carregados na etapa 2.3</p>
+          {reviews && reviews.map((review) => (
+            <CardReview {...review.data} />
+          ))}
         </div>
       </div>
     </section>
