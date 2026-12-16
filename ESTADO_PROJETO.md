@@ -13,8 +13,8 @@ metadata:
 - **Site:** Achou Baratou
 - **Versão do Astro:** 5.x
 - **Estilo adotado:** CSS escopado (nativo Astro)
-- **Backup/commit de referência:** 5e864aa (feat: review individual page 3.3)
-- **Etapa atual:** 3.4/3.5 — Categorias individuais + Sobre & Transparência ✓ CONCLUÍDA
+- **Backup/commit de referência:** 44be734 (feat: categoria pages 3.4 + sobre 3.5)
+- **Etapa atual:** 4.2 — SEO (sitemap, robots.txt, JSON-LD) ✓ CONCLUÍDA
 
 ## Pronto
 - Content Collections configuradas (`src/content/config.ts`) com schemas Zod
@@ -22,31 +22,37 @@ metadata:
 - Componentes UI: `Botao`, `CardProduto`, `CardReview`, `CaixaOferta`, `BadgeLoja`, `SectionHeader`, `CategoriaFilter`
 - **Home (`index.astro`) completa:** Hero, Vitrine com filtro, Reviews, Transparência
 - **Reviews listagem (`reviews/index.astro`):** Busca + filtro por categoria
-- **Review individual (`reviews/[slug].astro`):** Layout conversão com CTAs topo/meio/fim, WhatsApp/Copy, sidebar sticky
+- **Review individual (`reviews/[slug].astro`):** Layout conversão + **JSON-LD Review** estruturado
 - **Categorias lista (`categorias/index.astro`):** Dinâmica com contagem real
-- **Categoria individual (`categorias/[slug].astro`):** 4 páginas geradas (casa-cozinha, ferramentas, eletronicos, utilidades)
-- **Sobre & Transparência (`sobre/index.astro`):** Metodologia, aviso afiliados, preços, contato + sidebar
+- **Categoria individual (`categorias/[slug].astro`):** 4 páginas geradas
+- **Sobre & Transparência (`sobre/index.astro`):** Metodologia, aviso afiliados, preços, contato
+- **SEO completo:**
+  - `@astrojs/sitemap` configurado → `sitemap-index.xml` + `sitemap-0.xml` (11 URLs)
+  - `robots.txt` em `public/` → copiado para `dist/`
+  - Open Graph + Twitter Cards no `BaseLayout`
+  - JSON-LD `Review` schema na página individual
+  - Canonical URLs em todas as páginas
 - Build passando sem erros (`npm run build`) — **11 páginas geradas**
 - Type check passando (`npx astro check` - 0 errors)
 
 ## Falta
 - 4.1 Responsividade e acessibilidade (revisão final)
-- 4.2 SEO (sitemap, robots.txt, JSON-LD explícito para reviews)
 - 4.3 Desempenho (imagens otimizadas com `astro:assets`)
 - 4.4 Configuração de publicação (Cloudflare Pages)
 - 5.1 Revisão completa
 - 5.2 Lista objetiva de pendências do cliente
 
 ## Arquivos criados
-- `src/pages/categorias/[slug].astro` — 4 páginas de categoria geradas
-- `src/pages/reviews/[slug].astro` — já criado na etapa 3.3
+- `public/robots.txt` — arquivo de robôs
+- `src/pages/reviews/[slug].astro` — JSON-LD Review schema adicionado
 
 ## Arquivos alterados
-- `src/pages/sobre/index.astro` — refatorada com SectionHeader + Botao
-- `ESTADO_PROJETO.md` — atualizado para etapas 3.4/3.5 completas
+- `astro.config.mjs` — integração `@astrojs/sitemap`
+- `ESTADO_PROJETO.md` — atualizado para etapa 4.2 completa
 
 ## Decisões de design
-- Categorias usam `getStaticPaths` para gerar 4 páginas estáticas
-- Sobre usa `SectionHeader` padronizado e `Botao` para contatos
-- Todas as páginas usam Header/Footer compartilhados
-- Aviso de preço sujeito a alteração presente em todas as páginas de produto
+- Sitemap gerado automaticamente pelo `@astrojs/sitemap` (inclui todas as rotas estáticas)
+- Robots.txt permite tudo, referencia sitemap-index.xml
+- JSON-LD Review schema com Product, Offer, Rating, Organization
+- Canonical URLs automáticas via BaseLayout
+- Open Graph + Twitter Cards em todas as páginas

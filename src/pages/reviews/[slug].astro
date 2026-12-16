@@ -40,6 +40,53 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
   <Header currentPage="reviews" />
   <main>
     <article class="review-page">
+      <!-- JSON-LD Structured Data for Review -->
+      <script type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "Review",
+        "itemReviewed": {
+          "@type": "Product",
+          "name": produtoNome,
+          "brand": produtoMarca ? { "@type": "Brand", "name": produtoMarca } : undefined,
+          "category": categoria.replace('-', ' & '),
+          "image": imagemFundo ? `${site}${imagemFundo}` : undefined,
+          "offers": [
+            ...(linkMl ? [{
+              "@type": "Offer",
+              "name": "Mercado Livre",
+              "url": linkMl,
+              "priceCurrency": "BRL",
+              "price": precoAtual?.toFixed(2),
+              "availability": "https://schema.org/InStock"
+            }] : []),
+            ...(linkShopee ? [{
+              "@type": "Offer",
+              "name": "Shopee",
+              "url": linkShopee,
+              "priceCurrency": "BRL",
+              "price": precoAtual?.toFixed(2),
+              "availability": "https://schema.org/InStock"
+            }] : [])
+          ].filter(Boolean)
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Achou Baratou",
+          "url": "https://achoubaratou.com.br"
+        },
+        "reviewRating": avaliacao ? {
+          "@type": "Rating",
+          "ratingValue": avaliacao,
+          "bestRating": "5",
+          "worstRating": "1"
+        } : undefined,
+        "reviewBody": verdito,
+        "publisher": {
+          "@type": "Organization",
+          "name": "Achou Baratou"
+        },
+        "datePublished": new Date().toISOString().split('T')[0]
+      })} />
       <!-- Hero do Review -->
       <section class="review-hero">
         <div class="container">

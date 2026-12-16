@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://achoubaratou.com.br',
@@ -6,5 +7,5 @@ export default defineConfig({
   build: {
     assets: 'assets',
   },
-  integrations: [],
+  integrations: [sitemap()],
 });

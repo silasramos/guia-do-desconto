@@ -1,0 +1,13 @@
+# robots.txt for Achou Baratou
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://achoubaratou.com.br/sitemap-index.xml
+
+# Disallow admin/private areas (none currently)
+# Disallow: /admin/
+# Disallow: /api/
+
+# Crawl-delay for polite crawling
+Crawl-delay: 10
