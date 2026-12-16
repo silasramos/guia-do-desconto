@@ -1,0 +1,47 @@
+name = "achou-baratou"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = "./dist"
+
+# Configuração para deploy no Cloudflare Pages
+[build]
+command = "npm run build"
+cwd = "."
+
+# Variáveis de ambiente (configure no dashboard do Cloudflare Pages)
+# [vars]
+# NODE_ENV = "production"
+
+# KV namespace para sessões (se necessário)
+# [[kv_namespaces]]
+# binding = "SESSION"
+# id = "your-kv-namespace-id"
+# preview_id = "your-preview-kv-namespace-id"
+
+# Headers de cache para assets estáticos
+[[headers]]
+for = "/assets/*"
+[headers.values]
+Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+for = "/sitemap*.xml"
+[headers.values]
+Cache-Control = "public, max-age=86400"
+
+[[headers]]
+for = "/robots.txt"
+[headers.values]
+Cache-Control = "public, max-age=86400"
+
+[[headers]]
+for = "/*"
+[headers.values]
+X-Content-Type-Options = "nosniff"
+X-Frame-Options = "DENY"
+Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Redirects se necessário (ex: URLs antigas)
+# [[redirects]]
+# from = "/antiga-url"
+# to = "/nova-url"
+# status = 301

@@ -13,8 +13,8 @@ metadata:
 - **Site:** Achou Baratou
 - **Versão do Astro:** 5.x
 - **Estilo adotado:** CSS escopado (nativo Astro)
-- **Backup/commit de referência:** 6bb0a89 (feat: accessibility 4.1)
-- **Etapa atual:** 4.3 — Desempenho (imagens otimizadas com `astro:assets`) ✓ CONCLUÍDA
+- **Backup/commit de referência:** 7322359 (feat: image optimization 4.3)
+- **Etapa atual:** 4.4 — Configuração de publicação (Cloudflare Pages) ✓ CONCLUÍDA
 
 ## Pronto
 - Content Collections configuradas (`src/content/config.ts`) com schemas Zod
@@ -29,35 +29,37 @@ metadata:
 - **SEO completo:** sitemap, robots.txt, JSON-LD, Open Graph, canonical
 - **Acessibilidade:** skip link, ARIA, focus visible, semantic HTML
 - **Responsividade:** grids fluidos, breakpoints consistentes, clamp()
-- **Imagens otimizadas (`astro:assets` + `sharp`):**
-  - 6 imagens de produtos em `src/assets/produtos/` (SVG placeholders)
-  - 2 imagens de reviews em `src/assets/reviews/` (SVG placeholders)
-  - `CardProduto.astro` usa `<Image />` com `width/height` + `loading="lazy"`
-  - Build gera WebP/AVIF + srcset automático
-  - Imports via `@/assets/...` mapeados no componente
-- Build passando sem erros (`npm run build`) — **11 páginas geradas + imagens otimizadas**
+- **Imagens otimizadas (`astro:assets` + `sharp`):** WebP/AVIF + srcset automático
+- **Cloudflare Pages configurado:**
+  - `@astrojs/cloudflare@12` adapter instalado
+  - `astro.config.mjs` com `adapter: cloudflare({ imageService: 'compile' })`
+  - `output: 'static'` para geração 100% estática
+  - `wrangler.toml` com headers de cache, segurança e redirects
+  - Build gera `_worker.js` + `dist/` pronto para deploy
+- Build passando sem erros (`npm run build`) — **11 páginas estáticas geradas**
 - Type check passando (`npx astro check` - 0 errors)
 
 ## Falta
-- 4.4 Configuração de publicação (Cloudflare Pages)
 - 5.1 Revisão completa
 - 5.2 Lista objetiva de pendências do cliente
 
 ## Arquivos criados
+- `wrangler.toml` — configuração Cloudflare Pages (headers, cache, segurança)
 - `src/assets/produtos/*.svg` (6 placeholders)
 - `src/assets/reviews/*.svg` (2 placeholders)
 
 ## Arquivos alterados
-- `src/components/CardProduto.astro` — usa `<Image />` do `astro:assets` com imports
-- `src/content/config.ts` — schema imagem continua string (caminho para import)
-- `src/content/produtos/*.md` — imagens apontam para `@/assets/produtos/*.svg`
-- `src/content/reviews/*.md` — `imagemFundo` aponta para `@/assets/reviews/*.svg`
-- `package.json` — `sharp` adicionado
-- `ESTADO_PROJETO.md` — atualizado para etapa 4.3 completa
+- `astro.config.mjs` — adapter Cloudflare + static output
+- `src/components/CardProduto.astro` — usa `<Image />` do `astro:assets`
+- `src/content/config.ts` — schema imagem string para import path
+- `src/content/produtos/*.md` — imagens em `@/assets/produtos/`
+- `src/content/reviews/*.md` — `imagemFundo` em `@/assets/reviews/`
+- `package.json` — `@astrojs/cloudflare@12` + `sharp` adicionados
+- `ESTADO_PROJETO.md` — atualizado para etapa 4.4 completa
 
 ## Decisões de design
-- Placeholders em SVG (leves, escaláveis) — cliente substitui por JPG/PNG reais
-- Import map no `CardProduto.astro` para resolver caminhos `@/assets/...`
-- `<Image />` com `width/height` fixos para evitar CLS + `loading="lazy"`
-- Build otimiza: gera WebP/AVIF + múltiplos tamanhos via srcset
-- SVG pass-through (já otimizado) — sem recompressão desnecessária
+- **Static output** (`output: 'static'`) — zero server runtime, máximo performance
+- `imageService: 'compile'` — otimiza imagens no build (sharp no build, não no runtime)
+- `wrangler.toml` com headers: cache imutável para `/assets/`, headers de segurança (CSP-like)
+- KV binding `SESSION` opcional (apenas se usar sessões no futuro)
+- Deploy: conectar repo no Cloudflare Pages → detecta Astro automaticamente
