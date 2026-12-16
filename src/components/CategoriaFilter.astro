@@ -1,0 +1,106 @@
+---
+interface Props {
+  categorias?: Array<{ id: string; label: string }>;
+  ativa?: string;
+  alvo?: string;
+  class?: string;
+}
+const {
+  categorias = [
+    { id: 'todas', label: 'Todas' },
+    { id: 'casa-cozinha', label: 'Casa & Cozinha' },
+    { id: 'ferramentas', label: 'Ferramentas' },
+    { id: 'eletronicos', label: 'Eletrônicos' },
+    { id: 'utilidades', label: 'Utilidades' },
+  ],
+  ativa = 'todas',
+  alvo = '.card-produto',
+  class: className = '',
+} = Astro.props;
+---
+
+<div class={`categoria-filter ${className}`} role="group" aria-label="Filtrar por categoria">
+  {categorias.map((cat) => (
+    <button
+      class={`filter-btn ${cat.id === ativa ? 'active' : ''}`}
+      data-categoria={cat.id}
+      aria-pressed={cat.id === ativa}
+      data-filter-target={alvo}
+    >
+      {cat.label}
+    </button>
+  ))}
+</div>
+
+<script is:inline>
+  // Filtro instantâneo por categoria (JS leve, sem dependências)
+  document.addEventListener('DOMContentLoaded', () => {
+    const filterContainer = document.querySelector('.categoria-filter');
+    if (!filterContainer) return;
+
+    const filterBtns = filterContainer.querySelectorAll<HTMLButtonElement>('.filter-btn');
+    const targetSelector = filterBtns[0]?.dataset.filterTarget ?? '.card-produto';
+    const grids = document.querySelectorAll<HTMLElement>(targetSelector);
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const categoria = btn.dataset.categoria ?? 'todas';
+
+        // Atualizar estado dos botões
+        filterBtns.forEach(b => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-pressed', (b === btn).toString());
+        });
+
+        // Filtrar cards
+        grids.forEach(grid => {
+          const cards = grid.querySelectorAll<HTMLElement>(targetSelector);
+          cards.forEach(card => {
+            const cardCat = card.dataset.categoria ?? '';
+            const show = categoria === 'todas' || cardCat === categoria;
+            card.style.display = show ? 'grid' : 'none';
+          });
+        });
+      });
+    });
+  });
+</script>
+
+<style>
+  .categoria-filter {
+    display: flex;
+    gap: var(--space-2);
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: var(--space-8);
+  }
+
+  .filter-btn {
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--color-border);
+    background: var(--color-card);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .filter-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+
+  .filter-btn.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: white;
+  }
+
+  .filter-btn:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+</style>

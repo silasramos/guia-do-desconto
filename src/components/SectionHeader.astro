@@ -1,0 +1,43 @@
+---
+interface Props {
+  titulo: string;
+  subtitulo?: string;
+  alinhamento?: 'center' | 'left' | 'right';
+  class?: string;
+}
+const { titulo, subtitulo, alinhamento = 'center', class: className = '' } = Astro.props;
+
+const textAlign = {
+  center: 'text-center',
+  left: 'text-left',
+  right: 'text-right',
+};
+---
+
+<header class={`section-header ${textAlign[alinhamento]} ${className}`}>
+  <h2>{titulo}</h2>
+  {subtitulo && <p>{subtitulo}</p>}
+</header>
+
+<style>
+  .section-header {
+    margin-bottom: var(--space-8);
+  }
+
+  .section-header h2 {
+    margin-bottom: var(--space-2);
+  }
+
+  .section-header p {
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  .section-header.text-left p,
+  .section-header.text-right p {
+    margin: 0;
+  }
+</style>

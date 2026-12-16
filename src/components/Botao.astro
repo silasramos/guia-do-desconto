@@ -1,0 +1,73 @@
+---
+interface Props {
+  children: string;
+  variant?: 'primary' | 'outline' | 'ghost' | 'danger';
+  size?: 'sm' | 'md' | 'lg';
+  href?: string;
+  target?: string;
+  rel?: string;
+  fullWidth?: boolean;
+  disabled?: boolean;
+  type?: 'button' | 'submit' | 'reset';
+  class?: string;
+}
+const {
+  children,
+  variant = 'primary',
+  size = 'md',
+  href,
+  target,
+  rel = 'noopener noreferrer',
+  fullWidth = false,
+  disabled = false,
+  type = 'button',
+  class: className = '',
+} = Astro.props;
+
+const isLink = !!href;
+
+const variantClasses = {
+  primary: 'bg-[var(--color-primary)] text-white border-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] hover:border-[var(--color-primary-hover)] active:bg-[var(--color-primary-active)]',
+  outline: 'bg-transparent text-[var(--color-primary)] border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-white',
+  ghost: 'bg-transparent text-[var(--color-text)] border-transparent hover:bg-[var(--color-bg)]',
+  danger: 'bg-[var(--color-danger)] text-white border-[var(--color-danger)] hover:bg-[var(--color-danger-hover)]',
+};
+
+const sizeClasses = {
+  sm: 'px-3 py-1.5 text-sm',
+  md: 'px-6 py-3 text-base',
+  lg: 'px-8 py-4 text-lg',
+};
+
+const widthClass = fullWidth ? 'w-full' : '';
+const disabledClass = disabled ? 'opacity-50 cursor-not-allowed pointer-events-none' : '';
+const baseClass = 'inline-flex items-center justify-center gap-2 font-semibold rounded-[var(--radius-md)] border-2 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-focus)] focus-visible:ring-offset-2';
+
+const classString = `${baseClass} ${variantClasses[variant]} ${sizeClasses[size]} ${widthClass} ${disabledClass} ${className}`;
+---
+
+{isLink ? (
+  <a
+    href={href}
+    target={target}
+    rel={rel}
+    class={classString}
+  >
+    {children}
+  </a>
+) : (
+  <button
+    type={type}
+    disabled={disabled}
+    class={classString}
+  >
+    {children}
+  </button>
+)}
+
+<style>
+  :root {
+    --color-danger: #EF4444;
+    --color-danger-hover: #DC2626;
+  }
+</style>
