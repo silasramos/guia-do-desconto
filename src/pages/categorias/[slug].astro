@@ -1,0 +1,166 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import CardProduto from '../../components/CardProduto.astro';
+import SectionHeader from '../../components/SectionHeader.astro';
+import { getCollection } from 'astro:content';
+
+// Generate static paths for all categories
+export async function getStaticPaths() {
+  const categorias = [
+    { id: 'casa-cozinha', label: 'Casa & Cozinha', icone: '🏠', desc: 'Utensílios, organização, eletroportáteis e itens para o dia a dia' },
+    { id: 'ferramentas', label: 'Ferramentas', icone: '🔧', desc: 'Ferramentas manuais, elétricas, medidores e acessórios para manutenção' },
+    { id: 'eletronicos', label: 'Eletrônicos', icone: '📱', desc: 'Fones, carregadores, gadgets, acessórios para celular e informática' },
+    { id: 'utilidades', label: 'Utilidades', icone: '🛠️', desc: 'Itens práticos, organizadores, reparos rápidos e soluções para a casa' },
+  ];
+  return categorias.map((cat) => ({
+    params: { slug: cat.id },
+    props: { categoria: cat },
+  }));
+}
+
+interface Props {
+  categoria: {
+    id: string;
+    label: string;
+    icone: string;
+    desc: string;
+  };
+}
+const { categoria } = Astro.props;
+
+const produtos = await getCollection('produtos');
+const produtosFiltrados = produtos.filter(p => p.data.categoria === categoria.id);
+
+const site = 'https://achoubaratou.com.br';
+const url = `${site}/categorias/${categoria.id}/`;
+---
+
+<BaseLayout
+  title={`${categoria.label} — Achou Baratou`}
+  description={`Produtos da categoria ${categoria.label}: ${categoria.desc}. ${produtosFiltrados.length} achados selecionados com links para Mercado Livre e Shopee.`}
+  canonicalURL={`/categorias/${categoria.id}/`}
+>
+  <Header currentPage="categorias" />
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="categoria-header">
+          <span class="categoria-icon-large">{categoria.icone}</span>
+          <div>
+            <h1>{categoria.label}</h1>
+            <p>{categoria.desc}</p>
+          </div>
+        </div>
+        <p class="categoria-count">{produtosFiltrados.length} produto{produtosFiltrados.length !== 1 ? 's' : ''} encontrado{produtosFiltrados.length !== 1 ? 's' : ''}</p>
+      </div>
+    </section>
+
+    <section class="section produtos-categoria">
+      <div class="container">
+        <SectionHeader
+          titulo="Produtos"
+          subtitulo={`Todos os achados da categoria ${categoria.label}`}
+        />
+
+        {produtosFiltrados.length > 0 ? (
+          <div class="produtos-grid">
+            {produtosFiltrados.map((produto) => (
+              <CardProduto
+                title={produto.data.title}
+                description={produto.data.description}
+                categoria={produto.data.categoria}
+                precoMedio={produto.data.precoMedio}
+                unidade={produto.data.unidade}
+                loja={produto.data.loja}
+                imagem={produto.data.imagem}
+                imagemAlt={produto.data.imagemAlt}
+                destaque={produto.data.destaque}
+                tags={produto.data.tags}
+                linkAfiliado={produto.data.linkMl || '#'}
+              />
+            ))}
+          </div>
+        ) : (
+          <div class="empty-state">
+            <p>Nenhum produto cadastrado nesta categoria ainda.</p>
+            <a href="/categorias/" class="btn btn-outline">Ver todas as categorias</a>
+          </div>
+        )}
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: var(--space-12) 0 var(--space-8);
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .categoria-header {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+    margin-bottom: var(--space-4);
+  }
+
+  .categoria-icon-large {
+    font-size: 3.5rem;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  .categoria-header h1 {
+    margin-bottom: var(--space-2);
+  }
+
+  .categoria-header p {
+    color: var(--color-text-muted);
+    margin: 0;
+    font-size: 1.125rem;
+  }
+
+  .categoria-count {
+    font-size: 1rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+  }
+
+  .produtos-categoria {
+    padding-bottom: var(--space-12);
+  }
+
+  .produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--space-6);
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: var(--space-16) var(--space-4);
+    color: var(--color-text-muted);
+  }
+
+  .empty-state p {
+    margin-bottom: var(--space-6);
+    font-size: 1.125rem;
+  }
+
+  @media (max-width: 768px) {
+    .categoria-header {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .categoria-icon-large {
+      font-size: 3rem;
+    }
+  }
+</style>

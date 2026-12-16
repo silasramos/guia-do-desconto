@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import SectionHeader from '../../components/SectionHeader.astro';
+import Botao from '../../components/Botao.astro';
 ---
 
 <BaseLayout
@@ -10,15 +12,12 @@ import Footer from '../../components/Footer.astro';
 >
   <Header currentPage="sobre" />
   <main>
-    <section class="page-hero">
-      <div class="container">
-        <h1>Sobre & Transparência</h1>
-        <p>Nosso compromisso: reviews honestos, metodologia clara e zero enrolação</p>
-      </div>
-    </section>
-
     <section class="section sobre-content">
       <div class="container">
+        <SectionHeader
+          titulo="Sobre & Transparência"
+          subtitulo="Nosso compromisso: reviews honestos, metodologia clara e zero enrolação"
+        />
         <article class="sobre-article">
           <section>
             <h2>Quem somos</h2>
@@ -83,8 +82,8 @@ import Footer from '../../components/Footer.astro';
             <h2>Fale conosco</h2>
             <p>Sugestões, correções, parcerias ou só um "oi":</p>
             <ul class="contato-links">
-              <li><a href="mailto:[[EMAIL_CONTATO]]">[[EMAIL_CONTATO]]</a></li>
-              <li><a href="https://wa.me/[[WHATSAPP_NUMERO]]" target="_blank" rel="noopener noreferrer">WhatsApp: [[WHATSAPP_NUMERO]]</a></li>
+              <li><Botao href="mailto:[[EMAIL_CONTATO]]" variant="outline">[[EMAIL_CONTATO]]</Botao></li>
+              <li><Botao href="https://wa.me/[[WHATSAPP_NUMERO]]" variant="outline" target="_blank" rel="noopener noreferrer">WhatsApp: [[WHATSAPP_NUMERO]]</Botao></li>
             </ul>
           </section>
         </article>

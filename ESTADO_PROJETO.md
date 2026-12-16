@@ -13,8 +13,8 @@ metadata:
 - **Site:** Achou Baratou
 - **Versão do Astro:** 5.x
 - **Estilo adotado:** CSS escopado (nativo Astro)
-- **Backup/commit de referência:** e72bd4d (feat: complete Home page 3.1)
-- **Etapa atual:** 3.3 — Página interna de Review (/reviews/[slug]) ✓ CONCLUÍDA
+- **Backup/commit de referência:** 5e864aa (feat: review individual page 3.3)
+- **Etapa atual:** 3.4/3.5 — Categorias individuais + Sobre & Transparência ✓ CONCLUÍDA
 
 ## Pronto
 - Content Collections configuradas (`src/content/config.ts`) com schemas Zod
@@ -22,22 +22,14 @@ metadata:
 - Componentes UI: `Botao`, `CardProduto`, `CardReview`, `CaixaOferta`, `BadgeLoja`, `SectionHeader`, `CategoriaFilter`
 - **Home (`index.astro`) completa:** Hero, Vitrine com filtro, Reviews, Transparência
 - **Reviews listagem (`reviews/index.astro`):** Busca + filtro por categoria
-- **Categorias (`categorias/index.astro`):** Dinâmica com contagem real
-- **Review individual (`reviews/[slug].astro`) COMPLETA:**
-  - Hero com título, categoria, estrelas, preço, aviso
-  - Caixa de Resumo no TOPO com veredito + 2 botões afiliados + WhatsApp/Copiar link
-  - Prós/Contras lado a lado com ícones SVG
-  - Veredito destacado em caixa laranja
-  - Informações do produto (dl/dt/dd)
-  - Sidebar fixa com botões de compra + transparência
-  - Caixa de Resumo no RODAPÉ com botões afiliados
-  - JSON-LD implícito via meta tags do BaseLayout
-- Build passando sem erros (`npm run build`) — 7 páginas geradas
+- **Review individual (`reviews/[slug].astro`):** Layout conversão com CTAs topo/meio/fim, WhatsApp/Copy, sidebar sticky
+- **Categorias lista (`categorias/index.astro`):** Dinâmica com contagem real
+- **Categoria individual (`categorias/[slug].astro`):** 4 páginas geradas (casa-cozinha, ferramentas, eletronicos, utilidades)
+- **Sobre & Transparência (`sobre/index.astro`):** Metodologia, aviso afiliados, preços, contato + sidebar
+- Build passando sem erros (`npm run build`) — **11 páginas geradas**
 - Type check passando (`npx astro check` - 0 errors)
 
 ## Falta
-- 3.4 Páginas individuais de Categoria (`/categorias/[slug]/`)
-- 3.5 Página Sobre & Transparência
 - 4.1 Responsividade e acessibilidade (revisão final)
 - 4.2 SEO (sitemap, robots.txt, JSON-LD explícito para reviews)
 - 4.3 Desempenho (imagens otimizadas com `astro:assets`)
@@ -46,16 +38,15 @@ metadata:
 - 5.2 Lista objetiva de pendências do cliente
 
 ## Arquivos criados
-- `src/pages/reviews/[slug].astro` — página de review individual completa
+- `src/pages/categorias/[slug].astro` — 4 páginas de categoria geradas
+- `src/pages/reviews/[slug].astro` — já criado na etapa 3.3
 
 ## Arquivos alterados
-- `src/components/Botao.astro` — `children` aceita `any` para suportar JSX children
-- `ESTADO_PROJETO.md` — atualizado para etapa 3.3 completa
+- `src/pages/sobre/index.astro` — refatorada com SectionHeader + Botao
+- `ESTADO_PROJETO.md` — atualizado para etapas 3.4/3.5 completas
 
 ## Decisões de design
-- Página de review otimizada para conversão: CTAs no topo, meio e rodapé
-- Compartilhamento nativo: WhatsApp (wa.me) + Clipboard API
-- Sidebar sticky com ofertas fixas durante scroll
-- Aviso de preço sujeito a alteração em múltiplos pontos
-- Estrutura semântica: article, section, aside, dl/dt/dd
-- BadgeLoja reutilizado nos botões para identidade visual consistente
+- Categorias usam `getStaticPaths` para gerar 4 páginas estáticas
+- Sobre usa `SectionHeader` padronizado e `Botao` para contatos
+- Todas as páginas usam Header/Footer compartilhados
+- Aviso de preço sujeito a alteração presente em todas as páginas de produto
