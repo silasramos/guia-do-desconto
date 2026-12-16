@@ -1,0 +1,458 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Achou Baratou — Achados testados e selecionados com o melhor custo-benefício"
+  description="Portal de achados, ofertas e reviews honestos. Produtos selecionados para casa, cozinha, ferramentas, eletrônicos e dia a dia com links diretos para Mercado Livre e Shopee."
+>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Achados testados e selecionados com o melhor custo-benefício</h1>
+        <p class="hero-subtitle">Curadoria honesta de produtos para sua casa, cozinha, ferramentas e eletrônicos. Reviews reais, links diretos para Mercado Livre e Shopee.</p>
+        <div class="hero-cta">
+          <a href="#vitrine" class="btn btn-primary">Ver Vitrine de Achados</a>
+          <a href="/reviews/" class="btn btn-outline">Ler Últimos Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="vitrine" class="section vitrine">
+      <div class="container">
+        <header class="section-header">
+          <h2>Vitrine de Achados</h2>
+          <p>Produtos selecionados com badge da loja e link direto de afiliado</p>
+        </header>
+        <div class="categoria-filter" role="group" aria-label="Filtrar por categoria">
+          <button class="filter-btn active" data-categoria="todas" aria-pressed="true">Todas</button>
+          <button class="filter-btn" data-categoria="casa-cozinha" aria-pressed="false">Casa & Cozinha</button>
+          <button class="filter-btn" data-categoria="ferramentas" aria-pressed="false">Ferramentas</button>
+          <button class="filter-btn" data-categoria="eletronicos" aria-pressed="false">Eletrônicos</button>
+          <button class="filter-btn" data-categoria="utilidades" aria-pressed="false">Utilidades</button>
+        </div>
+        <div class="produtos-grid" id="produtos-grid">
+          <!-- Produtos serão inseridos via Content Collection na etapa 3.1 -->
+          <p class="placeholder-text">Produtos de exemplo serão carregados na etapa 2.3</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews">
+      <div class="container">
+        <header class="section-header">
+          <h2>Últimos Reviews & Comparativos</h2>
+          <p>Análises detalhadas com prós, contras e veredito honesto</p>
+        </header>
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Reviews serão inseridos via Content Collection na etapa 3.1 -->
+          <p class="placeholder-text">Reviews de exemplo serão carregados na etapa 2.3</p>
+        </div>
+        <a href="/reviews/" class="btn btn-primary btn-full">Ver Todos os Reviews</a>
+      </div>
+    </section>
+
+    <section class="section transparencia">
+      <div class="container">
+        <div class="transparencia-content">
+          <h3>Transparência total</h3>
+          <p>O Achou Baratou participa de programas de afiliados do Mercado Livre e Shopee. Quando você clica em um link de oferta e faz uma compra, podemos receber uma comissão — sem custo adicional para você. Isso mantém o site no ar e garante reviews independentes.</p>
+          <p><strong>Nossas análises são honestas:</strong> testamos, pesquisamos e recomendamos apenas o que faria sentido para nossa própria casa.</p>
+          <div class="redes-sociais">
+            <p>Acompanhe nas redes sociais:</p>
+            <div class="social-links">
+              <a href="[[INSTAGRAM_URL]]" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+              <a href="[[YOUTUBE_URL]]" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
+              <a href="[[TIKTOK_URL]]" target="_blank" rel="noopener noreferrer" aria-label="TikTok">TikTok</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="logo">Achou Baratou</p>
+          <p>Achados testados e selecionados com o melhor custo-benefício.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navegação principal">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/reviews/">Reviews</a></li>
+            <li><a href="/categorias/">Categorias</a></li>
+            <li><a href="/sobre/">Sobre & Transparência</a></li>
+          </ul>
+        </nav>
+        <div class="footer-legal">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="[[POLITICA_PRIVACIDADE_URL]]">Política de Privacidade</a></li>
+            <li><a href="[[TERMOS_USO_URL]]">Termos de Uso</a></li>
+            <li><a href="/sobre/#afiliados">Aviso de Afiliados</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Achou Baratou. Todos os direitos reservados.</p>
+        <p class="disclaimer">Preços e disponibilidade sujeitos a alteração. Consulte o site da loja no momento da compra.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script is:inline>
+    // Filtro instantâneo por categoria na Home (JS leve, sem dependências)
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterBtns = document.querySelectorAll<HTMLButtonElement>('.filter-btn');
+      const produtosGrid = document.getElementById('produtos-grid');
+
+      if (!filterBtns.length || !produtosGrid) return;
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const categoria = btn.dataset.categoria ?? 'todas';
+
+          // Atualizar estado dos botões
+          filterBtns.forEach(b => {
+            b.classList.toggle('active', b === btn);
+            b.setAttribute('aria-pressed', (b === btn).toString());
+          });
+
+          // Filtrar cards
+          const cards = produtosGrid.querySelectorAll<HTMLElement>('.card-produto');
+          cards.forEach(card => {
+            const cardCat = card.dataset.categoria ?? '';
+            const show = categoria === 'todas' || cardCat === categoria;
+            card.style.display = show ? 'grid' : 'none';
+          });
+        });
+      });
+    });
+  </script>
+</BaseLayout>
+
+<style>
+  /* Hero */
+  .hero {
+    padding: var(--space-12) 0 var(--space-10);
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+  }
+
+  .hero h1 {
+    max-width: 800px;
+    margin: 0 auto var(--space-4);
+    color: var(--color-text);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    color: var(--color-text-muted);
+    max-width: 700px;
+    margin: 0 auto var(--space-8);
+    line-height: 1.7;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: var(--space-4);
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Section */
+  .section {
+    padding: var(--space-10) 0;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: var(--space-8);
+  }
+
+  .section-header h2 {
+    margin-bottom: var(--space-2);
+  }
+
+  .section-header p {
+    color: var(--color-text-muted);
+    font-size: 1rem;
+  }
+
+  /* Categoria Filter */
+  .categoria-filter {
+    display: flex;
+    gap: var(--space-2);
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: var(--space-8);
+  }
+
+  .filter-btn {
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--color-border);
+    background: var(--color-card);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .filter-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+
+  .filter-btn.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: white;
+  }
+
+  .filter-btn:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  /* Produtos Grid */
+  .produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--space-6);
+  }
+
+  .placeholder-text {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: var(--color-text-light);
+    padding: var(--space-12);
+  }
+
+  /* Reviews Grid */
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+  }
+
+  /* Transparência */
+  .transparencia {
+    background: var(--color-card);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .transparencia-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .transparencia-content h3 {
+    margin-bottom: var(--space-4);
+  }
+
+  .transparencia-content p {
+    margin-bottom: var(--space-4);
+    color: var(--color-text-muted);
+  }
+
+  .redes-sociais {
+    margin-top: var(--space-8);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .redes-sociais p {
+    margin-bottom: var(--space-4);
+    font-weight: 600;
+    color: var(--color-text);
+  }
+
+  .social-links {
+    display: flex;
+    gap: var(--space-4);
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .social-links a {
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    color: var(--color-text);
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+
+  .social-links a:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+
+  /* Footer */
+  .footer {
+    background: var(--color-text);
+    color: var(--color-card);
+    padding: var(--space-12) 0 var(--space-6);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: var(--space-8);
+    margin-bottom: var(--space-8);
+  }
+
+  .logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: var(--space-3);
+  }
+
+  .footer-brand p {
+    color: var(--color-text-light);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+  }
+
+  .footer-nav h4,
+  .footer-legal h4 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-text-light);
+    margin-bottom: var(--space-4);
+  }
+
+  .footer-nav ul,
+  .footer-legal ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .footer-nav a,
+  .footer-legal a {
+    color: var(--color-text-light);
+    font-size: 0.9375rem;
+    transition: color 0.2s ease;
+  }
+
+  .footer-nav a:hover,
+  .footer-legal a:hover {
+    color: var(--color-primary);
+  }
+
+  .footer-bottom {
+    padding-top: var(--space-6);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+  }
+
+  .footer-bottom p {
+    color: var(--color-text-light);
+    font-size: 0.875rem;
+  }
+
+  .disclaimer {
+    font-size: 0.8125rem !important;
+  }
+
+  /* Botões */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-6);
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+  }
+
+  .btn-primary {
+    background: var(--color-primary);
+    color: white;
+    border-color: var(--color-primary);
+  }
+
+  .btn-primary:hover {
+    background: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+    color: white;
+  }
+
+  .btn-primary:active {
+    background: var(--color-primary-active);
+    border-color: var(--color-primary-active);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+  }
+
+  .btn-outline:hover {
+    background: var(--color-primary);
+    color: white;
+  }
+
+  .btn-full {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    display: block;
+  }
+
+  /* Skip link */
+  .skip-link {
+    position: absolute;
+    top: -100%;
+    left: var(--space-4);
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-primary);
+    color: white;
+    border-radius: var(--radius-md);
+    z-index: 10000;
+    transition: top 0.2s ease;
+  }
+
+  .skip-link:focus {
+    top: var(--space-4);
+  }
+
+  /* Mobile */
+  @media (max-width: 768px) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+</style>

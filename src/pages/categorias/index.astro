@@ -1,0 +1,231 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Categorias — Achou Baratou"
+  description="Explore nossos achados por categoria: Casa & Cozinha, Ferramentas, Eletrônicos, Utilidades. Produtos selecionados com melhor custo-benefício."
+>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Categorias</h1>
+        <p>Navegue pelos achados organizados por tipo de produto</p>
+      </div>
+    </section>
+
+    <section class="section categorias-grid">
+      <div class="container">
+        <div class="categorias-list" id="categorias-list">
+          <!-- Categorias serão populadas dinamicamente na etapa 3.4 -->
+          <div class="categoria-card">
+            <div class="categoria-icon">🏠</div>
+            <h3>Casa & Cozinha</h3>
+            <p>Utensílios, organização, eletroportáteis e itens para o dia a dia</p>
+            <a href="/categorias/casa-cozinha/" class="btn btn-outline">Ver produtos</a>
+          </div>
+          <div class="categoria-card">
+            <div class="categoria-icon">🔧</div>
+            <h3>Ferramentas</h3>
+            <p>Ferramentas manuais, elétricas, medidores e acessórios para manutenção</p>
+            <a href="/categorias/ferramentas/" class="btn btn-outline">Ver produtos</a>
+          </div>
+          <div class="categoria-card">
+            <div class="categoria-icon">📱</div>
+            <h3>Eletrônicos</h3>
+            <p>Fones, carregadores, gadgets, acessórios para celular e informática</p>
+            <a href="/categorias/eletronicos/" class="btn btn-outline">Ver produtos</a>
+          </div>
+          <div class="categoria-card">
+            <div class="categoria-icon">🛠️</div>
+            <h3>Utilidades</h3>
+            <p>Itens práticos, organizadores, reparos rápidos e soluções para a casa</p>
+            <a href="/categorias/utilidades/" class="btn btn-outline">Ver produtos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="logo">Achou Baratou</p>
+          <p>Achados testados e selecionados com o melhor custo-benefício.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navegação principal">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/reviews/">Reviews</a></li>
+            <li><a href="/categorias/">Categorias</a></li>
+            <li><a href="/sobre/">Sobre & Transparência</a></li>
+          </ul>
+        </nav>
+        <div class="footer-legal">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="[[POLITICA_PRIVACIDADE_URL]]">Política de Privacidade</a></li>
+            <li><a href="[[TERMOS_USO_URL]]">Termos de Uso</a></li>
+            <li><a href="/sobre/#afiliados">Aviso de Afiliados</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Achou Baratou. Todos os direitos reservados.</p>
+        <p class="disclaimer">Preços e disponibilidade sujeitos a alteração. Consulte o site da loja no momento da compra.</p>
+      </div>
+    </div>
+  </footer>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: var(--space-12) 0 var(--space-8);
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+  }
+
+  .page-hero h1 {
+    margin-bottom: var(--space-3);
+  }
+
+  .page-hero p {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .categorias-grid {
+    padding-bottom: var(--space-12);
+  }
+
+  .categorias-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--space-6);
+  }
+
+  .categoria-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .categoria-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
+  }
+
+  .categoria-icon {
+    font-size: 3rem;
+    margin-bottom: var(--space-4);
+    line-height: 1;
+  }
+
+  .categoria-card h3 {
+    margin-bottom: var(--space-2);
+  }
+
+  .categoria-card p {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    margin-bottom: var(--space-4);
+    line-height: 1.6;
+  }
+
+  /* Footer styles (mesmo do index) */
+  .footer {
+    background: var(--color-text);
+    color: var(--color-card);
+    padding: var(--space-12) 0 var(--space-6);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: var(--space-8);
+    margin-bottom: var(--space-8);
+  }
+
+  .logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: var(--space-3);
+  }
+
+  .footer-brand p {
+    color: var(--color-text-light);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+  }
+
+  .footer-nav h4,
+  .footer-legal h4 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-text-light);
+    margin-bottom: var(--space-4);
+  }
+
+  .footer-nav ul,
+  .footer-legal ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .footer-nav a,
+  .footer-legal a {
+    color: var(--color-text-light);
+    font-size: 0.9375rem;
+    transition: color 0.2s ease;
+  }
+
+  .footer-nav a:hover,
+  .footer-legal a:hover {
+    color: var(--color-primary);
+  }
+
+  .footer-bottom {
+    padding-top: var(--space-6);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+  }
+
+  .footer-bottom p {
+    color: var(--color-text-light);
+    font-size: 0.875rem;
+  }
+
+  .disclaimer {
+    font-size: 0.8125rem !important;
+  }
+
+  @media (max-width: 768px) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+</style>
