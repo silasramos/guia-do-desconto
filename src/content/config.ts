@@ -32,9 +32,11 @@ const reviews = defineCollection({
     avaliacao: z.number().min(1).max(5).optional(),
     pros: z.array(z.string()),
     contras: z.array(z.string()),
+    verdito: z.string().optional(),
     linkMl: z.string().optional(),
     linkShopee: z.string().optional(),
     tag: z.string().optional(),
+    imagemFundo: z.string().optional(),
     imagens: z.array(z.string()).optional(),
   }),
 });

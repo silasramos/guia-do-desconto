@@ -4,6 +4,9 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CardProduto from '../components/CardProduto.astro';
 import CardReview from '../components/CardReview.astro';
+import CategoriaFilter from '../components/CategoriaFilter.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import Botao from '../components/Botao.astro';
 import { getCollection } from 'astro:content';
 
 const produtos = await getCollection('produtos');
@@ -21,45 +24,67 @@ const reviews = await getCollection('reviews');
         <h1>Achados testados e selecionados com o melhor custo-benefício</h1>
         <p class="hero-subtitle">Curadoria honesta de produtos para sua casa, cozinha, ferramentas e eletrônicos. Reviews reais, links diretos para Mercado Livre e Shopee.</p>
         <div class="hero-cta">
-          <a href="#vitrine" class="btn btn-primary">Ver Vitrine de Achados</a>
-          <a href="/reviews/" class="btn btn-outline">Ler Últimos Reviews</a>
+          <Botao href="#vitrine" variant="primary">Ver Vitrine de Achados</Botao>
+          <Botao href="/reviews/" variant="outline">Ler Últimos Reviews</Botao>
         </div>
       </div>
     </section>
 
     <section id="vitrine" class="section vitrine">
       <div class="container">
-        <header class="section-header">
-          <h2>Vitrine de Achados</h2>
-          <p>Produtos selecionados com badge da loja e link direto de afiliado</p>
-        </header>
-        <div class="categoria-filter" role="group" aria-label="Filtrar por categoria">
-          <button class="filter-btn active" data-categoria="todas" aria-pressed="true">Todas</button>
-          <button class="filter-btn" data-categoria="casa-cozinha" aria-pressed="false">Casa & Cozinha</button>
-          <button class="filter-btn" data-categoria="ferramentas" aria-pressed="false">Ferramentas</button>
-          <button class="filter-btn" data-categoria="eletronicos" aria-pressed="false">Eletrônicos</button>
-          <button class="filter-btn" data-categoria="utilidades" aria-pressed="false">Utilidades</button>
-        </div>
+        <SectionHeader
+          titulo="Vitrine de Achados"
+          subtitulo="Produtos selecionados com badge da loja e link direto de afiliado"
+        />
+        <CategoriaFilter ativa="todas" alvo=".card-produto" />
         <div class="produtos-grid" id="produtos-grid">
-          {produtos && produtos.map((produto) => (
-            <CardProduto {...produto.data} linkAfiliado={produto.data.linkMl || '#'} />
-          ))}
+          {produtos && produtos.map((produto) => {
+            return (
+              <CardProduto
+                title={produto.data.title}
+                description={produto.data.description}
+                categoria={produto.data.categoria}
+                precoMedio={produto.data.precoMedio}
+                unidade={produto.data.unidade}
+                loja={produto.data.loja}
+                imagem={produto.data.imagem}
+                imagemAlt={produto.data.imagemAlt}
+                destaque={produto.data.destaque}
+                tags={produto.data.tags}
+                linkAfiliado={produto.data.linkMl || '#'}
+              />
+            );
+          })}
         </div>
       </div>
     </section>
 
     <section class="section reviews">
       <div class="container">
-        <header class="section-header">
-          <h2>Últimos Reviews & Comparativos</h2>
-          <p>Análises detalhadas com prós, contras e veredito honesto</p>
-        </header>
+        <SectionHeader
+          titulo="Últimos Reviews & Comparativos"
+          subtitulo="Análises detalhadas com prós, contras e veredito honesto"
+        />
         <div class="reviews-grid" id="reviews-grid">
-          {reviews && reviews.slice(0, 3).map((review) => (
-            <CardReview {...review.data} />
-          ))}
+          {reviews && reviews.slice(0, 3).map((review) => {
+            return (
+              <CardReview
+                title={review.data.title}
+                description={review.data.description}
+                categoria={review.data.categoria}
+                produtoNome={review.data.produtoNome}
+                avaliacao={review.data.avaliacao}
+                pros={review.data.pros}
+                contras={review.data.contras}
+                verdito={review.data.verdito}
+                imagemFundo={review.data.imagemFundo}
+                linkMl={review.data.linkMl}
+                linkShopee={review.data.linkShopee}
+              />
+            );
+          })}
         </div>
-        <a href="/reviews/" class="btn btn-primary btn-full">Ver Todos os Reviews</a>
+        <Botao href="/reviews/" variant="primary" fullWidth>Ver Todos os Reviews</Botao>
       </div>
     </section>
 
@@ -83,36 +108,6 @@ const reviews = await getCollection('reviews');
   </main>
 
   <Footer />
-
-  <script is:inline>
-    // Filtro instantâneo por categoria na Home (JS leve, sem dependências)
-    document.addEventListener('DOMContentLoaded', () => {
-      const filterBtns = document.querySelectorAll<HTMLButtonElement>('.filter-btn');
-      const produtosGrid = document.getElementById('produtos-grid');
-
-      if (!filterBtns.length || !produtosGrid) return;
-
-      filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          const categoria = btn.dataset.categoria ?? 'todas';
-
-          // Atualizar estado dos botões
-          filterBtns.forEach(b => {
-            b.classList.toggle('active', b === btn);
-            b.setAttribute('aria-pressed', (b === btn).toString());
-          });
-
-          // Filtrar cards
-          const cards = produtosGrid.querySelectorAll<HTMLElement>('.card-produto');
-          cards.forEach(card => {
-            const cardCat = card.dataset.categoria ?? '';
-            const show = categoria === 'todas' || cardCat === categoria;
-            card.style.display = show ? 'grid' : 'none';
-          });
-        });
-      });
-    });
-  </script>
 </BaseLayout>
 
 <style>
@@ -149,70 +144,11 @@ const reviews = await getCollection('reviews');
     padding: var(--space-10) 0;
   }
 
-  .section-header {
-    text-align: center;
-    margin-bottom: var(--space-8);
-  }
-
-  .section-header h2 {
-    margin-bottom: var(--space-2);
-  }
-
-  .section-header p {
-    color: var(--color-text-muted);
-    font-size: 1rem;
-  }
-
-  /* Categoria Filter */
-  .categoria-filter {
-    display: flex;
-    gap: var(--space-2);
-    justify-content: center;
-    flex-wrap: wrap;
-    margin-bottom: var(--space-8);
-  }
-
-  .filter-btn {
-    padding: var(--space-2) var(--space-4);
-    border: 1px solid var(--color-border);
-    background: var(--color-card);
-    color: var(--color-text);
-    font-family: var(--font-body);
-    font-size: 0.875rem;
-    font-weight: 500;
-    border-radius: var(--radius-md);
-    cursor: pointer;
-    transition: all 0.2s ease;
-  }
-
-  .filter-btn:hover {
-    border-color: var(--color-primary);
-    color: var(--color-primary);
-  }
-
-  .filter-btn.active {
-    background: var(--color-primary);
-    border-color: var(--color-primary);
-    color: white;
-  }
-
-  .filter-btn:focus-visible {
-    outline: 2px solid var(--color-focus);
-    outline-offset: 2px;
-  }
-
   /* Produtos Grid */
   .produtos-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: var(--space-6);
-  }
-
-  .placeholder-text {
-    grid-column: 1 / -1;
-    text-align: center;
-    color: var(--color-text-light);
-    padding: var(--space-12);
   }
 
   /* Reviews Grid */
@@ -276,75 +212,6 @@ const reviews = await getCollection('reviews');
   .social-links a:hover {
     border-color: var(--color-primary);
     color: var(--color-primary);
-  }
-
-  /* Botões */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: var(--space-2);
-    padding: var(--space-3) var(--space-6);
-    font-family: var(--font-body);
-    font-size: 0.9375rem;
-    font-weight: 600;
-    border-radius: var(--radius-md);
-    border: 2px solid transparent;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    text-decoration: none;
-  }
-
-  .btn-primary {
-    background: var(--color-primary);
-    color: white;
-    border-color: var(--color-primary);
-  }
-
-  .btn-primary:hover {
-    background: var(--color-primary-hover);
-    border-color: var(--color-primary-hover);
-    color: white;
-  }
-
-  .btn-primary:active {
-    background: var(--color-primary-active);
-    border-color: var(--color-primary-active);
-  }
-
-  .btn-outline {
-    background: transparent;
-    color: var(--color-primary);
-    border-color: var(--color-primary);
-  }
-
-  .btn-outline:hover {
-    background: var(--color-primary);
-    color: white;
-  }
-
-  .btn-full {
-    width: 100%;
-    max-width: 300px;
-    margin: 0 auto;
-    display: block;
-  }
-
-  /* Skip link */
-  .skip-link {
-    position: absolute;
-    top: -100%;
-    left: var(--space-4);
-    padding: var(--space-2) var(--space-4);
-    background: var(--color-primary);
-    color: white;
-    border-radius: var(--radius-md);
-    z-index: 10000;
-    transition: top 0.2s ease;
-  }
-
-  .skip-link:focus {
-    top: var(--space-4);
   }
 
   /* Mobile */

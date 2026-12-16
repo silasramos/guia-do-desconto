@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import CardReview from '../../components/CardReview.astro';
+import SectionHeader from '../../components/SectionHeader.astro';
+import CategoriaFilter from '../../components/CategoriaFilter.astro';
 import { getCollection } from 'astro:content';
 
 const reviews = await getCollection('reviews');
@@ -23,6 +25,10 @@ const reviews = await getCollection('reviews');
 
     <section class="section reviews-list">
       <div class="container">
+        <SectionHeader
+          titulo="Todos os Reviews"
+          subtitulo="Use a busca e os filtros para encontrar a análise que procura"
+        />
         <div class="reviews-filters" role="search" aria-label="Filtrar reviews">
           <label for="search-reviews" class="sr-only">Buscar reviews</label>
           <input
@@ -31,63 +37,33 @@ const reviews = await getCollection('reviews');
             placeholder="Buscar por produto, marca ou categoria..."
             class="search-input"
           />
-          <div class="categoria-filter" role="group" aria-label="Filtrar por categoria">
-            <button class="filter-btn active" data-categoria="todas" aria-pressed="true">Todas</button>
-            <button class="filter-btn" data-categoria="casa-cozinha" aria-pressed="false">Casa & Cozinha</button>
-            <button class="filter-btn" data-categoria="ferramentas" aria-pressed="false">Ferramentas</button>
-            <button class="filter-btn" data-categoria="eletronicos" aria-pressed="false">Eletrônicos</button>
-            <button class="filter-btn" data-categoria="utilidades" aria-pressed="false">Utilidades</button>
-          </div>
+          <CategoriaFilter ativa="todas" alvo=".card-review" />
         </div>
 
         <div class="reviews-grid" id="reviews-grid">
-          {reviews && reviews.map((review) => (
-            <CardReview {...review.data} />
-          ))}
+          {reviews && reviews.map((review) => {
+            return (
+              <CardReview
+                title={review.data.title}
+                description={review.data.description}
+                categoria={review.data.categoria}
+                produtoNome={review.data.produtoNome}
+                avaliacao={review.data.avaliacao}
+                pros={review.data.pros}
+                contras={review.data.contras}
+                verdito={review.data.verdito}
+                imagemFundo={review.data.imagemFundo}
+                linkMl={review.data.linkMl}
+                linkShopee={review.data.linkShopee}
+              />
+            );
+          })}
         </div>
       </div>
     </section>
   </main>
 
   <Footer />
-
-  <script is:inline>
-    // Filtro e busca de reviews (JS leve)
-    document.addEventListener('DOMContentLoaded', () => {
-      const searchInput = document.getElementById<HTMLInputElement>('search-reviews');
-      const filterBtns = document.querySelectorAll<HTMLButtonElement>('.filter-btn');
-      const reviewsGrid = document.getElementById<HTMLElement>('reviews-grid');
-
-      if (!reviewsGrid) return;
-
-      const cards = () => reviewsGrid.querySelectorAll<HTMLElement>('.card-review');
-
-      function applyFilters() {
-        const searchTerm = searchInput && 'value' in searchInput ? searchInput.value.toLowerCase().trim() : '';
-        const activeBtn = document.querySelector<HTMLButtonElement>('.filter-btn.active');
-        const categoria = activeBtn?.dataset.categoria ?? 'todas';
-
-        cards().forEach(card => {
-          const title = card.querySelector('h3')?.textContent.toLowerCase() || '';
-          const cardCat = card.dataset.categoria ?? '';
-          const matchSearch = !searchTerm || title.includes(searchTerm);
-          const matchCat = categoria === 'todas' || cardCat === categoria;
-          card.style.display = (matchSearch && matchCat) ? 'grid' : 'none';
-        });
-      }
-
-      searchInput?.addEventListener('input', applyFilters);
-      filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          filterBtns.forEach(b => {
-            b.classList.toggle('active', b === btn);
-            b.setAttribute('aria-pressed', (b === btn).toString());
-          });
-          applyFilters();
-        });
-      });
-    });
-  </script>
 </BaseLayout>
 
 <style>
@@ -137,57 +113,4 @@ const reviews = await getCollection('reviews');
     box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
   }
 
-  .categoria-filter {
-    display: flex;
-    gap: var(--space-2);
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-
-  .filter-btn {
-    padding: var(--space-2) var(--space-4);
-    border: 1px solid var(--color-border);
-    background: var(--color-card);
-    color: var(--color-text);
-    font-family: var(--font-body);
-    font-size: 0.875rem;
-    font-weight: 500;
-    border-radius: var(--radius-md);
-    cursor: pointer;
-    transition: all 0.2s ease;
-  }
-
-  .filter-btn:hover {
-    border-color: var(--color-primary);
-    color: var(--color-primary);
-  }
-
-  .filter-btn.active {
-    background: var(--color-primary);
-    border-color: var(--color-primary);
-    color: white;
-  }
-
-  .filter-btn:focus-visible {
-    outline: 2px solid var(--color-focus);
-    outline-offset: 2px;
-  }
-
-  /* Reviews Grid */
-  .reviews-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-    gap: var(--space-6);
-  }
-
-  .placeholder-text {
-    grid-column: 1 / -1;
-    text-align: center;
-    color: var(--color-text-light);
-    padding: var(--space-12);
-  }
-
-  @media (max-width: 768px) {
-    /* Mobile styles for header are in Header.astro component */
-  }
-</style>
+  </style>

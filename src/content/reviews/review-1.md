@@ -14,8 +14,10 @@ pros:
 contras:
   - "Não mantém café quente por muito tempo"
   - "Reservatório pequeno - fica vazio rapidamente"
+verdito: "Excelente opção para quem quer café rápido e prático sem gastar muito. Perfeita para soluções matinais em ambientes pequenos. Não recomendado para famílias grandes."
 linkMl: "[[LINK_AFILIADO_ML]]"
 linkShopee: "[[LINK_AFILIADO_SHOPEE]]"
 tag: "café"
+imagemFundo: "/assets/reviews/cafeteira-fundo.jpg"
 imagens: ["[[IMAGENS_PRODUTOS]]"]
 ---

@@ -14,8 +14,10 @@ pros:
 contras:
   - "Fundo fino - não é ideal para fogão antigo"
   - "Manutenção exige cuidado - não lavado em lava-louças"
+verdito: "Top para quem precisa de panelas básicas com bom antiaderente. O preço é justo para o qualidade oferecida. Recomendado para cozinhas modernas ou quem precisa de uma solução prática e barata."
 linkMl: "[[LINK_AFILIADO_ML]]"
 linkShopee: "[[LINK_AFILIADO_SHOPEE]]"
 tag: "cozinha"
+imagemFundo: "/assets/reviews/panelas-fundo.jpg"
 imagens: ["[[IMAGENS_PRODUTOS]]"]
 ---
