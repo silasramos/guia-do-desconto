@@ -38,7 +38,7 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
   canonicalURL={`/reviews/${review.slug}/`}
 >
   <Header currentPage="reviews" />
-  <main>
+  <main id="main-content">
     <article class="review-page">
       <!-- JSON-LD Structured Data for Review -->
       <script type="application/ld+json" set:html={JSON.stringify({
