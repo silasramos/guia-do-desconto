@@ -1,0 +1,706 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Botao from '../../components/Botao.astro';
+import BadgeLoja from '../../components/BadgeLoja.astro';
+import { getCollection, getEntryBySlug } from 'astro:content';
+
+// Generate static paths for all reviews
+export async function getStaticPaths() {
+  const reviews = await getCollection('reviews');
+  return reviews.map((review) => ({
+    params: { slug: review.slug },
+    props: { review },
+  }));
+}
+
+interface Props {
+  review: any;
+}
+const { review } = Astro.props;
+
+const { title, description, categoria, produtoNome, produtoMarca, precoAtual, avaliacao, pros, contras, verdito, imagemFundo, linkMl, linkShopee, tag, imagens } = review.data;
+
+const estrelas = avaliacao || 0;
+const estrelasCheias = Math.floor(estrelas);
+const temMeia = estrelas % 1 >= 0.5;
+
+const site = 'https://achoubaratou.com.br';
+const url = `${site}/reviews/${review.slug}/`;
+const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg`;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage={imagemFundo || '/og-default.jpg'}
+  canonicalURL={`/reviews/${review.slug}/`}
+>
+  <Header currentPage="reviews" />
+  <main>
+    <article class="review-page">
+      <!-- Hero do Review -->
+      <section class="review-hero">
+        <div class="container">
+          <div class="review-meta">
+            <BadgeLoja loja={linkMl ? 'mercadolivre' : 'shopee'} size="sm" />
+            <span class="review-categoria">{categoria.replace('-', ' & ')}</span>
+            {tag && <span class="review-tag">#{tag}</span>}
+          </div>
+          <h1>{title}</h1>
+          <p class="review-lead">{description}</p>
+
+          {avaliacao && (
+            <div class="review-rating" aria-label={`Avaliação: ${estrelas} de 5 estrelas`}>
+              <div class="stars">
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <span class={`star ${i < estrelasCheias ? 'full' : i < estrelas ? 'half' : ''}`} aria-hidden="true">
+                    {i < estrelasCheias ? '★' : i < estrelas ? '☆' : '☆'}
+                  </span>
+                ))}
+              </div>
+              <span class="rating-value">{estrelas.toFixed(1)}</span>
+            </div>
+          )}
+
+          <div class="review-price">
+            {precoAtual && (
+              <span class="preco-atual">R$ {precoAtual.toFixed(2)}</span>
+            )}
+            <span class="preco-aviso">Preço sujeito a alteração. Confira no site da loja.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Caixa de Resumo / Conversão (Topo) -->
+      <section class="review-resumo" aria-labelledby="resumo-titulo">
+        <div class="container">
+          <div class="resumo-grid">
+            <div class="resumo-conteudo">
+              <h2 id="resumo-titulo">Resumo Rápido</h2>
+              <p>{verdito || 'Análise completa abaixo com prós, contras e veredito.'}</p>
+            </div>
+            <div class="resumo-botoes">
+              {linkMl && (
+                <Botao
+                  href={linkMl}
+                  variant="primary"
+                  fullWidth
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <BadgeLoja loja="mercadolivre" size="sm" /> Ver Melhor Preço
+                </Botao>
+              )}
+              {linkShopee && (
+                <Botao
+                  href={linkShopee}
+                  variant="outline"
+                  fullWidth
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <BadgeLoja loja="shopee" size="sm" /> Ver na Shopee
+                </Botao>
+              )}
+              <div class="compartilhar">
+                <span>Compartilhar:</span>
+                <div class="share-buttons">
+                  <button
+                    class="share-btn whatsapp"
+                    onclick="shareWhatsApp()"
+                    aria-label="Compartilhar no WhatsApp"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
+                      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.369-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414z"/>
+                    </svg>
+                  </button>
+                  <button
+                    class="share-btn copy"
+                    onclick="copyLink()"
+                    aria-label="Copiar link"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conteúdo Principal -->
+      <div class="review-content">
+        <div class="container">
+          <div class="content-grid">
+            <div class="content-main">
+              <section class="pros-contras">
+                <div class="pc-grid">
+                  {pros && pros.length > 0 && (
+                    <div class="pc-col pros">
+                      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Prós</h3>
+                      <ul>
+                        {pros.map((pro: string) => <li>{pro}</li>)}
+                      </ul>
+                    </div>
+                  )}
+                  {contras && contras.length > 0 && (
+                    <div class="pc-col contras">
+                      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg> Contras</h3>
+                      <ul>
+                        {contras.map((contra: string) => <li>{contra}</li>)}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              </section>
+
+              {verdito && (
+                <section class="veredito">
+                  <h2>Veredito</h2>
+                  <div class="veredito-content">
+                    {verdito}
+                  </div>
+                </section>
+              )}
+
+              <section class="info-adicional">
+                <h2>Informações do Produto</h2>
+                <dl class="info-lista">
+                  <dt>Produto</dt>
+                  <dd>{produtoNome}</dd>
+                  {produtoMarca && (
+                    <>
+                      <dt>Marca</dt>
+                      <dd>{produtoMarca}</dd>
+                    </>
+                  )}
+                  <dt>Categoria</dt>
+                  <dd>{categoria.replace('-', ' & ')}</dd>
+                  {precoAtual && (
+                    <>
+                      <dt>Preço Referência</dt>
+                      <dd>R$ {precoAtual.toFixed(2)}</dd>
+                    </>
+                  )}
+                </dl>
+              </section>
+            </div>
+
+            <aside class="content-sidebar">
+              <div class="sidebar-card ofertas-fixas">
+                <h3>Onde Comprar</h3>
+                {linkMl && (
+                  <Botao
+                    href={linkMl}
+                    variant="primary"
+                    fullWidth
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mb-3"
+                  >
+                    <BadgeLoja loja="mercadolivre" size="sm" /> Ver no Mercado Livre
+                  </Botao>
+                )}
+                {linkShopee && (
+                  <Botao
+                    href={linkShopee}
+                    variant="outline"
+                    fullWidth
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mb-3"
+                  >
+                    <BadgeLoja loja="shopee" size="sm" /> Ver na Shopee
+                  </Botao>
+                )}
+                <p class="preco-aviso">Preços e estoque sujeitos a alteração sem aviso prévio.</p>
+              </div>
+
+              <div class="sidebar-card transparencia">
+                <h3>Transparência</h3>
+                <p class="text-sm">Este review contém links de afiliados. Podemos receber comissão se você comprar através deles — sem custo extra para você. <a href="/sobre/#afiliados">Saiba mais</a></p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+
+      <!-- Caixa de Resumo / Conversão (Rodapé) -->
+      <section class="review-resumo-bottom" aria-labelledby="resumo-bottom-titulo">
+        <div class="container">
+          <h2 id="resumo-bottom-titulo" class="sr-only">Resumo e Ofertas</h2>
+          <div class="resumo-botoes">
+            <div class="resumo-texto">
+              <strong>{produtoNome}</strong> — {verdito ? verdito.substring(0, 120) + '...' : 'Veja nossa análise completa acima.'}
+            </div>
+            <div class="resumo-botoes-grupo">
+              {linkMl && (
+                <Botao
+                  href={linkMl}
+                  variant="primary"
+                  fullWidth
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <BadgeLoja loja="mercadolivre" size="sm" /> Comprar no Mercado Livre
+                </Botao>
+              )}
+              {linkShopee && (
+                <Botao
+                  href={linkShopee}
+                  variant="outline"
+                  fullWidth
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <BadgeLoja loja="shopee" size="sm" /> Comprar na Shopee
+                </Botao>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <Footer />
+
+  <script is:inline>
+    function shareWhatsApp() {
+      const url = window.location.href;
+      const text = encodeURIComponent(document.title + ' - ' + url);
+      window.open(`https://wa.me/?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    async function copyLink() {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        const btn = document.querySelector('.share-btn.copy');
+        const originalHTML = btn.innerHTML;
+        btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>';
+        btn.style.color = '#25D366';
+        setTimeout(() => {
+          btn.innerHTML = originalHTML;
+          btn.style.color = '';
+        }, 2000);
+      } catch (err) {
+        console.error('Falha ao copiar:', err);
+      }
+    }
+  </script>
+</BaseLayout>
+
+<style>
+  /* Review Hero */
+  .review-hero {
+    padding: var(--space-12) 0 var(--space-8);
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .review-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+  }
+
+  .review-categoria {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    text-transform: capitalize;
+  }
+
+  .review-tag {
+    font-size: 0.75rem;
+    color: var(--color-primary);
+    font-weight: 500;
+  }
+
+  .review-hero h1 {
+    max-width: 800px;
+    margin-bottom: var(--space-4);
+  }
+
+  .review-lead {
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    color: var(--color-text-muted);
+    max-width: 700px;
+    margin-bottom: var(--space-6);
+    line-height: 1.7;
+  }
+
+  .review-rating {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+
+  .stars {
+    display: flex;
+    gap: 2px;
+  }
+
+  .star {
+    font-size: 1.5rem;
+    color: var(--color-border);
+  }
+
+  .star.full {
+    color: #f59e0b;
+  }
+
+  .star.half {
+    color: #f59e0b;
+  }
+
+  .rating-value {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text);
+  }
+
+  .review-price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-4);
+  }
+
+  .preco-atual {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--color-primary);
+  }
+
+  .preco-aviso {
+    font-size: 0.875rem;
+    color: var(--color-text-light);
+  }
+
+  /* Review Resumo (Topo) */
+  .review-resumo {
+    padding: var(--space-8) 0;
+    background: var(--color-card);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .resumo-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .resumo-conteudo h2 {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-2);
+  }
+
+  .resumo-conteudo p {
+    color: var(--color-text-muted);
+    margin: 0;
+  }
+
+  .resumo-botoes {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .compartilhar {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--color-border);
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+  }
+
+  .share-buttons {
+    display: flex;
+    gap: var(--space-2);
+  }
+
+  .share-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-card);
+    color: var(--color-text);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .share-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+
+  .share-btn.whatsapp:hover {
+    border-color: #25D366;
+    color: #25D366;
+  }
+
+  /* Review Content */
+  .review-content {
+    padding: var(--space-12) 0;
+  }
+
+  .content-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .pros-contras h2 {
+    margin-bottom: var(--space-6);
+  }
+
+  .pc-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .pc-col {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+  }
+
+  .pc-col h3 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: 1.125rem;
+    margin-bottom: var(--space-4);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .pc-col.pros h3 {
+    color: #16a34a;
+    border-color: #86efac;
+  }
+
+  .pc-col.contras h3 {
+    color: #dc2626;
+    border-color: #fca5a5;
+  }
+
+  .pc-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .pc-col li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    padding-left: var(--space-2);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: var(--color-text);
+  }
+
+  .pc-col li::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 6px;
+  }
+
+  .pc-col.pros li::before {
+    background: #16a34a;
+  }
+
+  .pc-col.contras li::before {
+    background: #dc2626;
+  }
+
+  .veredito {
+    margin-top: var(--space-10);
+    padding-top: var(--space-8);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .veredito h2 {
+    margin-bottom: var(--space-4);
+  }
+
+  .veredito-content {
+    background: #FFF7ED;
+    border: 1px solid #FED7AA;
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    line-height: 1.7;
+    color: var(--color-text);
+  }
+
+  .info-adicional {
+    margin-top: var(--space-10);
+    padding-top: var(--space-8);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .info-adicional h2 {
+    margin-bottom: var(--space-4);
+  }
+
+  .info-lista {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-3) var(--space-6);
+    font-size: 0.9375rem;
+  }
+
+  .info-lista dt {
+    color: var(--color-text-muted);
+    font-weight: 500;
+  }
+
+  .info-lista dd {
+    color: var(--color-text);
+    font-weight: 600;
+  }
+
+  /* Sidebar */
+  .content-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .sidebar-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+  }
+
+  .sidebar-card h3 {
+    font-size: 1rem;
+    margin-bottom: var(--space-4);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .ofertas-fixas {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .ofertas-fixas .preco-aviso {
+    text-align: center;
+    margin: 0;
+    font-size: 0.8125rem;
+  }
+
+  .transparencia p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+  }
+
+  .transparencia a {
+    font-weight: 600;
+  }
+
+  /* Review Resumo Bottom */
+  .review-resumo-bottom {
+    padding: var(--space-8) 0;
+    background: var(--color-card);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .resumo-botoes {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .resumo-texto {
+    font-size: 0.9375rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+  }
+
+  .resumo-texto strong {
+    color: var(--color-text);
+  }
+
+  .resumo-botoes-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  /* Mobile */
+  @media (min-width: 768px) {
+    .resumo-grid {
+      grid-template-columns: 1fr auto;
+      align-items: start;
+    }
+
+    .resumo-botoes {
+      flex-direction: row;
+      flex-wrap: wrap;
+      min-width: 320px;
+    }
+
+    .compartilhar {
+      border-top: none;
+      padding-top: 0;
+      margin-left: var(--space-4);
+    }
+
+    .content-grid {
+      grid-template-columns: 1fr 320px;
+      align-items: start;
+    }
+
+    .pc-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .resumo-botoes {
+      flex-direction: row;
+      align-items: flex-start;
+    }
+
+    .resumo-texto {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .resumo-botoes-grupo {
+      flex-direction: row;
+      width: auto;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .review-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+    }
+  }
+</style>
