@@ -5,7 +5,7 @@ categoria: "utilidades"
 precoMedio: 59.90
 unidade: "unidade"
 loja: "shopee"
-imagem: "/assets/produtos/extintor-4.jpg"
+imagem: "@/assets/produtos/extintor-4.svg"
 imagemAlt: "Extintor doméstico em lata azul com mangueira"
 tags: ["segurança", "incêndio", "residencial"]
 linkMl: "[[LINK_AFILIADO_ML]]"

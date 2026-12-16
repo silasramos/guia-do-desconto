@@ -13,8 +13,8 @@ metadata:
 - **Site:** Achou Baratou
 - **Versão do Astro:** 5.x
 - **Estilo adotado:** CSS escopado (nativo Astro)
-- **Backup/commit de referência:** b42ac9c (feat: SEO complete 4.2)
-- **Etapa atual:** 4.1 — Responsividade e acessibilidade ✓ CONCLUÍDA
+- **Backup/commit de referência:** 6bb0a89 (feat: accessibility 4.1)
+- **Etapa atual:** 4.3 — Desempenho (imagens otimizadas com `astro:assets`) ✓ CONCLUÍDA
 
 ## Pronto
 - Content Collections configuradas (`src/content/config.ts`) com schemas Zod
@@ -27,36 +27,37 @@ metadata:
 - **Categoria individual (`categorias/[slug].astro`):** 4 páginas geradas
 - **Sobre & Transparência (`sobre/index.astro`):** Metodologia, aviso afiliados, preços, contato
 - **SEO completo:** sitemap, robots.txt, JSON-LD, Open Graph, canonical
-- **Acessibilidade:**
-  - Skip link no BaseLayout (`#main-content`)
-  - `main id="main-content"` em todas as páginas
-  - ARIA labels, `aria-current`, `aria-expanded`, `aria-pressed`
-  - Focus visible em botões, links, inputs
-  - Menu mobile com Escape para fechar
-  - HTML semântico (article, section, aside, nav, header, footer, dl/dt/dd)
-  - Alt text em imagens (placeholder onde faltam)
-- **Responsividade:**
-  - Grid fluido (auto-fill minmax) em todos os grids
-  - Breakpoints 768px/900px/1024px consistentes
-  - Menu hamburger funcional no mobile
-  - Tipografia clamp() fluida
-- Build passando sem erros (`npm run build`) — **11 páginas geradas**
+- **Acessibilidade:** skip link, ARIA, focus visible, semantic HTML
+- **Responsividade:** grids fluidos, breakpoints consistentes, clamp()
+- **Imagens otimizadas (`astro:assets` + `sharp`):**
+  - 6 imagens de produtos em `src/assets/produtos/` (SVG placeholders)
+  - 2 imagens de reviews em `src/assets/reviews/` (SVG placeholders)
+  - `CardProduto.astro` usa `<Image />` com `width/height` + `loading="lazy"`
+  - Build gera WebP/AVIF + srcset automático
+  - Imports via `@/assets/...` mapeados no componente
+- Build passando sem erros (`npm run build`) — **11 páginas geradas + imagens otimizadas**
 - Type check passando (`npx astro check` - 0 errors)
 
 ## Falta
-- 4.3 Desempenho (imagens otimizadas com `astro:assets`)
 - 4.4 Configuração de publicação (Cloudflare Pages)
 - 5.1 Revisão completa
 - 5.2 Lista objetiva de pendências do cliente
 
+## Arquivos criados
+- `src/assets/produtos/*.svg` (6 placeholders)
+- `src/assets/reviews/*.svg` (2 placeholders)
+
 ## Arquivos alterados
-- `src/layouts/BaseLayout.astro` — skip link adicionado
-- Todas as páginas: `main id="main-content"` adicionado
-- `ESTADO_PROJETO.md` — atualizado para etapa 4.1 completa
+- `src/components/CardProduto.astro` — usa `<Image />` do `astro:assets` com imports
+- `src/content/config.ts` — schema imagem continua string (caminho para import)
+- `src/content/produtos/*.md` — imagens apontam para `@/assets/produtos/*.svg`
+- `src/content/reviews/*.md` — `imagemFundo` aponta para `@/assets/reviews/*.svg`
+- `package.json` — `sharp` adicionado
+- `ESTADO_PROJETO.md` — atualizado para etapa 4.3 completa
 
 ## Decisões de design
-- Skip link padrão WCAG 2.1 para navegação por teclado
-- Focus visible com outline offset para todos os elementos interativos
-- ARIA attributes completos em componentes interativos
-- Mobile-first com breakpoints consistentes
-- Grid responsivo sem media queries complexas (auto-fill minmax)
+- Placeholders em SVG (leves, escaláveis) — cliente substitui por JPG/PNG reais
+- Import map no `CardProduto.astro` para resolver caminhos `@/assets/...`
+- `<Image />` com `width/height` fixos para evitar CLS + `loading="lazy"`
+- Build otimiza: gera WebP/AVIF + múltiplos tamanhos via srcset
+- SVG pass-through (já otimizado) — sem recompressão desnecessária

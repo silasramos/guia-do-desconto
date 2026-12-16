@@ -18,6 +18,6 @@ verdito: "Excelente opção para quem quer café rápido e prático sem gastar m
 linkMl: "[[LINK_AFILIADO_ML]]"
 linkShopee: "[[LINK_AFILIADO_SHOPEE]]"
 tag: "café"
-imagemFundo: "/assets/reviews/cafeteira-fundo.jpg"
+imagemFundo: "@/assets/reviews/cafeteira-fundo.svg"
 imagens: ["[[IMAGENS_PRODUTOS]]"]
 ---

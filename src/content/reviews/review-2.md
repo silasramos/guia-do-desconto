@@ -18,6 +18,6 @@ verdito: "Top para quem precisa de panelas b√°sicas com bom antiaderente. O pre√
 linkMl: "[[LINK_AFILIADO_ML]]"
 linkShopee: "[[LINK_AFILIADO_SHOPEE]]"
 tag: "cozinha"
-imagemFundo: "/assets/reviews/panelas-fundo.jpg"
+imagemFundo: "@/assets/reviews/panelas-fundo.svg"
 imagens: ["[[IMAGENS_PRODUTOS]]"]
 ---

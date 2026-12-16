@@ -5,7 +5,7 @@ categoria: "utilidades"
 precoMedio: 24.90
 unidade: "metro"
 loja: "shopee"
-imagem: "/assets/produtos/organizador-cabos-6.jpg"
+imagem: "@/assets/produtos/organizador-cabos-6.svg"
 imagemAlt: "Fita velcro organizando cabos em um roteador"
 tags: ["organização", "cabos", "home office"]
 linkMl: "[[LINK_AFILIADO_ML]]"

@@ -1,4 +1,12 @@
 ---
+import { Image } from 'astro:assets';
+import cafeteira1 from '@/assets/produtos/cafeteira-1.svg';
+import panelas2 from '@/assets/produtos/panelas-2.svg';
+import serra3 from '@/assets/produtos/serra-corte-3.svg';
+import extintor4 from '@/assets/produtos/extintor-4.svg';
+import carregador5 from '@/assets/produtos/carregador-wireless-5.svg';
+import organizador6 from '@/assets/produtos/organizador-cabos-6.svg';
+
 interface Props {
   title: string;
   description: string;
@@ -30,12 +38,21 @@ const lojaBadge = {
   mercadolivre: { label: 'Mercado Livre', bg: 'var(--color-badge-ml-bg)', color: 'var(--color-badge-ml-text)' },
   shopee: { label: 'Shopee', bg: 'var(--color-badge-shopee-bg)', color: 'var(--color-badge-shopee-text)' },
 };
+
+const imageMap: Record<string, ImageMetadata> = {
+  '@/assets/produtos/cafeteira-1.svg': cafeteira1,
+  '@/assets/produtos/panelas-2.svg': panelas2,
+  '@/assets/produtos/serra-corte-3.svg': serra3,
+  '@/assets/produtos/extintor-4.svg': extintor4,
+  '@/assets/produtos/carregador-wireless-5.svg': carregador5,
+  '@/assets/produtos/organizador-cabos-6.svg': organizador6,
+};
 ---
 
 <article class="card-produto" data-categoria={categoria}>
   <div class="card-imagem">
-    {imagem && (
-      <img src={imagem} alt={imagemAlt} loading="lazy" />
+    {imagem && imageMap[imagem] && (
+      <Image src={imageMap[imagem]} alt={imagemAlt} width={400} height={300} loading="lazy" />
     )}
     {!imagem && (
       <div class="imagem-placeholder" aria-label={imagemAlt}>

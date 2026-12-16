@@ -5,7 +5,7 @@ categoria: "ferramentas"
 precoMedio: 249.90
 unidade: "unidade"
 loja: "mercadolivre"
-imagem: "/assets/produtos/serra-corte-3.jpg"
+imagem: "@/assets/produtos/serra-corte-3.svg"
 imagemAlt: "Serra de bateria em estojo com acessórios"
 destaque: true
 tags: ["serra", "bateria", "corte"]

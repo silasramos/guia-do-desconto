@@ -5,7 +5,7 @@ categoria: "eletronicos"
 precoMedio: 49.90
 unidade: "unidade"
 loja: "mercadolivre"
-imagem: "/assets/produtos/carregador-wireless-5.jpg"
+imagem: "@/assets/produtos/carregador-wireless-5.svg"
 imagemAlt: "Carregador sem fio em preto com base de silicone"
 tags: ["wireless", "carregador", "qi"]
 linkMl: "[[LINK_AFILIADO_ML]]"

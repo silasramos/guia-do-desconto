@@ -5,7 +5,7 @@ categoria: "casa-cozinha"
 precoMedio: 89.90
 unidade: "unidade"
 loja: "mercadolivre"
-imagem: "/assets/produtos/cafeteira-1.jpg"
+imagem: "@/assets/produtos/cafeteira-1.svg"
 imagemAlt: "Cafeteira elétrica 1.2L modelo quartz em branco"
 destaque: true
 tags: ["café", "manhã", "compacta"]

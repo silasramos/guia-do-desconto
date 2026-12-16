@@ -10,7 +10,7 @@ const produtos = defineCollection({
     precoMedio: z.number().optional(),
     unidade: z.string().optional(),
     loja: z.enum(['mercadolivre', 'shopee']),
-    imagem: z.string().optional(),
+    imagem: z.string().optional(), // Caminho relativo para importação
     imagemAlt: z.string().optional(),
     destaque: z.boolean().optional(),
     tags: z.array(z.string()).optional(),
