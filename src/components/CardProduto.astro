@@ -1,11 +1,5 @@
 ---
 import { Image } from 'astro:assets';
-import cafeteira1 from '@/assets/produtos/cafeteira-1.svg';
-import panelas2 from '@/assets/produtos/panelas-2.svg';
-import serra3 from '@/assets/produtos/serra-corte-3.svg';
-import extintor4 from '@/assets/produtos/extintor-4.svg';
-import carregador5 from '@/assets/produtos/carregador-wireless-5.svg';
-import organizador6 from '@/assets/produtos/organizador-cabos-6.svg';
 
 interface Props {
   title: string;
@@ -39,23 +33,35 @@ const lojaBadge = {
   shopee: { label: 'Shopee', bg: 'var(--color-badge-shopee-bg)', color: 'var(--color-badge-shopee-text)' },
 };
 
-const imageMap: Record<string, ImageMetadata> = {
-  '@/assets/produtos/cafeteira-1.svg': cafeteira1,
-  '@/assets/produtos/panelas-2.svg': panelas2,
-  '@/assets/produtos/serra-corte-3.svg': serra3,
-  '@/assets/produtos/extintor-4.svg': extintor4,
-  '@/assets/produtos/carregador-wireless-5.svg': carregador5,
-  '@/assets/produtos/organizador-cabos-6.svg': organizador6,
+// Carrega dinamicamente TODAS as imagens de src/assets/produtos/ (suporta .webp, .png, .jpg, .svg, etc.)
+// O componente está em src/components/, então ../assets/ resolve para src/assets/
+const productImages = import.meta.glob<{ default: ImageMetadata }>('../assets/produtos/*', { eager: true });
+
+// Normaliza o caminho para encontrar no glob "../assets/produtos/*"
+const normalizePath = (path: string) => {
+  if (!path) return '';
+  // Remove prefixos como @/assets/produtos/, /assets/produtos/ ou assets/produtos/
+  const fileName = path.replace(/^(@\/assets\/produtos\/|\/assets\/produtos\/|assets\/produtos\/)/, '');
+  return `../assets/produtos/${fileName}`;
 };
+
+const normalizedImagem = normalizePath(imagem || '');
+const imageModule = productImages[normalizedImagem];
+const imageMetadata = imageModule?.default;
 ---
 
 <article class="card-produto" data-category={categoria} data-categoria={categoria}>
   <div class="card-imagem">
-    {imagem && imageMap[imagem] && (
-      <Image src={imageMap[imagem]} alt={imagemAlt} width={400} height={300} loading="lazy" />
+    {imageMetadata && (
+      <Image src={imageMetadata} alt={imagemAlt} width={400} height={300} loading="lazy" />
     )}
     {!imagem && (
       <div class="imagem-placeholder" aria-label={imagemAlt}>
+        {title.split(' ')[0]}
+      </div>
+    )}
+    {imagem && !imageMetadata && (
+      <div class="imagem-placeholder" aria-label={`${imagemAlt} (imagem não encontrada: ${imagem})`}>
         {title.split(' ')[0]}
       </div>
     )}
