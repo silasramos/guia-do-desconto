@@ -1,6 +1,6 @@
-name = "achou-baratou"
-compatibility_date = "2024-12-01"
-pages_build_output_dir = "./dist"
+name = "guia-do-desconto"
+compatibility_date = "2026-12-17"
+assets = { directory = "./dist" }
 
 # Configuração mínima para Cloudflare Pages
 # Headers e redirects devem ser configurados no dashboard do Cloudflare Pages
