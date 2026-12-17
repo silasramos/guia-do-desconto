@@ -1,0 +1,83 @@
+---
+// Botões de compra das lojas. Renderiza um botão para cada link REAL
+// (ignora placeholders "[[LINK_AFILIADO_...]]" e "#")
+interface Props {
+  linkMl?: string;
+  linkShopee?: string;
+}
+const { linkMl, linkShopee } = Astro.props;
+
+const linkValido = (link?: string) =>
+  !!link && link !== '#' && !link.startsWith('[[');
+
+const temMl = linkValido(linkMl);
+const temShopee = linkValido(linkShopee);
+---
+
+{
+  temMl && (
+    <a
+      href={linkMl}
+      class="btn-loja btn-ml"
+      target="_blank"
+      rel="noopener noreferrer sponsored"
+    >
+      Ver no Mercado Livre
+    </a>
+  )
+}
+{
+  temShopee && (
+    <a
+      href={linkShopee}
+      class="btn-loja btn-shopee"
+      target="_blank"
+      rel="noopener noreferrer sponsored"
+    >
+      Ver na Shopee
+    </a>
+  )
+}
+
+<style>
+  .btn-loja {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-4);
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    border: 2px solid transparent;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    flex: 1;
+    min-width: 140px;
+  }
+
+  .btn-ml {
+    background: #FFE600;
+    color: #0F172A;
+    border-color: #FFE600;
+  }
+
+  .btn-ml:hover {
+    background: #FFD700;
+    border-color: #FFD700;
+    color: #0F172A;
+  }
+
+  .btn-shopee {
+    background: #EE4D2D;
+    color: white;
+    border-color: #EE4D2D;
+  }
+
+  .btn-shopee:hover {
+    background: #DC3D24;
+    border-color: #DC3D24;
+    color: white;
+  }
+</style>

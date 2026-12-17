@@ -78,7 +78,9 @@ const url = `${site}/categorias/${categoria.id}/`;
                 imagemAlt={produto.data.imagemAlt}
                 destaque={produto.data.destaque}
                 tags={produto.data.tags}
-                linkAfiliado={produto.data.linkMl || '#'}
+                slug={produto.slug}
+                linkMl={produto.data.linkMl}
+                linkShopee={produto.data.linkShopee}
               />
             ))}
           </div>

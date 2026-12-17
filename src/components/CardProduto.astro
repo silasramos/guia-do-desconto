@@ -12,7 +12,9 @@ interface Props {
   imagemAlt?: string;
   destaque?: boolean;
   tags?: string[];
-  linkAfiliado?: string;
+  slug?: string;
+  linkMl?: string;
+  linkShopee?: string;
 }
 const {
   title,
@@ -25,8 +27,18 @@ const {
   imagemAlt = title,
   destaque = false,
   tags = [],
-  linkAfiliado,
+  slug,
+  linkMl,
+  linkShopee,
 } = Astro.props;
+
+// Página de detalhes do produto (quando o card recebe um slug)
+const urlProduto = slug ? `/produtos/${slug}/` : undefined;
+
+// Link "principal" do card: o da loja declarada no produto (fallback #)
+const linkValido = (link?: string) => !!link && link !== '#' && !link.startsWith('[[');
+const linkPrincipal = loja === 'shopee' ? linkShopee : linkMl;
+const hrefPrincipal = linkValido(linkPrincipal) ? linkPrincipal : urlProduto || '#';
 
 const lojaBadge = {
   mercadolivre: { label: 'Mercado Livre', bg: 'var(--color-badge-ml-bg)', color: 'var(--color-badge-ml-text)' },
@@ -52,18 +64,28 @@ const imageMetadata = imageModule?.default;
 
 <article class="card-produto" data-category={categoria} data-categoria={categoria}>
   <div class="card-imagem">
-    {imageMetadata && (
-      <Image src={imageMetadata} alt={imagemAlt} width={400} height={300} loading="lazy" />
-    )}
-    {!imagem && (
-      <div class="imagem-placeholder" aria-label={imagemAlt}>
-        {title.split(' ')[0]}
-      </div>
-    )}
-    {imagem && !imageMetadata && (
-      <div class="imagem-placeholder" aria-label={`${imagemAlt} (imagem não encontrada: ${imagem})`}>
-        {title.split(' ')[0]}
-      </div>
+    {urlProduto ? (
+      <a href={urlProduto} class="card-imagem-link" aria-label={`Ver detalhes de ${title}`}>
+        {imageMetadata && (
+          <Image src={imageMetadata} alt={imagemAlt} width={400} height={300} loading="lazy" />
+        )}
+        {!imageMetadata && (
+          <div class="imagem-placeholder" aria-label={imagemAlt}>
+            {title.split(' ')[0]}
+          </div>
+        )}
+      </a>
+    ) : (
+      <>
+        {imageMetadata && (
+          <Image src={imageMetadata} alt={imagemAlt} width={400} height={300} loading="lazy" />
+        )}
+        {!imageMetadata && (
+          <div class="imagem-placeholder" aria-label={imagemAlt}>
+            {title.split(' ')[0]}
+          </div>
+        )}
+      </>
     )}
   </div>
 
@@ -75,7 +97,13 @@ const imageMetadata = imageModule?.default;
       {destaque && <span class="badge-destaque">Destaques</span>}
     </div>
 
-    <h3 class="card-titulo">{title}</h3>
+    <h3 class="card-titulo">
+      {urlProduto ? (
+        <a href={urlProduto} class="card-titulo-link">{title}</a>
+      ) : (
+        title
+      )}
+    </h3>
     <p class="card-descricao">{description}</p>
 
     <div class="card-info">
@@ -84,7 +112,12 @@ const imageMetadata = imageModule?.default;
       )}
     </div>
 
-    <a href={linkAfiliado} class="btn btn-primary btn-acesso" target="_blank" rel="noopener noreferrer sponsored">
+    <a
+      href={hrefPrincipal}
+      class="btn btn-primary btn-acesso"
+      target={linkValido(linkPrincipal) ? '_blank' : undefined}
+      rel={linkValido(linkPrincipal) ? 'noopener noreferrer sponsored' : undefined}
+    >
       Ver preço
     </a>
   </div>
@@ -122,6 +155,28 @@ const imageMetadata = imageModule?.default;
     width: 100%;
     height: 100%;
     object-fit: contain;
+  }
+
+  .card-imagem-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .card-imagem-link .card-imagem img,
+  .card-imagem a img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .card-titulo-link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .card-titulo-link:hover {
+    color: var(--color-primary);
   }
 
   .imagem-placeholder {

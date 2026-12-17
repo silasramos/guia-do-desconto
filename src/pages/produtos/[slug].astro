@@ -1,0 +1,311 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import BadgeLoja from '../../components/BadgeLoja.astro';
+import BotoesLoja from '../../components/BotoesLoja.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const produtos = await getCollection('produtos');
+  return produtos.map((produto) => ({
+    params: { slug: produto.slug },
+    props: { produto },
+  }));
+}
+
+interface Props {
+  produto: any;
+}
+const { produto } = Astro.props;
+const { title, description, categoria, precoMedio, unidade, loja, imagem, imagemAlt, destaque, tags, linkMl, linkShopee } = produto.data;
+
+const linkValido = (link?: string) => !!link && link !== '#' && !link.startsWith('[[');
+const temMl = linkValido(linkMl);
+const temShopee = linkValido(linkShopee);
+const temAlgumLink = temMl || temShopee;
+
+const site = 'https://guiadodesconto.com.br';
+
+// Imagem otimizada via import.meta.glob (mesma mecânica do CardProduto)
+const productImages = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
+const normalizePath = (path: string) => {
+  if (!path) return '';
+  const fileName = path.replace(/^(@\/assets\/produtos\/|\/assets\/produtos\/|assets\/produtos\/)/, '');
+  return `../../assets/produtos/${fileName}`;
+};
+const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
+---
+
+<BaseLayout
+  title={`${title} — Guia do Desconto`}
+  description={description}
+  canonicalURL={`/produtos/${produto.slug}/`}
+>
+  <Header currentPage="home" />
+  <main id="main-content">
+    <nav class="breadcrumb" aria-label="Navegação estrutural">
+      <div class="container">
+        <a href="/">Home</a> <span aria-hidden="true">›</span>
+        <a href={`/categorias/${categoria}/`}>{categoria.replace('-', ' & ')}</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">{title}</span>
+      </div>
+    </nav>
+
+    <article class="produto-page">
+      <div class="container">
+        <div class="produto-grid">
+          <div class="produto-imagem">
+            {imageMetadata ? (
+              <img
+                src={imageMetadata.src}
+                srcset={`
+                  ${imageMetadata.src} 400w,
+                  ${imageMetadata.src} 800w 2x
+                `}
+                sizes="(min-width: 900px) 45vw, 100vw"
+                alt={imagemAlt || title}
+                width="400"
+                height="300"
+                loading="eager"
+              />
+            ) : (
+              <div class="imagem-placeholder">{title.split(' ')[0]}</div>
+            )}
+          </div>
+
+          <div class="produto-info">
+            <div class="produto-header">
+              {loja && <BadgeLoja loja={loja} size="md" />}
+              {destaque && <span class="badge-destaque">Destaque</span>}
+            </div>
+
+            <h1>{title}</h1>
+
+            {tags && tags.length > 0 && (
+              <ul class="produto-tags" aria-label="Tags do produto">
+                {tags.map((tag: string) => (
+                  <li>#{tag}</li>
+                ))}
+              </ul>
+            )}
+
+            <p class="produto-descricao">{description}</p>
+
+            {precoMedio && (
+              <div class="produto-preco">
+                <span class="preco">R$ {precoMedio.toFixed(2)}</span>
+                {unidade && <span class="unidade">({unidade})</span>}
+                <span class="preco-aviso">Preço médio de referência. Confira o valor atual na loja.</span>
+              </div>
+            )}
+
+            <div class="produto-ctas">
+              {temAlgumLink ? (
+                <BotoesLoja linkMl={linkMl} linkShopee={linkShopee} />
+              ) : (
+                <p class="sem-oferta">Ofertas em breve para este produto.</p>
+                )}
+            </div>
+
+            <div class="produto-transparencia">
+              <p>Ao clicar em um botão de loja, você será direcionado ao site do Mercado Livre ou da Shopee. O Guia do Desconto pode receber uma comissão — sem custo adicional para você.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": title,
+  "description": description,
+  "category": categoria,
+  "image": imageMetadata ? `${site}${imageMetadata.src}` : undefined,
+  "offers": [
+    ...(temMl ? [{
+      "@type": "Offer",
+      "name": "Mercado Livre",
+      "url": linkMl,
+      "priceCurrency": "BRL",
+      "price": precoMedio?.toFixed(2),
+      "availability": "https://schema.org/InStock"
+    }] : []),
+    ...(temShopee ? [{
+      "@type": "Offer",
+      "name": "Shopee",
+      "url": linkShopee,
+      "priceCurrency": "BRL",
+      "price": precoMedio?.toFixed(2),
+      "availability": "https://schema.org/InStock"
+    }] : [])
+  ].filter(Boolean)
+})} />
+
+<style>
+  .breadcrumb {
+    padding: var(--space-4) 0;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .breadcrumb a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+  }
+
+  .breadcrumb a:hover {
+    color: var(--color-primary);
+  }
+
+  .breadcrumb span[aria-current] {
+    color: var(--color-text);
+  }
+
+  .produto-page {
+    padding: var(--space-8) 0 var(--space-12);
+  }
+
+  .produto-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+    align-items: start;
+  }
+
+  .produto-imagem {
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-4);
+    aspect-ratio: 4/3;
+  }
+
+  .produto-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .imagem-placeholder {
+    font-size: 1.5rem;
+    color: var(--color-text-light);
+    font-family: var(--font-sans);
+    font-weight: 600;
+  }
+
+  .produto-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .produto-header {
+    display: flex;
+    gap: var(--space-2);
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .badge-destaque {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-text);
+    background: var(--color-primary);
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-sm);
+  }
+
+  .produto-info h1 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    line-height: 1.25;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+
+  .produto-tags {
+    list-style: none;
+    display: flex;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+  }
+
+  .produto-descricao {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin: 0;
+    white-space: pre-line;
+  }
+
+  .produto-preco {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+    padding: var(--space-4);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+  }
+
+  .produto-preco .preco {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--color-primary);
+  }
+
+  .produto-preco .unidade {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+  }
+
+  .preco-aviso {
+    width: 100%;
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+  }
+
+  .produto-ctas {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+  }
+
+  .sem-oferta {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    margin: 0;
+  }
+
+  .produto-transparencia {
+    font-size: 0.8125rem;
+    color: var(--color-text-light);
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--space-4);
+  }
+
+  .produto-transparencia p {
+    margin: 0;
+  }
+
+  @media (min-width: 900px) {
+    .produto-grid {
+      grid-template-columns: minmax(0, 45%) 1fr;
+    }
+  }
+</style>
