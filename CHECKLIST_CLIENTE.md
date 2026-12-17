@@ -1,4 +1,4 @@
-# CHECKLIST DE ENTREGA — Achou Baratou
+# CHECKLIST DE ENTREGA — Guia do Desconto
 
 > Lista objetiva de todos os placeholders que o **cliente deve preencher** antes do deploy em produção.
 
@@ -42,8 +42,8 @@
 | `src/pages/sobre/index.astro` | Contato | `[[EMAIL_CONTATO]]`, `[[WHATSAPP_NUMERO]]` |
 | `src/pages/index.astro` | Redes sociais | `[[INSTAGRAM_URL]]`, `[[YOUTUBE_URL]]`, `[[TIKTOK_URL]]` |
 | `src/pages/sobre/index.astro` | Redes sociais | Mesmo do acima |
-| `src/components/Header.astro` | Logo | Texto "Achou Baratou" → logo real |
-| `src/components/Footer.astro` | Logo | Texto "Achou Baratou" → logo real |
+| `src/components/Header.astro` | Logo | Texto "Guia do Desconto" → logo real |
+| `src/components/Footer.astro` | Logo | Texto "Guia do Desconto" → logo real |
 | `src/components/Footer.astro` | Legal | `[[POLITICA_PRIVACIDADE_URL]]`, `[[TERMOS_USO_URL]]` |
 
 ---
@@ -92,6 +92,6 @@ npx astro check
 
 ---
 
-**Projeto:** Achou Baratou  
+**Projeto:** Guia do Desconto  
 **Stack:** Astro 5 + Cloudflare Pages  
 **Última atualização:** Dezembro 2026

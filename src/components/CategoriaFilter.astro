@@ -23,7 +23,7 @@ const {
   {categorias.map((cat) => (
     <button
       class={`filter-btn ${cat.id === ativa ? 'active' : ''}`}
-      data-categoria={cat.id}
+      data-filter={cat.id}
       aria-pressed={cat.id === ativa}
       data-filter-target={alvo}
     >
@@ -38,13 +38,44 @@ const {
     const filterContainer = document.querySelector('.categoria-filter');
     if (!filterContainer) return;
 
-    const filterBtns = filterContainer.querySelectorAll<HTMLButtonElement>('.filter-btn');
+    const filterBtns = filterContainer.querySelectorAll('.filter-btn');
     const targetSelector = filterBtns[0]?.dataset.filterTarget ?? '.card-produto';
-    const grids = document.querySelectorAll<HTMLElement>(targetSelector);
+    const cards = document.querySelectorAll(targetSelector);
+
+    // Função para normalizar strings (remover acentos, &, espaços extras)
+    const normalize = (str) => str
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/&/g, '')
+      .replace(/\s+/g, '-')
+      .toLowerCase();
+
+    // Ler parâmetro ?categoria= da URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const categoriaUrl = urlParams.get('categoria');
+    const categoriaInicial = categoriaUrl && Array.from(filterBtns).some(b => b.dataset.filter === categoriaUrl)
+      ? categoriaUrl
+      : 'todas';
+
+    // Aplicar filtro inicial se vier da URL
+    if (categoriaInicial !== 'todas') {
+      const btnAtivo = filterContainer.querySelector(`.filter-btn[data-filter="${categoriaInicial}"]`);
+      if (btnAtivo) {
+        filterBtns.forEach(b => {
+          b.classList.toggle('active', b === btnAtivo);
+          b.setAttribute('aria-pressed', (b === btnAtivo).toString());
+        });
+        cards.forEach(card => {
+          const cardCat = normalize(card.dataset.category ?? card.dataset.categoria ?? '');
+          const show = cardCat === categoriaInicial;
+          card.style.display = show ? '' : 'none';
+        });
+      }
+    }
 
     filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
-        const categoria = btn.dataset.categoria ?? 'todas';
+        const categoria = btn.dataset.filter ?? 'todas';
 
         // Atualizar estado dos botões
         filterBtns.forEach(b => {
@@ -53,14 +84,14 @@ const {
         });
 
         // Filtrar cards
-        grids.forEach(grid => {
-          const cards = grid.querySelectorAll<HTMLElement>(targetSelector);
-          cards.forEach(card => {
-            const cardCat = card.dataset.categoria ?? '';
-            const show = categoria === 'todas' || cardCat === categoria;
-            card.style.display = show ? 'grid' : 'none';
-          });
+        cards.forEach(card => {
+          const cardCat = normalize(card.dataset.category ?? card.dataset.categoria ?? '');
+          const show = categoria === 'todas' || cardCat === categoria;
+          card.style.display = show ? '' : 'none';
         });
+
+        // Disparar evento personalizado para buscar input se existir
+        document.dispatchEvent(new CustomEvent('categoryChanged', { detail: { categoria } }));
       });
     });
   });
@@ -69,34 +100,38 @@ const {
 <style>
   .categoria-filter {
     display: flex;
-    gap: var(--space-2);
+    gap: 0.5rem;
     justify-content: center;
     flex-wrap: wrap;
     margin-bottom: var(--space-8);
   }
 
   .filter-btn {
-    padding: var(--space-2) var(--space-4);
+    padding: 0.5rem 1rem;
     border: 1px solid var(--color-border);
-    background: var(--color-card);
-    color: var(--color-text);
-    font-family: var(--font-body);
+    background: var(--color-filter-inactive-bg);
+    color: var(--color-filter-inactive-text);
+    font-family: var(--font-sans);
     font-size: 0.875rem;
     font-weight: 500;
-    border-radius: var(--radius-md);
+    border-radius: var(--radius-full);
     cursor: pointer;
     transition: all 0.2s ease;
+    white-space: nowrap;
+    text-decoration: none;
   }
 
   .filter-btn:hover {
-    border-color: var(--color-primary);
-    color: var(--color-primary);
+    background: var(--color-card);
+    border-color: var(--color-border-hover);
+    color: var(--color-text);
   }
 
   .filter-btn.active {
     background: var(--color-primary);
     border-color: var(--color-primary);
     color: white;
+    font-weight: 700;
   }
 
   .filter-btn:focus-visible {

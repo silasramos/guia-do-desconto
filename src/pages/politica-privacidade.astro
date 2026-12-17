@@ -1,0 +1,198 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="Política de Privacidade — Guia do Desconto"
+  description="Política de Privacidade do Guia do Desconto. Saiba como coletamos, usamos e protegemos seus dados pessoais em conformidade com a LGPD."
+>
+  <Header currentPage="sobre" />
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Política de Privacidade</h1>
+        <p>Última atualização: Dezembro 2025</p>
+      </div>
+    </section>
+
+    <section class="section legal-content">
+      <div class="container">
+        <article class="legal-article">
+          <section>
+            <h2>1. Introdução</h2>
+            <p>O <strong>Guia do Desconto</strong> ("nós", "nosso", "site") valoriza sua privacidade. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você visita nosso site.</p>
+            <p>Ao acessar ou usar o site, você concorda com a coleta e uso de informações de acordo com esta política.</p>
+          </section>
+
+          <section>
+            <h2>2. Dados que Coletamos</h2>
+            <h3>2.1 Dados de Navegação (Automáticos)</h3>
+            <ul>
+              <li>Endereço IP</li>
+              <li>Tipo e versão do navegador</li>
+              <li>Sistema operacional</li>
+              <li>Páginas visitadas e tempo de permanência</li>
+              <li>Referrer (de onde você veio)</li>
+              <li>Data e hora do acesso</li>
+            </ul>
+            <h3>2.2 Cookies e Tecnologias Similares</h3>
+            <p>Usamos cookies essenciais para o funcionamento do site e cookies analíticos (Google Analytics) para entender como os visitantes interagem com o conteúdo. Você pode desativar cookies nas configurações do seu navegador.</p>
+            <h3>2.3 Dados de Formulários/Contato</h3>
+            <p>Se você entrar em contato via e-mail ou WhatsApp, coletamos seu nome, e-mail, telefone e mensagem para responder sua solicitação.</p>
+          </section>
+
+          <section>
+            <h2>3. Como Usamos seus Dados</h2>
+            <ul>
+              <li>Operar e manter o site funcionando</li>
+              <li>Analisar tráfego e melhorar a experiência do usuário</li>
+              <li>Responder a solicitações de contato</li>
+              <li>Cumprir obrigações legais</li>
+              <li>Prevenir fraudes e abusos</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>4. Compartilhamento de Dados</h2>
+            <p><strong>Não vendemos seus dados pessoais.</strong> Podemos compartilhar informações com:</p>
+            <ul>
+              <li><strong>Provedores de serviço:</strong> Hospedagem (Cloudflare), Analytics (Google Analytics), CDN</li>
+              <li><strong>Programas de afiliados:</strong> Mercado Livre e Shopee recebem dados de cliques em links de afiliado (conforme suas próprias políticas)</li>
+              <li><strong>Autoridades legais:</strong> Quando exigido por lei</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>5. Links de Afiliado e Rastreamento</h2>
+            <p>Nosso site contém links para Mercado Livre e Shopee com identificadores de afiliado. Ao clicar nesses links, você será redirecionado para o site do parceiro, que pode coletar seus dados conforme suas políticas de privacidade. Não controlamos as práticas de terceiros.</p>
+          </section>
+
+          <section>
+            <h2>6. Seus Direitos (LGPD - Lei 13.709/2018)</h2>
+            <p>Você tem direito a:</p>
+            <ul>
+              <li>Confirmar a existência de tratamento de dados</li>
+              <li>Acessar seus dados pessoais</li>
+              <li>Corrigir dados incompletos, inexatos ou desatualizados</li>
+              <li>Solicitar anonimização, bloqueio ou eliminação de dados desnecessários</li>
+              <li>Solicitar portabilidade dos dados</li>
+              <li>Solicitar eliminação de dados tratados com consentimento</li>
+              <li>Informação sobre compartilhamento com terceiros</li>
+              <li>Revogar consentimento</li>
+            </ul>
+            <p>Para exercer seus direitos, entre em contato através da nossa <a href="/sobre/#contato">página de contato</a>.</p>
+          </section>
+
+          <section>
+            <h2>7. Retenção de Dados</h2>
+            <p>Mantemos dados de navegação (logs) por até 12 meses. Dados de contato são mantidos enquanto necessários para responder sua solicitação ou conforme exigido por lei.</p>
+          </section>
+
+          <section>
+            <h2>8. Segurança</h2>
+            <p>Implementamos medidas técnicas e organizacionais adequadas para proteger seus dados contra acesso não autorizado, perda, destruição ou alteração. No entanto, nenhum sistema é 100% seguro.</p>
+          </section>
+
+          <section>
+            <h2>9. Alterações nesta Política</h2>
+            <p>Podemos atualizar esta política periodicamente. A data de "Última atualização" no topo será revisada. Recomendamos revisar esta página ocasionalmente.</p>
+          </section>
+
+          <section>
+            <h2>10. Contato</h2>
+            <p>Dúvidas sobre esta Política de Privacidade: acesse nossa <a href="/sobre/#contato">página de contato</a>.</p>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: var(--space-12) 0 var(--space-8);
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+  }
+
+  .page-hero h1 {
+    margin-bottom: var(--space-3);
+  }
+
+  .page-hero p {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 2vw, 1.125rem);
+  }
+
+  .legal-content {
+    padding-bottom: var(--space-16);
+  }
+
+  .legal-content .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--space-8) var(--space-6);
+  }
+
+  .legal-article section {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .legal-article section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .legal-article h2 {
+    margin-bottom: var(--space-4);
+    padding-bottom: var(--space-2);
+    border-bottom: 2px solid var(--color-primary);
+    display: inline-block;
+  }
+
+  .legal-article h3 {
+    margin: var(--space-5) 0 var(--space-2);
+  }
+
+  .legal-article p {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin-bottom: var(--space-4);
+  }
+
+  .legal-article strong {
+    color: var(--color-text);
+  }
+
+  .legal-article ul {
+    margin-left: var(--space-6);
+    margin-bottom: var(--space-4);
+    line-height: 1.8;
+  }
+
+  .legal-article li {
+    color: var(--color-text-muted);
+  }
+
+  .legal-article a {
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .legal-article a:hover {
+    color: var(--color-primary-hover);
+  }
+
+  @media (max-width: 768px) {
+    .legal-content .container {
+      padding: var(--space-6) var(--space-4);
+    }
+  }
+</style>

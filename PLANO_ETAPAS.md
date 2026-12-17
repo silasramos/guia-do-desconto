@@ -1,6 +1,6 @@
 # PLANO DE EXECUÇÃO POR ETAPAS LÓGICAS (SITE ASTRO)
 
-- **Nome do site:** Achou Baratou
+- **Nome do site:** Guia do Desconto
 - **Objetivo do site:** Portal de achados, ofertas, portfólio de produtos selecionados e blog de reviews (Marketing de Afiliados — Mercado Livre e Shopee)
 - **Público e tom:** Consumidores brasileiros que buscam custo-benefício; tom direto, honesto, prático, amigável, focado em custo-benefício real
 - **Páginas previstas:** Home, Reviews/Blog (listagem), Review individual (/reviews/[slug]), Categorias, Sobre & Transparência
@@ -42,7 +42,7 @@
 
 ## Fase 5 - Revisão Final e Entrega
 - [ ] **5.1 Revisão completa** (risco B): Responsividade, acessibilidade, SEO, desempenho, build final
-- [ ] **5.2 Lista objetiva de pendências do cliente** (risco A): Todos os placeholders pendentes (links afiliados, imagens reais, textos, redes sociais, logo)
+- [x] **5.2 Lista objetiva de pendências do cliente** (risco A): Todos os placeholders pendentes (links afiliados, imagens reais, textos, redes sociais, logo) — `CHECKLIST_CLIENTE.md` criado e completo
 
 ## Regra de Execução
 Executar a próxima etapa marcada com `[ ]`, aplicar as edições localizadas, rodar a verificação

@@ -1,0 +1,197 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="Termos de Uso — Guia do Desconto"
+  description="Termos de Uso do Guia do Desconto. Regras, responsabilidades e condições para uso do site e seus conteúdos."
+>
+  <Header currentPage="sobre" />
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Termos de Uso</h1>
+        <p>Última atualização: Dezembro 2025</p>
+      </div>
+    </section>
+
+    <section class="section legal-content">
+      <div class="container">
+        <article class="legal-article">
+          <section>
+            <h2>1. Aceitação dos Termos</h2>
+            <p>Ao acessar e usar o <strong>Guia do Desconto</strong> ("site", "nós", "nosso"), você ("usuário", "você") concorda em cumprir estes Termos de Uso e todas as leis e regulamentos aplicáveis. Se não concordar com qualquer parte destes termos, não use o site.</p>
+          </section>
+
+          <section>
+            <h2>2. Natureza do Site</h2>
+            <p>O Guia do Desconto é um <strong>portal de curadoria e reviews independentes</strong> de produtos disponíveis no Mercado Livre e na Shopee. <strong>Não somos uma loja</strong> — não vendemos, não entregamos, não processamos pagamentos e não emitimos notas fiscais.</p>
+            <p>Nosso conteúdo é informativo e tem caráter de recomendação baseada em pesquisa e análise.</p>
+          </section>
+
+          <section>
+            <h2>3. Links de Afiliado e Comissões</h2>
+            <p>O site participa dos programas de afiliados do <strong>Mercado Livre</strong> e <strong>Shopee</strong>. Muitos links para produtos são <strong>links de afiliado</strong> identificados com badges.</p>
+            <ul>
+              <li>Ao clicar e comprar, podemos receber uma comissão — <strong>sem custo adicional para você</strong>.</li>
+              <li>A comissão ajuda a manter o site (hospedagem, domínio, ferramentas, tempo de produção).</li>
+              <li>Não priorizamos produtos por comissão maior — nossa seleção é baseada em custo-benefício real.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>4. Isenção de Responsabilidade — Preços e Disponibilidade</h2>
+            <p><strong>Todos os preços são referenciais</strong>, capturados no momento da publicação ou última atualização do review.</p>
+            <ul>
+              <li>Preços e estoque podem mudar a qualquer momento sem aviso prévio.</li>
+              <li>Sempre confira o valor final no site da loja antes de comprar.</li>
+              <li>Não nos responsabilizamos por alterações de preço, fim de estoque ou divergências entre o valor mostrado aqui e o praticado pelo varejista.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>5. Isenção de Responsabilidade — Conteúdo e Decisões de Compra</h2>
+            <ul>
+              <li>Reviews refletem opinião honesta baseada em pesquisa; não garantimos que o produto atenda suas expectativas específicas.</li>
+              <li>Especificações técnicas vêm dos fabricantes/varejistas; confira na página do produto.</li>
+              <li>Sua decisão de compra é por sua conta e risco.</li>
+              <li>Não nos responsabilizamos por danos diretos, indiretos, incidentais ou consequentes decorrentes do uso das informações do site.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>6. Propriedade Intelectual</h2>
+            <p>Todo conteúdo original do site (textos, reviews, metodologia, estrutura) é propriedade do Guia do Desconto. Imagens de produtos pertencem aos respectivos fabricantes/varejistas e são usadas sob fair use para fins de review/comentário.</p>
+            <p>É proibida a reprodução total ou parcial sem autorização prévia por escrito.</p>
+          </section>
+
+          <section>
+            <h2>7. Uso Permitido e Proibido</h2>
+            <h3>Você pode:</h3>
+            <ul>
+              <li>Acessar o conteúdo para uso pessoal, não comercial</li>
+              <li>Compartilhar links para nossos artigos/reviews</li>
+              <li>Citar trechos curtos com atribuição e link para a fonte</li>
+            </ul>
+            <h3>Você NÃO pode:</h3>
+            <ul>
+              <li>Copiar, republicar ou distribuir conteúdo integral sem permissão</li>
+              <li>Usar bots, scrapers ou ferramentas automatizadas para extrair dados</li>
+              <li>Tentar burlar medidas de segurança ou acessar áreas restritas</li>
+              <li>Usar o site para fins ilegais ou prejudiciais</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>8. Links para Terceiros</h2>
+            <p>O site contém links para Mercado Livre, Shopee e outros sites de terceiros. Não controlamos, endossamos ou assumimos responsabilidade pelo conteúdo, políticas de privacidade ou práticas desses sites. O acesso a eles é por sua conta e risco.</p>
+          </section>
+
+          <section>
+            <h2>9. Modificações no Site e nos Termos</h2>
+            <p>Podemos modificar, suspender ou descontinuar o site (ou parte dele) a qualquer momento. Podemos atualizar estes Termos periodicamente — a data de "Última atualização" será revisada. O uso contínuo após alterações constitui aceitação dos novos termos.</p>
+          </section>
+
+          <section>
+            <h2>10. Lei Aplicável e Foro</h2>
+            <p>Estes Termos são regidos pelas leis da República Federativa do Brasil. Qualquer controvérsia será resolvida no foro da comarca de São Paulo/SP, com renúncia a qualquer outro, por mais privilegiado que seja.</p>
+          </section>
+
+          <section>
+            <h2>11. Contato</h2>
+            <p>Dúvidas sobre estes Termos de Uso: acesse nossa <a href="/sobre/#contato">página de contato</a>.</p>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: var(--space-12) 0 var(--space-8);
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+  }
+
+  .page-hero h1 {
+    margin-bottom: var(--space-3);
+  }
+
+  .page-hero p {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 2vw, 1.125rem);
+  }
+
+  .legal-content {
+    padding-bottom: var(--space-16);
+  }
+
+  .legal-content .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--space-8) var(--space-6);
+  }
+
+  .legal-article section {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .legal-article section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .legal-article h2 {
+    margin-bottom: var(--space-4);
+    padding-bottom: var(--space-2);
+    border-bottom: 2px solid var(--color-primary);
+    display: inline-block;
+  }
+
+  .legal-article h3 {
+    margin: var(--space-5) 0 var(--space-2);
+  }
+
+  .legal-article p {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin-bottom: var(--space-4);
+  }
+
+  .legal-article strong {
+    color: var(--color-text);
+  }
+
+  .legal-article ul {
+    margin-left: var(--space-6);
+    margin-bottom: var(--space-4);
+    line-height: 1.8;
+  }
+
+  .legal-article li {
+    color: var(--color-text-muted);
+  }
+
+  .legal-article a {
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .legal-article a:hover {
+    color: var(--color-primary-hover);
+  }
+
+  @media (max-width: 768px) {
+    .legal-content .container {
+      padding: var(--space-6) var(--space-4);
+    }
+  }
+</style>

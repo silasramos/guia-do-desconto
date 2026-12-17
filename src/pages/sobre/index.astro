@@ -2,26 +2,24 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-import SectionHeader from '../../components/SectionHeader.astro';
-import Botao from '../../components/Botao.astro';
 ---
 
 <BaseLayout
-  title="Sobre & Transparência — Achou Baratou"
-  description="Conheça nossa metodologia de análise, como selecionamos produtos e nosso compromisso com a transparência total sobre links de afiliado Mercado Livre e Shopee."
+  title="Sobre & Transparência — Guia do Desconto"
+  description="Conheça nossa metodologia de análise, como selecionamos achadinhos e nosso compromisso com a transparência total sobre links de afiliado Mercado Livre e Shopee."
 >
   <Header currentPage="sobre" />
   <main id="main-content">
     <section class="section sobre-content">
       <div class="container">
-        <SectionHeader
-          titulo="Sobre & Transparência"
-          subtitulo="Nosso compromisso: reviews honestos, metodologia clara e zero enrolação"
-        />
+        <header class="sobre-header">
+          <h1>Sobre & Transparência</h1>
+          <p>Nosso compromisso: reviews honestos, metodologia clara e zero enrolação</p>
+        </header>
         <article class="sobre-article">
           <section>
             <h2>Quem somos</h2>
-            <p>O <strong>Achou Baratou</strong> nasceu da vontade de ajudar consumidores brasileiros a fazerem escolhas melhores sem perder tempo. Testamos, pesquisamos e selecionamos produtos que entregam custo-benefício real — daqueles que a gente compraria para a própria casa.</p>
+            <p>O <strong>Guia do Desconto</strong> nasceu da vontade de ajudar consumidores brasileiros a fazerem escolhas melhores sem perder tempo. Testamos, pesquisamos e selecionamos achadinhos que entregam custo-benefício real — daqueles que a gente compraria para a própria casa.</p>
             <p>Não somos uma loja. Somos um portal de curadoria e reviews independentes. Nosso ganho vem de comissões de afiliado quando você clica em nossas ofertas e compra no Mercado Livre ou na Shopee. Isso não custa nada a mais para você e mantém o site no ar.</p>
           </section>
 
@@ -54,7 +52,7 @@ import Botao from '../../components/Botao.astro';
           <section id="afiliados">
             <h2>Aviso de afiliados (Mercado Livre & Shopee)</h2>
             <div class="aviso-box">
-              <p><strong>O Achou Baratou participa dos programas de afiliados do Mercado Livre e da Shopee.</strong></p>
+              <p><strong>O Guia do Desconto participa dos programas de afiliados do Mercado Livre e da Shopee.</strong></p>
               <p>Isso significa que, quando você clica em um botão "Ver preço no Mercado Livre" ou "Conferir na Shopee" e realiza uma compra, podemos receber uma pequena comissão — <strong>sem nenhum custo adicional para você</strong>.</p>
               <p>Essas comissões cobrem custos de hospedagem, domínio, ferramentas de análise e o tempo dedicado à produção de conteúdo.</p>
             </div>
@@ -78,37 +76,28 @@ import Botao from '../../components/Botao.astro';
             <p>Não nos responsabilizamos por alterações de preço, fim de estoque ou divergências entre o valor mostrado aqui e o praticado pelo varejista.</p>
           </section>
 
-          <section id="contato">
-            <h2>Fale conosco</h2>
-            <p>Sugestões, correções, parcerias ou só um "oi":</p>
-            <ul class="contato-links">
-              <li><Botao href="mailto:[[EMAIL_CONTATO]]" variant="outline">[[EMAIL_CONTATO]]</Botao></li>
-              <li><Botao href="https://wa.me/[[WHATSAPP_NUMERO]]" variant="outline" target="_blank" rel="noopener noreferrer">WhatsApp: [[WHATSAPP_NUMERO]]</Botao></li>
-            </ul>
-          </section>
+          <aside class="sobre-sidebar">
+            <div class="sidebar-card">
+              <h3>Resumo rápido</h3>
+              <ul>
+                <li>✅ Reviews independentes</li>
+                <li>✅ Links de afiliado identificados</li>
+                <li>✅ Sem patrocínio oculto</li>
+                <li>✅ Preços de referência</li>
+                <li>✅ Atualização constante</li>
+              </ul>
+            </div>
+            <div class="sidebar-card">
+              <h3>Categorias que cobrimos</h3>
+              <ul>
+                <li>Casa & Cozinha</li>
+                <li>Ferramentas</li>
+                <li>Eletrônicos</li>
+                <li>Utilidades</li>
+              </ul>
+            </div>
+          </aside>
         </article>
-
-        <aside class="sobre-sidebar">
-          <div class="sidebar-card">
-            <h3>Resumo rápido</h3>
-            <ul>
-              <li>✅ Reviews independentes</li>
-              <li>✅ Links de afiliado identificados</li>
-              <li>✅ Sem patrocínio oculto</li>
-              <li>✅ Preços de referência</li>
-              <li>✅ Atualização constante</li>
-            </ul>
-          </div>
-          <div class="sidebar-card">
-            <h3>Categorias que cobrimos</h3>
-            <ul>
-              <li>Casa & Cozinha</li>
-              <li>Ferramentas</li>
-              <li>Eletrônicos</li>
-              <li>Utilidades</li>
-            </ul>
-          </div>
-        </aside>
       </div>
     </section>
   </main>
@@ -139,24 +128,42 @@ import Botao from '../../components/Botao.astro';
   }
 
   .sobre-content .container {
-    display: grid;
-    grid-template-columns: 1fr 280px;
-    gap: var(--space-8);
-    align-items: start;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--space-12) var(--space-6);
+  }
+
+  .sobre-header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  .sobre-header h1 {
+    margin-bottom: var(--space-3);
+  }
+
+  .sobre-header p {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    max-width: 700px;
+    margin: 0 auto;
   }
 
   .sobre-article {
     max-width: 800px;
+    margin: 0 auto;
   }
 
   .sobre-article section {
-    margin-bottom: var(--space-10);
-    padding-bottom: var(--space-8);
+    margin-bottom: 2.5rem;
+    padding-bottom: 2.5rem;
     border-bottom: 1px solid var(--color-border);
   }
 
   .sobre-article section:last-child {
     border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
   }
 
   .sobre-article h2 {
@@ -211,8 +218,9 @@ import Botao from '../../components/Botao.astro';
   }
 
   .aviso-box {
-    background: #FFF7ED;
-    border: 1px solid #FED7AA;
+    background: rgba(249, 115, 22, 0.08);
+    border: 1px solid rgba(249, 115, 22, 0.3);
+    border-left: 4px solid var(--color-primary);
     border-radius: var(--radius-lg);
     padding: var(--space-6);
     margin: var(--space-4) 0;
@@ -225,6 +233,10 @@ import Botao from '../../components/Botao.astro';
 
   .aviso-box p:last-child {
     margin-bottom: 0;
+  }
+
+  .aviso-box strong {
+    color: var(--color-text);
   }
 
   .checklist {
@@ -281,6 +293,9 @@ import Botao from '../../components/Botao.astro';
     display: flex;
     flex-direction: column;
     gap: var(--space-4);
+    margin-top: 3rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--color-border);
   }
 
   .sidebar-card {
@@ -320,103 +335,14 @@ import Botao from '../../components/Botao.astro';
     vertical-align: middle;
   }
 
-  /* Footer */
-  .footer {
-    background: var(--color-text);
-    color: var(--color-card);
-    padding: var(--space-12) 0 var(--space-6);
-  }
-
-  .footer-grid {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    gap: var(--space-8);
-    margin-bottom: var(--space-8);
-  }
-
-  .logo {
-    font-family: var(--font-heading);
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: var(--color-primary);
-    margin-bottom: var(--space-3);
-  }
-
-  .footer-brand p {
-    color: var(--color-text-light);
-    font-size: 0.9375rem;
-    line-height: 1.7;
-  }
-
-  .footer-nav h4,
-  .footer-legal h4 {
-    font-size: 0.875rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--color-text-light);
-    margin-bottom: var(--space-4);
-  }
-
-  .footer-nav ul,
-  .footer-legal ul {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-  }
-
-  .footer-nav a,
-  .footer-legal a {
-    color: var(--color-text-light);
-    font-size: 0.9375rem;
-    transition: color 0.2s ease;
-  }
-
-  .footer-nav a:hover,
-  .footer-legal a:hover {
-    color: var(--color-primary);
-  }
-
-  .footer-bottom {
-    padding-top: var(--space-6);
-    border-top: 1px solid rgba(255,255,255,0.1);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: var(--space-4);
-  }
-
-  .footer-bottom p {
-    color: var(--color-text-light);
-    font-size: 0.875rem;
-  }
-
-  .disclaimer {
-    font-size: 0.8125rem !important;
-  }
-
-  @media (max-width: 900px) {
-    .sobre-content .container {
-      grid-template-columns: 1fr;
-    }
-
-    .sobre-sidebar {
-      flex-direction: row;
-      flex-wrap: wrap;
-    }
-
-    .sidebar-card {
-      flex: 1;
-      min-width: 250px;
-    }
-  }
-
   @media (max-width: 768px) {
-    .sobre-sidebar {
-      flex-direction: column;
+    .sobre-content .container {
+      padding: var(--space-8) var(--space-4);
     }
-    /* Mobile styles for header are in Header.astro component */
+
+    .sobre-sidebar {
+      margin-top: var(--space-8);
+      padding-top: var(--space-8);
+    }
   }
 </style>

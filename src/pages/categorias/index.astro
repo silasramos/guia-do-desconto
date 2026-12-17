@@ -2,8 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-import SectionHeader from '../../components/SectionHeader.astro';
-import Botao from '../../components/Botao.astro';
 import { getCollection } from 'astro:content';
 
 const produtos = await getCollection('produtos');
@@ -23,8 +21,8 @@ const produtosPorCategoria = categorias.map(cat => ({
 ---
 
 <BaseLayout
-  title="Categorias — Achou Baratou"
-  description="Explore nossos achados por categoria: Casa & Cozinha, Ferramentas, Eletrônicos, Utilidades. Produtos selecionados com melhor custo-benefício."
+  title="Categorias — Guia do Desconto"
+  description="Explore nossos achadinhos por categoria: Casa & Cozinha, Ferramentas, Eletrônicos, Utilidades. Produtos selecionados da Shopee e Mercado Livre."
 >
   <Header currentPage="categorias" />
   <main id="main-content">
@@ -37,19 +35,20 @@ const produtosPorCategoria = categorias.map(cat => ({
 
     <section class="section categorias-grid">
       <div class="container">
-        <SectionHeader
-          titulo="Nossas Categorias"
-          subtitulo="Explore os achados organizados por tipo de produto"
-        />
+        <div class="section-header-centered">
+          <h2>Nossas Categorias</h2>
+          <p>Explore os achados organizados por tipo de produto</p>
+        </div>
         <div class="categorias-list" id="categorias-list">
           {produtosPorCategoria.map((cat) => (
-            <div class="categoria-card">
-              <div class="categoria-icon">{cat.icone}</div>
-              <h3>{cat.label}</h3>
-              <p>{cat.desc}</p>
-              <p class="categoria-count">{cat.count} produto{cat.count !== 1 ? 's' : ''}</p>
-              <Botao href={`/categorias/${cat.id}/`} variant="outline">Ver produtos</Botao>
-            </div>
+            <a href={`/?categoria=${cat.id}`} class="categoria-card-link">
+              <div class="categoria-card">
+                <div class="categoria-icon">{cat.icone}</div>
+                <h3>{cat.label}</h3>
+                <p>{cat.desc}</p>
+                <p class="categoria-count">{cat.count} produto{cat.count !== 1 ? 's' : ''}</p>
+              </div>
+            </a>
           ))}
         </div>
       </div>
@@ -61,7 +60,7 @@ const produtosPorCategoria = categorias.map(cat => ({
 
 <style>
   .page-hero {
-    padding: var(--space-12) 0 var(--space-8);
+    padding: var(--space-8) 0 var(--space-6);
     text-align: center;
     background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
   }
@@ -124,6 +123,25 @@ const produtosPorCategoria = categorias.map(cat => ({
     color: var(--color-primary);
     font-weight: 600;
     margin-bottom: var(--space-4);
+  }
+
+  .categoria-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+
+  .categoria-card-link:hover .categoria-card {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
+  }
+
+  /* Centralizar título e subtítulo da seção */
+  .categorias-grid .section-header-centered {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto var(--space-8);
   }
 
   @media (max-width: 768px) {

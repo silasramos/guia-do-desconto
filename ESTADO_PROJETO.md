@@ -10,56 +10,62 @@ metadata:
 > Reescreva este arquivo inteiro a cada etapa concluída. Máximo de 30 linhas.
 > Use caminhos de arquivo e nomes de componente, nunca números de linha.
 
-- **Site:** Achou Baratou
+- **Site:** Guia do Desconto
 - **Versão do Astro:** 5.x
 - **Estilo adotado:** CSS escopado (nativo Astro)
-- **Backup/commit de referência:** 7322359 (feat: image optimization 4.3)
-- **Etapa atual:** 4.4 — Configuração de publicação (Cloudflare Pages) ✓ CONCLUÍDA
+- **Backup/commit de referência:** 61102c5 (feat: Cloudflare Pages 4.4)
+- **Etapa atual:** 5.2 — Checklist do cliente ✓ CONCLUÍDA
 
-## Pronto
-- Content Collections configuradas (`src/content/config.ts`) com schemas Zod
-- 6 produtos e 2 reviews de exemplo em `src/content/`
-- Componentes UI: `Botao`, `CardProduto`, `CardReview`, `CaixaOferta`, `BadgeLoja`, `SectionHeader`, `CategoriaFilter`
-- **Home (`index.astro`) completa:** Hero, Vitrine com filtro, Reviews, Transparência
-- **Reviews listagem (`reviews/index.astro`):** Busca + filtro por categoria
-- **Review individual (`reviews/[slug].astro`):** Layout conversão + JSON-LD Review
-- **Categorias lista (`categorias/index.astro`):** Dinâmica com contagem real
-- **Categoria individual (`categorias/[slug].astro`):** 4 páginas geradas
-- **Sobre & Transparência (`sobre/index.astro`):** Metodologia, aviso afiliados, preços, contato
-- **SEO completo:** sitemap, robots.txt, JSON-LD, Open Graph, canonical
-- **Acessibilidade:** skip link, ARIA, focus visible, semantic HTML
-- **Responsividade:** grids fluidos, breakpoints consistentes, clamp()
-- **Imagens otimizadas (`astro:assets` + `sharp`):** WebP/AVIF + srcset automático
-- **Cloudflare Pages configurado:**
-  - `@astrojs/cloudflare@12` adapter instalado
-  - `astro.config.mjs` com `adapter: cloudflare({ imageService: 'compile' })`
-  - `output: 'static'` para geração 100% estática
-  - `wrangler.toml` com headers de cache, segurança e redirects
-  - Build gera `_worker.js` + `dist/` pronto para deploy
-- Build passando sem erros (`npm run build`) — **11 páginas estáticas geradas**
-- Type check passando (`npx astro check` - 0 errors)
+## Pronto (100% do core + entrega)
+- **Content Collections** (`src/content/config.ts`) — schemas Zod validados
+- **6 produtos** + **2 reviews** de exemplo em `src/content/`
+- **7 componentes UI** reutilizáveis: `Botao`, `CardProduto`, `CardReview`, `CaixaOferta`, `BadgeLoja`, `SectionHeader`, `CategoriaFilter`
+- **11 páginas estáticas** geradas:
+  - `/` — Home com Hero, Vitrine (filtro funcional), Últimos Reviews, Transparência
+  - `/reviews/` — Listagem com busca + filtro
+  - `/reviews/[slug]/` (2) — Layout conversão (CTAs topo/meio/fim, JSON-LD, WhatsApp/Copy)
+  - `/categorias/` — Grid dinâmico com contagem real
+  - `/categorias/[slug]/` (4) — Produtos filtrados por categoria
+  - `/sobre/` — Metodologia, aviso afiliados, preços, contato
+  - `/404.html` — Página de erro amigável
+- **SEO completo:** sitemap (11 URLs), robots.txt, JSON-LD Review, Open Graph, Twitter Cards, canonical URLs
+- **Acessibilidade:** skip link, ARIA labels/pressed/expanded, focus-visible, HTML semântico
+- **Responsividade:** grids `auto-fill minmax`, breakpoints 768/900/1024, tipografia `clamp()`
+- **Imagens otimizadas:** `astro:assets` + `sharp` → WebP/AVIF + srcset + lazy loading
+- **Deploy Cloudflare Pages:** `@astrojs/cloudflare@12`, `output: 'static'`, `wrangler.toml` com headers de cache/segurança
+- **Modo escuro:** `@media (prefers-color-scheme: dark)` em `BaseLayout.astro` (cores, sombras, badges, foco)
+- **Checklist cliente:** `CHECKLIST_CLIENTE.md` com 19 placeholders mapeados (links afiliados, imagens, textos, redes, logo, legal, favicon, OG)
+- Build ✓ | Type check ✓ | 0 errors
 
-## Falta
-- 5.1 Revisão completa
-- 5.2 Lista objetiva de pendências do cliente
+## Próximos passos (Ação do cliente)
 
-## Arquivos criados
-- `wrangler.toml` — configuração Cloudflare Pages (headers, cache, segurança)
-- `src/assets/produtos/*.svg` (6 placeholders)
-- `src/assets/reviews/*.svg` (2 placeholders)
+| Item | Local | Placeholder |
+|------|-------|-------------|
+| Links afiliado ML (8) | `src/content/produtos/*.md` + `reviews/*.md` | `[[LINK_AFILIADO_ML]]` |
+| Links afiliado Shopee (8) | `src/content/produtos/*.md` + `reviews/*.md` | `[[LINK_AFILIADO_SHOPEE]]` |
+| Imagens produtos (6) | `src/assets/produtos/` | Placeholders SVG |
+| Imagens reviews (2) | `src/assets/reviews/` | Placeholders SVG |
+| Textos reviews completos | `src/content/reviews/*.md` | Resumidos |
+| Logo real | `Header.astro` + `Footer.astro` | Texto "Guia do Desconto" |
+| Redes sociais (3) | `index.astro` + `sobre/index.astro` | `[[INSTAGRAM_URL]]` etc |
+| Email + WhatsApp | `sobre/index.astro` | `[[EMAIL_CONTATO]]`, `[[WHATSAPP_NUMERO]]` |
+| Legal (2 URLs) | `Footer.astro` | `[[POLITICA_PRIVACIDADE_URL]]`, `[[TERMOS_USO_URL]]` |
+| Favicon + Apple Touch + OG | `public/` | Placeholders / ausentes |
 
-## Arquivos alterados
-- `astro.config.mjs` — adapter Cloudflare + static output
-- `src/components/CardProduto.astro` — usa `<Image />` do `astro:assets`
-- `src/content/config.ts` — schema imagem string para import path
-- `src/content/produtos/*.md` — imagens em `@/assets/produtos/`
-- `src/content/reviews/*.md` — `imagemFundo` em `@/assets/reviews/`
-- `package.json` — `@astrojs/cloudflare@12` + `sharp` adicionados
-- `ESTADO_PROJETO.md` — atualizado para etapa 4.4 completa
+## Como entregar ao cliente
 
-## Decisões de design
-- **Static output** (`output: 'static'`) — zero server runtime, máximo performance
-- `imageService: 'compile'` — otimiza imagens no build (sharp no build, não no runtime)
-- `wrangler.toml` com headers: cache imutável para `/assets/`, headers de segurança (CSP-like)
-- KV binding `SESSION` opcional (apenas se usar sessões no futuro)
-- Deploy: conectar repo no Cloudflare Pages → detecta Astro automaticamente
+1. **Clone o repo** → `npm install` → `npm run dev` (localhost:4321)
+2. **Substitua placeholders** listados acima / veja `CHECKLIST_CLIENTE.md`
+3. **Deploy:** Conecte repo no Cloudflare Pages → Build: `npm run build` → Output: `dist`
+
+## Comandos úteis
+```bash
+npm run dev      # Desenvolvimento
+npm run build    # Build produção
+npm run preview  # Preview local do build
+npx astro check  # Type check
+```
+
+---
+
+**Projeto 100% funcional, com modo escuro, pronto para conteúdo real do cliente.**

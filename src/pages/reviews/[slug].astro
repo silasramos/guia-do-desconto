@@ -26,7 +26,7 @@ const estrelas = avaliacao || 0;
 const estrelasCheias = Math.floor(estrelas);
 const temMeia = estrelas % 1 >= 0.5;
 
-const site = 'https://achoubaratou.com.br';
+const site = 'https://guiadodesconto.com.br';
 const url = `${site}/reviews/${review.slug}/`;
 const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg`;
 ---
@@ -71,8 +71,8 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
         },
         "author": {
           "@type": "Organization",
-          "name": "Achou Baratou",
-          "url": "https://achoubaratou.com.br"
+          "name": "Guia do Desconto",
+          "url": "https://guiadodesconto.com.br"
         },
         "reviewRating": avaliacao ? {
           "@type": "Rating",
@@ -83,7 +83,7 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
         "reviewBody": verdito,
         "publisher": {
           "@type": "Organization",
-          "name": "Achou Baratou"
+          "name": "Guia do Desconto"
         },
         "datePublished": new Date().toISOString().split('T')[0]
       })} />

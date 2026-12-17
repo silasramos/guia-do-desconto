@@ -1,9 +1,9 @@
-# robots.txt for Achou Baratou
+# robots.txt for Guia do Desconto
 User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://achoubaratou.com.br/sitemap-index.xml
+Sitemap: https://guiadodesconto.com.br/sitemap-index.xml
 
 # Disallow admin/private areas (none currently)
 # Disallow: /admin/

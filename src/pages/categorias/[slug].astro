@@ -33,12 +33,12 @@ const { categoria } = Astro.props;
 const produtos = await getCollection('produtos');
 const produtosFiltrados = produtos.filter(p => p.data.categoria === categoria.id);
 
-const site = 'https://achoubaratou.com.br';
+const site = 'https://guiadodesconto.com.br';
 const url = `${site}/categorias/${categoria.id}/`;
 ---
 
 <BaseLayout
-  title={`${categoria.label} — Achou Baratou`}
+  title={`${categoria.label} — Guia do Desconto`}
   description={`Produtos da categoria ${categoria.label}: ${categoria.desc}. ${produtosFiltrados.length} achados selecionados com links para Mercado Livre e Shopee.`}
   canonicalURL={`/categorias/${categoria.id}/`}
 >

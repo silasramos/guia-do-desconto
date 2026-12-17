@@ -14,15 +14,15 @@ const reviews = await getCollection('reviews');
 ---
 
 <BaseLayout
-  title="Achou Baratou — Achados testados e selecionados com o melhor custo-benefício"
-  description="Portal de achados, ofertas e reviews honestos. Produtos selecionados para casa, cozinha, ferramentas, eletrônicos e dia a dia com links diretos para Mercado Livre e Shopee."
+  title="Guia do Desconto — Curadoria de achadinhos e reviews sinceros da Shopee e Mercado Livre"
+  description="Portal de achadinhos e reviews sinceros da Shopee e Mercado Livre. Produtos selecionados para casa, cozinha, ferramentas, eletrônicos e dia a dia com links diretos de afiliado."
 >
   <Header currentPage="home" />
   <main id="main-content">
     <section class="hero">
       <div class="container">
-        <h1>Achados testados e selecionados com o melhor custo-benefício</h1>
-        <p class="hero-subtitle">Curadoria honesta de produtos para sua casa, cozinha, ferramentas e eletrônicos. Reviews reais, links diretos para Mercado Livre e Shopee.</p>
+        <h1>Curadoria de achadinhos e reviews sinceros da Shopee e Mercado Livre</h1>
+        <p class="hero-subtitle">Produtos selecionados para casa, cozinha, ferramentas e eletrônicos. Reviews reais, links diretos de afiliado.</p>
         <div class="hero-cta">
           <Botao href="#vitrine" variant="primary">Ver Vitrine de Achados</Botao>
           <Botao href="/reviews/" variant="outline">Ler Últimos Reviews</Botao>
@@ -32,10 +32,10 @@ const reviews = await getCollection('reviews');
 
     <section id="vitrine" class="section vitrine">
       <div class="container">
-        <SectionHeader
-          titulo="Vitrine de Achados"
-          subtitulo="Produtos selecionados com badge da loja e link direto de afiliado"
-        />
+        <div class="section-header-centered">
+          <h2>Vitrine de Achados</h2>
+          <p>Produtos selecionados com badge da loja e link direto de afiliado</p>
+        </div>
         <CategoriaFilter ativa="todas" alvo=".card-produto" />
         <div class="produtos-grid" id="produtos-grid">
           {produtos && produtos.map((produto) => {
@@ -80,6 +80,7 @@ const reviews = await getCollection('reviews');
                 imagemFundo={review.data.imagemFundo}
                 linkMl={review.data.linkMl}
                 linkShopee={review.data.linkShopee}
+                slug={review.slug}
               />
             );
           })}
@@ -92,16 +93,8 @@ const reviews = await getCollection('reviews');
       <div class="container">
         <div class="transparencia-content">
           <h3>Transparência total</h3>
-          <p>O Achou Baratou participa de programas de afiliados do Mercado Livre e Shopee. Quando você clica em um link de oferta e faz uma compra, podemos receber uma comissão — sem custo adicional para você. Isso mantém o site no ar e garante reviews independentes.</p>
+          <p>O Guia do Desconto participa de programas de afiliados do Mercado Livre e Shopee. Quando você clica em um link de oferta e faz uma compra, podemos receber uma comissão — sem custo adicional para você. Isso mantém o site no ar e garante reviews independentes.</p>
           <p><strong>Nossas análises são honestas:</strong> testamos, pesquisamos e recomendamos apenas o que faria sentido para nossa própria casa.</p>
-          <div class="redes-sociais">
-            <p>Acompanhe nas redes sociais:</p>
-            <div class="social-links">
-              <a href="[[INSTAGRAM_URL]]" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
-              <a href="[[YOUTUBE_URL]]" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
-              <a href="[[TIKTOK_URL]]" target="_blank" rel="noopener noreferrer" aria-label="TikTok">TikTok</a>
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -113,7 +106,7 @@ const reviews = await getCollection('reviews');
 <style>
   /* Hero */
   .hero {
-    padding: var(--space-12) 0 var(--space-10);
+    padding: var(--space-16) 0 var(--space-12);
     text-align: center;
     background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
   }
@@ -122,6 +115,8 @@ const reviews = await getCollection('reviews');
     max-width: 800px;
     margin: 0 auto var(--space-4);
     color: var(--color-text);
+    font-weight: 800;
+    letter-spacing: -0.02em;
   }
 
   .hero-subtitle {
@@ -144,11 +139,27 @@ const reviews = await getCollection('reviews');
     padding: var(--space-10) 0;
   }
 
+  /* Section Header centralizado */
+  .section-header-centered {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto var(--space-8);
+  }
+
+  .section-header-centered h2 {
+    margin-bottom: var(--space-3);
+  }
+
+  .section-header-centered p {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+  }
+
   /* Produtos Grid */
   .produtos-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: var(--space-6);
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: var(--space-7);
   }
 
   /* Reviews Grid */

@@ -17,7 +17,7 @@ const {
   size = 'md',
   href,
   target,
-  rel = 'noopener noreferrer',
+  rel,
   fullWidth = false,
   disabled = false,
   type = 'button',
@@ -25,6 +25,11 @@ const {
 } = Astro.props;
 
 const isLink = !!href;
+
+// Adicionar 'sponsored' automaticamente para links externos (target="_blank") para SEO/afiliados
+const finalRel = isLink && target === '_blank' && rel
+  ? `${rel} sponsored`
+  : (isLink && target === '_blank' ? 'noopener noreferrer sponsored' : (rel || ''));
 
 const variantClasses = {
   primary: 'bg-[var(--color-primary)] text-white border-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] hover:border-[var(--color-primary-hover)] active:bg-[var(--color-primary-active)]',
@@ -50,7 +55,7 @@ const classString = `${baseClass} ${variantClasses[variant]} ${sizeClasses[size]
   <a
     href={href}
     target={target}
-    rel={rel}
+    rel={finalRel}
     class={classString}
   >
     {children}

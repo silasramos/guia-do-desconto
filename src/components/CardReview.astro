@@ -11,6 +11,7 @@ interface Props {
   imagemFundo?: string;
   linkMl?: string;
   linkShopee?: string;
+  slug: string;
 }
 const {
   title,
@@ -24,6 +25,7 @@ const {
   imagemFundo,
   linkMl,
   linkShopee,
+  slug,
 } = Astro.props;
 
 // Calculate star rating
@@ -32,9 +34,11 @@ const fullStars = Math.floor(stars);
 const hasHalf = stars % 1 >= 0.5;
 ---
 
-<article class="card-review" data-categoria={categoria}>
+<article class="card-review" data-category={categoria} data-categoria={categoria} data-title={title.toLowerCase() + ' ' + description.toLowerCase() + ' ' + categoria.toLowerCase() + ' ' + (produtoNome || '').toLowerCase()}>
   <div class="card-review-header">
-    <h3 class="card-review-titulo">{title}</h3>
+    <h3 class="card-review-titulo">
+      <a href={`/reviews/${slug}/`} class="review-title-link">{title}</a>
+    </h3>
     <div class="card-review-rating" aria-label={`Avaliação: ${stars} de 5 estrelas`}>
       {Array.from({ length: 5 }).map((_, i) => (
         <span class={`star ${i < fullStars ? 'full' : i < stars ? 'half' : 'empty'}`} aria-hidden="true">
@@ -46,14 +50,19 @@ const hasHalf = stars % 1 >= 0.5;
 
   <p class="card-review-resumo">{description}</p>
 
-  <a href={linkMl || '#'} class="btn btn-outline btn-ml" target="_blank" rel="noopener noreferrer">
-    Ver no Mercado Livre
-  </a>
-  {linkShopee && (
-    <a href={linkShopee} class="btn btn-outline btn-shopee" target="_blank" rel="noopener noreferrer">
-      Ver na Shopee
+  <div class="card-review-actions">
+    <a href={`/reviews/${slug}/`} class="btn btn-link">Ler review completo →</a>
+  </div>
+  <div class="card-review-affiliate">
+    <a href={linkMl || '#'} class="btn btn-outline btn-ml" target="_blank" rel="noopener noreferrer sponsored">
+      Ver no Mercado Livre
     </a>
-  )}
+    {linkShopee && (
+      <a href={linkShopee} class="btn btn-outline btn-shopee" target="_blank" rel="noopener noreferrer sponsored">
+        Ver na Shopee
+      </a>
+    )}
+  </div>
 </article>
 
 <style>
@@ -110,6 +119,47 @@ const hasHalf = stars % 1 >= 0.5;
     color: var(--color-text-muted);
     line-height: 1.5;
     margin: 0;
+  }
+
+  .card-review-actions {
+    display: flex;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+  }
+
+  .card-review-affiliate {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+  }
+
+  .review-title-link {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color 0.2s ease;
+    cursor: pointer;
+  }
+
+  .review-title-link:hover {
+    color: #f97316;
+  }
+
+  .btn-link {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: none;
+    padding: var(--space-2) 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+  }
+
+  .btn-link:hover {
+    color: var(--color-primary-hover);
+    text-decoration: underline;
   }
 
   .btn-ml {

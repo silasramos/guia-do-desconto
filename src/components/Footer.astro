@@ -1,13 +1,14 @@
 ---
 interface Props {}
 const {} = Astro.props;
+const currentYear = new Date().getFullYear();
 ---
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <p class="logo">Achou Baratou</p>
-        <p>Achados testados e selecionados com o melhor custo-benefício.</p>
+        <p class="logo">Guia do Desconto</p>
+        <p>Curadoria de achadinhos e reviews sinceros da Shopee e Mercado Livre.</p>
       </div>
       <nav class="footer-nav" aria-label="Navegação principal">
         <h4>Navegação</h4>
@@ -21,24 +22,25 @@ const {} = Astro.props;
       <div class="footer-legal">
         <h4>Legal</h4>
         <ul>
-          <li><a href="[[POLITICA_PRIVACIDADE_URL]]">Política de Privacidade</a></li>
-          <li><a href="[[TERMOS_USO_URL]]">Termos de Uso</a></li>
+          <li><a href="/politica-privacidade/">Política de Privacidade</a></li>
+          <li><a href="/termos-uso/">Termos de Uso</a></li>
           <li><a href="/sobre/#afiliados">Aviso de Afiliados</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2025 Achou Baratou. Todos os direitos reservados.</p>
+      <p>&copy; {currentYear} Guia do Desconto. Todos os direitos reservados.</p>
       <p class="disclaimer">Preços e disponibilidade sujeitos a alteração. Consulte o site da loja no momento da compra.</p>
     </div>
   </div>
 </footer>
 
-<style>
+<style is:global>
   .footer {
-    background: var(--color-text);
-    color: var(--color-card);
+    background: var(--color-card);
+    color: var(--color-text);
     padding: var(--space-12) 0 var(--space-6);
+    border-top: 1px solid var(--color-border);
   }
 
   .footer-grid {
@@ -49,7 +51,7 @@ const {} = Astro.props;
   }
 
   .logo {
-    font-family: var(--font-heading);
+    font-family: var(--font-sans);
     font-size: 1.5rem;
     font-weight: 800;
     color: var(--color-primary);
@@ -57,7 +59,7 @@ const {} = Astro.props;
   }
 
   .footer-brand p {
-    color: var(--color-text-light);
+    color: var(--color-text-muted);
     font-size: 0.9375rem;
     line-height: 1.7;
   }
@@ -68,7 +70,7 @@ const {} = Astro.props;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: var(--color-text-light);
+    color: var(--color-text);
     margin-bottom: var(--space-4);
   }
 
@@ -82,7 +84,7 @@ const {} = Astro.props;
 
   .footer-nav a,
   .footer-legal a {
-    color: var(--color-text-light);
+    color: var(--color-text-muted);
     font-size: 0.9375rem;
     transition: color 0.2s ease;
   }
@@ -94,7 +96,7 @@ const {} = Astro.props;
 
   .footer-bottom {
     padding-top: var(--space-6);
-    border-top: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid var(--color-border);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -103,7 +105,7 @@ const {} = Astro.props;
   }
 
   .footer-bottom p {
-    color: var(--color-text-light);
+    color: var(--color-text-muted);
     font-size: 0.875rem;
   }
 

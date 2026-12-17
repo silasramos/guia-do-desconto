@@ -11,8 +11,8 @@ const reviews = await getCollection('reviews');
 ---
 
 <BaseLayout
-  title="Reviews & Comparativos — Achou Baratou"
-  description="Todos os reviews e comparativos do Achou Baratou. Análises detalhadas, prós e contras, veredito honesto e links de afiliado para Mercado Livre e Shopee."
+  title="Reviews & Comparativos — Guia do Desconto"
+  description="Todos os reviews e comparativos do Guia do Desconto. Análises detalhadas, prós e contras, veredito honesto e links de afiliado para Mercado Livre e Shopee."
 >
   <Header currentPage="reviews" />
   <main id="main-content">
@@ -55,10 +55,13 @@ const reviews = await getCollection('reviews');
                 imagemFundo={review.data.imagemFundo}
                 linkMl={review.data.linkMl}
                 linkShopee={review.data.linkShopee}
+                slug={review.slug}
               />
             );
           })}
         </div>
+
+        <p id="no-results" class="no-results" hidden>Nenhum item encontrado nesta categoria.</p>
       </div>
     </section>
   </main>
@@ -113,4 +116,60 @@ const reviews = await getCollection('reviews');
     box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
   }
 
+  .no-results {
+    text-align: center;
+    color: var(--color-text-muted);
+    padding: var(--space-8);
+    font-size: 1rem;
+  }
+
   </style>
+
+  <script is:inline>
+    // Busca + filtro combinados para reviews
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('search-reviews');
+      const cards = document.querySelectorAll('.card-review');
+      const noResults = document.getElementById('no-results');
+      let currentCategory = 'todas';
+
+      const normalize = (str) => str
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/&/g, '')
+        .replace(/\s+/g, '-')
+        .toLowerCase();
+
+      const filterCards = () => {
+        const searchTerm = normalize(searchInput.value);
+        let visibleCount = 0;
+
+        cards.forEach(card => {
+          const cardCat = normalize(card.dataset.category ?? card.dataset.categoria ?? '');
+          const cardTitle = normalize(card.dataset.title ?? '');
+
+          const matchesCategory = currentCategory === 'todas' || cardCat === currentCategory;
+          const matchesSearch = searchTerm === '' || cardTitle.includes(searchTerm);
+
+          const show = matchesCategory && matchesSearch;
+          card.style.display = show ? '' : 'none';
+
+          if (show) visibleCount++;
+        });
+
+        noResults.hidden = visibleCount > 0;
+      };
+
+      // Busca em tempo real
+      searchInput.addEventListener('input', filterCards);
+
+      // Escutar mudança de categoria vinda do CategoriaFilter
+      document.addEventListener('categoryChanged', (e) => {
+        currentCategory = e.detail.categoria;
+        filterCards();
+      });
+
+      // Filtro inicial
+      filterCards();
+    });
+  </script>
