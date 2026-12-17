@@ -1,0 +1,63 @@
+# Pages CMS Configuration for Guia do Desconto
+
+media:
+  - name: "media"
+    folder: "src/assets/produtos"
+    config:
+      extension: ""
+      media_folder: "src/assets/produtos"
+      public_folder: "assets/produtos"
+
+# Uncomment if you also want to allow images in the reviews folder
+# media:
+#   - name: "media"
+#     folder: "src/assets/reviews"
+#     config:
+#       extension: ""
+#       media_folder: "src/assets/reviews"
+#       public_folder: "assets/reviews"
+
+collection:
+  # Produtos collection — fields match exactly src/content/config.ts Zod schema
+  - name: "produtos"
+    label: "Produtos"
+    type: collection
+    path: "src/content/produtos"
+    format: "yaml-frontmatter"
+    fields:
+      - { label: "Titulo", name: "title", widget: "string" }
+      - { label: "Descricao", name: "description", widget: "string" }
+      - { label: "Categoria", name: "categoria", widget: "select", options: ["casa-cozinha", "ferramentas", "eletronicos", "utilidades"] }
+      - { label: "Preco Medio", name: "precoMedio", widget: "number" }
+      - { label: "Unidade", name: "unidade", widget: "string" }
+      - { label: "Loja", name: "loja", widget: "select", options: ["mercadolivre", "shopee"] }
+      - { label: "Imagem", name: "imagem", widget: "string" }
+      - { label: "Imagem Alt", name: "imagemAlt", widget: "string" }
+      - { label: "Destaque", name: "destaque", widget: "boolean" }
+      - { label: "Tags", name: "tags", widget: "list", default: [] }
+      - { label: "Link Mercado Livre", name: "linkMl", widget: "string" }
+      - { label: "Link Shopee", name: "linkShopee", widget: "string" }
+
+  # Reviews collection — fields match exactly src/content/config.ts Zod schema
+  - name: "reviews"
+    label: "Reviews"
+    type: collection
+    path: "src/content/reviews"
+    format: "yaml-frontmatter"
+    fields:
+      - { label: "Titulo", name: "title", widget: "string" }
+      - { label: "Descricao", name: "description", widget: "string" }
+      - { label: "Categoria", name: "categoria", widget: "select", options: ["casa-cozinha", "ferramentas", "eletronicos", "utilidades"] }
+      - { label: "Produto Nome", name: "produtoNome", widget: "string" }
+      - { label: "Produto Marca", name: "produtoMarca", widget: "string" }
+      - { label: "Preco Atual", name: "precoAtual", widget: "number" }
+      - { label: "Avaliacao", name: "avaliacao", widget: "number", min: 1, max: 5 }
+      - { label: "Prós", name: "pros", widget: "list", default: [] }
+      - { label: "Contras", name: "contras", widget: "list", default: [] }
+      - { label: "Veredito", name: "verdito", widget: "string" }
+      - { label: "Link Mercado Livre", name: "linkMl", widget: "string" }
+      - { label: "Link Shopee", name: "linkShopee", widget: "string" }
+      - { label: "Tag", name: "tag", widget: "string" }
+      - { label: "Imagem de Fundo", name: "imagemFundo", widget: "string" }
+      - { label: "Imagens", name: "imagens", widget: "list", default: [] }
+      - { label: "Corpo", name: "body", widget: "markdown" }
