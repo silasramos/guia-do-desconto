@@ -26,7 +26,7 @@ const estrelas = avaliacao || 0;
 const estrelasCheias = Math.floor(estrelas);
 const temMeia = estrelas % 1 >= 0.5;
 
-const linkValido = (link?: string) => !!link && link !== '#' && !link.startsWith('[[');
+const linkValido = (link?: string) => !!link && /^https?:\/\//i.test(link);
 const temMl = linkValido(linkMl);
 const temShopee = linkValido(linkShopee);
 
@@ -42,6 +42,11 @@ const normalizeReviewPath = (path: string) => {
   return `../assets/reviews/${fileName}`;
 };
 const imagemFundoUrl = reviewImageFiles[normalizeReviewPath(imagemFundo || '')] as string | undefined;
+
+// Foto principal do produto: primeiro item de `imagens`, com fallback para `imagemFundo`
+const imagensArray = imagens || [];
+const imagemPrincipalCaminho = imagensArray[0] || imagemFundo || '';
+const imagemPrincipalUrl = reviewImageFiles[normalizeReviewPath(imagemPrincipalCaminho)] as string | undefined;
 ---
 
 <BaseLayout
@@ -111,9 +116,9 @@ const imagemFundoUrl = reviewImageFiles[normalizeReviewPath(imagemFundo || '')] 
           <h1>{title}</h1>
           <p class="review-lead">{description}</p>
 
-          {imagemFundoUrl && (
+          {imagemPrincipalUrl && (
             <div class="review-imagem">
-              <img src={imagemFundoUrl} alt={title} width="800" height="400" loading="lazy" />
+              <img src={imagemPrincipalUrl} alt={title} width="800" height="400" loading="lazy" />
             </div>
           )}
 
