@@ -35,12 +35,12 @@ const { currentPage = 'home' } = Astro.props;
       </ul>
     </nav>
 
-    <button class="mobile-menu-btn" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu">
+    <button id="menu-toggle" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
       <span class="hamburger" aria-hidden="true"></span>
     </button>
   </div>
 
-  <nav id="nav-menu" class="mobile-nav" aria-label="Menu mobile" hidden>
+  <nav id="mobile-menu" class="mobile-nav" aria-label="Menu mobile" hidden>
     <ul class="mobile-nav-list">
       <li><a href="/" class={currentPage === 'home' ? 'active' : ''}>Home</a></li>
       <li><a href="/reviews/" class={currentPage === 'reviews' ? 'active' : ''}>Reviews</a></li>
@@ -52,21 +52,21 @@ const { currentPage = 'home' } = Astro.props;
 
 <script is:inline>
   // Mobile menu toggle
-  const menuBtn = document.querySelector('.mobile-menu-btn');
-  const mobileNav = document.getElementById('nav-menu');
+  const menuBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
 
-  if (menuBtn && mobileNav) {
+  if (menuBtn && mobileMenu) {
     menuBtn.addEventListener('click', () => {
-      const isOpen = mobileNav.hidden === false;
-      mobileNav.hidden = !isOpen;
+      const isOpen = mobileMenu.classList.contains('open');
+      mobileMenu.classList.toggle('open', !isOpen);
       menuBtn.setAttribute('aria-expanded', (!isOpen).toString());
       menuBtn.querySelector('.hamburger')?.classList.toggle('open', !isOpen);
     });
 
     // Close menu on link click
-    mobileNav.querySelectorAll('a').forEach(link => {
+    mobileMenu.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
-        mobileNav.hidden = true;
+        mobileMenu.classList.remove('open');
         menuBtn.setAttribute('aria-expanded', 'false');
         menuBtn.querySelector('.hamburger')?.classList.remove('open');
       });
@@ -74,8 +74,8 @@ const { currentPage = 'home' } = Astro.props;
 
     // Close on Escape
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && !mobileNav.hidden) {
-        mobileNav.hidden = true;
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+        mobileMenu.classList.remove('open');
         menuBtn.setAttribute('aria-expanded', 'false');
         menuBtn.querySelector('.hamburger')?.classList.remove('open');
       }
@@ -239,6 +239,28 @@ const { currentPage = 'home' } = Astro.props;
 
     .mobile-menu-btn {
       display: block;
+    }
+
+    .mobile-nav.open {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: var(--color-card);
+      border-top: none;
+      padding: var(--space-4);
+    }
+
+    .mobile-nav-list a {
+      color: var(--color-text);
+      padding: var(--space-3) var(--space-4);
+    }
+
+    .mobile-nav-list a:hover,
+    .mobile-nav-list a.active {
+      background: var(--color-bg);
+      color: var(--color-primary);
     }
   }
 </style>
