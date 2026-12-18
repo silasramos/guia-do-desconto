@@ -13,34 +13,30 @@ metadata:
 - **Site:** Guia do Desconto
 - **Versão do Astro:** 5.x
 - **Estilo adotado:** CSS escopado (nativo Astro)
-- **Último commit de referência:** 717f857 (fix: reviews)
+- **Último commit de referência:** b9d8551 (fix(reviews): adiciona texto nos botoes e img visivel no topo)
 
 ## Pronto
 
-- **CardProduto.astro:** botões individuais de marketplace (Mercado Livre e/ou Shopee) dentro de cada card, um por link preenchido, escondendo automaticamente o botão da loja cujo link estiver vazio; `target="_blank" rel="noopener noreferrer nofollow"` nos links externos
-- **CardProduto.astro:** imagem e título continuam como links individuais para `/produtos/[slug]/` (card inteiro não envolto por uma única tag `<a>`); os botões de marketplace vão direto para as lojas externas
-- **CardProduto.astro:** descrição limitada com `line-clamp-3` (CSS `-webkit-line-clamp`) para não esticar o card nem desalinhar a grade
-- **CardProduto.astro:** botões no rodapé do card em flexbox (mesma altura), responsivos no celular (menor fonte/padding em <= 768px)
-- **Header.astro:** menu hambúrguer do celular consertado (toggle de classe `.open` no `#mobile-menu`, `aria-expanded`, `is:inline`, IDs `menu-toggle` e `mobile-menu`, CSS `.mobile-nav.open` com `z-index: 9999`, fundo sólido, links brancos)
-- **CardReview.astro + reviews/index.astro:** miniatura da imagem do produto/review em cada cartão (`imagens[0]` com fallback para `imagemFundo`); subtítulo "Use a busca e os filtros..." alinhado à esquerda em "Todos os Reviews"; botões compactos de Mercado Livre e Shopee no card
+- **reviews/[slug].astro:** botões de compra trocados de componente `Botao` (slot quebrado, renderizava vazio) por `<a>` diretos com classes `.btn-compra .btn-ml` / `.btn-shopee`, texto visível "Ver no Mercado Livre" / "Ver na Shopee", nos 3 blocos: Resumo Rápido, sidebar "Onde Comprar" e rodapé; `target="_blank" rel="noopener noreferrer"` mantidos; `import Botao` removido (BadgeLoja segue no hero)
+- **reviews/[slug].astro:** foto principal com `border-radius: 12px`, `max-height: 360px`, `width: auto`, `max-width: 100%`, `object-fit: contain`, centralizada — preço e Resumo Rápido sobem, mais próximos do título
+- **Botões de alto contraste:** ML fundo #ffe600 com texto #1a1a1a; Shopee fundo #ee4d2d com texto #ffffff
 
 ## Alterados (esta sessão)
 
-- `src/components/CardReview.astro`
-- `src/pages/reviews/index.astro`
-- `src/components/Header.astro`
+- `src/pages/reviews/[slug].astro`
 - `ESTADO_PROJETO.md`
 
 ## Decisões de design
 
-- CSS escopado (padrão do projeto), sem Tailwind
-- Fallback de imagem: `imagens[0]` -> `imagemFundo` -> nada (sem imagem)
-- Botões ML (#FFD700) e Shopee (#EE4D2D) compactos, fundo sólido, hover com opacidade
+- CSS escopado (padrão do projeto), zero JS cliente nos botões de compra
+- `<a>` diretos em vez de componente com slot — evita regressão do bug de botões vazios
 
 ## Verificação
 
-- `astro check` e `npm run build`: não executados nesta sessão (usuário executará manualmente)
+- `astro check`: 0 erros (só hints de variáveis não usadas, pré-existentes)
+- `npm run build`: passou; HTML gerado confirma botões com texto e classes, e CSS da imagem no stylesheet `dist/assets/_slug_.css`
+- `git diff --stat`: 1 arquivo, +64/−41; linhas removidas conferidas uma a uma, nada fora do escopo
 
 ## Próximo passo
 
-- Usuário executa `npm run build` para validar as alterações desta sessão
+- Commit da correção (aguardando ordem do usuário); push fica a critério do usuário

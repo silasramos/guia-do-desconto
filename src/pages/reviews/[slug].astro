@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-import Botao from '../../components/Botao.astro';
 import BadgeLoja from '../../components/BadgeLoja.astro';
 import { getCollection, getEntryBySlug } from 'astro:content';
 
@@ -158,26 +157,20 @@ const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
             </div>
             <div class="resumo-botoes">
               {temMl && (
-                <Botao
+                <a
                   href={linkMl}
-                  variant="primary"
-                  fullWidth
+                  class="btn-compra btn-ml"
                   target="_blank"
                   rel="noopener noreferrer"
-                >
-                  <BadgeLoja loja="mercadolivre" size="sm" /> Ver no Mercado Livre
-                </Botao>
+                >Ver no Mercado Livre</a>
               )}
               {temShopee && (
-                <Botao
+                <a
                   href={linkShopee}
-                  variant="outline"
-                  fullWidth
+                  class="btn-compra btn-shopee"
                   target="_blank"
                   rel="noopener noreferrer"
-                >
-                  <BadgeLoja loja="shopee" size="sm" /> Ver na Shopee
-                </Botao>
+                >Ver na Shopee</a>
               )}
               <div class="compartilhar">
                 <span>Compartilhar:</span>
@@ -269,28 +262,20 @@ const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
               <div class="sidebar-card ofertas-fixas">
                 <h3>Onde Comprar</h3>
                 {temMl && (
-                  <Botao
+                  <a
                     href={linkMl}
-                    variant="primary"
-                    fullWidth
+                    class="btn-compra btn-ml"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="mb-3"
-                  >
-                    <BadgeLoja loja="mercadolivre" size="sm" /> Ver no Mercado Livre
-                  </Botao>
+                  >Ver no Mercado Livre</a>
                 )}
                 {temShopee && (
-                  <Botao
+                  <a
                     href={linkShopee}
-                    variant="outline"
-                    fullWidth
+                    class="btn-compra btn-shopee"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="mb-3"
-                  >
-                    <BadgeLoja loja="shopee" size="sm" /> Ver na Shopee
-                  </Botao>
+                  >Ver na Shopee</a>
                 )}
                 {!temMl && !temShopee && <p class="sem-oferta">Ofertas em breve para este produto.</p>}
                 <p class="preco-aviso">Preços e estoque sujeitos a alteração sem aviso prévio.</p>
@@ -312,26 +297,20 @@ const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
           <div class="resumo-botoes">
             <div class="resumo-botoes-grupo">
               {temMl && (
-                <Botao
+                <a
                   href={linkMl}
-                  variant="primary"
-                  fullWidth
+                  class="btn-compra btn-ml"
                   target="_blank"
                   rel="noopener noreferrer"
-                >
-                  <BadgeLoja loja="mercadolivre" size="sm" /> Ver no Mercado Livre
-                </Botao>
+                >Ver no Mercado Livre</a>
               )}
               {temShopee && (
-                <Botao
+                <a
                   href={linkShopee}
-                  variant="outline"
-                  fullWidth
+                  class="btn-compra btn-shopee"
                   target="_blank"
                   rel="noopener noreferrer"
-                >
-                  <BadgeLoja loja="shopee" size="sm" /> Ver na Shopee
-                </Botao>
+                >Ver na Shopee</a>
               )}
             </div>
           </div>
@@ -416,9 +395,13 @@ const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
   }
 
   .review-imagem img {
-    width: 100%;
-    height: auto;
     display: block;
+    margin: 0 auto;
+    max-height: 360px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 12px;
   }
 
   @media (min-width: 768px) {
@@ -506,6 +489,46 @@ const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
     display: flex;
     flex-direction: column;
     gap: var(--space-3);
+  }
+
+  /* Botões de compra diretos (alto contraste) */
+  .btn-compra {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: var(--space-3) var(--space-5);
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 1rem;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .btn-compra:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .btn-ml {
+    background: #ffe600;
+    color: #1a1a1a;
+    border: 1px solid #e6cf00;
+  }
+
+  .btn-shopee {
+    background: #ee4d2d;
+    color: #ffffff;
+    border: 1px solid #d43a1a;
+  }
+
+  .sidebar-card .btn-compra {
+    margin-bottom: var(--space-3);
+  }
+
+  .sidebar-card .btn-compra:last-of-type {
+    margin-bottom: 0;
   }
 
   .compartilhar {
