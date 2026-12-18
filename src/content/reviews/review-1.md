@@ -33,7 +33,7 @@ verdito: >-
   xícaras) com o filtro permanente, que corta o gasto mensal com papel.
 linkMl: https://meli.la/2kSNsmd
 linkShopee: https://s.shopee.com.br/6VQHb8yGFf
-tag: café, cafeteira, filtro de café,
+tag: café, cafeteira, filtro de café
 imagemFundo: "@/assets/reviews/cafeteira-fundo.svg"
 imagens:
   - "@/assets/produtos/cafeteira-oster.webp"
