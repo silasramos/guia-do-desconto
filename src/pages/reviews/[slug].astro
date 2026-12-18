@@ -113,36 +113,58 @@ const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
       <!-- Hero do Review -->
       <section class="review-hero">
         <div class="container">
-          <div class="review-meta">
-            <BadgeLoja loja={linkMl ? 'mercadolivre' : 'shopee'} size="sm" />
-            <span class="review-categoria">{categoria.replace('-', ' & ')}</span>
-            {tag && <span class="review-tag">#{tag}</span>}
-          </div>
-          <h1>{title}</h1>
-          <p class="review-lead">{description}</p>
-
-          <div class="review-imagem">
-            <img src={imagemPrincipalUrl} alt={title} width="800" height="400" loading="eager" />
-          </div>
-
-          {avaliacao && (
-            <div class="review-rating" aria-label={`Avaliação: ${estrelas} de 5 estrelas`}>
-              <div class="stars">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <span class={`star ${i < estrelasCheias ? 'full' : i < estrelas ? 'half' : ''}`} aria-hidden="true">
-                    {i < estrelasCheias ? '★' : i < estrelas ? '☆' : '☆'}
-                  </span>
-                ))}
-              </div>
-              <span class="rating-value">{estrelas.toFixed(1)}</span>
+          <div class="hero-grid">
+            <div class="hero-imagem">
+              <img src={imagemPrincipalUrl} alt={title} width="800" height="400" loading="eager" />
             </div>
-          )}
+            <div class="hero-info">
+              <div class="review-meta">
+                <BadgeLoja loja={linkMl ? 'mercadolivre' : 'shopee'} size="sm" />
+                <span class="review-categoria">{categoria.replace('-', ' & ')}</span>
+                {tag && <span class="review-tag">#{tag}</span>}
+              </div>
+              <h1>{title}</h1>
+              <p class="review-lead">{description}</p>
 
-          <div class="review-price">
-            {precoAtual && (
-              <span class="preco-atual">R$ {precoAtual.toFixed(2)}</span>
-            )}
-            <span class="preco-aviso">Preço sujeito a alteração. Confira no site da loja.</span>
+              {avaliacao && (
+                <div class="review-rating" aria-label={`Avaliação: ${estrelas} de 5 estrelas`}>
+                  <div class="stars">
+                    {Array.from({ length: 5 }).map((_, i) => (
+                      <span class={`star ${i < estrelasCheias ? 'full' : i < estrelas ? 'half' : ''}`} aria-hidden="true">
+                        {i < estrelasCheias ? '★' : i < estrelas ? '☆' : '☆'}
+                      </span>
+                    ))}
+                  </div>
+                  <span class="rating-value">{estrelas.toFixed(1)}</span>
+                </div>
+              )}
+
+              <div class="review-price">
+                {precoAtual && (
+                  <span class="preco-atual">R$ {precoAtual.toFixed(2)}</span>
+                )}
+                <span class="preco-aviso">Preço sujeito a alteração. Confira no site da loja.</span>
+              </div>
+
+              <div class="hero-botoes">
+                {temMl && (
+                  <a
+                    href={linkMl}
+                    class="btn-compra btn-ml"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >Ver no Mercado Livre</a>
+                )}
+                {temShopee && (
+                  <a
+                    href={linkShopee}
+                    class="btn-compra btn-shopee"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >Ver na Shopee</a>
+                )}
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -386,28 +408,53 @@ const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
     line-height: 1.7;
   }
 
-  .review-imagem {
-    margin: var(--space-6) 0 var(--space-8);
-    border-radius: var(--radius-lg);
-    border: 1px solid var(--color-border);
-    overflow: hidden;
-    background: var(--color-bg);
+  /* Hero em 2 colunas: imagem | info */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    align-items: center;
   }
 
-  .review-imagem img {
+  .hero-imagem {
+    background: #ffffff;
+    padding: var(--space-4);
+    border-radius: 12px;
+    border: 1px solid var(--color-border);
+  }
+
+  .hero-imagem img {
     display: block;
     margin: 0 auto;
     max-height: 360px;
     width: auto;
     max-width: 100%;
     object-fit: contain;
-    border-radius: 12px;
+    border-radius: 8px;
+  }
+
+  .hero-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+
+  .hero-botoes .btn-compra {
+    width: auto;
+    min-width: 200px;
   }
 
   @media (min-width: 768px) {
-    .review-imagem {
-      max-width: 700px;
-      margin: var(--space-8) auto var(--space-10);
+    .hero-grid {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: var(--space-8);
     }
   }
 

@@ -13,30 +13,30 @@ metadata:
 - **Site:** Guia do Desconto
 - **Versão do Astro:** 5.x
 - **Estilo adotado:** CSS escopado (nativo Astro)
-- **Último commit de referência:** b9d8551 (fix(reviews): adiciona texto nos botoes e img visivel no topo)
+- **Último commit de referência:** 28092f7 (fix(reviews): botoes de compra diretos e imagem proporcional na pagina do review)
 
 ## Pronto
 
-- **reviews/[slug].astro:** botões de compra trocados de componente `Botao` (slot quebrado, renderizava vazio) por `<a>` diretos com classes `.btn-compra .btn-ml` / `.btn-shopee`, texto visível "Ver no Mercado Livre" / "Ver na Shopee", nos 3 blocos: Resumo Rápido, sidebar "Onde Comprar" e rodapé; `target="_blank" rel="noopener noreferrer"` mantidos; `import Botao` removido (BadgeLoja segue no hero)
-- **reviews/[slug].astro:** foto principal com `border-radius: 12px`, `max-height: 360px`, `width: auto`, `max-width: 100%`, `object-fit: contain`, centralizada — preço e Resumo Rápido sobem, mais próximos do título
-- **Botões de alto contraste:** ML fundo #ffe600 com texto #1a1a1a; Shopee fundo #ee4d2d com texto #ffffff
+- **reviews/[slug].astro (hero 2 colunas):** hero do review agora em grid `.hero-grid` — desktop 2 colunas (5fr imagem | 7fr info, >= 768px), celular empilhado em 1 coluna
+- **Coluna esquerda:** imagem do produto em caixa `.hero-imagem` com fundo #ffffff, padding leve, border-radius 12px, foto com object-fit: contain e max-height 360px (sem sobras escuras)
+- **Coluna direita (`.hero-info`):** BadgeLoja + categoria + tag, título h1, descrição, estrelas/nota, preço R$ com aviso, e botões "Ver no Mercado Livre" / "Ver na Shopee" (`.btn-compra`, width auto, min-width 200px)
+- **Resumo Rápido:** segue logo abaixo do hero, intocado; Prós/Contras, Veredito, sidebar Onde Comprar e rodapé com botões também intactos
+- **Commit 28092f7 já enviado** (git push feito pelo usuário via CMD) e deploy no Cloudflare realizado (npx wrangler deploy); botões de compra visíveis no ar
 
 ## Alterados (esta sessão)
 
 - `src/pages/reviews/[slug].astro`
-- `ESTADO_PROJETO.md`
 
 ## Decisões de design
 
-- CSS escopado (padrão do projeto), zero JS cliente nos botões de compra
-- `<a>` diretos em vez de componente com slot — evita regressão do bug de botões vazios
+- Grid CSS puro, sem JS; imagem à esquerda com proporção menor (5fr) que o texto (7fr)
+- `.review-imagem` antigo removido do CSS junto com sua saída do HTML (mesmo elemento)
 
 ## Verificação
 
-- `astro check`: 0 erros (só hints de variáveis não usadas, pré-existentes)
-- `npm run build`: passou; HTML gerado confirma botões com texto e classes, e CSS da imagem no stylesheet `dist/assets/_slug_.css`
-- `git diff --stat`: 1 arquivo, +64/−41; linhas removidas conferidas uma a uma, nada fora do escopo
+- `npm run build`: passou (exit 0); HTML gerado confirma hero-grid/hero-imagem/hero-botoes e CSS 2 colunas no stylesheet
+- `git diff --stat`: 1 arquivo, +83/−36; linhas removidas conferidas (só hero antigo + CSS .review-imagem)
 
 ## Próximo passo
 
-- Commit da correção (aguardando ordem do usuário); push fica a critério do usuário
+- Commit + push + wrangler deploy desta etapa do hero (aguardando ordem do usuário)
