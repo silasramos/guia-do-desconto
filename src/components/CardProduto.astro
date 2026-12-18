@@ -37,8 +37,8 @@ const urlProduto = slug ? `/produtos/${slug}/` : undefined;
 
 // Link "principal" do card: o da loja declarada no produto (fallback #)
 const linkValido = (link?: string) => !!link && link !== '#' && !link.startsWith('[[');
-const linkPrincipal = loja === 'shopee' ? linkShopee : linkMl;
-const hrefPrincipal = linkValido(linkPrincipal) ? linkPrincipal : urlProduto || '#';
+const temMl = linkValido(linkMl);
+const temShopee = linkValido(linkShopee);
 
 const lojaBadge = {
   mercadolivre: { label: 'Mercado Livre', bg: 'var(--color-badge-ml-bg)', color: 'var(--color-badge-ml-text)' },
@@ -112,14 +112,28 @@ const imageMetadata = imageModule?.default;
       )}
     </div>
 
-    <a
-      href={hrefPrincipal}
-      class="btn btn-primary btn-acesso"
-      target={linkValido(linkPrincipal) ? '_blank' : undefined}
-      rel={linkValido(linkPrincipal) ? 'noopener noreferrer sponsored' : undefined}
-    >
-      Ver preço
-    </a>
+    <div class="card-botoes">
+      {temMl && (
+        <a
+          href={linkMl}
+          class="btn btn-loja btn-ml"
+          target="_blank"
+          rel="noopener noreferrer nofollow"
+        >
+          Mercado Livre
+        </a>
+      )}
+      {temShopee && (
+        <a
+          href={linkShopee}
+          class="btn btn-loja btn-shopee"
+          target="_blank"
+          rel="noopener noreferrer nofollow"
+        >
+          Shopee
+        </a>
+      )}
+    </div>
   </div>
 </article>
 
@@ -232,6 +246,10 @@ const imageMetadata = imageModule?.default;
     line-height: 1.5;
     margin: 0;
     flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
   .card-info {
@@ -240,37 +258,58 @@ const imageMetadata = imageModule?.default;
     font-weight: 600;
   }
 
-  .btn-acesso {
-    width: 100%;
-    justify-content: center;
-    margin-top: var(--space-3);
+  .card-botoes {
+    display: flex;
+    gap: var(--space-3);
+    margin-top: auto;
   }
 
-  .btn-acesso .btn {
-    width: 100%;
-    background: var(--color-primary);
-    color: white;
-    font-weight: 700;
+  .card-botoes .btn-loja {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
     padding: 0.75rem 1rem;
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 700;
     border-radius: var(--radius-md);
     text-align: center;
     text-decoration: none;
     transition: background 0.2s ease, transform 0.1s ease;
+    border: none;
+    cursor: pointer;
   }
 
-  .btn-acesso .btn:hover {
-    background: var(--color-primary-hover);
+  .btn-ml {
+    background: #FFE600;
+    color: #0F172A;
+  }
+
+  .btn-ml:hover {
+    background: #FFD700;
     transform: translateY(-1px);
   }
 
-  .btn-acesso .btn:active {
-    background: var(--color-primary-active);
-    transform: translateY(0);
+  .btn-shopee {
+    background: #EE4D2D;
+    color: white;
+  }
+
+  .btn-shopee:hover {
+    background: #DC3D24;
+    transform: translateY(-1px);
   }
 
   @media (max-width: 768px) {
     .card-conteudo {
       padding: var(--space-4);
+    }
+
+    .card-botoes .btn-loja {
+      font-size: 0.8125rem;
+      padding: 0.625rem 0.75rem;
     }
   }
 </style>
