@@ -26,15 +26,28 @@ const estrelas = avaliacao || 0;
 const estrelasCheias = Math.floor(estrelas);
 const temMeia = estrelas % 1 >= 0.5;
 
+const linkValido = (link?: string) => !!link && link !== '#' && !link.startsWith('[[');
+const temMl = linkValido(linkMl);
+const temShopee = linkValido(linkShopee);
+
 const site = 'https://guiadodesconto.com.br';
 const url = `${site}/reviews/${review.slug}/`;
-const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg`;
+
+// Imagem de fundo do review via import.meta.glob com as:'url' (resolve SVGs como URL processada)
+// Resolve caminhos gravados pelo CMS como "@/assets/reviews/cafeteira-fundo.svg"
+const reviewImageFiles = import.meta.glob('../assets/reviews/*', { eager: true, as: 'url' });
+const normalizeReviewPath = (path: string) => {
+  if (!path) return '';
+  const fileName = path.replace(/^(@\/assets\/reviews\/|\/assets\/reviews\/|assets\/reviews\/)/, '');
+  return `../assets/reviews/${fileName}`;
+};
+const imagemFundoUrl = reviewImageFiles[normalizeReviewPath(imagemFundo || '')] as string | undefined;
 ---
 
 <BaseLayout
   title={title}
   description={description}
-  ogImage={imagemFundo || '/og-default.jpg'}
+  ogImage={imagemFundoUrl || '/og-default.jpg'}
   canonicalURL={`/reviews/${review.slug}/`}
 >
   <Header currentPage="reviews" />
@@ -49,7 +62,7 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
           "name": produtoNome,
           "brand": produtoMarca ? { "@type": "Brand", "name": produtoMarca } : undefined,
           "category": categoria.replace('-', ' & '),
-          "image": imagemFundo ? `${site}${imagemFundo}` : undefined,
+          "image": imagemFundoUrl ? `${site}${imagemFundoUrl}` : undefined,
           "offers": [
             ...(linkMl ? [{
               "@type": "Offer",
@@ -98,6 +111,12 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
           <h1>{title}</h1>
           <p class="review-lead">{description}</p>
 
+          {imagemFundoUrl && (
+            <div class="review-imagem">
+              <img src={imagemFundoUrl} alt={title} width="800" height="400" loading="lazy" />
+            </div>
+          )}
+
           {avaliacao && (
             <div class="review-rating" aria-label={`Avaliação: ${estrelas} de 5 estrelas`}>
               <div class="stars">
@@ -126,10 +145,10 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
           <div class="resumo-grid">
             <div class="resumo-conteudo">
               <h2 id="resumo-titulo">Resumo Rápido</h2>
-              <p>{verdito || 'Análise completa abaixo com prós, contras e veredito.'}</p>
+              <p>Confira abaixo nossa análise detalhada com prós, contras e o veredito final sobre este produto.</p>
             </div>
             <div class="resumo-botoes">
-              {linkMl && (
+              {temMl && (
                 <Botao
                   href={linkMl}
                   variant="primary"
@@ -140,7 +159,7 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
                   <BadgeLoja loja="mercadolivre" size="sm" /> Ver Melhor Preço
                 </Botao>
               )}
-              {linkShopee && (
+              {temShopee && (
                 <Botao
                   href={linkShopee}
                   variant="outline"
@@ -240,7 +259,7 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
             <aside class="content-sidebar">
               <div class="sidebar-card ofertas-fixas">
                 <h3>Onde Comprar</h3>
-                {linkMl && (
+                {temMl && (
                   <Botao
                     href={linkMl}
                     variant="primary"
@@ -252,7 +271,7 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
                     <BadgeLoja loja="mercadolivre" size="sm" /> Ver no Mercado Livre
                   </Botao>
                 )}
-                {linkShopee && (
+                {temShopee && (
                   <Botao
                     href={linkShopee}
                     variant="outline"
@@ -264,6 +283,7 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
                     <BadgeLoja loja="shopee" size="sm" /> Ver na Shopee
                   </Botao>
                 )}
+                {!temMl && !temShopee && <p class="sem-oferta">Ofertas em breve para este produto.</p>}
                 <p class="preco-aviso">Preços e estoque sujeitos a alteração sem aviso prévio.</p>
               </div>
 
@@ -281,11 +301,8 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
         <div class="container">
           <h2 id="resumo-bottom-titulo" class="sr-only">Resumo e Ofertas</h2>
           <div class="resumo-botoes">
-            <div class="resumo-texto">
-              <strong>{produtoNome}</strong> — {verdito ? verdito.substring(0, 120) + '...' : 'Veja nossa análise completa acima.'}
-            </div>
             <div class="resumo-botoes-grupo">
-              {linkMl && (
+              {temMl && (
                 <Botao
                   href={linkMl}
                   variant="primary"
@@ -296,7 +313,7 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
                   <BadgeLoja loja="mercadolivre" size="sm" /> Comprar no Mercado Livre
                 </Botao>
               )}
-              {linkShopee && (
+              {temShopee && (
                 <Botao
                   href={linkShopee}
                   variant="outline"
@@ -379,6 +396,27 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
     max-width: 700px;
     margin-bottom: var(--space-6);
     line-height: 1.7;
+  }
+
+  .review-imagem {
+    margin: var(--space-6) 0 var(--space-8);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+    background: var(--color-bg);
+  }
+
+  .review-imagem img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  @media (min-width: 768px) {
+    .review-imagem {
+      max-width: 700px;
+      margin: var(--space-8) auto var(--space-10);
+    }
   }
 
   .review-rating {
@@ -593,12 +631,17 @@ const imageUrl = imagemFundo ? `${site}${imagemFundo}` : `${site}/og-default.jpg
   }
 
   .veredito-content {
-    background: #FFF7ED;
-    border: 1px solid #FED7AA;
+    background: var(--color-primary);
+    border: 1px solid var(--color-primary);
     border-radius: var(--radius-lg);
     padding: var(--space-6);
     line-height: 1.7;
-    color: var(--color-text);
+    color: #ffffff;
+  }
+
+  .veredito-content a {
+    color: #fde047;
+    text-decoration: underline;
   }
 
   .info-adicional {
