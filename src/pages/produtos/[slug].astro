@@ -80,6 +80,14 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
               {destaque && <span class="badge-destaque">Destaque</span>}
             </div>
 
+            <div class="produto-ctas">
+              {temAlgumLink ? (
+                <BotoesLoja linkMl={linkMl} linkShopee={linkShopee} />
+              ) : (
+                <p class="sem-oferta">Ofertas em breve para este produto.</p>
+                )}
+            </div>
+
             <h1>{title}</h1>
 
             {tags && tags.length > 0 && (
@@ -99,14 +107,6 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
                 <span class="preco-aviso">Preço médio de referência. Confira o valor atual na loja.</span>
               </div>
             )}
-
-            <div class="produto-ctas">
-              {temAlgumLink ? (
-                <BotoesLoja linkMl={linkMl} linkShopee={linkShopee} />
-              ) : (
-                <p class="sem-oferta">Ofertas em breve para este produto.</p>
-                )}
-            </div>
 
             <div class="produto-transparencia">
               <p>Ao clicar em um botão de loja, você será direcionado ao site do Mercado Livre ou da Shopee. O Guia do Desconto pode receber uma comissão — sem custo adicional para você.</p>
