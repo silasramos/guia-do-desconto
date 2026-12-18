@@ -36,15 +36,20 @@ const fullStars = Math.floor(stars);
 const hasHalf = stars % 1 >= 0.5;
 
 // Miniatura da review: primeiro item de `imagens`, com fallback para `imagemFundo`
+// Busca em src/assets/reviews/ e src/assets/produtos/ (o CMS grava caminhos como "@/assets/...")
 const reviewImageFiles = import.meta.glob('../assets/reviews/*', { eager: true, as: 'url' });
-const normalizeReviewPath = (path: string) => {
-  if (!path) return '';
-  const fileName = path.replace(/^(@\/assets\/reviews\/|\/assets\/reviews\/|assets\/reviews\/)/, '');
-  return `../assets/reviews/${fileName}`;
+const produtoImageFiles = import.meta.glob('../assets/produtos/*', { eager: true, as: 'url' });
+const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
+const resolveImagemCard = (caminho: string): string | undefined => {
+  if (!caminho || caminho.includes('[[')) return undefined;
+  const nomeArquivo = caminho.split('/').pop()?.split('\\').pop();
+  if (!nomeArquivo) return undefined;
+  const chave = Object.keys(allImageFiles).find(k => k.endsWith(`/${nomeArquivo}`));
+  return chave ? (allImageFiles[chave] as string) : undefined;
 };
 const imagensArray = imagens || [];
 const imagemCardCaminho = imagensArray[0] || imagemFundo || '';
-const imagemCardUrl = reviewImageFiles[normalizeReviewPath(imagemCardCaminho)] as string | undefined;
+const imagemCardUrl = resolveImagemCard(imagemCardCaminho);
 ---
 
 <article class="card-review" data-category={categoria} data-categoria={categoria} data-title={title.toLowerCase() + ' ' + description.toLowerCase() + ' ' + categoria.toLowerCase() + ' ' + (produtoNome || '').toLowerCase()}>
