@@ -1,5 +1,5 @@
 ---
-title: Cafeterira Elétrica Oster OCAF300 Inox - Review Completo
+title: Cafeteira Elétrica Oster OCAF300 Inox - Review Completo
 description: >-
   A Oster OCAF300 Inox vale a pena para famílias maiores ou pequenos escritórios
   que precisam de café sempre quente e querem economizar com filtros de papel.
