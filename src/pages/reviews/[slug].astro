@@ -33,20 +33,25 @@ const temShopee = linkValido(linkShopee);
 const site = 'https://guiadodesconto.com.br';
 const url = `${site}/reviews/${review.slug}/`;
 
-// Imagem de fundo do review via import.meta.glob com as:'url' (resolve SVGs como URL processada)
-// Resolve caminhos gravados pelo CMS como "@/assets/reviews/cafeteira-fundo.svg"
-const reviewImageFiles = import.meta.glob('../assets/reviews/*', { eager: true, as: 'url' });
-const normalizeReviewPath = (path: string) => {
-  if (!path) return '';
-  const fileName = path.replace(/^(@\/assets\/reviews\/|\/assets\/reviews\/|assets\/reviews\/)/, '');
-  return `../assets/reviews/${fileName}`;
+// Imagens do review/produto resolvidas via import.meta.glob com query: '?url' e import: 'default'
+// Busca em src/assets/reviews/ e src/assets/produtos/ (caminhos gravados pelo CMS como "@/assets/...")
+const reviewImageFiles = import.meta.glob('../assets/reviews/*', { query: '?url', import: 'default', eager: true });
+const produtoImageFiles = import.meta.glob('../assets/produtos/*', { query: '?url', import: 'default', eager: true });
+const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
+
+// Resolve a imagem pelo nome real do ficheiro (ignora prefixo/caminho gravado pelo CMS)
+const resolveImagem = (caminho: string): string | undefined => {
+  if (!caminho) return undefined;
+  const nomeArquivo = caminho.split('/').pop()?.split('\\').pop();
+  if (!nomeArquivo) return undefined;
+  const chave = Object.keys(allImageFiles).find(k => k.endsWith(`/${nomeArquivo}`));
+  return chave ? (allImageFiles[chave] as string) : undefined;
 };
-const imagemFundoUrl = reviewImageFiles[normalizeReviewPath(imagemFundo || '')] as string | undefined;
 
 // Foto principal do produto: primeiro item de `imagens`, com fallback para `imagemFundo`
 const imagensArray = imagens || [];
-const imagemPrincipalCaminho = imagensArray[0] || imagemFundo || '';
-const imagemPrincipalUrl = reviewImageFiles[normalizeReviewPath(imagemPrincipalCaminho)] as string | undefined;
+const imagemPrincipalUrl = resolveImagem(imagensArray[0] || imagemFundo || '');
+const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
 ---
 
 <BaseLayout
@@ -118,7 +123,7 @@ const imagemPrincipalUrl = reviewImageFiles[normalizeReviewPath(imagemPrincipalC
 
           {imagemPrincipalUrl && (
             <div class="review-imagem">
-              <img src={imagemPrincipalUrl} alt={title} width="800" height="400" loading="lazy" />
+              <img src={imagemPrincipalUrl} alt={title} width="800" height="400" loading="eager" />
             </div>
           )}
 
