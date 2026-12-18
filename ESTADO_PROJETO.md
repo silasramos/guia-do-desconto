@@ -13,32 +13,34 @@ metadata:
 - **Site:** Guia do Desconto
 - **Versão do Astro:** 5.x
 - **Estilo adotado:** CSS escopado (nativo Astro)
-- **Backup/commit de referência:** 90cca23 (feat: página de detalhes do produto com links ML e Shopee)
-- **Etapa atual:** mover links de compra para cima do título na página do produto
+- **Último commit de referência:** 717f857 (fix: reviews)
 
 ## Pronto
 
-- **6 páginas de detalhe** geradas em `/produtos/[slug]/` (item-1 a item-6)
-- **Componente BotoesLoja.astro** renderiza um botão por link real (Mercado Livre e/ou Shopee), lado a lado, ocultando automaticamente link vazio/inválido
-- **Página de detalhes:** bloco `produto-ctas` (BotoesLoja / "Ofertas em breve") movido para a parte superior da coluna direita, logo abaixo dos badges de loja/destaque e acima do título do produto; imagem, tags, descrição, características intactos
-- `src/pages/produtos/[slug].astro` alterado
+- **CardProduto.astro:** botões individuais de marketplace (Mercado Livre e/ou Shopee) dentro de cada card, um por link preenchido, escondendo automaticamente o botão da loja cujo link estiver vazio; `target="_blank" rel="noopener noreferrer nofollow"` nos links externos
+- **CardProduto.astro:** imagem e título continuam como links individuais para `/produtos/[slug]/` (card inteiro não envolto por uma única tag `<a>`); os botões de marketplace vão direto para as lojas externas
+- **CardProduto.astro:** descrição limitada com `line-clamp-3` (CSS `-webkit-line-clamp`) para não esticar o card nem desalinhar a grade
+- **CardProduto.astro:** botões no rodapé do card em flexbox (mesma altura), responsivos no celular (menor fonte/padding em <= 768px)
+- **Header.astro:** menu hambúrguer do celular consertado (toggle de classe `.open` no `#mobile-menu`, `aria-expanded`, `is:inline`, IDs `menu-toggle` e `mobile-menu`, CSS `.mobile-nav.open` com `z-index: 9999`, fundo sólido, links brancos)
+- **CardReview.astro + reviews/index.astro:** miniatura da imagem do produto/review em cada cartão (`imagens[0]` com fallback para `imagemFundo`); subtítulo "Use a busca e os filtros..." alinhado à esquerda em "Todos os Reviews"; botões compactos de Mercado Livre e Shopee no card
 
-## Alterados
+## Alterados (esta sessão)
 
-- `src/pages/produtos/[slug].astro`
+- `src/components/CardReview.astro`
+- `src/pages/reviews/index.astro`
+- `src/components/Header.astro`
+- `ESTADO_PROJETO.md`
 
 ## Decisões de design
 
-- Rota do produto em `/produtos/[slug]/`
-- Layout móvel-first: imagem e informação empilhados; desktop em duas colunas (45% imagem)
-- Sem link real: a página mostra "Ofertas em breve" no lugar dos botões
+- CSS escopado (padrão do projeto), sem Tailwind
+- Fallback de imagem: `imagens[0]` -> `imagemFundo` -> nada (sem imagem)
+- Botões ML (#FFD700) e Shopee (#EE4D2D) compactos, fundo sólido, hover com opacidade
 
 ## Verificação
 
-- `astro check`: 0 erros (apenas hints pré-existentes em outros arquivos)
-- `npm run build`: passou (6 páginas de produto geradas, imagens otimizadas)
-- Commit `9f4610e` criado e enviado com sucesso para `main` no GitHub
+- `astro check` e `npm run build`: não executados nesta sessão (usuário executará manualmente)
 
 ## Próximo passo
 
-- Validar no ar (hard refresh Ctrl+F5) após o deploy do Cloudflare Pages
+- Usuário executa `npm run build` para validar as alterações desta sessão

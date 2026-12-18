@@ -28,6 +28,7 @@ const reviews = await getCollection('reviews');
         <SectionHeader
           titulo="Todos os Reviews"
           subtitulo="Use a busca e os filtros para encontrar a análise que procura"
+          alinhamento="left"
         />
         <div class="reviews-filters" role="search" aria-label="Filtrar reviews">
           <label for="search-reviews" class="sr-only">Buscar reviews</label>
@@ -53,6 +54,7 @@ const reviews = await getCollection('reviews');
                 contras={review.data.contras}
                 verdito={review.data.verdito}
                 imagemFundo={review.data.imagemFundo}
+                imagens={review.data.imagens}
                 linkMl={review.data.linkMl}
                 linkShopee={review.data.linkShopee}
                 slug={review.slug}

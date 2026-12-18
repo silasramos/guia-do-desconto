@@ -9,6 +9,7 @@ interface Props {
   contras?: string[];
   verdito?: string;
   imagemFundo?: string;
+  imagens?: string[];
   linkMl?: string;
   linkShopee?: string;
   slug: string;
@@ -23,6 +24,7 @@ const {
   contras = [],
   verdito = '',
   imagemFundo,
+  imagens,
   linkMl,
   linkShopee,
   slug,
@@ -32,9 +34,25 @@ const {
 const stars = avaliacao || 0;
 const fullStars = Math.floor(stars);
 const hasHalf = stars % 1 >= 0.5;
+
+// Miniatura da review: primeiro item de `imagens`, com fallback para `imagemFundo`
+const reviewImageFiles = import.meta.glob('../assets/reviews/*', { eager: true, as: 'url' });
+const normalizeReviewPath = (path: string) => {
+  if (!path) return '';
+  const fileName = path.replace(/^(@\/assets\/reviews\/|\/assets\/reviews\/|assets\/reviews\/)/, '');
+  return `../assets/reviews/${fileName}`;
+};
+const imagensArray = imagens || [];
+const imagemCardCaminho = imagensArray[0] || imagemFundo || '';
+const imagemCardUrl = reviewImageFiles[normalizeReviewPath(imagemCardCaminho)] as string | undefined;
 ---
 
 <article class="card-review" data-category={categoria} data-categoria={categoria} data-title={title.toLowerCase() + ' ' + description.toLowerCase() + ' ' + categoria.toLowerCase() + ' ' + (produtoNome || '').toLowerCase()}>
+  {imagemCardUrl && (
+    <div class="card-review-imagem">
+      <img src={imagemCardUrl} alt={title} loading="lazy" width="400" height="225" />
+    </div>
+  )}
   <div class="card-review-header">
     <h3 class="card-review-titulo">
       <a href={`/reviews/${slug}/`} class="review-title-link">{title}</a>
@@ -54,11 +72,13 @@ const hasHalf = stars % 1 >= 0.5;
     <a href={`/reviews/${slug}/`} class="btn btn-link">Ler review completo →</a>
   </div>
   <div class="card-review-affiliate">
-    <a href={linkMl || '#'} class="btn btn-outline btn-ml" target="_blank" rel="noopener noreferrer sponsored">
-      Ver no Mercado Livre
-    </a>
+    {linkMl && (
+      <a href={linkMl} class="btn btn-compact btn-ml" target="_blank" rel="noopener noreferrer sponsored">
+        Ver no Mercado Livre
+      </a>
+    )}
     {linkShopee && (
-      <a href={linkShopee} class="btn btn-outline btn-shopee" target="_blank" rel="noopener noreferrer sponsored">
+      <a href={linkShopee} class="btn btn-compact btn-shopee" target="_blank" rel="noopener noreferrer sponsored">
         Ver na Shopee
       </a>
     )}
@@ -121,6 +141,22 @@ const hasHalf = stars % 1 >= 0.5;
     margin: 0;
   }
 
+  .card-review-imagem {
+    margin: 0 0 var(--space-3) 0;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+    background: var(--color-bg);
+    aspect-ratio: 16 / 9;
+  }
+
+  .card-review-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
   .card-review-actions {
     display: flex;
     gap: var(--space-3);
@@ -129,9 +165,41 @@ const hasHalf = stars % 1 >= 0.5;
 
   .card-review-affiliate {
     display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-3);
+    gap: var(--space-2);
     margin-top: var(--space-2);
+  }
+
+  .btn-compact {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-md);
+    border: 1px solid transparent;
+    text-decoration: none;
+    text-align: center;
+    flex: 1 1 auto;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+  }
+
+  .btn-compact.btn-ml {
+    background: #FFD700;
+    color: #0F172A;
+    border-color: #FFD700;
+  }
+
+  .btn-compact.btn-ml:hover {
+    opacity: 0.9;
+  }
+
+  .btn-compact.btn-shopee {
+    background: #EE4D2D;
+    color: #ffffff;
+    border-color: #EE4D2D;
+  }
+
+  .btn-compact.btn-shopee:hover {
+    opacity: 0.9;
   }
 
   .review-title-link {
@@ -160,28 +228,6 @@ const hasHalf = stars % 1 >= 0.5;
   .btn-link:hover {
     color: var(--color-primary-hover);
     text-decoration: underline;
-  }
-
-  .btn-ml {
-    border-color: #FFD700;
-    color: #FFD700;
-    background: transparent;
-  }
-
-  .btn-ml:hover {
-    background: #FFD700;
-    color: #0F172A;
-  }
-
-  .btn-shopee {
-    border-color: #EE4D2D;
-    color: #EE4D2D;
-    background: transparent;
-  }
-
-  .btn-shopee:hover {
-    background: #EE4D2D;
-    color: white;
   }
 
   @media (max-width: 768px) {
