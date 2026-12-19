@@ -3,8 +3,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { getCollection } from 'astro:content';
+import { itemPublicado } from '../../data/site';
 
-const produtos = await getCollection('produtos');
+const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
 
 // Contar produtos por categoria
 const categorias = [

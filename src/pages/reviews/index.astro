@@ -6,8 +6,9 @@ import CardReview from '../../components/CardReview.astro';
 import SectionHeader from '../../components/SectionHeader.astro';
 import CategoriaFilter from '../../components/CategoriaFilter.astro';
 import { getCollection } from 'astro:content';
+import { itemPublicado } from '../../data/site';
 
-const reviews = await getCollection('reviews');
+const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
 ---
 
 <BaseLayout

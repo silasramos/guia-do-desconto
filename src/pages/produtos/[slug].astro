@@ -5,9 +5,10 @@ import Footer from '../../components/Footer.astro';
 import BadgeLoja from '../../components/BadgeLoja.astro';
 import BotoesLoja from '../../components/BotoesLoja.astro';
 import { getCollection } from 'astro:content';
+import { itemPublicado } from '../../data/site';
 
 export async function getStaticPaths() {
-  const produtos = await getCollection('produtos');
+  const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
   return produtos.map((produto) => ({
     params: { slug: produto.slug },
     props: { produto },

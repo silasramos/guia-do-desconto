@@ -65,11 +65,15 @@ const {
           b.classList.toggle('active', b === btnAtivo);
           b.setAttribute('aria-pressed', (b === btnAtivo).toString());
         });
+        let visibleCount = 0;
         cards.forEach(card => {
           const cardCat = normalize(card.dataset.category ?? card.dataset.categoria ?? '');
           const show = cardCat === categoriaInicial;
           card.style.display = show ? '' : 'none';
+          if (show) visibleCount++;
         });
+        const emptyMsg = filterContainer.parentElement?.querySelector('#no-produtos');
+        if (emptyMsg) emptyMsg.hidden = visibleCount > 0;
       }
     }
 
@@ -84,11 +88,15 @@ const {
         });
 
         // Filtrar cards
+        let visibleCount = 0;
         cards.forEach(card => {
           const cardCat = normalize(card.dataset.category ?? card.dataset.categoria ?? '');
           const show = categoria === 'todas' || cardCat === categoria;
           card.style.display = show ? '' : 'none';
+          if (show) visibleCount++;
         });
+        const emptyMsg = filterContainer.parentElement?.querySelector('#no-produtos');
+        if (emptyMsg) emptyMsg.hidden = visibleCount > 0;
 
         // Disparar evento personalizado para buscar input se existir
         document.dispatchEvent(new CustomEvent('categoryChanged', { detail: { categoria } }));

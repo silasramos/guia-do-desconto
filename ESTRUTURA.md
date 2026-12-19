@@ -10,7 +10,7 @@
 ## Fase 5 — Melhorias de Conversão e Visual (1 bloco por vez, com confirmação)
 - [x] **Mudança 1:** Consertar `Botao.astro` (`<slot />` + CSS real) para exibir os botões da Home e padronizar botões de `404.astro` e `categorias/[slug].astro`
 - [x] **Mudança 2:** Corrigir o CSS da grade `.reviews-grid` na página `/reviews/` (`src/pages/reviews/index.astro`) e apontar `/categorias/` para as páginas dedicadas de categoria
-- [ ] **Mudança 3:** Ocultar automaticamente na Home e nas listagens itens que ainda estejam com placeholders `[[...]]` (mantendo os arquivos para o Pages CMS)
+- [x] **Mudança 3:** Ocultar automaticamente na Home e nas listagens itens que ainda estejam com placeholders `[[...]]` (mantendo os arquivos para o Pages CMS)
 - [ ] **Mudança 4:** Adicionar barra fixa de compra no celular (*Sticky Bar Mobile*) na página de Review (`src/pages/reviews/[slug].astro`)
 - [ ] **Mudança 5:** Redesenhar caixa do Veredito com botões de compra internos, melhorar textos de CTA dos botões de loja e adicionar ícone ao logo no Header/Footer
 - [ ] **Mudança 6:** Ajustar paleta de cores do site (confirmar com usuário: Tema Claro de ofertas vs. Tema Escuro refinado)

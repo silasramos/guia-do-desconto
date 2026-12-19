@@ -8,9 +8,10 @@ import CategoriaFilter from '../components/CategoriaFilter.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import Botao from '../components/Botao.astro';
 import { getCollection } from 'astro:content';
+import { itemPublicado } from '../data/site';
 
-const produtos = await getCollection('produtos');
-const reviews = await getCollection('reviews');
+const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
+const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
 ---
 
 <BaseLayout
@@ -58,6 +59,7 @@ const reviews = await getCollection('reviews');
             );
           })}
         </div>
+        <p id="no-produtos" class="no-results" hidden>Novos achados selecionados nesta categoria em breve.</p>
       </div>
     </section>
 
@@ -163,6 +165,16 @@ const reviews = await getCollection('reviews');
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
     gap: var(--space-7);
+  }
+
+  .no-results {
+    text-align: center;
+    color: var(--color-text-muted);
+    padding: var(--space-8);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    font-size: 1rem;
   }
 
   /* Reviews Grid */

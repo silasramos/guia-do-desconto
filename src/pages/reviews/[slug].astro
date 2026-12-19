@@ -4,10 +4,11 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import BadgeLoja from '../../components/BadgeLoja.astro';
 import { getCollection } from 'astro:content';
+import { itemPublicado } from '../../data/site';
 
 // Generate static paths for all reviews
 export async function getStaticPaths() {
-  const reviews = await getCollection('reviews');
+  const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
   return reviews.map((review) => ({
     params: { slug: review.slug },
     props: { review },
