@@ -1,0 +1,21 @@
+# ESTRUTURA.md — Guia do Desconto
+
+## Base já construída
+- [x] Fase 0 — Estrutura inicial Astro 5 estático + Cloudflare + Pages CMS
+- [x] Fase 1 — Layout base, cabeçalho responsivo, rodapé e páginas legais
+- [x] Fase 2 — Coleções de Produtos e Reviews + componentes base
+- [x] Fase 3 — Páginas Home, Reviews (lista e individual em 2 colunas),Produtos, Categorias, Sobre e 404
+- [x] Fase 4 — SEO inicial (`og-default.jpg`, `apple-touch-icon.png`, sitemap, JSON-LD e blindagem de placeholders)
+
+## Fase 5 — Melhorias de Conversão e Visual (1 bloco por vez, com confirmação)
+- [x] **Mudança 1:** Consertar `Botao.astro` (`<slot />` + CSS real) para exibir os botões da Home e padronizar botões de `404.astro` e `categorias/[slug].astro`
+- [ ] **Mudança 2:** Corrigir o CSS da grade `.reviews-grid` na página `/reviews/` (`src/pages/reviews/index.astro`)
+- [ ] **Mudança 3:** Ocultar automaticamente na Home e nas listagens itens que ainda estejam com placeholders `[[...]]` (mantendo os arquivos para o Pages CMS)
+- [ ] **Mudança 4:** Adicionar barra fixa de compra no celular (*Sticky Bar Mobile*) na página de Review (`src/pages/reviews/[slug].astro`)
+- [ ] **Mudança 5:** Redesenhar caixa do Veredito com botões de compra internos, melhorar textos de CTA dos botões de loja e adicionar ícone ao logo no Header/Footer
+- [ ] **Mudança 6:** Ajustar paleta de cores do site (confirmar com usuário: Tema Claro de ofertas vs. Tema Escuro refinado)
+- [ ] **Mudança 7:** Criar seção/banner de Grupo de Ofertas (WhatsApp/Telegram) sem dados falsos (usando link informado pelo usuário ou `TODO` seguro)
+
+## Pendências de dados reais (não inventar)
+- [ ] Preencher no Pages CMS (quando desejar publicar) os exemplos `item-2.md` a `item-6.md` e `review-2.md`
+- [ ] Informar link real do Grupo de Ofertas (WhatsApp/Telegram) e redes sociais, caso queira exibi-los ativos

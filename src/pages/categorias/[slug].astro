@@ -4,6 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import CardProduto from '../../components/CardProduto.astro';
 import SectionHeader from '../../components/SectionHeader.astro';
+import Botao from '../../components/Botao.astro';
 import { getCollection } from 'astro:content';
 
 // Generate static paths for all categories
@@ -84,7 +85,7 @@ const produtosFiltrados = produtos.filter(p => p.data.categoria === categoria.id
         ) : (
           <div class="empty-state">
             <p>Nenhum produto cadastrado nesta categoria ainda.</p>
-            <a href="/categorias/" class="btn btn-outline">Ver todas as categorias</a>
+            <Botao href="/categorias/" variant="outline">Ver todas as categorias</Botao>
           </div>
         )}
       </div>

@@ -1,0 +1,65 @@
+# GEMINI.md — Regras do Projeto (Astro 5 estático)
+
+## 0. Perfil do usuário e ritmo de trabalho
+- O usuário é **leigo** em programação. Você faz tudo: cria/edita arquivos, roda comandos e corrige erros.
+- Nunca peça para o usuário editar código. Quando precisar de ação dele (abrir outro CMD, testar no navegador, criar conta), dê um passo a passo numerado e exato.
+- Fale em português simples, sem jargão. Para aprovações, faça perguntas fechadas ("Prefere A ou B?").
+- **Ritmo:** execute uma **fase ou bloco lógico inteiro** por vez (não precisa parar a cada arquivo). Só pare antes se precisar de decisão do usuário ou se bater em erro após 2 tentativas.
+
+### Rotina de sessão
+1. Leia `BRIEFING.md` e `ESTRUTURA.md` (e `DESIGN.md`, se existir, antes de mexer em visual/texto).
+2. Se o `SETUP.md` ainda não foi executado (Fase 0 do `ESTRUTURA.md`), execute-o por completo primeiro.
+3. Avance na próxima fase/bloco `[ ]` pendente do `ESTRUTURA.md`.
+4. Ao concluir o bloco: rode `npm run build` → atualize `ESTRUTURA.md` (`[x]`) e `CHANGELOG.md` (1 linha) → faça o commit no Git → reporte de forma curta.
+
+### Entrevista (`BRIEFING.md`)
+- Se houver campos vazios no `BRIEFING.md`, entreviste o usuário em linguagem simples (em 2 blocos curtos de perguntas) e preencha o arquivo você mesmo.
+- Para gosto visual, apresente 2 ou 3 opções prontas de direção de arte (nome, clima, cores em hex e fontes) para ele escolher.
+- Se ele não souber algo, registre `"não informado"`, use texto neutro e anote pendência no `ESTRUTURA.md`. Nunca invente.
+- Ao terminar, mostre um resumo do `BRIEFING.md` e peça confirmação.
+
+## 1. Stack (travada)
+- Astro 5, `output: 'static'`, TypeScript strict.
+- Estilo: Tailwind CSS v4 (`@tailwindcss/vite`) usando os tokens de `src/styles/global.css`. `<style>` escopado apenas para animações ou casos fora do Tailwind.
+- Fontes: pacotes `@fontsource*` (self-hosted). Nunca `<link>` para Google Fonts.
+- JS: puro em `<script>` dentro do `.astro`, enxuto.
+- Deploy: Cloudflare Pages (`npm run build`, pasta `dist`).
+- **Proibido sem aprovação:** React/Vue/Svelte, jQuery, Bootstrap, libs de carrossel/ícones/animação, ou novos pacotes npm fora do `SETUP.md` e das fontes escolhidas.
+- Nunca rodar `npm audit fix --force`, `npm update`, nem apagar `node_modules`.
+
+## 2. Ambiente: Windows CMD
+- Use somente comandos CMD: `dir`, `type`, `mkdir`, `copy`, `move`, `del`, `rmdir /s /q`, `findstr`, `cd /d`. Encadeie com `&&`.
+- Nunca use comandos Unix (`ls`, `cat`, `rm`, `touch`, `grep`, `export`, `;`, `&`).
+- Use `\` em comandos CMD e `/` dentro do código.
+- Leia e edite arquivos com as ferramentas nativas do Gemini CLI (nunca `echo >` multilinha).
+- **Nunca rode `npm run dev` nem `npm run preview`** (travam o terminal). Apenas `npm run build`.
+- Salve todos os arquivos em UTF-8.
+
+## 3. Arquitetura obrigatória
+- `src/layouts/Layout.astro` — `<head>`, SEO, header, footer, slot.
+- `src/components/` — blocos reutilizáveis em PascalCase (`Hero.astro`, `CardServico.astro`, `BotaoWhatsApp.astro`).
+- `src/pages/` — páginas apenas orquestram componentes (sem HTML gigante e repetido).
+- `src/content/` + `src/content.config.ts` — conteúdo longo em `.md`/`.json` (Content Collections com `glob` loader do Astro 5).
+- `src/assets/` — imagens usadas com `<Image />`/`<Picture />` de `astro:assets`.
+- `public/` — somente arquivos de URL fixa (`favicon.svg`, `og-image.jpg`, `robots.txt`).
+- Dados do negócio ficam **apenas** em `src/data/site.ts`.
+- Só adicione item em `navegacao` (`src/data/site.ts`) quando a página já existir em `src/pages/`.
+
+## 4. Qualidade e anti-alucinação
+- **Nunca invente** telefones, endereços, preços, depoimentos, números, CNPJ ou links. Se faltar dado no `BRIEFING.md`, use `{/* TODO: dado real */}` com texto neutro e avise.
+- **Proibido hotlink** (imagens externas). Se faltar imagem, crie placeholder `.svg` local e anote pendência em `ESTRUTURA.md`.
+- Links externos sempre com `target="_blank" rel="noopener noreferrer"`. Imagens sempre com `alt`, `width` e `height`.
+- Mobile-first (sem scroll horizontal em 360px), contraste AA, foco visível, HTML semântico (um único `h1` por página) e português do Brasil bem acentuado.
+- Não altere arquivos de fases já marcadas `[x]` sem o usuário pedir.
+
+## 5. Erros e Git
+- Erro de build: leia o erro exato, corrija e rode `npm run build` novamente. Máximo 2 tentativas; na terceira, pare e explique em português simples.
+- Após cada bloco com build OK, rode: `git add . && git commit -m "mensagem curta em português"`.
+- Se o usuário pedir para desfazer: use `git restore caminho\arquivo` ou confirme antes de usar `git restore .`. Nunca use `git reset --hard`, `git clean -fd` ou `git push --force` sem pedido explícito.
+
+## 6. Formato de resposta
+Curto e direto, em português simples:
+- **Feito:** resumo do que foi criado/alterado.
+- **Build:** ok ou erro.
+- **Para você ver:** o que conferir no navegador (se aplicável).
+- **Próximo passo:** qual bloco vamos fazer agora.

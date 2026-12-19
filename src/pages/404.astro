@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Botao from '../components/Botao.astro';
 ---
 
 <BaseLayout
@@ -16,8 +17,8 @@ import Footer from '../components/Footer.astro';
       <h2>Página não encontrada</h2>
       <p>Oops! Parece que esse achado sumiu. A página que você procura não existe ou foi movida.</p>
       <div class="actions">
-        <a href="/" class="btn btn-primary">Voltar para a Home</a>
-        <a href="/reviews/" class="btn btn-outline">Ver Reviews</a>
+        <Botao href="/" variant="primary">Voltar para a Home</Botao>
+        <Botao href="/reviews/" variant="outline">Ver Reviews</Botao>
       </div>
     </div>
   </main>
