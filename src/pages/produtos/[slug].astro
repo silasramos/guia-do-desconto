@@ -6,7 +6,7 @@ import BadgeLoja from '../../components/BadgeLoja.astro';
 import BotoesLoja from '../../components/BotoesLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido } from '../../data/site';
 
 export async function getStaticPaths() {
   const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
@@ -22,9 +22,8 @@ interface Props {
 const { produto } = Astro.props;
 const { title, description, categoria, precoMedio, unidade, loja, imagem, imagemAlt, destaque, tags, linkMl, linkShopee } = produto.data;
 
-const linkValido = (link?: string) => !!link && link !== '#' && !link.startsWith('[[');
-const temMl = linkValido(linkMl);
-const temShopee = linkValido(linkShopee);
+const temMl = linkAfiliadoValido(linkMl);
+const temShopee = linkAfiliadoValido(linkShopee);
 const temAlgumLink = temMl || temShopee;
 
 const site = 'https://guiadodesconto.com.br';
@@ -37,11 +36,13 @@ const normalizePath = (path: string) => {
   return `../../assets/produtos/${fileName}`;
 };
 const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
+const ogProdutoUrl = imageMetadata && !imageMetadata.src.endsWith('.svg') ? imageMetadata.src : '/og-default.jpg';
 ---
 
 <BaseLayout
   title={`${title} — Guia do Desconto`}
   description={description}
+  ogImage={ogProdutoUrl}
   canonicalURL={`/produtos/${produto.slug}/`}
 >
   <Header currentPage="home" />
@@ -78,19 +79,36 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
 
           <div class="produto-info">
             <div class="produto-header">
-              {loja && <BadgeLoja loja={loja} size="md" />}
+              <a href={`/categorias/${categoria}/`} class="badge-categoria">{nomeCategoria(categoria)}</a>
+              {loja && <BadgeLoja loja={loja} size="sm" />}
               {destaque && <span class="badge-destaque">Destaque</span>}
             </div>
 
-            <div class="produto-ctas">
-              {temAlgumLink ? (
-                <BotoesLoja linkMl={linkMl} linkShopee={linkShopee} />
-              ) : (
-                <p class="sem-oferta">Ofertas em breve para este produto.</p>
-                )}
-            </div>
-
             <h1>{title}</h1>
+
+            {precoMedio && (
+              <div class="produto-preco">
+                <div class="produto-preco-linha">
+                  <span class="preco-rotulo">Preço médio de referência</span>
+                  <span class="preco">{formatarMoeda(precoMedio)}</span>
+                  {unidade && <span class="unidade">/ {unidade}</span>}
+                </div>
+                <span class="preco-aviso">Valor sujeito a alteração. Confira o preço atualizado diretamente na loja.</span>
+              </div>
+            )}
+
+            <div class="produto-ctas-bloco">
+              <div class="produto-ctas">
+                {temAlgumLink ? (
+                  <BotoesLoja linkMl={linkMl} linkShopee={linkShopee} />
+                ) : (
+                  <p class="sem-oferta">Ofertas em breve para este produto.</p>
+                )}
+              </div>
+              {temAlgumLink && (
+                <p class="produto-seguranca">✓ Compra 100% segura direto no site oficial da loja</p>
+              )}
+            </div>
 
             {tags && tags.length > 0 && (
               <ul class="produto-tags" aria-label="Tags do produto">
@@ -100,15 +118,10 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
               </ul>
             )}
 
-            <p class="produto-descricao">{description}</p>
-
-            {precoMedio && (
-              <div class="produto-preco">
-                <span class="preco">{formatarMoeda(precoMedio)}</span>
-                {unidade && <span class="unidade">({unidade})</span>}
-                <span class="preco-aviso">Preço médio de referência. Confira o valor atual na loja.</span>
-              </div>
-            )}
+            <section class="produto-descricao-card" aria-labelledby="descricao-titulo">
+              <h2 id="descricao-titulo">Sobre este produto</h2>
+              <p class="produto-descricao">{description}</p>
+            </section>
 
             <div class="produto-transparencia">
               <p>Ao clicar em um botão de loja, você será direcionado ao site do Mercado Livre ou da Shopee. O Guia do Desconto pode receber uma comissão — sem custo adicional para você.</p>
@@ -186,6 +199,7 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
     background: #ffffff;
     border: 1px solid var(--color-border);
     border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -220,21 +234,103 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
     flex-wrap: wrap;
   }
 
+  .badge-categoria {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #047857;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    padding: 0.25rem 0.625rem;
+    border-radius: var(--radius-full);
+    text-decoration: none;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .badge-categoria:hover {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
   .badge-destaque {
     font-size: 0.75rem;
     font-weight: 700;
     color: #ffffff;
     background: var(--color-success);
-    padding: 0.25rem 0.5rem;
-    border-radius: var(--radius-sm);
+    padding: 0.25rem 0.625rem;
+    border-radius: var(--radius-full);
   }
 
   .produto-info h1 {
-    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-size: clamp(1.5rem, 3vw, 2.0625rem);
     font-weight: 800;
     line-height: 1.25;
     margin: 0;
     letter-spacing: -0.02em;
+  }
+
+  .produto-preco {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: var(--space-4) var(--space-5);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .produto-preco-linha {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+  }
+
+  .preco-rotulo {
+    width: 100%;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-text-muted);
+  }
+
+  .produto-preco .preco {
+    font-size: clamp(1.875rem, 4vw, 2.25rem);
+    font-weight: 800;
+    color: var(--color-primary);
+    line-height: 1.1;
+  }
+
+  .produto-preco .unidade {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    font-weight: 500;
+  }
+
+  .preco-aviso {
+    font-size: 0.8125rem;
+    color: var(--color-text-light);
+  }
+
+  .produto-ctas-bloco {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .produto-ctas {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+  }
+
+  .produto-seguranca {
+    margin: 0;
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
   }
 
   .produto-tags {
@@ -244,49 +340,40 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
     flex-wrap: wrap;
     margin: 0;
     padding: 0;
+  }
+
+  .produto-tags li {
     font-size: 0.8125rem;
+    font-weight: 500;
     color: var(--color-text-muted);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    padding: 0.2rem 0.6rem;
+    border-radius: var(--radius-full);
+  }
+
+  .produto-descricao-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+    margin-top: var(--space-1);
+  }
+
+  .produto-descricao-card h2 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin: 0 0 var(--space-3);
+    padding-bottom: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
   }
 
   .produto-descricao {
     color: var(--color-text-muted);
+    font-size: 0.96875rem;
     line-height: 1.7;
     margin: 0;
     white-space: pre-line;
-  }
-
-  .produto-preco {
-    display: flex;
-    align-items: baseline;
-    gap: var(--space-2);
-    flex-wrap: wrap;
-    padding: var(--space-4);
-    background: var(--color-card);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-  }
-
-  .produto-preco .preco {
-    font-size: 1.75rem;
-    font-weight: 800;
-    color: var(--color-primary);
-  }
-
-  .produto-preco .unidade {
-    color: var(--color-text-muted);
-    font-size: 0.9375rem;
-  }
-
-  .preco-aviso {
-    width: 100%;
-    font-size: 0.75rem;
-    color: var(--color-text-light);
-  }
-
-  .produto-ctas {
-    display: flex;
-    gap: var(--space-3);
-    flex-wrap: wrap;
   }
 
   .sem-oferta {

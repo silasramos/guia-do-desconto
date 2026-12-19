@@ -21,7 +21,7 @@
 - [x] **Bloco 2:** Hero encantador com Faixa de 3 Selos de Confiança (`src/components/SelosConfianca.astro`) + Busca Instantânea na Vitrine da Home
 - [x] **Bloco 3:** Miniatura inteira sem cortes (`contain` em moldura branca com zoom suave), categoria e preço nos cards de Review (`CardReview.astro`)
 - [x] **Bloco 4:** Exibir o artigo completo do Pages CMS (`<Content />`) na página de Review + barra rápida de Índice da Análise
-- [ ] **Bloco 5:** Reorganizar a página de Produto (`produtos/[slug].astro`) na ordem natural de compra (Categoria → Título → Preço em destaque → Botões → Descrição)
+- [x] **Bloco 5:** Reorganizar a página de Produto (`produtos/[slug].astro`) na ordem natural de compra (Categoria → Título → Preço em destaque → Botões → Descrição)
 - [ ] **Bloco 6:** Conexão automática Produto ↔ Review + seção "Continue explorando" no fim das páginas internas
 
 ## Pendências de dados reais (não inventar)
