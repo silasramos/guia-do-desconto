@@ -49,6 +49,7 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
                 description={review.data.description}
                 categoria={review.data.categoria}
                 produtoNome={review.data.produtoNome}
+                precoAtual={review.data.precoAtual}
                 avaliacao={review.data.avaliacao}
                 pros={review.data.pros}
                 contras={review.data.contras}

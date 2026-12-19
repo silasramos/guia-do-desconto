@@ -1,9 +1,12 @@
 ---
+import { formatarMoeda, nomeCategoria, linkAfiliadoValido } from '../data/site';
+
 interface Props {
   title: string;
   description: string;
   categoria: string;
   produtoNome: string;
+  precoAtual?: number;
   avaliacao?: number;
   pros?: string[];
   contras?: string[];
@@ -19,6 +22,7 @@ const {
   description,
   categoria,
   produtoNome,
+  precoAtual,
   avaliacao,
   imagemFundo,
   imagens,
@@ -27,12 +31,10 @@ const {
   slug,
 } = Astro.props;
 
-// Calculate star rating
 const stars = avaliacao || 0;
 const fullStars = Math.floor(stars);
+const urlReview = `/reviews/${slug}/`;
 
-// Miniatura da review: primeiro item de `imagens`, com fallback para `imagemFundo`
-// Busca em src/assets/reviews/ e src/assets/produtos/ (o CMS grava caminhos como "@/assets/...")
 const reviewImageFiles = import.meta.glob('../assets/reviews/*', { query: '?url', import: 'default', eager: true });
 const produtoImageFiles = import.meta.glob('../assets/produtos/*', { query: '?url', import: 'default', eager: true });
 const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
@@ -47,189 +49,216 @@ const imagensArray = imagens || [];
 const imagemCardCaminho = imagensArray[0] || imagemFundo || '';
 const imagemCardUrl = resolveImagemCard(imagemCardCaminho);
 
-const linkValido = (link?: string) => !!link && link !== '#' && !link.startsWith('[[');
-const temMl = linkValido(linkMl);
-const temShopee = linkValido(linkShopee);
+const temMl = linkAfiliadoValido(linkMl);
+const temShopee = linkAfiliadoValido(linkShopee);
 ---
 
-<article class="card-review" data-category={categoria} data-categoria={categoria} data-title={title.toLowerCase() + ' ' + description.toLowerCase() + ' ' + categoria.toLowerCase() + ' ' + (produtoNome || '').toLowerCase()}>
+<article
+  class="card-review"
+  data-category={categoria}
+  data-categoria={categoria}
+  data-title={`${title} ${description} ${categoria} ${produtoNome || ''}`.toLowerCase()}
+>
   {imagemCardUrl && (
-    <div class="card-review-imagem">
-      <img src={imagemCardUrl} alt={title} loading="lazy" width="400" height="225" />
-    </div>
+    <a href={urlReview} class="card-review-imagem" aria-label={`Ler review de ${produtoNome || title}`}>
+      <img src={imagemCardUrl} alt={produtoNome || title} loading="lazy" width="400" height="300" />
+    </a>
   )}
-  <div class="card-review-header">
+
+  <div class="card-review-corpo">
+    <div class="card-review-meta">
+      <span class="badge-categoria">{nomeCategoria(categoria)}</span>
+      {stars > 0 && (
+        <div class="card-review-rating" aria-label={`Avaliação: ${stars} de 5 estrelas`}>
+          <span class="stars-row" aria-hidden="true">
+            {Array.from({ length: 5 }).map((_, i) => (
+              <span class={`star ${i < fullStars ? 'full' : i < stars ? 'half' : 'empty'}`}>★</span>
+            ))}
+          </span>
+          <span class="rating-num">{stars.toFixed(1).replace('.', ',')}</span>
+        </div>
+      )}
+    </div>
+
     <h3 class="card-review-titulo">
-      <a href={`/reviews/${slug}/`} class="review-title-link">{title}</a>
+      <a href={urlReview} class="review-title-link">{title}</a>
     </h3>
-    <div class="card-review-rating" aria-label={`Avaliação: ${stars} de 5 estrelas`}>
-      {Array.from({ length: 5 }).map((_, i) => (
-        <span class={`star ${i < fullStars ? 'full' : i < stars ? 'half' : 'empty'}`} aria-hidden="true">
-          {i < fullStars ? '★' : i < stars ? '☆' : '☆'}
-        </span>
-      ))}
-    </div>
-  </div>
 
-  <p class="card-review-resumo">{description}</p>
+    <p class="card-review-resumo">{description}</p>
 
-  <div class="card-review-actions">
-    <a href={`/reviews/${slug}/`} class="btn btn-link">Ler review completo →</a>
-  </div>
-  {(temMl || temShopee) && (
-    <div class="card-review-affiliate">
-      {temMl && (
-        <a href={linkMl} class="btn btn-compact btn-ml" target="_blank" rel="noopener noreferrer sponsored">
-          Oferta no ML ↗
-        </a>
+    <div class="card-review-preco-linha">
+      {precoAtual && (
+        <span class="card-review-preco">Ref.: <strong>{formatarMoeda(precoAtual)}</strong></span>
       )}
-      {temShopee && (
-        <a href={linkShopee} class="btn btn-compact btn-shopee" target="_blank" rel="noopener noreferrer sponsored">
-          Ver na Shopee ↗
-        </a>
-      )}
+      <a href={urlReview} class="btn-link">Ler análise completa →</a>
     </div>
-  )}
+
+    {(temMl || temShopee) && (
+      <div class="card-review-affiliate">
+        {temMl && (
+          <a href={linkMl} class="btn-compact btn-ml" target="_blank" rel="noopener noreferrer sponsored">
+            Oferta no ML ↗
+          </a>
+        )}
+        {temShopee && (
+          <a href={linkShopee} class="btn-compact btn-shopee" target="_blank" rel="noopener noreferrer sponsored">
+            Ver na Shopee ↗
+          </a>
+        )}
+      </div>
+    )}
+  </div>
 </article>
 
 <style>
   .card-review {
     background: var(--color-card);
     border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-    padding: var(--space-5);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   }
 
   .card-review:hover {
     transform: translateY(-4px);
-    box-shadow: var(--shadow-lg);
+    box-shadow: var(--shadow-card);
     border-color: var(--color-primary);
   }
 
-  .card-review-header {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-  }
-
-  .card-review-titulo {
-    font-size: 1.125rem;
-    font-weight: 700;
-    line-height: 1.3;
-    margin: 0;
-  }
-
-  .card-review-rating {
-    display: flex;
-    gap: 0.125rem;
-  }
-
-  .star {
-    font-size: 1rem;
-    color: #cbd5e1;
-  }
-
-  .star.full {
-    color: #f59e0b;
-  }
-
-  .star.half {
-    color: #f59e0b;
-  }
-
-  .card-review-resumo {
-    font-size: 0.875rem;
-    color: var(--color-text-muted);
-    line-height: 1.5;
-    margin: 0;
-  }
-
   .card-review-imagem {
-    margin: 0 0 var(--space-3) 0;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 4 / 3;
+    background: #ffffff;
+    border-bottom: 1px solid var(--color-border);
+    padding: 0.875rem;
     overflow: hidden;
-    background: var(--color-bg);
-    aspect-ratio: 16 / 9;
   }
 
   .card-review-imagem img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
+    transition: transform 0.3s ease;
   }
 
-  .card-review-actions {
+  .card-review:hover .card-review-imagem img {
+    transform: scale(1.04);
+  }
+
+  .card-review-corpo {
+    padding: 1.25rem;
     display: flex;
-    gap: var(--space-3);
-    margin-top: var(--space-2);
+    flex-direction: column;
+    gap: 0.75rem;
+    flex: 1;
   }
 
-  .card-review-affiliate {
+  .card-review-meta {
     display: flex;
-    gap: var(--space-2);
-    margin-top: var(--space-2);
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
   }
 
-  .btn-compact {
+  .badge-categoria {
     font-size: 0.75rem;
-    font-weight: 600;
-    padding: var(--space-2) var(--space-3);
-    border-radius: var(--radius-md);
-    border: 1px solid transparent;
-    text-decoration: none;
-    text-align: center;
-    flex: 1 1 auto;
-    cursor: pointer;
-    transition: opacity 0.2s ease;
+    font-weight: 700;
+    color: #047857;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    padding: 0.2rem 0.55rem;
+    border-radius: var(--radius-full);
   }
 
-  .btn-compact.btn-ml {
-    background: #FFD700;
-    color: #0F172A;
-    border-color: #FFD700;
+  .card-review-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
   }
 
-  .btn-compact.btn-ml:hover {
-    opacity: 0.9;
+  .stars-row {
+    display: inline-flex;
+    gap: 0.0625rem;
   }
 
-  .btn-compact.btn-shopee {
-    background: #EE4D2D;
-    color: #ffffff;
-    border-color: #EE4D2D;
+  .star {
+    font-size: 0.9375rem;
+    color: #cbd5e1;
   }
 
-  .btn-compact.btn-shopee:hover {
-    opacity: 0.9;
+  .star.full,
+  .star.half {
+    color: #f59e0b;
+  }
+
+  .rating-num {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--color-text);
+  }
+
+  .card-review-titulo {
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0;
   }
 
   .review-title-link {
     color: var(--color-text);
     text-decoration: none;
     transition: color 0.2s ease;
-    cursor: pointer;
   }
 
   .review-title-link:hover {
-    color: #f97316;
+    color: var(--color-primary);
+  }
+
+  .card-review-resumo {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    line-height: 1.55;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .card-review-preco-linha {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: auto;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .card-review-preco {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+  }
+
+  .card-review-preco strong {
+    font-size: 0.9375rem;
+    font-weight: 800;
+    color: var(--color-text);
   }
 
   .btn-link {
     font-size: 0.875rem;
-    font-weight: 600;
+    font-weight: 700;
     color: var(--color-primary);
     text-decoration: none;
-    padding: var(--space-2) 0;
-    background: none;
-    border: none;
-    cursor: pointer;
-    transition: color 0.2s ease, text-decoration 0.2s ease;
+    transition: color 0.2s ease;
   }
 
   .btn-link:hover {
@@ -237,8 +266,42 @@ const temShopee = linkValido(linkShopee);
     text-decoration: underline;
   }
 
+  .card-review-affiliate {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+  }
+
+  .btn-compact {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    padding: 0.625rem 0.5rem;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    flex: 1 1 auto;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.2s ease;
+  }
+
+  .btn-compact:hover {
+    transform: translateY(-1px);
+    opacity: 0.95;
+  }
+
+  .btn-compact.btn-ml {
+    background: #FFE600;
+    color: #0F172A;
+  }
+
+  .btn-compact.btn-shopee {
+    background: #D9381E;
+    color: #ffffff;
+  }
+
   @media (max-width: 768px) {
-    .card-review {
+    .card-review-corpo {
       padding: var(--space-4);
     }
   }

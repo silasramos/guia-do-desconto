@@ -11,3 +11,4 @@
 - 2026-12-19: Ajuste de transparência em `/sobre/` e na Home explicando a metodologia real baseada em pesquisa e IA (sem teste físico).
 - 2026-12-19: Fase 6 (Bloco 1) — preços formatados em `R$` com vírgula, categorias acentuadas, links/datas legais ajustados e `og-default.jpg` no Tema Claro.
 - 2026-12-19: Fase 6 (Bloco 2) — faixa de 3 selos de confiança (`SelosConfianca.astro`) no Hero e busca instantânea integrada ao filtro da Vitrine na Home.
+- 2026-12-19: Fase 6 (Bloco 3) — `CardReview.astro` com foto inteira em moldura branca, zoom suave, etiqueta de categoria, nota e preço de referência.
