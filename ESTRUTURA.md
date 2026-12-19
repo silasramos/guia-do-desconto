@@ -20,7 +20,7 @@
 - [x] **Bloco 1:** Preços no padrão brasileiro (`R$ 149,90`), nomes acentuados das categorias nas páginas internas, correção de links/datas das páginas legais e `og-default.jpg` atualizado no Tema Claro
 - [x] **Bloco 2:** Hero encantador com Faixa de 3 Selos de Confiança (`src/components/SelosConfianca.astro`) + Busca Instantânea na Vitrine da Home
 - [x] **Bloco 3:** Miniatura inteira sem cortes (`contain` em moldura branca com zoom suave), categoria e preço nos cards de Review (`CardReview.astro`)
-- [ ] **Bloco 4:** Exibir o artigo completo do Pages CMS (`<Content />`) na página de Review + barra rápida de Índice da Análise
+- [x] **Bloco 4:** Exibir o artigo completo do Pages CMS (`<Content />`) na página de Review + barra rápida de Índice da Análise
 - [ ] **Bloco 5:** Reorganizar a página de Produto (`produtos/[slug].astro`) na ordem natural de compra (Categoria → Título → Preço em destaque → Botões → Descrição)
 - [ ] **Bloco 6:** Conexão automática Produto ↔ Review + seção "Continue explorando" no fim das páginas internas
 

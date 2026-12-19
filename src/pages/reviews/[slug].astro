@@ -6,7 +6,7 @@ import BadgeLoja from '../../components/BadgeLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import BannerGrupoOfertas from '../../components/BannerGrupoOfertas.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido } from '../../data/site';
 
 // Generate static paths for all reviews
 export async function getStaticPaths() {
@@ -21,15 +21,18 @@ interface Props {
   review: any;
 }
 const { review } = Astro.props;
+const { Content, headings } = await review.render();
 
 const { title, description, categoria, produtoNome, produtoMarca, precoAtual, avaliacao, pros, contras, verdito, imagemFundo, linkMl, linkShopee, tag, imagens } = review.data;
 
 const estrelas = avaliacao || 0;
 const estrelasCheias = Math.floor(estrelas);
 
-const linkValido = (link?: string) => !!link && /^https?:\/\//i.test(link);
-const temMl = linkValido(linkMl);
-const temShopee = linkValido(linkShopee);
+const temMl = linkAfiliadoValido(linkMl);
+const temShopee = linkAfiliadoValido(linkShopee);
+const temProsContras = Boolean((pros && pros.length > 0) || (contras && contras.length > 0));
+const temArtigo = Boolean(review.body && review.body.trim().length > 0);
+const topicosArtigo = (headings || []).filter((h: { depth: number; slug: string; text: string }) => h.depth === 2);
 
 const site = 'https://guiadodesconto.com.br';
 
@@ -137,7 +140,7 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                       </span>
                     ))}
                   </div>
-                  <span class="rating-value">{estrelas.toFixed(1)}</span>
+                  <span class="rating-value">{estrelas.toFixed(1).replace('.', ',')}</span>
                 </div>
               )}
 
@@ -174,88 +177,126 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
         </div>
       </section>
 
-      <!-- Caixa de Resumo / Conversão (Topo) -->
-      <section class="review-resumo" aria-labelledby="resumo-titulo">
+      <!-- Barra Rápida de Índice da Análise + Compartilhamento -->
+      <nav class="indice-barra" aria-label="Índice da análise">
         <div class="container">
-          <div class="resumo-grid">
-            <div class="resumo-conteudo">
-              <h2 id="resumo-titulo">Resumo Rápido</h2>
-              <p>Confira abaixo nossa análise detalhada com prós, contras e o veredito final sobre este produto.</p>
+          <div class="indice-inner">
+            <div class="indice-nav-grupo">
+              <span class="indice-rotulo">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <line x1="8" y1="6" x2="21" y2="6" />
+                  <line x1="8" y1="12" x2="21" y2="12" />
+                  <line x1="8" y1="18" x2="21" y2="18" />
+                  <line x1="3" y1="6" x2="3.01" y2="6" />
+                  <line x1="3" y1="12" x2="3.01" y2="12" />
+                  <line x1="3" y1="18" x2="3.01" y2="18" />
+                </svg>
+                Índice da análise:
+              </span>
+              <ul class="indice-lista">
+                {temProsContras && (
+                  <li><a href="#pros-e-contras" class="indice-pill">Prós e Contras</a></li>
+                )}
+                {temArtigo && (
+                  <li><a href="#analise-completa" class="indice-pill">Análise Completa</a></li>
+                )}
+                {verdito && (
+                  <li><a href="#veredito" class="indice-pill">Veredito</a></li>
+                )}
+                <li><a href="#ficha-produto" class="indice-pill">Ficha do Produto</a></li>
+                {(temMl || temShopee) && (
+                  <li><a href="#onde-comprar" class="indice-pill indice-pill-oferta">Onde Comprar</a></li>
+                )}
+              </ul>
             </div>
-            <div class="resumo-botoes">
-              {temMl && (
-                <a
-                  href={linkMl}
-                  class="btn-compra btn-ml"
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                >Ver oferta no Mercado Livre ↗</a>
-              )}
-              {temShopee && (
-                <a
-                  href={linkShopee}
-                  class="btn-compra btn-shopee"
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                >Ver oferta na Shopee ↗</a>
-              )}
-              <div class="compartilhar">
-                <span>Compartilhar:</span>
-                <div class="share-buttons">
-                  <button
-                    class="share-btn whatsapp"
-                    onclick="shareWhatsApp()"
-                    aria-label="Compartilhar no WhatsApp"
-                  >
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
-                      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.369-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414z"/>
-                    </svg>
-                  </button>
-                  <button
-                    class="share-btn copy"
-                    onclick="copyLink()"
-                    aria-label="Copiar link"
-                  >
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
-                    </svg>
-                  </button>
-                </div>
+
+            <div class="compartilhar">
+              <span>Compartilhar:</span>
+              <div class="share-buttons">
+                <button
+                  type="button"
+                  class="share-btn whatsapp"
+                  onclick="shareWhatsApp()"
+                  aria-label="Compartilhar no WhatsApp"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.369-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414z"/>
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  class="share-btn copy"
+                  onclick="copyLink()"
+                  aria-label="Copiar link"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                  </svg>
+                </button>
               </div>
             </div>
           </div>
         </div>
-      </section>
+      </nav>
 
       <!-- Conteúdo Principal -->
       <div class="review-content">
         <div class="container">
           <div class="content-grid">
             <div class="content-main">
-              <section class="pros-contras">
-                <div class="pc-grid">
-                  {pros && pros.length > 0 && (
-                    <div class="pc-col pros">
-                      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Prós</h3>
-                      <ul>
-                        {pros.map((pro: string) => <li>{pro}</li>)}
+              {temProsContras && (
+                <section id="pros-e-contras" class="pros-contras secao-ancora" aria-labelledby="titulo-pros-contras">
+                  <h2 id="titulo-pros-contras">Prós e Contras</h2>
+                  <div class="pc-grid">
+                    {pros && pros.length > 0 && (
+                      <div class="pc-col pros">
+                        <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Prós</h3>
+                        <ul>
+                          {pros.map((pro: string) => <li>{pro}</li>)}
+                        </ul>
+                      </div>
+                    )}
+                    {contras && contras.length > 0 && (
+                      <div class="pc-col contras">
+                        <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg> Contras</h3>
+                        <ul>
+                          {contras.map((contra: string) => <li>{contra}</li>)}
+                        </ul>
+                      </div>
+                    )}
+                  </div>
+                </section>
+              )}
+
+              {temArtigo && (
+                <section id="analise-completa" class="artigo-completo secao-ancora" aria-labelledby="titulo-analise">
+                  <div class="artigo-cabecalho">
+                    <span class="artigo-selo">Análise Editorial</span>
+                    <h2 id="titulo-analise">Análise Completa</h2>
+                  </div>
+
+                  {topicosArtigo.length >= 2 && (
+                    <div class="artigo-topicos" aria-label="Tópicos abordados no texto">
+                      <span class="artigo-topicos-titulo">Tópicos desta análise:</span>
+                      <ul class="artigo-topicos-lista">
+                        {topicosArtigo.map((topico: { slug: string; text: string }) => (
+                          <li>
+                            <a href={`#${topico.slug}`}>{topico.text}</a>
+                          </li>
+                        ))}
                       </ul>
                     </div>
                   )}
-                  {contras && contras.length > 0 && (
-                    <div class="pc-col contras">
-                      <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg> Contras</h3>
-                      <ul>
-                        {contras.map((contra: string) => <li>{contra}</li>)}
-                      </ul>
-                    </div>
-                  )}
-                </div>
-              </section>
+
+                  <div class="artigo-corpo">
+                    <Content />
+                  </div>
+                </section>
+              )}
 
               {verdito && (
-                <section class="veredito">
-                  <h2>Veredito</h2>
+                <section id="veredito" class="veredito secao-ancora" aria-labelledby="titulo-veredito">
+                  <h2 id="titulo-veredito">Veredito</h2>
                   <div class="veredito-content">
                     <span class="veredito-selo">✓ Veredito Guia do Desconto</span>
                     <p class="veredito-texto">{verdito}</p>
@@ -283,8 +324,8 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                 </section>
               )}
 
-              <section class="info-adicional">
-                <h2>Informações do Produto</h2>
+              <section id="ficha-produto" class="info-adicional secao-ancora" aria-labelledby="titulo-ficha">
+                <h2 id="titulo-ficha">Informações do Produto</h2>
                 <dl class="info-lista">
                   <dt>Produto</dt>
                   <dd>{produtoNome}</dd>
@@ -307,7 +348,7 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
             </div>
 
             <aside class="content-sidebar">
-              <div class="sidebar-card ofertas-fixas">
+              <div id="onde-comprar" class="sidebar-card ofertas-fixas secao-ancora">
                 <h3>Onde Comprar</h3>
                 {temMl && (
                   <a
@@ -545,33 +586,86 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
     color: var(--color-text-light);
   }
 
-  /* Review Resumo (Topo) */
-  .review-resumo {
-    padding: var(--space-8) 0;
+  /* Barra Rápida de Índice da Análise */
+  .indice-barra {
+    padding: var(--space-4) 0;
     background: var(--color-card);
     border-bottom: 1px solid var(--color-border);
   }
 
-  .resumo-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--space-6);
-  }
-
-  .resumo-conteudo h2 {
-    font-size: 1.25rem;
-    margin-bottom: var(--space-2);
-  }
-
-  .resumo-conteudo p {
-    color: var(--color-text-muted);
-    margin: 0;
-  }
-
-  .resumo-botoes {
+  .indice-inner {
     display: flex;
     flex-direction: column;
     gap: var(--space-3);
+  }
+
+  .indice-nav-grupo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .indice-rotulo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  .indice-rotulo svg {
+    color: var(--color-primary);
+    flex-shrink: 0;
+  }
+
+  .indice-lista {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+  }
+
+  .indice-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    text-decoration: none;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .indice-pill:hover {
+    background: #fff7ed;
+    color: var(--color-primary);
+    border-color: #fdba74;
+    transform: translateY(-1px);
+  }
+
+  .indice-pill-oferta {
+    color: #047857;
+    background: #ecfdf5;
+    border-color: #a7f3d0;
+  }
+
+  .indice-pill-oferta:hover {
+    background: #d1fae5;
+    color: #065f46;
+    border-color: #6ee7b7;
+  }
+
+  .secao-ancora {
+    scroll-margin-top: 5.5rem;
   }
 
   /* Botões de compra diretos (alto contraste) */
@@ -665,7 +759,218 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
   }
 
   .pros-contras h2 {
+    font-size: 1.5rem;
+    margin-bottom: var(--space-4);
+  }
+
+  /* Artigo Completo (Pages CMS <Content />) */
+  .artigo-completo {
+    margin-top: var(--space-10);
+    padding-top: var(--space-8);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .artigo-cabecalho {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    margin-bottom: var(--space-5);
+  }
+
+  .artigo-selo {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-primary);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    padding: 0.2rem 0.625rem;
+    border-radius: var(--radius-full);
+  }
+
+  .artigo-cabecalho h2 {
+    font-size: 1.5rem;
+    margin: 0;
+  }
+
+  .artigo-topicos {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4) var(--space-5);
     margin-bottom: var(--space-6);
+  }
+
+  .artigo-topicos-titulo {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin-bottom: var(--space-2);
+  }
+
+  .artigo-topicos-lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+    margin: 0;
+    padding: 0;
+  }
+
+  .artigo-topicos-lista a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .artigo-topicos-lista a::before {
+    content: "→";
+    color: var(--color-primary);
+    font-weight: 700;
+  }
+
+  .artigo-topicos-lista a:hover {
+    color: var(--color-primary);
+    text-decoration: underline;
+  }
+
+  .artigo-corpo {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    color: var(--color-text);
+    font-size: 1rem;
+    line-height: 1.75;
+    overflow-wrap: break-word;
+  }
+
+  .artigo-corpo :global(> *:first-child) {
+    margin-top: 0;
+  }
+
+  .artigo-corpo :global(> *:last-child) {
+    margin-bottom: 0;
+  }
+
+  .artigo-corpo :global(h2) {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: var(--space-8) 0 var(--space-3);
+    padding-bottom: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+    scroll-margin-top: 5.5rem;
+  }
+
+  .artigo-corpo :global(h3) {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: var(--space-6) 0 var(--space-2);
+    scroll-margin-top: 5.5rem;
+  }
+
+  .artigo-corpo :global(h4) {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: var(--space-5) 0 var(--space-2);
+  }
+
+  .artigo-corpo :global(p) {
+    margin: 0 0 var(--space-4);
+    color: var(--color-text);
+  }
+
+  .artigo-corpo :global(ul),
+  .artigo-corpo :global(ol) {
+    margin: 0 0 var(--space-4);
+    padding-left: 1.375rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .artigo-corpo :global(li) {
+    color: var(--color-text);
+    line-height: 1.65;
+  }
+
+  .artigo-corpo :global(strong) {
+    color: var(--color-text);
+    font-weight: 700;
+  }
+
+  .artigo-corpo :global(a) {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  .artigo-corpo :global(a:hover) {
+    color: var(--color-primary-hover);
+  }
+
+  .artigo-corpo :global(blockquote) {
+    margin: var(--space-5) 0;
+    padding: var(--space-4) var(--space-5);
+    background: var(--color-bg);
+    border-left: 4px solid var(--color-primary);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    color: var(--color-text-muted);
+    font-style: italic;
+  }
+
+  .artigo-corpo :global(blockquote p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .artigo-corpo :global(img) {
+    margin: var(--space-5) auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    max-width: 100%;
+    height: auto;
+  }
+
+  .artigo-corpo :global(table) {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin: var(--space-5) 0;
+    font-size: 0.9375rem;
+  }
+
+  .artigo-corpo :global(th),
+  .artigo-corpo :global(td) {
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--color-border);
+    text-align: left;
+  }
+
+  .artigo-corpo :global(th) {
+    background: var(--color-bg);
+    font-weight: 700;
+  }
+
+  .artigo-corpo :global(hr) {
+    border: 0;
+    border-top: 1px solid var(--color-border);
+    margin: var(--space-6) 0;
   }
 
   .pc-grid {
@@ -896,23 +1201,26 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
     gap: var(--space-3);
   }
 
-  /* Mobile */
-  @media (min-width: 768px) {
-    .resumo-grid {
-      grid-template-columns: 1fr auto;
-      align-items: start;
+  /* Mobile / Tablet+ */
+  @media (max-width: 480px) {
+    .artigo-corpo {
+      padding: var(--space-4);
     }
+  }
 
-    .resumo-botoes {
+  @media (min-width: 768px) {
+    .indice-inner {
       flex-direction: row;
-      flex-wrap: wrap;
-      min-width: 320px;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
     }
 
     .compartilhar {
       border-top: none;
       padding-top: 0;
-      margin-left: var(--space-4);
+      margin-left: auto;
+      flex-shrink: 0;
     }
 
     .content-grid {
