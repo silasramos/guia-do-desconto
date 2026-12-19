@@ -153,18 +153,21 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                     href={linkMl}
                     class="btn-compra btn-ml"
                     target="_blank"
-                    rel="noopener noreferrer"
-                  >Ver no Mercado Livre</a>
+                    rel="noopener noreferrer sponsored"
+                  >Ver oferta no Mercado Livre ↗</a>
                 )}
                 {temShopee && (
                   <a
                     href={linkShopee}
                     class="btn-compra btn-shopee"
                     target="_blank"
-                    rel="noopener noreferrer"
-                  >Ver na Shopee</a>
+                    rel="noopener noreferrer sponsored"
+                  >Ver oferta na Shopee ↗</a>
                 )}
               </div>
+              {(temMl || temShopee) && (
+                <p class="hero-seguranca">✓ Compra 100% segura direto no site oficial da loja</p>
+              )}
             </div>
           </div>
         </div>
@@ -184,16 +187,16 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                   href={linkMl}
                   class="btn-compra btn-ml"
                   target="_blank"
-                  rel="noopener noreferrer"
-                >Ver no Mercado Livre</a>
+                  rel="noopener noreferrer sponsored"
+                >Ver oferta no Mercado Livre ↗</a>
               )}
               {temShopee && (
                 <a
                   href={linkShopee}
                   class="btn-compra btn-shopee"
                   target="_blank"
-                  rel="noopener noreferrer"
-                >Ver na Shopee</a>
+                  rel="noopener noreferrer sponsored"
+                >Ver oferta na Shopee ↗</a>
               )}
               <div class="compartilhar">
                 <span>Compartilhar:</span>
@@ -253,7 +256,28 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                 <section class="veredito">
                   <h2>Veredito</h2>
                   <div class="veredito-content">
-                    {verdito}
+                    <span class="veredito-selo">✓ Veredito Guia do Desconto</span>
+                    <p class="veredito-texto">{verdito}</p>
+                    {(temMl || temShopee) && (
+                      <div class="veredito-ctas">
+                        {temMl && (
+                          <a
+                            href={linkMl}
+                            class="btn-compra btn-ml"
+                            target="_blank"
+                            rel="noopener noreferrer sponsored"
+                          >Ver oferta no Mercado Livre ↗</a>
+                        )}
+                        {temShopee && (
+                          <a
+                            href={linkShopee}
+                            class="btn-compra btn-shopee"
+                            target="_blank"
+                            rel="noopener noreferrer sponsored"
+                          >Ver oferta na Shopee ↗</a>
+                        )}
+                      </div>
+                    )}
                   </div>
                 </section>
               )}
@@ -289,16 +313,16 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                     href={linkMl}
                     class="btn-compra btn-ml"
                     target="_blank"
-                    rel="noopener noreferrer"
-                  >Ver no Mercado Livre</a>
+                    rel="noopener noreferrer sponsored"
+                  >Ver oferta no Mercado Livre ↗</a>
                 )}
                 {temShopee && (
                   <a
                     href={linkShopee}
                     class="btn-compra btn-shopee"
                     target="_blank"
-                    rel="noopener noreferrer"
-                  >Ver na Shopee</a>
+                    rel="noopener noreferrer sponsored"
+                  >Ver oferta na Shopee ↗</a>
                 )}
                 {!temMl && !temShopee && <p class="sem-oferta">Ofertas em breve para este produto.</p>}
                 <p class="preco-aviso">Preços e estoque sujeitos a alteração sem aviso prévio.</p>
@@ -324,16 +348,16 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                   href={linkMl}
                   class="btn-compra btn-ml"
                   target="_blank"
-                  rel="noopener noreferrer"
-                >Ver no Mercado Livre</a>
+                  rel="noopener noreferrer sponsored"
+                >Ver oferta no Mercado Livre ↗</a>
               )}
               {temShopee && (
                 <a
                   href={linkShopee}
                   class="btn-compra btn-shopee"
                   target="_blank"
-                  rel="noopener noreferrer"
-                >Ver na Shopee</a>
+                  rel="noopener noreferrer sponsored"
+                >Ver oferta na Shopee ↗</a>
               )}
             </div>
           </div>
@@ -450,7 +474,13 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
 
   .hero-botoes .btn-compra {
     width: auto;
-    min-width: 200px;
+    min-width: 215px;
+  }
+
+  .hero-seguranca {
+    margin: var(--space-3) 0 0;
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
   }
 
   @media (min-width: 768px) {
@@ -712,16 +742,53 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
   }
 
   .veredito-content {
-    background: var(--color-primary);
-    border: 1px solid var(--color-primary);
+    background: var(--color-card);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    border-left: 4px solid #10b981;
     border-radius: var(--radius-lg);
     padding: var(--space-6);
     line-height: 1.7;
-    color: #ffffff;
+    color: var(--color-text);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
   }
 
-  .veredito-content a {
-    color: #fde047;
+  .veredito-selo {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #10b981;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    padding: 0.25rem 0.625rem;
+    border-radius: var(--radius-full);
+  }
+
+  .veredito-texto {
+    margin: 0;
+    font-size: 1.0625rem;
+    color: var(--color-text);
+  }
+
+  .veredito-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    padding-top: var(--space-2);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .veredito-ctas .btn-compra {
+    flex: 1 1 210px;
+  }
+
+  .veredito-content a:not(.btn-compra) {
+    color: var(--color-primary);
     text-decoration: underline;
   }
 

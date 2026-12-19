@@ -12,7 +12,7 @@
 - [x] **Mudança 2:** Corrigir o CSS da grade `.reviews-grid` na página `/reviews/` (`src/pages/reviews/index.astro`) e apontar `/categorias/` para as páginas dedicadas de categoria
 - [x] **Mudança 3:** Ocultar automaticamente na Home e nas listagens itens que ainda estejam com placeholders `[[...]]` (mantendo os arquivos para o Pages CMS)
 - [x] **Mudança 4:** Adicionar barra fixa de compra no celular (*Sticky Bar Mobile*) nas páginas de Review e Produto (`src/components/BarraCompraMobile.astro`)
-- [ ] **Mudança 5:** Redesenhar caixa do Veredito com botões de compra internos, melhorar textos de CTA dos botões de loja e adicionar ícone ao logo no Header/Footer
+- [x] **Mudança 5:** Redesenhar caixa do Veredito com botões de compra internos, melhorar textos de CTA dos botões de loja e adicionar ícone ao logo no Header/Footer/Favicon
 - [ ] **Mudança 6:** Ajustar paleta de cores do site (confirmar com usuário: Tema Claro de ofertas vs. Tema Escuro refinado)
 - [ ] **Mudança 7:** Criar seção/banner de Grupo de Ofertas (WhatsApp/Telegram) sem dados falsos (usando link informado pelo usuário ou `TODO` seguro)
 

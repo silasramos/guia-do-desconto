@@ -7,7 +7,25 @@ const currentYear = new Date().getFullYear();
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <p class="logo">Guia do Desconto</p>
+        <a href="/" class="footer-logo">
+          <svg class="footer-logo-icon" width="30" height="30" viewBox="0 0 180 180" aria-hidden="true">
+            <defs>
+              <linearGradient id="footer-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FB923C"/>
+                <stop offset="50%" stop-color="#F97316"/>
+                <stop offset="100%" stop-color="#C2410C"/>
+              </linearGradient>
+            </defs>
+            <rect width="180" height="180" rx="40" fill="url(#footer-logo-grad)"/>
+            <g transform="translate(90,82)">
+              <path d="M0 -46 C-24 -46 -42 -28 -42 -5 C-42 10 -33 22 -22 30 L-18 40 L18 40 L22 30 C33 22 42 10 42 -5 C42 -28 24 -46 0 -46 Z" fill="#FFFFFF"/>
+              <rect x="-15" y="45" width="30" height="7" rx="3.5" fill="#FFF7ED"/>
+              <rect x="-11" y="56" width="22" height="7" rx="3.5" fill="#FFEDD5"/>
+              <path d="M-8 -4 L-2 6 L12 -14" fill="none" stroke="#EA580C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </svg>
+          <span>Guia do Desconto</span>
+        </a>
         <p>Curadoria de achadinhos e reviews sinceros da Shopee e Mercado Livre.</p>
       </div>
       <nav class="footer-nav" aria-label="Navegação principal">
@@ -50,12 +68,21 @@ const currentYear = new Date().getFullYear();
     margin-bottom: var(--space-8);
   }
 
-  .logo {
+  .footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
     font-family: var(--font-sans);
-    font-size: 1.5rem;
+    font-size: 1.375rem;
     font-weight: 800;
     color: var(--color-primary);
     margin-bottom: var(--space-3);
+    text-decoration: none;
+  }
+
+  .footer-logo-icon {
+    flex-shrink: 0;
+    display: block;
   }
 
   .footer-brand p {

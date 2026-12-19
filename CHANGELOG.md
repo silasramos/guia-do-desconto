@@ -5,3 +5,4 @@
 - 2026-12-19: Mudança 2 — grade responsiva em `/reviews/`, proteção mobile 360px nas grades e links diretos para `/categorias/[slug]/`.
 - 2026-12-19: Mudança 3 — filtro automático (`src/data/site.ts`) ocultando itens de exemplo sem link real na vitrine, categorias, reviews e sitemap.
 - 2026-12-19: Mudança 4 — barra fixa de compra no celular (`BarraCompraMobile.astro`) adicionada nas páginas de Review e Produto.
+- 2026-12-19: Mudança 5 — Veredito redesenhado com botões internos, textos de oferta mais fortes com selo de compra segura e ícone de marca no Header, Footer e Favicon.
