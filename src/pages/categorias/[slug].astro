@@ -32,9 +32,6 @@ const { categoria } = Astro.props;
 
 const produtos = await getCollection('produtos');
 const produtosFiltrados = produtos.filter(p => p.data.categoria === categoria.id);
-
-const site = 'https://guiadodesconto.com.br';
-const url = `${site}/categorias/${categoria.id}/`;
 ---
 
 <BaseLayout

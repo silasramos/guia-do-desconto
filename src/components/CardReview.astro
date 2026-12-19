@@ -20,9 +20,6 @@ const {
   categoria,
   produtoNome,
   avaliacao,
-  pros = [],
-  contras = [],
-  verdito = '',
   imagemFundo,
   imagens,
   linkMl,
@@ -33,12 +30,11 @@ const {
 // Calculate star rating
 const stars = avaliacao || 0;
 const fullStars = Math.floor(stars);
-const hasHalf = stars % 1 >= 0.5;
 
 // Miniatura da review: primeiro item de `imagens`, com fallback para `imagemFundo`
 // Busca em src/assets/reviews/ e src/assets/produtos/ (o CMS grava caminhos como "@/assets/...")
-const reviewImageFiles = import.meta.glob('../assets/reviews/*', { eager: true, as: 'url' });
-const produtoImageFiles = import.meta.glob('../assets/produtos/*', { eager: true, as: 'url' });
+const reviewImageFiles = import.meta.glob('../assets/reviews/*', { query: '?url', import: 'default', eager: true });
+const produtoImageFiles = import.meta.glob('../assets/produtos/*', { query: '?url', import: 'default', eager: true });
 const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
 const resolveImagemCard = (caminho: string): string | undefined => {
   if (!caminho || caminho.includes('[[')) return undefined;
@@ -50,6 +46,10 @@ const resolveImagemCard = (caminho: string): string | undefined => {
 const imagensArray = imagens || [];
 const imagemCardCaminho = imagensArray[0] || imagemFundo || '';
 const imagemCardUrl = resolveImagemCard(imagemCardCaminho);
+
+const linkValido = (link?: string) => !!link && link !== '#' && !link.startsWith('[[');
+const temMl = linkValido(linkMl);
+const temShopee = linkValido(linkShopee);
 ---
 
 <article class="card-review" data-category={categoria} data-categoria={categoria} data-title={title.toLowerCase() + ' ' + description.toLowerCase() + ' ' + categoria.toLowerCase() + ' ' + (produtoNome || '').toLowerCase()}>
@@ -76,18 +76,20 @@ const imagemCardUrl = resolveImagemCard(imagemCardCaminho);
   <div class="card-review-actions">
     <a href={`/reviews/${slug}/`} class="btn btn-link">Ler review completo →</a>
   </div>
-  <div class="card-review-affiliate">
-    {linkMl && (
-      <a href={linkMl} class="btn btn-compact btn-ml" target="_blank" rel="noopener noreferrer sponsored">
-        Ver no Mercado Livre
-      </a>
-    )}
-    {linkShopee && (
-      <a href={linkShopee} class="btn btn-compact btn-shopee" target="_blank" rel="noopener noreferrer sponsored">
-        Ver na Shopee
-      </a>
-    )}
-  </div>
+  {(temMl || temShopee) && (
+    <div class="card-review-affiliate">
+      {temMl && (
+        <a href={linkMl} class="btn btn-compact btn-ml" target="_blank" rel="noopener noreferrer sponsored">
+          Ver no Mercado Livre
+        </a>
+      )}
+      {temShopee && (
+        <a href={linkShopee} class="btn btn-compact btn-shopee" target="_blank" rel="noopener noreferrer sponsored">
+          Ver na Shopee
+        </a>
+      )}
+    </div>
+  )}
 </article>
 
 <style>

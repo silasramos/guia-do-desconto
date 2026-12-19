@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import BadgeLoja from '../../components/BadgeLoja.astro';
-import { getCollection, getEntryBySlug } from 'astro:content';
+import { getCollection } from 'astro:content';
 
 // Generate static paths for all reviews
 export async function getStaticPaths() {
@@ -23,14 +23,12 @@ const { title, description, categoria, produtoNome, produtoMarca, precoAtual, av
 
 const estrelas = avaliacao || 0;
 const estrelasCheias = Math.floor(estrelas);
-const temMeia = estrelas % 1 >= 0.5;
 
 const linkValido = (link?: string) => !!link && /^https?:\/\//i.test(link);
 const temMl = linkValido(linkMl);
 const temShopee = linkValido(linkShopee);
 
 const site = 'https://guiadodesconto.com.br';
-const url = `${site}/reviews/${review.slug}/`;
 
 // Imagens do review/produto resolvidas via import.meta.glob com query: '?url' e import: 'default'
 // Busca em src/assets/reviews/ e src/assets/produtos/ (caminhos gravados pelo CMS como "@/assets/...")
@@ -47,17 +45,18 @@ const resolveImagem = (caminho: string): string | undefined => {
   return chave ? (allImageFiles[chave] as string) : undefined;
 };
 
-// Foto principal do produto: primeiro item de `imagens`, com fallback para imagem Oster .webp, depois para `imagemFundo`
+// Foto principal do produto: primeiro item válido de `imagens`, depois `imagemFundo`, depois `/og-default.jpg`
 const imagensArray = imagens || [];
-const imagemOsterUrl = resolveImagem('cafeteira-oster.webp');
-const imagemPrincipalUrl = resolveImagem(imagensArray[0]) || imagemOsterUrl || resolveImagem(imagemFundo || '') || '/default-product.jpg';
-const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
+const resolveImagemValida = (caminho?: string) => (!caminho || caminho.includes('[[')) ? undefined : resolveImagem(caminho);
+const imagemPrincipalUrl = resolveImagemValida(imagensArray[0]) || resolveImagemValida(imagemFundo) || '/og-default.jpg';
+const imagemFundoUrl = resolveImagemValida(imagemFundo);
+const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find((u) => u && !u.endsWith('.svg')) || '/og-default.jpg';
 ---
 
 <BaseLayout
   title={title}
   description={description}
-  ogImage={imagemFundoUrl || '/og-default.jpg'}
+  ogImage={ogReviewUrl}
   canonicalURL={`/reviews/${review.slug}/`}
 >
   <Header currentPage="reviews" />
@@ -72,9 +71,9 @@ const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
           "name": produtoNome,
           "brand": produtoMarca ? { "@type": "Brand", "name": produtoMarca } : undefined,
           "category": categoria.replace('-', ' & '),
-          "image": imagemFundoUrl ? `${site}${imagemFundoUrl}` : undefined,
+          "image": `${site}${ogReviewUrl}`,
           "offers": [
-            ...(linkMl ? [{
+            ...(temMl ? [{
               "@type": "Offer",
               "name": "Mercado Livre",
               "url": linkMl,
@@ -82,7 +81,7 @@ const imagemFundoUrl = imagemFundo ? resolveImagem(imagemFundo) : undefined;
               "price": precoAtual?.toFixed(2),
               "availability": "https://schema.org/InStock"
             }] : []),
-            ...(linkShopee ? [{
+            ...(temShopee ? [{
               "@type": "Offer",
               "name": "Shopee",
               "url": linkShopee,
