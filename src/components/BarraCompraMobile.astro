@@ -1,0 +1,172 @@
+---
+import { linkAfiliadoValido } from '../data/site';
+
+interface Props {
+  preco?: number;
+  linkMl?: string;
+  linkShopee?: string;
+}
+
+const { preco, linkMl, linkShopee } = Astro.props;
+
+const temMl = linkAfiliadoValido(linkMl);
+const temShopee = linkAfiliadoValido(linkShopee);
+const exibir = temMl || temShopee;
+---
+
+{exibir && (
+  <aside class="sticky-compra-mobile" id="sticky-compra-mobile" aria-label="Atalho rápido de compra">
+    <div class="sticky-compra-topo">
+      <span class="sticky-selo">Compra segura na loja oficial</span>
+      {preco && (
+        <span class="sticky-preco">Ref.: <strong>R$ {preco.toFixed(2).replace('.', ',')}</strong></span>
+      )}
+    </div>
+    <div class="sticky-compra-botoes">
+      {temMl && (
+        <a
+          href={linkMl}
+          class="sticky-btn sticky-btn--ml"
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+        >
+          Mercado Livre ↗
+        </a>
+      )}
+      {temShopee && (
+        <a
+          href={linkShopee}
+          class="sticky-btn sticky-btn--shopee"
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+        >
+          Shopee ↗
+        </a>
+      )}
+    </div>
+  </aside>
+)}
+
+<script is:inline>
+  document.addEventListener('DOMContentLoaded', () => {
+    const bar = document.getElementById('sticky-compra-mobile');
+    if (!bar) return;
+
+    document.body.classList.add('has-sticky-compra');
+
+    const topCta = document.querySelector('.hero-botoes, .produto-ctas');
+    if (!topCta || !('IntersectionObserver' in window)) {
+      bar.classList.add('visivel');
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          // Mostra a barra fixa quando os botões do topo saem da tela
+          const passouDoTopo = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+          bar.classList.toggle('visivel', passouDoTopo);
+        });
+      },
+      { threshold: 0 }
+    );
+
+    observer.observe(topCta);
+  });
+</script>
+
+<style>
+  .sticky-compra-mobile {
+    display: none;
+  }
+
+  @media (max-width: 767px) {
+    :global(body.has-sticky-compra .footer) {
+      padding-bottom: 6.75rem;
+    }
+
+    .sticky-compra-mobile {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4375rem;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 950;
+      background: var(--color-card);
+      border-top: 1px solid var(--color-border-hover);
+      box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.45);
+      padding: 0.5625rem 0.75rem calc(0.625rem + env(safe-area-inset-bottom));
+      transform: translateY(110%);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.25s ease, opacity 0.2s ease;
+    }
+
+    .sticky-compra-mobile.visivel {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .sticky-compra-topo {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      line-height: 1.2;
+      color: var(--color-text-muted);
+    }
+
+    .sticky-preco strong {
+      color: var(--color-primary);
+      font-size: 0.875rem;
+      font-weight: 800;
+    }
+
+    .sticky-compra-botoes {
+      display: flex;
+      gap: 0.5rem;
+      width: 100%;
+    }
+
+    .sticky-btn {
+      flex: 1;
+      min-width: 0;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.625rem 0.5rem;
+      border-radius: var(--radius-md);
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      font-weight: 800;
+      text-align: center;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .sticky-btn:focus-visible {
+      outline: 2px solid var(--color-focus);
+      outline-offset: 2px;
+    }
+
+    .sticky-btn:active {
+      transform: scale(0.98);
+    }
+
+    .sticky-btn--ml {
+      background: #FFE600;
+      color: #0F172A;
+    }
+
+    .sticky-btn--shopee {
+      background: #D9381E;
+      color: #FFFFFF;
+    }
+  }
+</style>

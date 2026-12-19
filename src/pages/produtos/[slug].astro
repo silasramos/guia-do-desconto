@@ -4,6 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import BadgeLoja from '../../components/BadgeLoja.astro';
 import BotoesLoja from '../../components/BotoesLoja.astro';
+import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado } from '../../data/site';
 
@@ -118,6 +119,7 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
     </article>
   </main>
 
+  <BarraCompraMobile preco={precoMedio} linkMl={linkMl} linkShopee={linkShopee} />
   <Footer />
 </BaseLayout>
 

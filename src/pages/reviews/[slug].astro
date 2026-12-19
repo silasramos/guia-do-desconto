@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import BadgeLoja from '../../components/BadgeLoja.astro';
+import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado } from '../../data/site';
 
@@ -341,6 +342,7 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
     </article>
   </main>
 
+  <BarraCompraMobile preco={precoAtual} linkMl={linkMl} linkShopee={linkShopee} />
   <Footer />
 
   <script is:inline>
