@@ -28,7 +28,6 @@ const reviews = await getCollection('reviews');
         <SectionHeader
           titulo="Todos os Reviews"
           subtitulo="Use a busca e os filtros para encontrar a análise que procura"
-          alinhamento="left"
         />
         <div class="reviews-filters" role="search" aria-label="Filtrar reviews">
           <label for="search-reviews" class="sr-only">Buscar reviews</label>
@@ -77,6 +76,17 @@ const reviews = await getCollection('reviews');
     padding: var(--space-12) 0 var(--space-8);
     text-align: center;
     background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .reviews-list {
+    padding: var(--space-10) 0 var(--space-12);
+  }
+
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    gap: var(--space-6);
   }
 
   .page-hero h1 {
@@ -105,7 +115,7 @@ const reviews = await getCollection('reviews');
     padding: var(--space-3) var(--space-4);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
-    font-family: var(--font-body);
+    font-family: var(--font-sans);
     font-size: 1rem;
     background: var(--color-card);
     color: var(--color-text);

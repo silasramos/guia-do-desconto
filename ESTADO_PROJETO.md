@@ -1,23 +1,20 @@
 # ESTADO_PROJETO.md
 
 - **Site:** Guia do Desconto | **Stack:** Astro 5 + CSS escopado + Pages CMS + Cloudflare Pages
-- **Etapa atual:** Polimento técnico, SEO e blindagem de placeholders concluídos; pronto em produção.
+- **Etapa atual:** Mudanças 1 e 2 de 7 concluídas; aguardando confirmação do usuário para a Mudança 3.
 
 ## Pronto
-- Todas as páginas funcionando: Home, Produtos (`src/pages/produtos/[slug].astro`), Reviews (`src/pages/reviews/index.astro` e `[slug].astro` com hero 2 colunas), Categorias, Sobre, Privacidade, Termos e 404.
-- Imagens de SEO/ícone geradas: `public/og-default.jpg` (1200x630) e `public/apple-touch-icon.png` (180x180).
-- Open Graph e JSON-LD dos reviews (`src/pages/reviews/[slug].astro`) priorizam foto raster real e fazem fallback para `/og-default.jpg`, ignorando `.svg` e tokens `[[...]]`.
-- Blindagem completa contra placeholders: `CardReview.astro` e `reviews/[slug].astro` ocultam botões/ofertas enquanto o link for `[[LINK_AFILIADO_...]]` e usam `imagemFundo` própria do review em vez de fallback fixo da Oster.
-- Limpeza técnica: `import.meta.glob` atualizado em `CardReview.astro` (zero avisos Vite) e `astro check` zerado (`0 errors, 0 warnings, 0 hints`).
+- **Mudança 1:** `Botao.astro` corrigido com `<slot />` e CSS próprio; botões da Home, `404.astro` e estado vazio de categorias funcionando.
+- **Mudança 2:** Grade `.reviews-grid` e espaçamentos corrigidos em `src/pages/reviews/index.astro`, links diretos para `/categorias/[slug]/` em `src/pages/categorias/index.astro` e grades protegidas para mobile 360px.
+- SEO/ícones (`public/og-default.jpg`, `public/apple-touch-icon.png`) e blindagem de placeholders `[[...]]` nos cards/reviews.
 - Conteúdo real completo na Cafeteira Oster (`item-1.md` e `review-1.md`).
 
-## Falta (conteúdo do cliente)
-- Preencher no Pages CMS (ou remover) os itens de exemplo: `item-2.md` a `item-6.md` e `review-2.md`.
-- Opcional: substituir logo em texto no `Header.astro` / `Footer.astro` por logo gráfico.
+## Falta (próximos blocos de melhoria)
+- Mudança 3: ocultar automaticamente na Home/listagens itens com placeholders `[[...]]`.
+- Mudança 4: barra fixa de compra no celular (*Sticky Bar Mobile*) nos reviews.
+- Mudança 5: redesenhar caixa do Veredito com botões internos, textos de CTA melhores e ícone no logo.
+- Mudança 6: escolha e ajuste da paleta de cores (Tema Claro vs. Escuro refinado).
+- Mudança 7: seção/banner de Grupo de Ofertas (WhatsApp/Telegram).
 
-## Arquivos criados / alterados nesta etapa
-- **Criados:** `public/apple-touch-icon.png`, `public/og-default.jpg`
-- **Alterados:** `src/components/CardProduto.astro`, `src/components/CardReview.astro`, `src/pages/categorias/[slug].astro`, `src/pages/reviews/[slug].astro`, `ESTADO_PROJETO.md`
-
-## Decisões de design
-- Mantidas todas as interfaces `Props` dos cards para compatibilidade total; nenhum placeholder `[[...]]` vaza para o HTML final em `dist/`.
+## Arquivos alterados nesta etapa
+- `src/pages/reviews/index.astro`, `src/pages/categorias/index.astro`, `src/pages/categorias/[slug].astro`, `src/pages/index.astro`, `ESTRUTURA.md`, `CHANGELOG.md`, `ESTADO_PROJETO.md`

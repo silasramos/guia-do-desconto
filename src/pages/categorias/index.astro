@@ -41,7 +41,7 @@ const produtosPorCategoria = categorias.map(cat => ({
         </div>
         <div class="categorias-list" id="categorias-list">
           {produtosPorCategoria.map((cat) => (
-            <a href={`/?categoria=${cat.id}`} class="categoria-card-link">
+            <a href={`/categorias/${cat.id}/`} class="categoria-card-link">
               <div class="categoria-card">
                 <div class="categoria-icon">{cat.icone}</div>
                 <h3>{cat.label}</h3>
@@ -77,12 +77,12 @@ const produtosPorCategoria = categorias.map(cat => ({
   }
 
   .categorias-grid {
-    padding-bottom: var(--space-12);
+    padding: var(--space-10) 0 var(--space-12);
   }
 
   .categorias-list {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
     gap: var(--space-6);
   }
 

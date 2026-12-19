@@ -132,12 +132,12 @@ const produtosFiltrados = produtos.filter(p => p.data.categoria === categoria.id
   }
 
   .produtos-categoria {
-    padding-bottom: var(--space-12);
+    padding: var(--space-10) 0 var(--space-12);
   }
 
   .produtos-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
     gap: var(--space-6);
   }
 

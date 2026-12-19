@@ -2,3 +2,4 @@
 
 - 2026-12-19: Criação das imagens `og-default.jpg` e `apple-touch-icon.png`, limpeza de avisos do build e blindagem de links provisórios.
 - 2026-12-19: Mudança 1 — correção do `Botao.astro` (`<slot />` e CSS próprio) exibindo os botões da Home, 404 e categorias vazias.
+- 2026-12-19: Mudança 2 — grade responsiva em `/reviews/`, proteção mobile 360px nas grades e links diretos para `/categorias/[slug]/`.
