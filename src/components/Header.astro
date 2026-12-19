@@ -51,12 +51,20 @@ const { currentPage = 'home' } = Astro.props;
       </ul>
     </nav>
 
-    <button id="menu-toggle" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+    <button id="menu-toggle" type="button" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
       <span class="hamburger" aria-hidden="true"></span>
     </button>
   </div>
 
   <nav id="mobile-menu" class="mobile-nav" aria-label="Menu mobile" hidden>
+    <div class="mobile-nav-topo">
+      <span class="mobile-nav-titulo">Navegação</span>
+      <button id="menu-close" type="button" class="mobile-close-btn" aria-label="Fechar menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
     <ul class="mobile-nav-list">
       <li><a href="/" class={currentPage === 'home' ? 'active' : ''}>Home</a></li>
       <li><a href="/reviews/" class={currentPage === 'reviews' ? 'active' : ''}>Reviews</a></li>
@@ -69,31 +77,43 @@ const { currentPage = 'home' } = Astro.props;
 <script is:inline>
   // Mobile menu toggle
   const menuBtn = document.getElementById('menu-toggle');
+  const menuCloseBtn = document.getElementById('menu-close');
   const mobileMenu = document.getElementById('mobile-menu');
 
   if (menuBtn && mobileMenu) {
+    const setMenuState = (open) => {
+      mobileMenu.hidden = !open;
+      mobileMenu.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', open.toString());
+      menuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      menuBtn.querySelector('.hamburger')?.classList.toggle('open', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    };
+
     menuBtn.addEventListener('click', () => {
       const isOpen = mobileMenu.classList.contains('open');
-      mobileMenu.classList.toggle('open', !isOpen);
-      menuBtn.setAttribute('aria-expanded', (!isOpen).toString());
-      menuBtn.querySelector('.hamburger')?.classList.toggle('open', !isOpen);
+      setMenuState(!isOpen);
     });
+
+    if (menuCloseBtn) {
+      menuCloseBtn.addEventListener('click', () => {
+        setMenuState(false);
+        menuBtn.focus();
+      });
+    }
 
     // Close menu on link click
     mobileMenu.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
-        mobileMenu.classList.remove('open');
-        menuBtn.setAttribute('aria-expanded', 'false');
-        menuBtn.querySelector('.hamburger')?.classList.remove('open');
+        setMenuState(false);
       });
     });
 
     // Close on Escape
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
-        mobileMenu.classList.remove('open');
-        menuBtn.setAttribute('aria-expanded', 'false');
-        menuBtn.querySelector('.hamburger')?.classList.remove('open');
+        setMenuState(false);
+        menuBtn.focus();
       }
     });
   }
@@ -184,9 +204,50 @@ const { currentPage = 'home' } = Astro.props;
 
   .mobile-menu-btn {
     display: none;
-    padding: var(--space-2);
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
     background: transparent;
-    border: none;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+  }
+
+  .mobile-menu-btn:focus-visible,
+  .mobile-close-btn:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  .mobile-nav-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: var(--space-3);
+    margin-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .mobile-nav-titulo {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .mobile-close-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
     cursor: pointer;
   }
 
@@ -226,6 +287,7 @@ const { currentPage = 'home' } = Astro.props;
   }
 
   .mobile-nav {
+    display: none;
     padding: var(--space-4) 0;
     border-top: 1px solid var(--color-border);
     background: var(--color-card);
@@ -261,7 +323,7 @@ const { currentPage = 'home' } = Astro.props;
     }
 
     .mobile-menu-btn {
-      display: block;
+      display: inline-flex;
     }
 
     .mobile-nav.open {
@@ -273,6 +335,7 @@ const { currentPage = 'home' } = Astro.props;
       background: var(--color-card);
       border-top: none;
       padding: var(--space-4);
+      overflow-y: auto;
     }
 
     .mobile-nav-list a {
