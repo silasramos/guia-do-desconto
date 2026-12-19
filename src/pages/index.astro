@@ -8,6 +8,7 @@ import CategoriaFilter from '../components/CategoriaFilter.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import Botao from '../components/Botao.astro';
 import BannerGrupoOfertas from '../components/BannerGrupoOfertas.astro';
+import SelosConfianca from '../components/SelosConfianca.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado } from '../data/site';
 
@@ -23,12 +24,14 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
   <main id="main-content">
     <section class="hero">
       <div class="container">
+        <span class="hero-kicker">✓ Curadoria independente • Mercado Livre &amp; Shopee</span>
         <h1>Curadoria de achadinhos e reviews sinceros da Shopee e Mercado Livre</h1>
         <p class="hero-subtitle">Produtos selecionados para casa, cozinha, ferramentas e eletrônicos. Reviews reais, links diretos de afiliado.</p>
         <div class="hero-cta">
           <Botao href="#vitrine" variant="primary">Ver Vitrine de Achados</Botao>
           <Botao href="/reviews/" variant="outline">Ler Últimos Reviews</Botao>
         </div>
+        <SelosConfianca />
       </div>
     </section>
 
@@ -37,6 +40,21 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
         <div class="section-header-centered">
           <h2>Vitrine de Achados</h2>
           <p>Produtos selecionados com badge da loja e link direto de afiliado</p>
+        </div>
+        <div class="vitrine-busca-wrap" role="search" aria-label="Buscar produtos na vitrine">
+          <label for="search-vitrine" class="sr-only">Buscar achados na vitrine</label>
+          <div class="vitrine-busca-box">
+            <svg class="vitrine-busca-icone" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              type="search"
+              id="search-vitrine"
+              class="vitrine-busca-input"
+              placeholder="Buscar achado por nome, marca ou palavra-chave (ex: cafeteira, inox)..."
+            />
+          </div>
         </div>
         <CategoriaFilter ativa="todas" alvo=".card-produto" />
         <div class="produtos-grid" id="produtos-grid">
@@ -60,7 +78,10 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
             );
           })}
         </div>
-        <p id="no-produtos" class="no-results" hidden>Novos achados selecionados nesta categoria em breve.</p>
+        <div id="no-produtos" class="no-results" hidden>
+          <p>Novos achados selecionados para este filtro em breve.</p>
+          <button type="button" id="limpar-filtro-vitrine" class="limpar-filtro-btn">Ver todos os achados</button>
+        </div>
       </div>
     </section>
 
@@ -113,14 +134,88 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
   </main>
 
   <Footer />
+
+  <script is:inline>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('search-vitrine');
+      const cards = document.querySelectorAll('#produtos-grid .card-produto');
+      const emptyBox = document.getElementById('no-produtos');
+      const resetBtn = document.getElementById('limpar-filtro-vitrine');
+      const filterContainer = document.querySelector('#vitrine .categoria-filter');
+      if (!searchInput || !emptyBox) return;
+
+      let currentCategory = 'todas';
+
+      const normalizeText = (str) => (str || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .trim();
+
+      const normalizeCat = (str) => normalizeText(str)
+        .replace(/&/g, '')
+        .replace(/\s+/g, '-');
+
+      const applyVitrineFilter = () => {
+        const term = normalizeText(searchInput.value);
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const cardCat = normalizeCat(card.dataset.category || card.dataset.categoria || '');
+          const cardText = normalizeText(card.dataset.search || card.textContent || '');
+          const matchCat = currentCategory === 'todas' || cardCat === currentCategory;
+          const matchSearch = !term || cardText.includes(term);
+          const show = matchCat && matchSearch;
+          card.style.display = show ? '' : 'none';
+          if (show) visibleCount++;
+        });
+
+        emptyBox.hidden = visibleCount > 0;
+      };
+
+      searchInput.addEventListener('input', applyVitrineFilter);
+
+      document.addEventListener('categoryChanged', (e) => {
+        currentCategory = e.detail?.categoria || 'todas';
+        applyVitrineFilter();
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          searchInput.value = '';
+          currentCategory = 'todas';
+          const allBtn = filterContainer?.querySelector('.filter-btn[data-filter="todas"]');
+          if (allBtn) {
+            allBtn.click();
+          } else {
+            applyVitrineFilter();
+          }
+        });
+      }
+    });
+  </script>
 </BaseLayout>
 
 <style>
   /* Hero */
   .hero {
-    padding: var(--space-16) 0 var(--space-12);
+    padding: var(--space-12) 0 var(--space-10);
     text-align: center;
-    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    background: radial-gradient(circle at 50% 0%, #fff7ed 0%, var(--color-bg) 65%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .hero-kicker {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.375rem 0.875rem;
+    margin-bottom: var(--space-4);
+    border-radius: var(--radius-full);
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+    font-size: 0.8125rem;
+    font-weight: 700;
   }
 
   .hero h1 {
@@ -167,6 +262,42 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
     font-size: clamp(1rem, 1.5vw, 1.125rem);
   }
 
+  .vitrine-busca-wrap {
+    max-width: 560px;
+    margin: 0 auto var(--space-4);
+  }
+
+  .vitrine-busca-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .vitrine-busca-icone {
+    position: absolute;
+    left: 0.9375rem;
+    color: var(--color-text-light);
+    pointer-events: none;
+  }
+
+  .vitrine-busca-input {
+    width: 100%;
+    padding: 0.8125rem 1rem 0.8125rem 2.75rem;
+    border: 1px solid var(--color-border-hover);
+    border-radius: var(--radius-full);
+    background: var(--color-card);
+    color: var(--color-text);
+    font-size: 0.9375rem;
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .vitrine-busca-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.15);
+  }
+
   /* Produtos Grid */
   .produtos-grid {
     display: grid;
@@ -182,6 +313,31 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
     font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-4);
+  }
+
+  .no-results p {
+    margin: 0;
+  }
+
+  .limpar-filtro-btn {
+    padding: 0.5625rem 1.125rem;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--color-primary);
+    background: transparent;
+    color: var(--color-primary);
+    font-weight: 700;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .limpar-filtro-btn:hover {
+    background: var(--color-primary);
+    color: #ffffff;
   }
 
   /* Reviews Grid */

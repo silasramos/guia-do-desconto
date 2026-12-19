@@ -27,6 +27,7 @@ const {
   imagem,
   imagemAlt = title,
   destaque = false,
+  tags = [],
   slug,
   linkMl,
   linkShopee,
@@ -60,9 +61,10 @@ const normalizePath = (path: string) => {
 const normalizedImagem = normalizePath(imagem || '');
 const imageModule = productImages[normalizedImagem];
 const imageMetadata = imageModule?.default;
+const textoBusca = [title, description, categoria, loja, ...(tags || [])].join(' ').toLowerCase();
 ---
 
-<article class="card-produto" data-category={categoria} data-categoria={categoria}>
+<article class="card-produto" data-category={categoria} data-categoria={categoria} data-search={textoBusca}>
   <div class="card-imagem">
     {urlProduto ? (
       <a href={urlProduto} class="card-imagem-link" aria-label={`Ver detalhes de ${title}`}>

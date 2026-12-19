@@ -10,3 +10,4 @@
 - 2026-12-19: Mudança 7 — adição do `BannerGrupoOfertas.astro` na Home e nos Reviews com estado neutro "em breve" preparado para WhatsApp e Telegram em `src/data/site.ts`.
 - 2026-12-19: Ajuste de transparência em `/sobre/` e na Home explicando a metodologia real baseada em pesquisa e IA (sem teste físico).
 - 2026-12-19: Fase 6 (Bloco 1) — preços formatados em `R$` com vírgula, categorias acentuadas, links/datas legais ajustados e `og-default.jpg` no Tema Claro.
+- 2026-12-19: Fase 6 (Bloco 2) — faixa de 3 selos de confiança (`SelosConfianca.astro`) no Hero e busca instantânea integrada ao filtro da Vitrine na Home.

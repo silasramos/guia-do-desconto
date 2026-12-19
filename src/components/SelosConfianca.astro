@@ -1,0 +1,108 @@
+---
+const selos = [
+  {
+    titulo: 'IA + Relatos Reais',
+    descricao: 'Cruzamos centenas de avaliações de compradores antes de indicar',
+    icone: 'ia',
+  },
+  {
+    titulo: 'Compra 100% Segura',
+    descricao: 'Pagamento e entrega direto no Mercado Livre ou na Shopee',
+    icone: 'escudo',
+  },
+  {
+    titulo: 'Zero Custo Extra',
+    descricao: 'Você paga exatamente o mesmo preço oficial da loja',
+    icone: 'etiqueta',
+  },
+];
+---
+
+<div class="selos-confianca" aria-label="Garantias de transparência e confiança">
+  {selos.map((selo) => (
+    <div class="selo-item">
+      <div class="selo-icone" aria-hidden="true">
+        {selo.icone === 'ia' && (
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/>
+          </svg>
+        )}
+        {selo.icone === 'escudo' && (
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        )}
+        {selo.icone === 'etiqueta' && (
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+            <line x1="7" y1="7" x2="7.01" y2="7"/>
+          </svg>
+        )}
+      </div>
+      <div class="selo-texto">
+        <strong>{selo.titulo}</strong>
+        <span>{selo.descricao}</span>
+      </div>
+    </div>
+  ))}
+</div>
+
+<style>
+  .selos-confianca {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+    max-width: 980px;
+    margin: var(--space-10) auto 0;
+    text-align: left;
+  }
+
+  .selo-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.875rem;
+    padding: 1rem 1.125rem;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .selo-icone {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--radius-md);
+    background: #ecfdf5;
+    color: var(--color-success);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .selo-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1875rem;
+  }
+
+  .selo-texto strong {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: var(--color-text);
+  }
+
+  .selo-texto span {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+    line-height: 1.45;
+  }
+
+  @media (min-width: 768px) {
+    .selos-confianca {
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-4);
+    }
+  }
+</style>
