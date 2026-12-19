@@ -7,6 +7,25 @@ export const siteConfig = {
   grupoTelegramUrl: '',
 } as const;
 
+export const categoriasMapa: Record<string, string> = {
+  'casa-cozinha': 'Casa & Cozinha',
+  'ferramentas': 'Ferramentas',
+  'eletronicos': 'Eletrônicos',
+  'utilidades': 'Utilidades',
+};
+
+export function nomeCategoria(id?: string): string {
+  if (!id) return '';
+  return categoriasMapa[id] || id;
+}
+
+export function formatarMoeda(valor: number): string {
+  return valor.toLocaleString('pt-BR', {
+    style: 'currency',
+    currency: 'BRL',
+  });
+}
+
 export function linkAfiliadoValido(link?: string): boolean {
   if (!link) return false;
   const limpo = link.trim();

@@ -6,7 +6,7 @@ import BadgeLoja from '../../components/BadgeLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import BannerGrupoOfertas from '../../components/BannerGrupoOfertas.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria } from '../../data/site';
 
 // Generate static paths for all reviews
 export async function getStaticPaths() {
@@ -73,7 +73,7 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
           "@type": "Product",
           "name": produtoNome,
           "brand": produtoMarca ? { "@type": "Brand", "name": produtoMarca } : undefined,
-          "category": categoria.replace('-', ' & '),
+          "category": nomeCategoria(categoria),
           "image": `${site}${ogReviewUrl}`,
           "offers": [
             ...(temMl ? [{
@@ -122,7 +122,7 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
             <div class="hero-info">
               <div class="review-meta">
                 <BadgeLoja loja={linkMl ? 'mercadolivre' : 'shopee'} size="sm" />
-                <span class="review-categoria">{categoria.replace('-', ' & ')}</span>
+                <span class="review-categoria">{nomeCategoria(categoria)}</span>
                 {tag && <span class="review-tag">#{tag}</span>}
               </div>
               <h1>{title}</h1>
@@ -143,7 +143,7 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
 
               <div class="review-price">
                 {precoAtual && (
-                  <span class="preco-atual">R$ {precoAtual.toFixed(2)}</span>
+                  <span class="preco-atual">{formatarMoeda(precoAtual)}</span>
                 )}
                 <span class="preco-aviso">Preço sujeito a alteração. Confira no site da loja.</span>
               </div>
@@ -295,11 +295,11 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                     </>
                   )}
                   <dt>Categoria</dt>
-                  <dd>{categoria.replace('-', ' & ')}</dd>
+                  <dd>{nomeCategoria(categoria)}</dd>
                   {precoAtual && (
                     <>
                       <dt>Preço Referência</dt>
-                      <dd>R$ {precoAtual.toFixed(2)}</dd>
+                      <dd>{formatarMoeda(precoAtual)}</dd>
                     </>
                   )}
                 </dl>

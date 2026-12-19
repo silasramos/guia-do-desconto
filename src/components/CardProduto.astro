@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import { formatarMoeda } from '../data/site';
 
 interface Props {
   title: string;
@@ -107,7 +108,7 @@ const imageMetadata = imageModule?.default;
 
     <div class="card-info">
       {precoMedio && (
-        <span class="card-preco">R$ {precoMedio.toFixed(2)} {unidade && `(${unidade})`}</span>
+        <span class="card-preco">{formatarMoeda(precoMedio)} {unidade && `(${unidade})`}</span>
       )}
     </div>
 

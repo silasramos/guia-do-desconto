@@ -16,6 +16,14 @@
 - [x] **Mudança 6:** Ajustar paleta de cores do site — aplicada **Opção A: Vitrine Clara de Ofertas** (`#F8FAFC` / `#FFFFFF` / `#0F172A` / `#EA580C` / `#059669`)
 - [x] **Mudança 7:** Criar seção/banner de Grupo de Ofertas (`src/components/BannerGrupoOfertas.astro`) na Home e nos Reviews sem link falso (`TODO` seguro em `src/data/site.ts` com estado *"Grupo oficial no WhatsApp em breve"*)
 
+## Fase 6 — Encantamento, Retenção e Confiança (1 bloco por vez, com confirmação)
+- [x] **Bloco 1:** Preços no padrão brasileiro (`R$ 149,90`), nomes acentuados das categorias nas páginas internas, correção de links/datas das páginas legais e `og-default.jpg` atualizado no Tema Claro
+- [ ] **Bloco 2:** Hero encantador com Faixa de 3 Selos de Confiança + Busca Instantânea na Vitrine da Home
+- [ ] **Bloco 3:** Miniatura inteira sem cortes (`contain` em moldura branca com zoom suave), categoria e preço nos cards de Review (`CardReview.astro`)
+- [ ] **Bloco 4:** Exibir o artigo completo do Pages CMS (`<Content />`) na página de Review + barra rápida de Índice da Análise
+- [ ] **Bloco 5:** Reorganizar a página de Produto (`produtos/[slug].astro`) na ordem natural de compra (Categoria → Título → Preço em destaque → Botões → Descrição)
+- [ ] **Bloco 6:** Conexão automática Produto ↔ Review + seção "Continue explorando" no fim das páginas internas
+
 ## Pendências de dados reais (não inventar)
 - [ ] Preencher no Pages CMS (quando desejar publicar) os exemplos `item-2.md` a `item-6.md` e `review-2.md`
 - [ ] Informar link real do Grupo de Ofertas (WhatsApp/Telegram) e redes sociais, caso queira exibi-los ativos

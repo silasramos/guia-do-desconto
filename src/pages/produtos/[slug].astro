@@ -6,7 +6,7 @@ import BadgeLoja from '../../components/BadgeLoja.astro';
 import BotoesLoja from '../../components/BotoesLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria } from '../../data/site';
 
 export async function getStaticPaths() {
   const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
@@ -49,7 +49,7 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
     <nav class="breadcrumb" aria-label="Navegação estrutural">
       <div class="container">
         <a href="/">Home</a> <span aria-hidden="true">›</span>
-        <a href={`/categorias/${categoria}/`}>{categoria.replace('-', ' & ')}</a> <span aria-hidden="true">›</span>
+        <a href={`/categorias/${categoria}/`}>{nomeCategoria(categoria)}</a> <span aria-hidden="true">›</span>
         <span aria-current="page">{title}</span>
       </div>
     </nav>
@@ -104,7 +104,7 @@ const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
 
             {precoMedio && (
               <div class="produto-preco">
-                <span class="preco">R$ {precoMedio.toFixed(2)}</span>
+                <span class="preco">{formatarMoeda(precoMedio)}</span>
                 {unidade && <span class="unidade">({unidade})</span>}
                 <span class="preco-aviso">Preço médio de referência. Confira o valor atual na loja.</span>
               </div>

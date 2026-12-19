@@ -1,5 +1,5 @@
 ---
-import { linkAfiliadoValido } from '../data/site';
+import { linkAfiliadoValido, formatarMoeda } from '../data/site';
 
 interface Props {
   preco?: number;
@@ -19,7 +19,7 @@ const exibir = temMl || temShopee;
     <div class="sticky-compra-topo">
       <span class="sticky-selo">Compra segura na loja oficial</span>
       {preco && (
-        <span class="sticky-preco">Ref.: <strong>R$ {preco.toFixed(2).replace('.', ',')}</strong></span>
+        <span class="sticky-preco">Ref.: <strong>{formatarMoeda(preco)}</strong></span>
       )}
     </div>
     <div class="sticky-compra-botoes">
