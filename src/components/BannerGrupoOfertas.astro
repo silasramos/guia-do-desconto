@@ -1,0 +1,201 @@
+---
+import { siteConfig, linkAfiliadoValido } from '../data/site';
+
+interface Props {
+  compacto?: boolean;
+}
+
+const { compacto = false } = Astro.props;
+
+const temWhatsapp = linkAfiliadoValido(siteConfig.grupoWhatsappUrl);
+const temTelegram = linkAfiliadoValido(siteConfig.grupoTelegramUrl);
+const temAlgumGrupo = temWhatsapp || temTelegram;
+---
+
+<aside class={`banner-grupo ${compacto ? 'banner-grupo--compacto' : ''}`} aria-label="Comunidade de ofertas">
+  <div class="banner-grupo-icone" aria-hidden="true">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.369-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414zM12.05 2C6.525 2 2.03 6.495 2.03 12.02c0 1.766.461 3.49 1.337 5.01L2 22l5.105-1.339a9.98 9.98 0 0 0 4.945 1.303h.004c5.524 0 10.019-4.495 10.019-10.02A9.956 9.956 0 0 0 19.138 4.93 9.954 9.954 0 0 0 12.05 2zm0 18.29h-.003a8.29 8.29 0 0 1-4.228-1.158l-.303-.18-3.146.825.84-3.067-.198-.314a8.283 8.283 0 0 1-1.273-4.416c0-4.585 3.73-8.315 8.315-8.315 2.22 0 4.308.865 5.877 2.436a8.262 8.262 0 0 1 2.434 5.88c0 4.584-3.73 8.309-8.315 8.309z"/>
+    </svg>
+  </div>
+
+  <div class="banner-grupo-texto">
+    <span class="banner-grupo-tag">Zero spam • Só ofertas verificadas</span>
+    <h3>Receba os melhores achadinhos no WhatsApp</h3>
+    <p>Selecionamos apenas promoções e cupons reais do Mercado Livre e da Shopee que realmente valem o preço.</p>
+  </div>
+
+  <div class="banner-grupo-acao">
+    {temAlgumGrupo ? (
+      <div class="banner-grupo-botoes">
+        {temWhatsapp && (
+          <a
+            href={siteConfig.grupoWhatsappUrl}
+            class="grupo-btn grupo-btn--whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Entrar no WhatsApp ↗
+          </a>
+        )}
+        {temTelegram && (
+          <a
+            href={siteConfig.grupoTelegramUrl}
+            class="grupo-btn grupo-btn--telegram"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Canal no Telegram ↗
+          </a>
+        )}
+      </div>
+    ) : (
+      <>
+        {/* TODO: dado real — preencher grupoWhatsappUrl (e/ou grupoTelegramUrl) em src/data/site.ts */}
+        <span class="grupo-breve" role="status">Grupo oficial no WhatsApp em breve</span>
+      </>
+    )}
+  </div>
+</aside>
+
+<style>
+  .banner-grupo {
+    background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+    border: 1px solid #86efac;
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-sm);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+    align-items: center;
+  }
+
+  .banner-grupo-icone {
+    width: 3rem;
+    height: 3rem;
+    border-radius: var(--radius-lg);
+    background: #15803d;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .banner-grupo-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+  }
+
+  .banner-grupo-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #047857;
+  }
+
+  .banner-grupo-texto h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: var(--color-text);
+  }
+
+  .banner-grupo-texto p {
+    margin: 0;
+    font-size: 0.9375rem;
+    color: var(--color-text-muted);
+    line-height: 1.55;
+  }
+
+  .banner-grupo-acao {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .banner-grupo-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.625rem;
+    width: 100%;
+  }
+
+  .grupo-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius-md);
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+    flex: 1 1 auto;
+  }
+
+  .grupo-btn:hover {
+    transform: translateY(-1px);
+    opacity: 0.94;
+    color: #ffffff;
+  }
+
+  .grupo-btn:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  .grupo-btn--whatsapp {
+    background: #15803d;
+    color: #ffffff;
+  }
+
+  .grupo-btn--telegram {
+    background: #0369a1;
+    color: #ffffff;
+  }
+
+  .grupo-breve {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.625rem 1rem;
+    border-radius: var(--radius-full);
+    background: #dcfce7;
+    border: 1px solid #86efac;
+    color: #065f46;
+    font-size: 0.84375rem;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .banner-grupo--compacto {
+    padding: var(--space-5);
+  }
+
+  .banner-grupo--compacto .banner-grupo-texto h3 {
+    font-size: 1.0625rem;
+  }
+
+  .banner-grupo--compacto .banner-grupo-texto p {
+    font-size: 0.875rem;
+  }
+
+  .banner-grupo--compacto .grupo-breve,
+  .banner-grupo--compacto .grupo-btn {
+    width: 100%;
+  }
+
+  @media (min-width: 768px) {
+    .banner-grupo:not(.banner-grupo--compacto) {
+      grid-template-columns: auto 1fr auto;
+      gap: var(--space-6);
+      padding: var(--space-7) var(--space-8);
+    }
+  }
+</style>

@@ -7,6 +7,7 @@ import CardReview from '../components/CardReview.astro';
 import CategoriaFilter from '../components/CategoriaFilter.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import Botao from '../components/Botao.astro';
+import BannerGrupoOfertas from '../components/BannerGrupoOfertas.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado } from '../data/site';
 
@@ -91,6 +92,12 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
           })}
         </div>
         <Botao href="/reviews/" variant="primary" fullWidth>Ver Todos os Reviews</Botao>
+      </div>
+    </section>
+
+    <section class="section secao-grupo">
+      <div class="container">
+        <BannerGrupoOfertas />
       </div>
     </section>
 

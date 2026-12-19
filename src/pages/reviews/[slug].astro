@@ -4,6 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import BadgeLoja from '../../components/BadgeLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
+import BannerGrupoOfertas from '../../components/BannerGrupoOfertas.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado } from '../../data/site';
 
@@ -327,6 +328,8 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                 {!temMl && !temShopee && <p class="sem-oferta">Ofertas em breve para este produto.</p>}
                 <p class="preco-aviso">Preços e estoque sujeitos a alteração sem aviso prévio.</p>
               </div>
+
+              <BannerGrupoOfertas compacto />
 
               <div class="sidebar-card transparencia">
                 <h3>Transparência</h3>

@@ -14,7 +14,7 @@
 - [x] **Mudança 4:** Adicionar barra fixa de compra no celular (*Sticky Bar Mobile*) nas páginas de Review e Produto (`src/components/BarraCompraMobile.astro`)
 - [x] **Mudança 5:** Redesenhar caixa do Veredito com botões de compra internos, melhorar textos de CTA dos botões de loja e adicionar ícone ao logo no Header/Footer/Favicon
 - [x] **Mudança 6:** Ajustar paleta de cores do site — aplicada **Opção A: Vitrine Clara de Ofertas** (`#F8FAFC` / `#FFFFFF` / `#0F172A` / `#EA580C` / `#059669`)
-- [ ] **Mudança 7:** Criar seção/banner de Grupo de Ofertas (WhatsApp/Telegram) sem dados falsos (usando link informado pelo usuário ou `TODO` seguro)
+- [x] **Mudança 7:** Criar seção/banner de Grupo de Ofertas (`src/components/BannerGrupoOfertas.astro`) na Home e nos Reviews sem link falso (`TODO` seguro em `src/data/site.ts` com estado *"Grupo oficial no WhatsApp em breve"*)
 
 ## Pendências de dados reais (não inventar)
 - [ ] Preencher no Pages CMS (quando desejar publicar) os exemplos `item-2.md` a `item-6.md` e `review-2.md`

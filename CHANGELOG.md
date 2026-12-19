@@ -7,3 +7,4 @@
 - 2026-12-19: Mudança 4 — barra fixa de compra no celular (`BarraCompraMobile.astro`) adicionada nas páginas de Review e Produto.
 - 2026-12-19: Mudança 5 — Veredito redesenhado com botões internos, textos de oferta mais fortes com selo de compra segura e ícone de marca no Header, Footer e Favicon.
 - 2026-12-19: Mudança 6 — migração para a paleta Vitrine Clara de Ofertas (Opção A) com contraste AA/AAA, selos verdes e sombras suaves.
+- 2026-12-19: Mudança 7 — adição do `BannerGrupoOfertas.astro` na Home e nos Reviews com estado neutro "em breve" preparado para WhatsApp e Telegram em `src/data/site.ts`.

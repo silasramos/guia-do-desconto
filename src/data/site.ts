@@ -2,9 +2,9 @@ export const siteConfig = {
   nome: 'Guia do Desconto',
   url: 'https://guiadodesconto.com.br',
   slogan: 'Curadoria de achadinhos e reviews sinceros da Shopee e Mercado Livre',
-  // TODO: dado real — preencher link do grupo de ofertas (WhatsApp ou Telegram) no BRIEFING.md / site.ts quando disponível
-  grupoOfertasUrl: '',
-  grupoOfertasCanal: 'WhatsApp',
+  // TODO: dado real — cole abaixo o link da Comunidade/Grupo do WhatsApp (e Telegram, opcional) quando criar
+  grupoWhatsappUrl: '',
+  grupoTelegramUrl: '',
 } as const;
 
 export function linkAfiliadoValido(link?: string): boolean {
