@@ -22,7 +22,7 @@
 - [x] **Bloco 3:** Miniatura inteira sem cortes (`contain` em moldura branca com zoom suave), categoria e preço nos cards de Review (`CardReview.astro`)
 - [x] **Bloco 4:** Exibir o artigo completo do Pages CMS (`<Content />`) na página de Review + barra rápida de Índice da Análise
 - [x] **Bloco 5:** Reorganizar a página de Produto (`produtos/[slug].astro`) na ordem natural de compra (Categoria → Título → Preço em destaque → Botões → Descrição)
-- [ ] **Bloco 6:** Conexão automática Produto ↔ Review + seção "Continue explorando" no fim das páginas internas
+- [x] **Bloco 6:** Conexão automática Produto ↔ Review + seção "Continue explorando" no fim das páginas internas
 
 ## Pendências de dados reais (não inventar)
 - [ ] Preencher no Pages CMS (quando desejar publicar) os exemplos `item-2.md` a `item-6.md` e `review-2.md`

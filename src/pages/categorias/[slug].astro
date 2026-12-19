@@ -5,6 +5,7 @@ import Footer from '../../components/Footer.astro';
 import CardProduto from '../../components/CardProduto.astro';
 import SectionHeader from '../../components/SectionHeader.astro';
 import Botao from '../../components/Botao.astro';
+import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado } from '../../data/site';
 
@@ -34,6 +35,10 @@ const { categoria } = Astro.props;
 
 const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
 const produtosFiltrados = produtos.filter(p => p.data.categoria === categoria.id);
+const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+const reviewsRelacionados = reviews
+  .filter((r) => r.data.categoria === categoria.id)
+  .slice(0, 3);
 ---
 
 <BaseLayout
@@ -91,6 +96,11 @@ const produtosFiltrados = produtos.filter(p => p.data.categoria === categoria.id
         )}
       </div>
     </section>
+
+    <ContinueExplorando
+      reviews={reviewsRelacionados}
+      subtitulo="Explore reviews detalhados e outras categorias de achadinhos."
+    />
   </main>
 
   <Footer />

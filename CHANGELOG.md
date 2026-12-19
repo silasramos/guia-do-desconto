@@ -14,3 +14,4 @@
 - 2026-12-19: Fase 6 (Bloco 3) — `CardReview.astro` com foto inteira em moldura branca, zoom suave, etiqueta de categoria, nota e preço de referência.
 - 2026-12-19: Fase 6 (Bloco 4) — renderização do artigo completo do Pages CMS (`<Content />`) com sumário de tópicos e barra rápida de Índice da Análise em `reviews/[slug].astro`.
 - 2026-12-19: Fase 6 (Bloco 5) — reorganização da página de Produto (`produtos/[slug].astro`) na ordem natural de compra (Categoria → Título → Preço em destaque → Botões → Descrição).
+- 2026-12-19: Fase 6 (Bloco 6) — conexão automática Produto ↔ Review (`mesmoProduto` em `src/data/site.ts`) e seção `ContinueExplorando.astro` nas páginas de Produto, Review e Categoria.

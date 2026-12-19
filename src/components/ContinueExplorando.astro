@@ -1,0 +1,165 @@
+---
+import CardProduto from './CardProduto.astro';
+import CardReview from './CardReview.astro';
+import { nomeCategoria } from '../data/site';
+
+interface Props {
+  titulo?: string;
+  subtitulo?: string;
+  categoriaAtual?: string;
+  produtos?: any[];
+  reviews?: any[];
+}
+
+const {
+  titulo = 'Continue explorando',
+  subtitulo = 'Veja mais achadinhos verificados e análises para economizar com segurança.',
+  categoriaAtual,
+  produtos = [],
+  reviews = [],
+} = Astro.props;
+
+const temCards = produtos.length > 0 || reviews.length > 0;
+---
+
+<section class="continue-explorando" aria-labelledby="continue-titulo">
+  <div class="container">
+    <div class="continue-cabecalho">
+      <h2 id="continue-titulo">{titulo}</h2>
+      <p>{subtitulo}</p>
+    </div>
+
+    {temCards && (
+      <div class="continue-grid">
+        {reviews.map((review) => (
+          <CardReview
+            title={review.data.title}
+            description={review.data.description}
+            categoria={review.data.categoria}
+            produtoNome={review.data.produtoNome}
+            precoAtual={review.data.precoAtual}
+            avaliacao={review.data.avaliacao}
+            imagemFundo={review.data.imagemFundo}
+            imagens={review.data.imagens}
+            linkMl={review.data.linkMl}
+            linkShopee={review.data.linkShopee}
+            slug={review.slug}
+          />
+        ))}
+        {produtos.map((produto) => (
+          <CardProduto
+            title={produto.data.title}
+            description={produto.data.description}
+            categoria={produto.data.categoria}
+            precoMedio={produto.data.precoMedio}
+            unidade={produto.data.unidade}
+            loja={produto.data.loja}
+            imagem={produto.data.imagem}
+            imagemAlt={produto.data.imagemAlt}
+            destaque={produto.data.destaque}
+            tags={produto.data.tags}
+            slug={produto.slug}
+            linkMl={produto.data.linkMl}
+            linkShopee={produto.data.linkShopee}
+          />
+        ))}
+      </div>
+    )}
+
+    <nav class="continue-atalhos" aria-label="Navegação complementar">
+      {categoriaAtual && (
+        <a href={`/categorias/${categoriaAtual}/`} class="atalho-btn atalho-destaque">
+          Ver ofertas em {nomeCategoria(categoriaAtual)} →
+        </a>
+      )}
+      <a href="/" class="atalho-btn">Explorar Vitrine de Ofertas</a>
+      <a href="/reviews/" class="atalho-btn">Todos os Reviews</a>
+      <a href="/categorias/" class="atalho-btn">Todas as Categorias</a>
+    </nav>
+  </div>
+</section>
+
+<style>
+  .continue-explorando {
+    padding: var(--space-10) 0 var(--space-12);
+    background: var(--color-bg);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .continue-cabecalho {
+    margin-bottom: var(--space-6);
+  }
+
+  .continue-cabecalho h2 {
+    font-size: clamp(1.375rem, 2.5vw, 1.75rem);
+    margin: 0 0 var(--space-2);
+    color: var(--color-text);
+  }
+
+  .continue-cabecalho p {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    max-width: 640px;
+  }
+
+  .continue-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+  }
+
+  .continue-atalhos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .atalho-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.625rem 1.125rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    background: var(--color-card);
+    color: var(--color-text);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .atalho-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .atalho-destaque {
+    background: #fff7ed;
+    border-color: #fdba74;
+    color: #c2410c;
+  }
+
+  .atalho-destaque:hover {
+    background: #ffedd5;
+    border-color: var(--color-primary);
+    color: #9a3412;
+  }
+
+  @media (min-width: 640px) {
+    .continue-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .continue-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+</style>

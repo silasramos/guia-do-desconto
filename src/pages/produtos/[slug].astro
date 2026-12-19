@@ -5,8 +5,9 @@ import Footer from '../../components/Footer.astro';
 import BadgeLoja from '../../components/BadgeLoja.astro';
 import BotoesLoja from '../../components/BotoesLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
+import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto } from '../../data/site';
 
 export async function getStaticPaths() {
   const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
@@ -37,6 +38,21 @@ const normalizePath = (path: string) => {
 };
 const imageMetadata = productImages[normalizePath(imagem || '')]?.default;
 const ogProdutoUrl = imageMetadata && !imageMetadata.src.endsWith('.svg') ? imageMetadata.src : '/og-default.jpg';
+
+const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicado(data));
+const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+
+const reviewRelacionado = todosReviews.find((r) => mesmoProduto(produto.data, r.data));
+
+const outrosProdutos = todosProdutos
+  .filter((p) => p.slug !== produto.slug)
+  .sort((a, b) => Number(b.data.categoria === categoria) - Number(a.data.categoria === categoria))
+  .slice(0, 3);
+
+const outrosReviews = todosReviews
+  .filter((r) => r.slug !== reviewRelacionado?.slug)
+  .sort((a, b) => Number(b.data.categoria === categoria) - Number(a.data.categoria === categoria))
+  .slice(0, 3);
 ---
 
 <BaseLayout
@@ -123,6 +139,24 @@ const ogProdutoUrl = imageMetadata && !imageMetadata.src.endsWith('.svg') ? imag
               <p class="produto-descricao">{description}</p>
             </section>
 
+            {reviewRelacionado && (
+              <section class="produto-review-box" aria-labelledby="review-box-titulo">
+                <div class="review-box-topo">
+                  <span class="review-box-selo">✓ Análise completa disponível</span>
+                  {reviewRelacionado.data.avaliacao && (
+                    <span class="review-box-nota">
+                      ★ {reviewRelacionado.data.avaliacao.toFixed(1).replace('.', ',')} / 5
+                    </span>
+                  )}
+                </div>
+                <h2 id="review-box-titulo">{reviewRelacionado.data.title}</h2>
+                <p>{reviewRelacionado.data.description}</p>
+                <a href={`/reviews/${reviewRelacionado.slug}/`} class="review-box-cta">
+                  Ler review completo (prós, contras e veredito) →
+                </a>
+              </section>
+            )}
+
             <div class="produto-transparencia">
               <p>Ao clicar em um botão de loja, você será direcionado ao site do Mercado Livre ou da Shopee. O Guia do Desconto pode receber uma comissão — sem custo adicional para você.</p>
             </div>
@@ -130,6 +164,12 @@ const ogProdutoUrl = imageMetadata && !imageMetadata.src.endsWith('.svg') ? imag
         </div>
       </div>
     </article>
+
+    <ContinueExplorando
+      categoriaAtual={categoria}
+      produtos={outrosProdutos}
+      reviews={outrosReviews}
+    />
   </main>
 
   <BarraCompraMobile preco={precoMedio} linkMl={linkMl} linkShopee={linkShopee} />
@@ -374,6 +414,78 @@ const ogProdutoUrl = imageMetadata && !imageMetadata.src.endsWith('.svg') ? imag
     line-height: 1.7;
     margin: 0;
     white-space: pre-line;
+  }
+
+  .produto-review-box {
+    background: #f0fdf4;
+    border: 1px solid #a7f3d0;
+    border-left: 4px solid var(--color-success);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .review-box-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+  }
+
+  .review-box-selo {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #047857;
+    background: #dcfce7;
+    border: 1px solid #86efac;
+    padding: 0.2rem 0.6rem;
+    border-radius: var(--radius-full);
+  }
+
+  .review-box-nota {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #b45309;
+  }
+
+  .produto-review-box h2 {
+    font-size: 1.125rem;
+    margin: 0;
+    color: var(--color-text);
+  }
+
+  .produto-review-box p {
+    margin: 0;
+    font-size: 0.9375rem;
+    color: var(--color-text-muted);
+    line-height: 1.55;
+  }
+
+  .review-box-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    min-height: 44px;
+    padding: 0.625rem 1.125rem;
+    background: var(--color-success);
+    color: #ffffff;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: background 0.15s ease, transform 0.15s ease;
+  }
+
+  .review-box-cta:hover {
+    background: #047857;
+    color: #ffffff;
+    transform: translateY(-1px);
   }
 
   .sem-oferta {

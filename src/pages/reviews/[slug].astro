@@ -5,8 +5,9 @@ import Footer from '../../components/Footer.astro';
 import BadgeLoja from '../../components/BadgeLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import BannerGrupoOfertas from '../../components/BannerGrupoOfertas.astro';
+import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto } from '../../data/site';
 
 // Generate static paths for all reviews
 export async function getStaticPaths() {
@@ -57,6 +58,21 @@ const resolveImagemValida = (caminho?: string) => (!caminho || caminho.includes(
 const imagemPrincipalUrl = resolveImagemValida(imagensArray[0]) || resolveImagemValida(imagemFundo) || '/og-default.jpg';
 const imagemFundoUrl = resolveImagemValida(imagemFundo);
 const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find((u) => u && !u.endsWith('.svg')) || '/og-default.jpg';
+
+const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicado(data));
+const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+
+const produtoRelacionado = todosProdutos.find((p) => mesmoProduto(p.data, review.data));
+
+const outrosReviews = todosReviews
+  .filter((r) => r.slug !== review.slug)
+  .sort((a, b) => Number(b.data.categoria === categoria) - Number(a.data.categoria === categoria))
+  .slice(0, 3);
+
+const outrosProdutos = todosProdutos
+  .filter((p) => p.slug !== produtoRelacionado?.slug)
+  .sort((a, b) => Number(b.data.categoria === categoria) - Number(a.data.categoria === categoria))
+  .slice(0, 3);
 ---
 
 <BaseLayout
@@ -344,6 +360,13 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                     </>
                   )}
                 </dl>
+                {produtoRelacionado && (
+                  <div class="ficha-vitrine-link">
+                    <a href={`/produtos/${produtoRelacionado.slug}/`} class="btn-vitrine-vinculo">
+                      Ver ficha e detalhes na Vitrine →
+                    </a>
+                  </div>
+                )}
               </section>
             </div>
 
@@ -367,6 +390,11 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
                   >Ver oferta na Shopee ↗</a>
                 )}
                 {!temMl && !temShopee && <p class="sem-oferta">Ofertas em breve para este produto.</p>}
+                {produtoRelacionado && (
+                  <a href={`/produtos/${produtoRelacionado.slug}/`} class="sidebar-vitrine-link">
+                    Ver produto na Vitrine →
+                  </a>
+                )}
                 <p class="preco-aviso">Preços e estoque sujeitos a alteração sem aviso prévio.</p>
               </div>
 
@@ -408,6 +436,12 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
         </div>
       </section>
     </article>
+
+    <ContinueExplorando
+      categoriaAtual={categoria}
+      reviews={outrosReviews}
+      produtos={outrosProdutos}
+    />
   </main>
 
   <BarraCompraMobile preco={precoAtual} linkMl={linkMl} linkShopee={linkShopee} />
@@ -1126,6 +1160,52 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
   .info-lista dd {
     color: var(--color-text);
     font-weight: 600;
+  }
+
+  .ficha-vitrine-link {
+    margin-top: var(--space-5);
+  }
+
+  .btn-vitrine-vinculo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.625rem 1.125rem;
+    border-radius: var(--radius-md);
+    border: 1px solid #fdba74;
+    background: #fff7ed;
+    color: #c2410c;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .btn-vitrine-vinculo:hover {
+    background: #ffedd5;
+    border-color: var(--color-primary);
+    color: #9a3412;
+    transform: translateY(-1px);
+  }
+
+  .sidebar-vitrine-link {
+    display: block;
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-md);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    text-decoration: none;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .sidebar-vitrine-link:hover {
+    background: #ffedd5;
+    color: var(--color-primary-hover);
   }
 
   /* Sidebar */
