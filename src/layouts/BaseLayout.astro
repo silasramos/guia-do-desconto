@@ -62,30 +62,31 @@ const imageUrl = ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`;
 
 <style is:global>
   :root {
-    /* Tema escuro profissional */
-    --color-bg: #0b1220;
-    --color-card: #131824;
-    --color-text: #f1f5f9;
-    --color-text-muted: #94a3b8;
+    /* Opção A — Vitrine Clara de Ofertas (alto contraste e leitura fácil) */
+    --color-bg: #f8fafc;
+    --color-card: #ffffff;
+    --color-text: #0f172a;
+    --color-text-muted: #475569;
     --color-text-light: #64748b;
-    --color-primary: #f97316;
-    --color-primary-hover: #fb923c;
-    --color-primary-active: #ea580c;
-    --color-badge-ml-bg: #fde047;
-    --color-badge-ml-text: #0b1220;
-    --color-badge-shopee-bg: #f97316;
+    --color-primary: #ea580c;
+    --color-primary-hover: #c2410c;
+    --color-primary-active: #9a3412;
+    --color-success: #059669;
+    --color-badge-ml-bg: #ffe600;
+    --color-badge-ml-text: #0f172a;
+    --color-badge-shopee-bg: #d9381e;
     --color-badge-shopee-text: #ffffff;
-    --color-border: rgba(255, 255, 255, 0.08);
-    --color-border-hover: rgba(255, 255, 255, 0.15);
-    --color-focus: #f97316;
-    --color-filter-inactive-bg: #1e293b;
-    --color-filter-inactive-text: #e2e8f0;
+    --color-border: #e2e8f0;
+    --color-border-hover: #cbd5e1;
+    --color-focus: #ea580c;
+    --color-filter-inactive-bg: #ffffff;
+    --color-filter-inactive-text: #334155;
 
-    /* Sombras */
-    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
-    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
-    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.3);
-    --shadow-card: 0 4px 12px -2px rgb(0 0 0 / 0.3);
+    /* Sombras suaves para vitrine clara */
+    --shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.06);
+    --shadow-md: 0 4px 10px -2px rgb(15 23 42 / 0.08), 0 2px 4px -2px rgb(15 23 42 / 0.05);
+    --shadow-lg: 0 12px 24px -4px rgb(15 23 42 / 0.10), 0 4px 8px -4px rgb(15 23 42 / 0.06);
+    --shadow-card: 0 6px 18px -4px rgb(15 23 42 / 0.09);
 
     /* Tipografia */
     --font-sans: 'Inter', system-ui, -apple-system, sans-serif;

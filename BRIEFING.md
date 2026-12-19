@@ -14,8 +14,8 @@
 - **Conteúdo real já cadastrado:** Cafeteira Elétrica Oster OCAF300 Inox (`item-1.md` e `review-1.md`, com fotos `.webp` e links reais Mercado Livre e Shopee)
 
 ## 3. Contatos, Redes e Identidade Visual
-- **Logo gráfico:** não informado (atualmente em texto; será adicionado ícone vetorial na Mudança 5)
+- **Logo gráfico:** ícone vetorial próprio (lâmpada de achado com check) ao lado do nome no cabeçalho, rodapé e favicon
 - **Link de Grupo VIP (WhatsApp / Telegram):** não informado
 - **Redes sociais (Instagram / YouTube / TikTok):** não informado
 - **E-mail de contato:** não informado
-- **Direção visual atual:** Tema escuro (`#0b1220` / `#131824`) com destaque laranja (`#f97316`), caixas brancas (`#ffffff`) nas fotos de produtos e cores oficiais nos botões de lojas (`#FFE600` Mercado Livre e `#EE4D2D` Shopee). Direção definitiva (Tema Claro vs. Escuro refinado) será confirmada na Mudança 6.
+- **Direção visual escolhida:** **Opção A — Vitrine Clara de Ofertas** (fundo gelo `#F8FAFC`, cards brancos `#FFFFFF`, bordas `#E2E8F0`, textos escuros `#0F172A`, marca laranja `#EA580C`, selos de destaque/aprovação em verde `#059669` e botões oficiais `#FFE600` Mercado Livre e `#D9381E`/`#EE4D2D` Shopee, fonte Inter).
