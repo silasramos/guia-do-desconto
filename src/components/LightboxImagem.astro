@@ -1,0 +1,260 @@
+---
+// Modal leve de ampliação de imagem (lightbox) para páginas de Produto e Review.
+// Elementos que disparam o zoom usam os atributos: data-zoom-src e data-zoom-alt.
+---
+
+<div
+  id="gd-lightbox"
+  class="gd-lightbox"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Visualização ampliada da imagem"
+  hidden
+>
+  <button
+    type="button"
+    id="gd-lightbox-close"
+    class="gd-lightbox-close"
+    aria-label="Fechar imagem ampliada"
+  >
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+      <path d="M18 6L6 18M6 6l12 12" />
+    </svg>
+  </button>
+
+  <div class="gd-lightbox-stage" id="gd-lightbox-stage">
+    <div class="gd-lightbox-frame" id="gd-lightbox-frame">
+      <img id="gd-lightbox-img" src="" alt="" />
+    </div>
+    <p id="gd-lightbox-caption" class="gd-lightbox-caption"></p>
+    <span class="gd-lightbox-hint">Toque na foto para aproximar mais • Esc ou clique fora para fechar</span>
+  </div>
+</div>
+
+<script is:inline>
+  document.addEventListener('DOMContentLoaded', () => {
+    const modal = document.getElementById('gd-lightbox');
+    const closeBtn = document.getElementById('gd-lightbox-close');
+    const stage = document.getElementById('gd-lightbox-stage');
+    const frame = document.getElementById('gd-lightbox-frame');
+    const img = document.getElementById('gd-lightbox-img');
+    const caption = document.getElementById('gd-lightbox-caption');
+    if (!modal || !closeBtn || !stage || !frame || !img || !caption) return;
+
+    let ultimoGatilho = null;
+
+    const fecharLightbox = () => {
+      if (modal.hidden) return;
+      modal.hidden = true;
+      modal.classList.remove('aberto');
+      frame.classList.remove('zoom-extra');
+      document.body.style.overflow = '';
+      if (ultimoGatilho instanceof HTMLElement) {
+        ultimoGatilho.focus();
+      }
+      ultimoGatilho = null;
+    };
+
+    const abrirLightbox = (src, alt, gatilho) => {
+      if (!src) return;
+      ultimoGatilho = gatilho || null;
+      img.src = src;
+      img.alt = alt || '';
+      caption.textContent = alt || '';
+      caption.hidden = !alt;
+      frame.classList.remove('zoom-extra');
+      modal.hidden = false;
+      requestAnimationFrame(() => {
+        modal.classList.add('aberto');
+      });
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    };
+
+    document.addEventListener('click', (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const trigger = target.closest('[data-zoom-src]');
+      if (!trigger) return;
+
+      const src = trigger.getAttribute('data-zoom-src') || '';
+      const alt = trigger.getAttribute('data-zoom-alt') || '';
+      abrirLightbox(src, alt, trigger);
+    });
+
+    frame.addEventListener('click', (event) => {
+      event.stopPropagation();
+      frame.classList.toggle('zoom-extra');
+    });
+
+    closeBtn.addEventListener('click', fecharLightbox);
+
+    modal.addEventListener('click', (event) => {
+      if (event.target === modal || event.target === stage) {
+        fecharLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !modal.hidden) {
+        fecharLightbox();
+      }
+    });
+  });
+</script>
+
+<style>
+  .gd-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(15, 23, 42, 0.88);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .gd-lightbox.aberto {
+    opacity: 1;
+  }
+
+  .gd-lightbox-close {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 10002;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-full);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(15, 23, 42, 0.85);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .gd-lightbox-close:hover {
+    background: var(--color-primary);
+    transform: scale(1.05);
+  }
+
+  .gd-lightbox-close:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+  }
+
+  .gd-lightbox-stage {
+    width: 100%;
+    max-width: 920px;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .gd-lightbox-frame {
+    background: #ffffff;
+    border-radius: var(--radius-xl);
+    padding: 0.75rem;
+    max-width: 100%;
+    max-height: calc(92vh - 4.5rem);
+    overflow: auto;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+    cursor: zoom-in;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .gd-lightbox-frame img {
+    display: block;
+    max-width: 100%;
+    max-height: calc(92vh - 6rem);
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+    transform-origin: center center;
+  }
+
+  .gd-lightbox-frame.zoom-extra {
+    cursor: zoom-out;
+  }
+
+  .gd-lightbox-frame.zoom-extra img {
+    transform: scale(1.6);
+  }
+
+  .gd-lightbox-caption {
+    margin: 0;
+    color: #f8fafc;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-align: center;
+    max-width: 720px;
+  }
+
+  .gd-lightbox-hint {
+    color: #cbd5e1;
+    font-size: 0.75rem;
+    text-align: center;
+  }
+
+  :global(.imagem-zoom-gatilho) {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: zoom-in;
+  }
+
+  :global(.imagem-zoom-gatilho img) {
+    transition: transform 0.25s ease;
+  }
+
+  :global(.imagem-zoom-gatilho:hover img) {
+    transform: scale(1.03);
+  }
+
+  :global(.imagem-zoom-gatilho:focus-visible) {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 3px;
+    border-radius: var(--radius-lg);
+  }
+
+  :global(.imagem-zoom-badge) {
+    position: absolute;
+    right: 0.5rem;
+    bottom: 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3125rem;
+    padding: 0.3125rem 0.625rem;
+    border-radius: var(--radius-full);
+    background: rgba(15, 23, 42, 0.76);
+    color: #ffffff;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 600;
+    pointer-events: none;
+    backdrop-filter: blur(2px);
+    transition: background-color 0.15s ease;
+  }
+
+  :global(.imagem-zoom-gatilho:hover .imagem-zoom-badge) {
+    background: var(--color-primary);
+  }
+</style>

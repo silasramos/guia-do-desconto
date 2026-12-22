@@ -7,6 +7,7 @@ import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import BannerGrupoOfertas from '../../components/BannerGrupoOfertas.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import CupomBadge from '../../components/CupomBadge.astro';
+import LightboxImagem from '../../components/LightboxImagem.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
 import { obterMelhorCupom } from '../../utils/cupons';
@@ -149,7 +150,24 @@ const outrosProdutos = todosProdutos
         <div class="container">
           <div class="hero-grid">
             <div class="hero-imagem">
-              <img src={imagemPrincipalUrl} alt={title} width="800" height="400" loading="eager" />
+              <button
+                type="button"
+                class="imagem-zoom-gatilho"
+                data-zoom-src={imagemPrincipalUrl}
+                data-zoom-alt={title}
+                aria-label={`Ampliar imagem de ${title}`}
+              >
+                <img src={imagemPrincipalUrl} alt={title} width="800" height="400" loading="eager" />
+                <span class="imagem-zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    <line x1="11" y1="8" x2="11" y2="14" />
+                    <line x1="8" y1="11" x2="14" y2="11" />
+                  </svg>
+                  Ampliar
+                </span>
+              </button>
             </div>
             <div class="hero-info">
               <div class="review-meta">
@@ -464,6 +482,7 @@ const outrosProdutos = todosProdutos
   </main>
 
   <BarraCompraMobile preco={precoAtual} linkMl={linkMl} linkShopee={linkShopeeFinal} />
+  <LightboxImagem />
   <Footer />
 
   <script is:inline>
