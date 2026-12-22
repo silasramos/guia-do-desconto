@@ -20,3 +20,4 @@
 - 2026-12-22: Compactação do Hero na Home (`src/pages/index.astro`) e movimentação dos 3 selos de confiança para acima do rodapé, destacando a Vitrine de Achados acima da dobra no desktop e celular.
 - 2026-12-22: Normalização automática de links da Shopee (`normalizarLinkShopee` em `src/data/site.ts`) convertendo `/product/{shop}/{item}` para `/product-i.{shop}.{item}` para abrir o anúncio direto no celular sem perder o código de afiliado.
 - 2026-12-22: Importação dos 5 produtos inéditos e reviews completos do lote `2026-12-22_12-52-08` (pulando 3 itens repetidos) + melhoria na trava anti-repetição do robô (`C:\Robo-Guia-Do-Desconto\buscar_ofertas.py`) por similaridade de título.
+- 2026-12-22: Importação dos 7 produtos mais bem avaliados e reviews completos do lote `2026-12-22_13-26-33` (pulando a Parafusadeira Bomvink de nota 4,10).
