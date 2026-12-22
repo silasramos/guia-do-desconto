@@ -9,11 +9,14 @@ import SectionHeader from '../components/SectionHeader.astro';
 import Botao from '../components/Botao.astro';
 import BannerGrupoOfertas from '../components/BannerGrupoOfertas.astro';
 import SelosConfianca from '../components/SelosConfianca.astro';
+import CardCupom from '../components/CardCupom.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado } from '../data/site';
+import { listarCuponsValidos } from '../utils/cupons';
 
 const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
 const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+const cuponsAtivos = listarCuponsValidos();
 ---
 
 <BaseLayout
@@ -115,6 +118,23 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
         <Botao href="/reviews/" variant="primary" fullWidth>Ver Todos os Reviews</Botao>
       </div>
     </section>
+
+    {cuponsAtivos.length > 0 && (
+      <section class="section secao-cupons" aria-label="Cupons de desconto ativos">
+        <div class="container">
+          <SectionHeader
+            titulo="Cupons Ativos Hoje"
+            subtitulo="Copie o código compatível e aplique no carrinho da loja"
+          />
+          <div class="cupons-home-grid">
+            {cuponsAtivos.slice(0, 3).map((cupom) => (
+              <CardCupom cupom={cupom} />
+            ))}
+          </div>
+          <Botao href="/cupons/" variant="outline" fullWidth>Ver Todos os Cupons</Botao>
+        </div>
+      </section>
+    )}
 
     <section class="section secao-grupo">
       <div class="container">
@@ -371,6 +391,13 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
     gap: var(--space-6);
     margin-bottom: var(--space-8);
+  }
+
+  .cupons-home-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
   }
 
   /* Transparência */

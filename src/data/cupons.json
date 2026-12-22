@@ -1,0 +1,90 @@
+[
+  {
+    "id": "cupom-shopee-casa-20",
+    "codigo": "EXEMPLOCASA20",
+    "loja": "shopee",
+    "categoria": "Casa & Cozinha",
+    "valor_minimo": 100,
+    "desconto": "R$ 20 OFF",
+    "descricao": "Cupom de exemplo para itens de Casa & Cozinha acima de R$ 100 na Shopee (substitua pelo código real da campanha).",
+    "validade": "2026-12-31",
+    "ativo": true
+  },
+  {
+    "id": "cupom-ml-eletronicos-10",
+    "codigo": "EXEMPLOML10",
+    "loja": "mercadolivre",
+    "categoria": "Eletrônicos & Acessórios",
+    "valor_minimo": 75,
+    "desconto": "10% OFF",
+    "descricao": "Cupom de exemplo para Eletrônicos acima de R$ 75 no Mercado Livre (substitua pelo código real da campanha).",
+    "validade": "2026-12-31",
+    "ativo": true
+  },
+  {
+    "id": "cupom-shopee-celulares-80",
+    "codigo": "EXEMPLOCEL80",
+    "loja": "shopee",
+    "categoria": "Celulares",
+    "valor_minimo": 800,
+    "desconto": "R$ 80 OFF",
+    "descricao": "Cupom de exemplo para smartphones a partir de R$ 800 na Shopee (substitua pelo código real da campanha).",
+    "validade": "2026-12-31",
+    "ativo": true
+  },
+  {
+    "id": "cupom-ml-geral-25",
+    "codigo": "EXEMPLOTODOS25",
+    "loja": "mercadolivre",
+    "categoria": "Todas",
+    "valor_minimo": 150,
+    "desconto": "R$ 25 OFF",
+    "descricao": "Cupom de exemplo válido em todas as categorias acima de R$ 150 no Mercado Livre (substitua pelo código real).",
+    "validade": "2026-12-31",
+    "ativo": true
+  },
+  {
+    "id": "cupom-shopee-ferramentas-12",
+    "codigo": "EXEMPLOFERR12",
+    "loja": "shopee",
+    "categoria": "Ferramentas",
+    "valor_minimo": 120,
+    "desconto": "12% OFF",
+    "descricao": "Cupom de exemplo para ferramentas acima de R$ 120 na Shopee (substitua pelo código real da campanha).",
+    "validade": "2026-12-31",
+    "ativo": true
+  },
+  {
+    "id": "cupom-shopee-utilidades-15",
+    "codigo": "EXEMPLOUTIL15",
+    "loja": "shopee",
+    "categoria": "Utilidades",
+    "valor_minimo": 90,
+    "desconto": "R$ 15 OFF",
+    "descricao": "Cupom de exemplo para utilidades domésticas acima de R$ 90 na Shopee (substitua pelo código real).",
+    "validade": "2026-12-31",
+    "ativo": true
+  },
+  {
+    "id": "cupom-expirado-teste",
+    "codigo": "VENCIDO50",
+    "loja": "shopee",
+    "categoria": "Todas",
+    "valor_minimo": 50,
+    "desconto": "R$ 50 OFF",
+    "descricao": "Exemplo de cupom vencido (não deve aparecer no site).",
+    "validade": "2026-12-01",
+    "ativo": true
+  },
+  {
+    "id": "cupom-inativo-teste",
+    "codigo": "INATIVO30",
+    "loja": "mercadolivre",
+    "categoria": "Todas",
+    "valor_minimo": 50,
+    "desconto": "R$ 30 OFF",
+    "descricao": "Exemplo de cupom desativado (não deve aparecer no site).",
+    "validade": "2026-12-31",
+    "ativo": false
+  }
+]

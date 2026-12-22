@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import CardCupom from '../../components/CardCupom.astro';
+import Botao from '../../components/Botao.astro';
+import { listarCuponsValidos } from '../../utils/cupons';
+
+const cuponsValidos = listarCuponsValidos();
+---
+
+<BaseLayout
+  title="Cupons de Desconto — Guia dos Descontos"
+  description="Lista atualizada de cupons ativos e válidos da Shopee e do Mercado Livre para economizar nas compras online."
+  canonicalURL="/cupons/"
+>
+  <Header currentPage="cupons" />
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Cupons de Desconto</h1>
+        <p>Códigos ativos e dentro da validade para aplicar no carrinho da Shopee e do Mercado Livre</p>
+      </div>
+    </section>
+
+    <section class="section cupons-page">
+      <div class="container">
+        {cuponsValidos.length > 0 ? (
+          <>
+            <div class="cupons-filtros" role="group" aria-label="Filtrar cupons por loja">
+              <button type="button" class="cupom-filtro-btn active" data-loja-filter="todas" aria-pressed="true">
+                Todas as lojas ({cuponsValidos.length})
+              </button>
+              <button type="button" class="cupom-filtro-btn" data-loja-filter="mercadolivre" aria-pressed="false">
+                Mercado Livre
+              </button>
+              <button type="button" class="cupom-filtro-btn" data-loja-filter="shopee" aria-pressed="false">
+                Shopee
+              </button>
+            </div>
+
+            <div class="cupons-grid" id="cupons-grid">
+              {cuponsValidos.map((cupom) => (
+                <CardCupom cupom={cupom} />
+              ))}
+            </div>
+
+            <div id="cupons-vazio" class="cupons-vazio" hidden>
+              <p>Nenhum cupom ativo encontrado para esta loja no momento.</p>
+            </div>
+          </>
+        ) : (
+          <div class="cupons-vazio">
+            <p>Nenhum cupom ativo no momento. Volte em breve ou confira os produtos em oferta na Vitrine.</p>
+            <Botao href="/#vitrine" variant="primary" size="sm">Ver Vitrine de Achados</Botao>
+          </div>
+        )}
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+
+  <script is:inline>
+    document.addEventListener('DOMContentLoaded', () => {
+      const botoes = document.querySelectorAll('.cupom-filtro-btn');
+      const cards = document.querySelectorAll('#cupons-grid .card-cupom');
+      const vazio = document.getElementById('cupons-vazio');
+      if (!botoes.length || !vazio) return;
+
+      botoes.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const loja = btn.getAttribute('data-loja-filter') || 'todas';
+
+          botoes.forEach((b) => {
+            const ativo = b === btn;
+            b.classList.toggle('active', ativo);
+            b.setAttribute('aria-pressed', ativo.toString());
+          });
+
+          let visiveis = 0;
+          cards.forEach((card) => {
+            const match = loja === 'todas' || card.getAttribute('data-loja') === loja;
+            card.style.display = match ? '' : 'none';
+            if (match) visiveis++;
+          });
+
+          vazio.hidden = visiveis > 0;
+        });
+      });
+    });
+  </script>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: var(--space-10) 0 var(--space-6);
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .page-hero h1 {
+    margin-bottom: var(--space-3);
+  }
+
+  .page-hero p {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .cupons-page {
+    padding: var(--space-8) 0 var(--space-12);
+  }
+
+  .cupons-filtros {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: var(--space-6);
+  }
+
+  .cupom-filtro-btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-border);
+    background: var(--color-card);
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .cupom-filtro-btn:hover {
+    border-color: var(--color-border-hover);
+    color: var(--color-text);
+  }
+
+  .cupom-filtro-btn.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #ffffff;
+  }
+
+  .cupons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+    gap: var(--space-6);
+  }
+
+  .cupons-vazio {
+    text-align: center;
+    padding: var(--space-8);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    color: var(--color-text-muted);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-4);
+  }
+
+  .cupons-vazio p {
+    margin: 0;
+  }
+</style>

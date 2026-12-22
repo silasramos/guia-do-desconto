@@ -6,8 +6,10 @@ import BadgeLoja from '../../components/BadgeLoja.astro';
 import BotoesLoja from '../../components/BotoesLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
+import CupomBadge from '../../components/CupomBadge.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
+import { obterMelhorCupom } from '../../utils/cupons';
 
 export async function getStaticPaths() {
   const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
@@ -27,6 +29,16 @@ const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 const temMl = linkAfiliadoValido(linkMl);
 const temShopee = linkAfiliadoValido(linkShopeeFinal);
 const temAlgumLink = temMl || temShopee;
+const lojasDisponiveis = [
+  ...(temMl ? (['mercadolivre'] as const) : []),
+  ...(temShopee ? (['shopee'] as const) : []),
+];
+const melhorCupom = obterMelhorCupom({
+  loja,
+  lojasDisponiveis,
+  categoria,
+  preco: precoMedio,
+});
 
 const site = siteConfig.url;
 
@@ -115,6 +127,7 @@ const outrosReviews = todosReviews
             )}
 
             <div class="produto-ctas-bloco">
+              <CupomBadge cupom={melhorCupom} />
               <div class="produto-ctas">
                 {temAlgumLink ? (
                   <BotoesLoja linkMl={linkMl} linkShopee={linkShopeeFinal} />

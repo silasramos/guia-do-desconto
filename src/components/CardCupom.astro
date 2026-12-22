@@ -1,0 +1,190 @@
+---
+import { formatarMoeda } from '../data/site';
+import { formatarValidadeCupom, type Cupom } from '../utils/cupons';
+
+interface Props {
+  cupom: Cupom;
+}
+
+const { cupom } = Astro.props;
+
+const isMl = cupom.loja === 'mercadolivre';
+const nomeLoja = isMl ? 'Mercado Livre' : 'Shopee';
+---
+
+<article class="card-cupom" data-loja={cupom.loja} data-cupom-validade={cupom.validade}>
+  <div class="card-cupom-topo">
+    <span class={`cupom-loja-badge ${isMl ? 'cupom-loja-badge--ml' : 'cupom-loja-badge--shopee'}`}>
+      {nomeLoja}
+    </span>
+    <span class="cupom-valor-badge">{cupom.desconto}</span>
+  </div>
+
+  <div class="card-cupom-meta">
+    <span class="cupom-categoria">{cupom.categoria}</span>
+    <span aria-hidden="true">•</span>
+    <span>
+      {cupom.valor_minimo > 0
+        ? `Mínimo ${formatarMoeda(cupom.valor_minimo)}`
+        : 'Sem valor mínimo'}
+    </span>
+  </div>
+
+  <p class="card-cupom-desc">{cupom.descricao}</p>
+
+  <div class="card-cupom-rodape">
+    <div class="card-cupom-codigo-box">
+      <code class="card-cupom-codigo">{cupom.codigo}</code>
+      <button
+        type="button"
+        class="card-cupom-copiar"
+        data-copy-code={cupom.codigo}
+        aria-label={`Copiar código do cupom ${cupom.codigo}`}
+      >
+        Copiar
+      </button>
+    </div>
+    <span class="card-cupom-validade">Válido até {formatarValidadeCupom(cupom.validade)}</span>
+  </div>
+</article>
+
+<style>
+  .card-cupom {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-top: 3px solid var(--color-primary);
+    border-radius: var(--radius-xl);
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .card-cupom:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .card-cupom-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .cupom-loja-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.625rem;
+    border-radius: var(--radius-sm);
+  }
+
+  .cupom-loja-badge--ml {
+    background: var(--color-badge-ml-bg);
+    color: var(--color-badge-ml-text);
+  }
+
+  .cupom-loja-badge--shopee {
+    background: var(--color-badge-shopee-bg);
+    color: var(--color-badge-shopee-text);
+  }
+
+  .cupom-valor-badge {
+    font-size: 0.875rem;
+    font-weight: 800;
+    color: #047857;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    padding: 0.25rem 0.625rem;
+    border-radius: var(--radius-full);
+  }
+
+  .card-cupom-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.4375rem;
+    flex-wrap: wrap;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+  }
+
+  .cupom-categoria {
+    color: var(--color-text);
+  }
+
+  .card-cupom-desc {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+    flex: 1;
+  }
+
+  .card-cupom-rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px dashed var(--color-border-hover);
+  }
+
+  .card-cupom-codigo-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.375rem 0.5rem;
+    background: #fffbeb;
+    border: 1px dashed #d97706;
+    border-radius: var(--radius-md);
+  }
+
+  .card-cupom-codigo {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.875rem;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: 0.04em;
+    user-select: all;
+    overflow-wrap: anywhere;
+  }
+
+  .card-cupom-copiar {
+    padding: 0.375rem 0.75rem;
+    border: 1px solid #b45309;
+    background: #ffffff;
+    color: #92400e;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .card-cupom-copiar:hover {
+    background: #b45309;
+    color: #ffffff;
+  }
+
+  .card-cupom-copiar.copiado {
+    background: var(--color-success);
+    border-color: var(--color-success);
+    color: #ffffff;
+  }
+
+  .card-cupom-copiar:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  .card-cupom-validade {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+    text-align: right;
+  }
+</style>

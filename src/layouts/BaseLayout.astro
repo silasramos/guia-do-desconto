@@ -59,6 +59,60 @@ const imageUrl = ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`;
   <body>
     <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
     <slot />
+    <script is:inline>
+      document.addEventListener('DOMContentLoaded', () => {
+        // Oculta no navegador qualquer cupom que vença após o build estático
+        const hoje = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'America/Sao_Paulo',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit',
+        }).format(new Date());
+
+        document.querySelectorAll('[data-cupom-validade]').forEach((el) => {
+          const validade = el.getAttribute('data-cupom-validade') || '';
+          if (validade && validade < hoje) {
+            el.remove();
+          }
+        });
+
+        // Botão rápido "Copiar" para códigos de cupom
+        document.addEventListener('click', async (event) => {
+          const target = event.target;
+          if (!(target instanceof Element)) return;
+          const btn = target.closest('[data-copy-code]');
+          if (!(btn instanceof HTMLButtonElement)) return;
+
+          const codigo = btn.getAttribute('data-copy-code') || '';
+          if (!codigo) return;
+
+          try {
+            if (navigator.clipboard && window.isSecureContext) {
+              await navigator.clipboard.writeText(codigo);
+            } else {
+              const input = document.createElement('input');
+              input.value = codigo;
+              input.style.position = 'fixed';
+              input.style.opacity = '0';
+              document.body.appendChild(input);
+              input.select();
+              document.execCommand('copy');
+              input.remove();
+            }
+            const textoOriginal = btn.dataset.originalLabel || btn.textContent || 'Copiar';
+            btn.dataset.originalLabel = textoOriginal;
+            btn.textContent = 'Copiado!';
+            btn.classList.add('copiado');
+            window.setTimeout(() => {
+              btn.textContent = textoOriginal;
+              btn.classList.remove('copiado');
+            }, 2000);
+          } catch {
+            // Silencioso caso o navegador bloqueie área de transferência
+          }
+        });
+      });
+    </script>
   </body>
 </html>
 

@@ -1,6 +1,8 @@
 ---
 import { Image } from 'astro:assets';
 import { formatarMoeda, linkAfiliadoValido, normalizarLinkShopee } from '../data/site';
+import { obterMelhorCupom } from '../utils/cupons';
+import CupomBadge from './CupomBadge.astro';
 
 interface Props {
   title: string;
@@ -39,6 +41,16 @@ const urlProduto = slug ? `/produtos/${slug}/` : undefined;
 const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 const temMl = linkAfiliadoValido(linkMl);
 const temShopee = linkAfiliadoValido(linkShopeeFinal);
+const lojasDisponiveis = [
+  ...(temMl ? (['mercadolivre'] as const) : []),
+  ...(temShopee ? (['shopee'] as const) : []),
+];
+const melhorCupom = obterMelhorCupom({
+  loja,
+  lojasDisponiveis,
+  categoria,
+  preco: precoMedio,
+});
 
 const lojaBadge = {
   mercadolivre: { label: 'Mercado Livre', bg: 'var(--color-badge-ml-bg)', color: 'var(--color-badge-ml-text)' },
@@ -112,6 +124,8 @@ const textoBusca = [title, description, categoria, loja, ...(tags || [])].join('
         <span class="card-preco">{formatarMoeda(precoMedio)} {unidade && `(${unidade})`}</span>
       )}
     </div>
+
+    <CupomBadge cupom={melhorCupom} compacto />
 
     <div class="card-botoes">
       {temMl && (

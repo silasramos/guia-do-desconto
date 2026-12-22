@@ -6,8 +6,10 @@ import BadgeLoja from '../../components/BadgeLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import BannerGrupoOfertas from '../../components/BannerGrupoOfertas.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
+import CupomBadge from '../../components/CupomBadge.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
+import { obterMelhorCupom } from '../../utils/cupons';
 
 // Generate static paths for all reviews
 export async function getStaticPaths() {
@@ -32,6 +34,16 @@ const estrelasCheias = Math.floor(estrelas);
 const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 const temMl = linkAfiliadoValido(linkMl);
 const temShopee = linkAfiliadoValido(linkShopeeFinal);
+const lojasDisponiveis = [
+  ...(temMl ? (['mercadolivre'] as const) : []),
+  ...(temShopee ? (['shopee'] as const) : []),
+];
+const melhorCupom = obterMelhorCupom({
+  loja: temMl ? 'mercadolivre' : 'shopee',
+  lojasDisponiveis,
+  categoria,
+  preco: precoAtual,
+});
 const temProsContras = Boolean((pros && pros.length > 0) || (contras && contras.length > 0));
 const temArtigo = Boolean(review.body && review.body.trim().length > 0);
 const topicosArtigo = (headings || []).filter((h: { depth: number; slug: string; text: string }) => h.depth === 2);
@@ -167,6 +179,12 @@ const outrosProdutos = todosProdutos
                 )}
                 <span class="preco-aviso">Preço sujeito a alteração. Confira no site da loja.</span>
               </div>
+
+              {melhorCupom && (
+                <div class="hero-cupom">
+                  <CupomBadge cupom={melhorCupom} />
+                </div>
+              )}
 
               <div class="hero-botoes">
                 {temMl && (
@@ -543,6 +561,12 @@ const outrosProdutos = todosProdutos
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .hero-cupom {
+    margin-top: var(--space-4);
+    width: 100%;
+    max-width: 460px;
   }
 
   .hero-botoes {

@@ -1,0 +1,140 @@
+---
+import { formatarValidadeCupom, type Cupom } from '../utils/cupons';
+
+interface Props {
+  cupom: Cupom | null;
+  compacto?: boolean;
+}
+
+const { cupom, compacto = false } = Astro.props;
+
+const nomeLoja = cupom?.loja === 'mercadolivre' ? 'Mercado Livre' : 'Shopee';
+const lojaCurta = cupom?.loja === 'mercadolivre' ? 'ML' : 'Shopee';
+---
+
+{cupom && (
+  <div
+    class={`cupom-badge ${compacto ? 'cupom-badge--compacto' : 'cupom-badge--detalhe'}`}
+    data-cupom-validade={cupom.validade}
+    aria-label={`Cupom ${cupom.codigo} de ${cupom.desconto} na ${nomeLoja}`}
+  >
+    <div class="cupom-badge-info">
+      <span class="cupom-desconto">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+          <line x1="7" y1="7" x2="7.01" y2="7" />
+        </svg>
+        {cupom.desconto} ({compacto ? lojaCurta : nomeLoja})
+      </span>
+      {!compacto && (
+        <span class="cupom-validade">Válido até {formatarValidadeCupom(cupom.validade)}</span>
+      )}
+    </div>
+
+    <div class="cupom-badge-acao">
+      <code class="cupom-codigo">{cupom.codigo}</code>
+      <button
+        type="button"
+        class="cupom-copiar-btn"
+        data-copy-code={cupom.codigo}
+        aria-label={`Copiar código do cupom ${cupom.codigo}`}
+      >
+        Copiar
+      </button>
+    </div>
+  </div>
+)}
+
+<style>
+  .cupom-badge {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.4375rem 0.625rem;
+    background: #fffbeb;
+    border: 1px dashed #d97706;
+    border-radius: var(--radius-md);
+    font-size: 0.75rem;
+    line-height: 1.25;
+  }
+
+  .cupom-badge--compacto {
+    flex-wrap: wrap;
+  }
+
+  .cupom-badge--detalhe {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.8125rem;
+    flex-wrap: wrap;
+  }
+
+  .cupom-badge-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    min-width: 0;
+  }
+
+  .cupom-desconto {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3125rem;
+    font-weight: 700;
+    color: #92400e;
+  }
+
+  .cupom-validade {
+    font-size: 0.75rem;
+    color: #78350f;
+  }
+
+  .cupom-badge-acao {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    margin-left: auto;
+  }
+
+  .cupom-codigo {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    color: #0f172a;
+    background: #ffffff;
+    border: 1px solid #fcd34d;
+    padding: 0.1875rem 0.4375rem;
+    border-radius: var(--radius-sm);
+    user-select: all;
+  }
+
+  .cupom-copiar-btn {
+    padding: 0.25rem 0.5625rem;
+    border: 1px solid #b45309;
+    background: #ffffff;
+    color: #92400e;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .cupom-copiar-btn:hover {
+    background: #b45309;
+    color: #ffffff;
+  }
+
+  .cupom-copiar-btn.copiado {
+    background: var(--color-success);
+    border-color: var(--color-success);
+    color: #ffffff;
+  }
+
+  .cupom-copiar-btn:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+</style>
