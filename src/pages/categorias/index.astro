@@ -3,19 +3,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado } from '../../data/site';
+import { itemPublicado, categoriasDetalhes } from '../../data/site';
 
 const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
 
-// Contar produtos por categoria
-const categorias = [
-  { id: 'casa-cozinha', label: 'Casa & Cozinha', icone: '🏠', desc: 'Utensílios, organização, eletroportáteis e itens para o dia a dia' },
-  { id: 'ferramentas', label: 'Ferramentas', icone: '🔧', desc: 'Ferramentas manuais, elétricas, medidores e acessórios para manutenção' },
-  { id: 'eletronicos', label: 'Eletrônicos', icone: '📱', desc: 'Fones, carregadores, gadgets, acessórios para celular e informática' },
-  { id: 'utilidades', label: 'Utilidades', icone: '🛠️', desc: 'Itens práticos, organizadores, reparos rápidos e soluções para a casa' },
-];
-
-const produtosPorCategoria = categorias.map(cat => ({
+const produtosPorCategoria = categoriasDetalhes.map(cat => ({
   ...cat,
   count: produtos.filter(p => p.data.categoria === cat.id).length,
 }));
@@ -23,7 +15,7 @@ const produtosPorCategoria = categorias.map(cat => ({
 
 <BaseLayout
   title="Categorias — Guia do Desconto"
-  description="Explore nossos achadinhos por categoria: Casa & Cozinha, Ferramentas, Eletrônicos, Utilidades. Produtos selecionados da Shopee e Mercado Livre."
+  description="Explore nossos achadinhos por categoria: Casa & Cozinha, Ferramentas, Eletrônicos, Celulares e Utilidades. Produtos selecionados da Shopee e Mercado Livre."
 >
   <Header currentPage="categorias" />
   <main id="main-content">

@@ -22,3 +22,4 @@
 - 2026-12-22: Importação dos 5 produtos inéditos e reviews completos do lote `2026-12-22_12-52-08` (pulando 3 itens repetidos) + melhoria na trava anti-repetição do robô (`C:\Robo-Guia-Do-Desconto\buscar_ofertas.py`) por similaridade de título.
 - 2026-12-22: Importação dos 7 produtos mais bem avaliados e reviews completos do lote `2026-12-22_13-26-33` (pulando a Parafusadeira Bomvink de nota 4,10).
 - 2026-12-22: Adição dos 13 links de afiliado do Mercado Livre (`meli.la/...`) extraídos dos arquivos `ofertas_prontas.txt` das 3 saídas nos produtos e reviews correspondentes.
+- 2026-12-22: Criação da 5ª categoria **Celulares** (`celulares`) no site (filtro, página de categoria e `.pages.yml`) e no robô (`categorias.txt` e filtro anti-capinha em `buscar_ofertas.py`).

@@ -12,7 +12,16 @@ export const categoriasMapa: Record<string, string> = {
   'ferramentas': 'Ferramentas',
   'eletronicos': 'Eletrônicos',
   'utilidades': 'Utilidades',
+  'celulares': 'Celulares',
 };
+
+export const categoriasDetalhes = [
+  { id: 'casa-cozinha', label: 'Casa & Cozinha', icone: '🏠', desc: 'Utensílios, organização, eletroportáteis e itens para o dia a dia' },
+  { id: 'ferramentas', label: 'Ferramentas', icone: '🔧', desc: 'Ferramentas manuais, elétricas, medidores e acessórios para manutenção' },
+  { id: 'eletronicos', label: 'Eletrônicos', icone: '🎧', desc: 'Fones, carregadores, gadgets, smartwatches e informática' },
+  { id: 'celulares', label: 'Celulares', icone: '📱', desc: 'Smartphones custo-benefício, aparelhos 5G e modelos mais buscados' },
+  { id: 'utilidades', label: 'Utilidades', icone: '🛠️', desc: 'Itens práticos, organizadores, reparos rápidos e soluções para a casa' },
+] as const;
 
 export function nomeCategoria(id?: string): string {
   if (!id) return '';

@@ -6,7 +6,7 @@ const produtos = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    categoria: z.enum(['casa-cozinha', 'ferramentas', 'eletronicos', 'utilidades']),
+    categoria: z.enum(['casa-cozinha', 'ferramentas', 'eletronicos', 'utilidades', 'celulares']),
     precoMedio: z.number().optional(),
     unidade: z.string().optional(),
     loja: z.enum(['mercadolivre', 'shopee']),
@@ -25,7 +25,7 @@ const reviews = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    categoria: z.enum(['casa-cozinha', 'ferramentas', 'eletronicos', 'utilidades']),
+    categoria: z.enum(['casa-cozinha', 'ferramentas', 'eletronicos', 'utilidades', 'celulares']),
     produtoNome: z.string(),
     produtoMarca: z.string().optional(),
     precoAtual: z.number().optional(),

@@ -7,17 +7,11 @@ import SectionHeader from '../../components/SectionHeader.astro';
 import Botao from '../../components/Botao.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado } from '../../data/site';
+import { itemPublicado, categoriasDetalhes } from '../../data/site';
 
 // Generate static paths for all categories
 export async function getStaticPaths() {
-  const categorias = [
-    { id: 'casa-cozinha', label: 'Casa & Cozinha', icone: '🏠', desc: 'Utensílios, organização, eletroportáteis e itens para o dia a dia' },
-    { id: 'ferramentas', label: 'Ferramentas', icone: '🔧', desc: 'Ferramentas manuais, elétricas, medidores e acessórios para manutenção' },
-    { id: 'eletronicos', label: 'Eletrônicos', icone: '📱', desc: 'Fones, carregadores, gadgets, acessórios para celular e informática' },
-    { id: 'utilidades', label: 'Utilidades', icone: '🛠️', desc: 'Itens práticos, organizadores, reparos rápidos e soluções para a casa' },
-  ];
-  return categorias.map((cat) => ({
+  return categoriasDetalhes.map((cat) => ({
     params: { slug: cat.id },
     props: { categoria: cat },
   }));

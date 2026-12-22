@@ -24,6 +24,7 @@ content:
             - casa-cozinha
             - ferramentas
             - eletronicos
+            - celulares
             - utilidades
       - name: precoMedio
         label: Preço Médio
@@ -70,6 +71,7 @@ content:
             - casa-cozinha
             - ferramentas
             - eletronicos
+            - celulares
             - utilidades
       - name: produtoNome
         label: Produto Nome
