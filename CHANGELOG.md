@@ -25,3 +25,4 @@
 - 2026-12-22: Criação da 5ª categoria **Celulares** (`celulares`) no site (filtro, página de categoria e `.pages.yml`) e no robô (`categorias.txt` e filtro anti-capinha em `buscar_ofertas.py`).
 - 2026-12-22: Importação dos 10 produtos inéditos e reviews completos do lote `2026-12-22_15-02-41`, inaugurando a categoria **Celulares** com Samsung Galaxy A17 5G e Motorola Moto G37 5G.
 - 2026-12-22: Adição dos 8 links de afiliado do Mercado Livre (`meli.la/...`) do lote `2026-12-22_15-02-41` nos produtos e reviews correspondentes (incluindo os 2 smartphones).
+- 2026-12-22: Adição do link do Mercado Livre (`https://meli.la/29xAW2V`) na Air Fryer Gaabor 4,2L AF-45T01A (produto e review).

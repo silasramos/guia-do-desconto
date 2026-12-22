@@ -31,5 +31,6 @@ tags:
   - gaabor
   - família
   - cozinha
+linkMl: "https://meli.la/29xAW2V"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F853344905%2F54052948385&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 ---
