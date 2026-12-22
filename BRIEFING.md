@@ -2,8 +2,7 @@
 
 ## 1. Dados do Projeto
 - **Nome do site:** Guia dos Descontos
-- **Domínio previsto:** `https://guiadosdescontos.com.br`
-- **URL temporária (Cloudflare):** `https://guia-do-desconto.somarsalis.workers.dev`
+- **Domínio oficial:** `https://guiadosdescontos.com.br`
 - **Tipo de negócio:** Portal de achadinhos, ofertas selecionadas e blog de reviews (Marketing de Afiliados — Mercado Livre e Shopee)
 - **Público-alvo:** Consumidores brasileiros que buscam custo-benefício real em compras online
 - **Tom de voz:** Direto, honesto, prático, amigável e transparente

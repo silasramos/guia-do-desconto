@@ -29,3 +29,4 @@
 - 2026-12-22: Atualização do domínio oficial do projeto para `https://oguiadodesconto.com.br` em `astro.config.mjs`, `src/data/site.ts`, `robots.txt`, `BaseLayout.astro`, páginas de produto/review e `BRIEFING.md`.
 - 2026-12-22: Ajuste do domínio oficial registrado para `https://guiadosdescontos.com.br` em `astro.config.mjs`, `src/data/site.ts`, `public/robots.txt` e `BRIEFING.md`.
 - 2026-12-22: Atualização do nome da marca para **Guia dos Descontos** em todo o site (Header, Footer, títulos, textos institucionais/legais, dados estruturados e `public/og-default.jpg`).
+- 2026-12-22: Auditoria final de SEO técnico confirmando `https://guiadosdescontos.com.br` em `astro.config.mjs`, `sitemap`, `public/robots.txt`, `canonical`, Open Graph e remoção de referência `.workers.dev` em `BRIEFING.md`.
