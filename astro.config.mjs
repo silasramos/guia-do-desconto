@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import cloudflare from '@astrojs/cloudflare';
 
 export default defineConfig({
-  site: 'https://oguiadodesconto.com.br',
+  site: 'https://guiadosdescontos.com.br',
   trailingSlash: 'always',
   build: {
     assets: 'assets',
