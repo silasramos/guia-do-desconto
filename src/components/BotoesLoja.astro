@@ -1,4 +1,6 @@
 ---
+import { linkAfiliadoValido, normalizarLinkShopee } from '../data/site';
+
 // Botões de compra das lojas. Renderiza um botão para cada link REAL
 // (ignora placeholders "[[LINK_AFILIADO_...]]" e "#")
 interface Props {
@@ -7,11 +9,9 @@ interface Props {
 }
 const { linkMl, linkShopee } = Astro.props;
 
-const linkValido = (link?: string) =>
-  !!link && link !== '#' && !link.startsWith('[[');
-
-const temMl = linkValido(linkMl);
-const temShopee = linkValido(linkShopee);
+const linkShopeeFinal = normalizarLinkShopee(linkShopee);
+const temMl = linkAfiliadoValido(linkMl);
+const temShopee = linkAfiliadoValido(linkShopeeFinal);
 ---
 
 {
@@ -29,7 +29,7 @@ const temShopee = linkValido(linkShopee);
 {
   temShopee && (
     <a
-      href={linkShopee}
+      href={linkShopeeFinal}
       class="btn-loja btn-shopee"
       target="_blank"
       rel="noopener noreferrer sponsored"

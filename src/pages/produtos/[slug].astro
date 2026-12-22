@@ -7,7 +7,7 @@ import BotoesLoja from '../../components/BotoesLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee } from '../../data/site';
 
 export async function getStaticPaths() {
   const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
@@ -23,8 +23,9 @@ interface Props {
 const { produto } = Astro.props;
 const { title, description, categoria, precoMedio, unidade, loja, imagem, imagemAlt, destaque, tags, linkMl, linkShopee } = produto.data;
 
+const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 const temMl = linkAfiliadoValido(linkMl);
-const temShopee = linkAfiliadoValido(linkShopee);
+const temShopee = linkAfiliadoValido(linkShopeeFinal);
 const temAlgumLink = temMl || temShopee;
 
 const site = 'https://guiadodesconto.com.br';
@@ -116,7 +117,7 @@ const outrosReviews = todosReviews
             <div class="produto-ctas-bloco">
               <div class="produto-ctas">
                 {temAlgumLink ? (
-                  <BotoesLoja linkMl={linkMl} linkShopee={linkShopee} />
+                  <BotoesLoja linkMl={linkMl} linkShopee={linkShopeeFinal} />
                 ) : (
                   <p class="sem-oferta">Ofertas em breve para este produto.</p>
                 )}
@@ -172,7 +173,7 @@ const outrosReviews = todosReviews
     />
   </main>
 
-  <BarraCompraMobile preco={precoMedio} linkMl={linkMl} linkShopee={linkShopee} />
+  <BarraCompraMobile preco={precoMedio} linkMl={linkMl} linkShopee={linkShopeeFinal} />
   <Footer />
 </BaseLayout>
 
@@ -195,7 +196,7 @@ const outrosReviews = todosReviews
     ...(temShopee ? [{
       "@type": "Offer",
       "name": "Shopee",
-      "url": linkShopee,
+      "url": linkShopeeFinal,
       "priceCurrency": "BRL",
       "price": precoMedio?.toFixed(2),
       "availability": "https://schema.org/InStock"

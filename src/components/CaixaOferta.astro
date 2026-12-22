@@ -1,4 +1,6 @@
 ---
+import { normalizarLinkShopee } from '../data/site';
+
 interface Props {
   titulo: string;
   descricao?: string;
@@ -23,6 +25,8 @@ const {
   imagem,
   imagemAlt = titulo,
 } = Astro.props;
+
+const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 ---
 
 <div class="caixa-oferta">
@@ -57,7 +61,7 @@ const {
       ) : ''}
       {loja === 'shopee' || loja === 'ambas' ? (
         <a
-          href={linkShopee || '#'}
+          href={linkShopeeFinal || '#'}
           class="btn-loja btn-shopee"
           target="_blank"
           rel="noopener noreferrer"

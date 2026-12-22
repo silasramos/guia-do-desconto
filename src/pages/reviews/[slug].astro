@@ -7,7 +7,7 @@ import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import BannerGrupoOfertas from '../../components/BannerGrupoOfertas.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee } from '../../data/site';
 
 // Generate static paths for all reviews
 export async function getStaticPaths() {
@@ -29,8 +29,9 @@ const { title, description, categoria, produtoNome, produtoMarca, precoAtual, av
 const estrelas = avaliacao || 0;
 const estrelasCheias = Math.floor(estrelas);
 
+const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 const temMl = linkAfiliadoValido(linkMl);
-const temShopee = linkAfiliadoValido(linkShopee);
+const temShopee = linkAfiliadoValido(linkShopeeFinal);
 const temProsContras = Boolean((pros && pros.length > 0) || (contras && contras.length > 0));
 const temArtigo = Boolean(review.body && review.body.trim().length > 0);
 const topicosArtigo = (headings || []).filter((h: { depth: number; slug: string; text: string }) => h.depth === 2);
@@ -106,7 +107,7 @@ const outrosProdutos = todosProdutos
             ...(temShopee ? [{
               "@type": "Offer",
               "name": "Shopee",
-              "url": linkShopee,
+              "url": linkShopeeFinal,
               "priceCurrency": "BRL",
               "price": precoAtual?.toFixed(2),
               "availability": "https://schema.org/InStock"
@@ -178,7 +179,7 @@ const outrosProdutos = todosProdutos
                 )}
                 {temShopee && (
                   <a
-                    href={linkShopee}
+                    href={linkShopeeFinal}
                     class="btn-compra btn-shopee"
                     target="_blank"
                     rel="noopener noreferrer sponsored"
@@ -328,7 +329,7 @@ const outrosProdutos = todosProdutos
                         )}
                         {temShopee && (
                           <a
-                            href={linkShopee}
+                            href={linkShopeeFinal}
                             class="btn-compra btn-shopee"
                             target="_blank"
                             rel="noopener noreferrer sponsored"
@@ -383,7 +384,7 @@ const outrosProdutos = todosProdutos
                 )}
                 {temShopee && (
                   <a
-                    href={linkShopee}
+                    href={linkShopeeFinal}
                     class="btn-compra btn-shopee"
                     target="_blank"
                     rel="noopener noreferrer sponsored"
@@ -425,7 +426,7 @@ const outrosProdutos = todosProdutos
               )}
               {temShopee && (
                 <a
-                  href={linkShopee}
+                  href={linkShopeeFinal}
                   class="btn-compra btn-shopee"
                   target="_blank"
                   rel="noopener noreferrer sponsored"
@@ -444,7 +445,7 @@ const outrosProdutos = todosProdutos
     />
   </main>
 
-  <BarraCompraMobile preco={precoAtual} linkMl={linkMl} linkShopee={linkShopee} />
+  <BarraCompraMobile preco={precoAtual} linkMl={linkMl} linkShopee={linkShopeeFinal} />
   <Footer />
 
   <script is:inline>

@@ -32,6 +32,44 @@ export function linkAfiliadoValido(link?: string): boolean {
   return /^https?:\/\//i.test(limpo) && !limpo.includes('[[');
 }
 
+/**
+ * Converte links do formato `/product/{shopId}/{itemId}` dentro de `s.shopee.com.br/an_redir`
+ * para `/product-i.{shopId}.{itemId}`, evitando a landing page `/opaanlp/` no celular
+ * e preservando integralmente o `affiliate_id` e `sub_id`.
+ */
+export function normalizarLinkShopee(link?: string): string {
+  if (!link) return '';
+  const limpo = link.trim();
+  if (!limpo || limpo === '#' || limpo.includes('[[')) return limpo;
+
+  const converterCaminhoProduto = (valor: string): string =>
+    valor.replace(
+      /^(https?:\/\/(?:www\.)?shopee\.com\.br)\/product\/(\d+)\/(\d+)(\?.*)?$/i,
+      '$1/product-i.$2.$3$4'
+    );
+
+  try {
+    const url = new URL(limpo);
+    if (!url.hostname.toLowerCase().endsWith('shopee.com.br')) {
+      return limpo;
+    }
+
+    const originLink = url.searchParams.get('origin_link');
+    if (originLink) {
+      const originNormalizado = converterCaminhoProduto(originLink);
+      if (originNormalizado !== originLink) {
+        url.searchParams.set('origin_link', originNormalizado);
+        return url.toString();
+      }
+      return limpo;
+    }
+
+    return converterCaminhoProduto(limpo);
+  } catch {
+    return limpo;
+  }
+}
+
 export function itemPublicado(data: {
   title?: string;
   linkMl?: string;

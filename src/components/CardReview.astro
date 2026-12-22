@@ -1,5 +1,5 @@
 ---
-import { formatarMoeda, nomeCategoria, linkAfiliadoValido } from '../data/site';
+import { formatarMoeda, nomeCategoria, linkAfiliadoValido, normalizarLinkShopee } from '../data/site';
 
 interface Props {
   title: string;
@@ -49,8 +49,9 @@ const imagensArray = imagens || [];
 const imagemCardCaminho = imagensArray[0] || imagemFundo || '';
 const imagemCardUrl = resolveImagemCard(imagemCardCaminho);
 
+const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 const temMl = linkAfiliadoValido(linkMl);
-const temShopee = linkAfiliadoValido(linkShopee);
+const temShopee = linkAfiliadoValido(linkShopeeFinal);
 ---
 
 <article
@@ -101,7 +102,7 @@ const temShopee = linkAfiliadoValido(linkShopee);
           </a>
         )}
         {temShopee && (
-          <a href={linkShopee} class="btn-compact btn-shopee" target="_blank" rel="noopener noreferrer sponsored">
+          <a href={linkShopeeFinal} class="btn-compact btn-shopee" target="_blank" rel="noopener noreferrer sponsored">
             Ver na Shopee ↗
           </a>
         )}

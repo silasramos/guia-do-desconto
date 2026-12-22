@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import { formatarMoeda } from '../data/site';
+import { formatarMoeda, linkAfiliadoValido, normalizarLinkShopee } from '../data/site';
 
 interface Props {
   title: string;
@@ -36,10 +36,9 @@ const {
 // Página de detalhes do produto (quando o card recebe um slug)
 const urlProduto = slug ? `/produtos/${slug}/` : undefined;
 
-// Link "principal" do card: o da loja declarada no produto (fallback #)
-const linkValido = (link?: string) => !!link && link !== '#' && !link.startsWith('[[');
-const temMl = linkValido(linkMl);
-const temShopee = linkValido(linkShopee);
+const linkShopeeFinal = normalizarLinkShopee(linkShopee);
+const temMl = linkAfiliadoValido(linkMl);
+const temShopee = linkAfiliadoValido(linkShopeeFinal);
 
 const lojaBadge = {
   mercadolivre: { label: 'Mercado Livre', bg: 'var(--color-badge-ml-bg)', color: 'var(--color-badge-ml-text)' },
@@ -127,7 +126,7 @@ const textoBusca = [title, description, categoria, loja, ...(tags || [])].join('
       )}
       {temShopee && (
         <a
-          href={linkShopee}
+          href={linkShopeeFinal}
           class="btn btn-loja btn-shopee"
           target="_blank"
           rel="noopener noreferrer nofollow"

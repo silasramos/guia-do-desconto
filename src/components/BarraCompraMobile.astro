@@ -1,5 +1,5 @@
 ---
-import { linkAfiliadoValido, formatarMoeda } from '../data/site';
+import { linkAfiliadoValido, formatarMoeda, normalizarLinkShopee } from '../data/site';
 
 interface Props {
   preco?: number;
@@ -9,8 +9,9 @@ interface Props {
 
 const { preco, linkMl, linkShopee } = Astro.props;
 
+const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 const temMl = linkAfiliadoValido(linkMl);
-const temShopee = linkAfiliadoValido(linkShopee);
+const temShopee = linkAfiliadoValido(linkShopeeFinal);
 const exibir = temMl || temShopee;
 ---
 
@@ -35,7 +36,7 @@ const exibir = temMl || temShopee;
       )}
       {temShopee && (
         <a
-          href={linkShopee}
+          href={linkShopeeFinal}
           class="sticky-btn sticky-btn--shopee"
           target="_blank"
           rel="noopener noreferrer sponsored"
