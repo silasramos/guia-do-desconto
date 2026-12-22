@@ -34,3 +34,4 @@
 - 2026-12-22: Limpeza de `src/data/cupons.json` (`[]`) ocultando selos e seção de cupons de exemplo até o cadastro de códigos reais.
 - 2026-12-22: Adição de ampliador de imagem ao clicar (lightbox leve em `LightboxImagem.astro`) nas páginas de Produto e Review com opção de zoom extra.
 - 2026-12-22: Criação de 5 novas categorias (**Automotivo**, **Beleza & Cuidados**, **Esporte & Fitness**, **Informática & Gamer** e **Pets**), ajuste de rolagem lateral no filtro mobile (`CategoriaFilter.astro`), recategorização de 4 itens existentes e configuração no robô (`categorias.txt`).
+- 2026-12-22: Refinamento mobile na Vitrine de Achados (`CategoriaFilter.astro` e `src/pages/index.astro`) com deslize horizontal suave e indicador à direita nas categorias sem corte de palavra, placeholder compacto na busca para 360px+ e espaçamento superior reduzido.

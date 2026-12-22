@@ -25,28 +25,70 @@ const {
 } = Astro.props;
 ---
 
-<div class={`categoria-filter ${className}`} role="group" aria-label="Filtrar por categoria">
-  {categorias.map((cat) => (
-    <button
-      class={`filter-btn ${cat.id === ativa ? 'active' : ''}`}
-      data-filter={cat.id}
-      aria-pressed={cat.id === ativa}
-      data-filter-target={alvo}
-    >
-      {cat.label}
-    </button>
-  ))}
+<div class={`categoria-filter-wrap ${className}`}>
+  <div class="categoria-filter" role="group" aria-label="Filtrar por categoria">
+    {categorias.map((cat) => (
+      <button
+        type="button"
+        class={`filter-btn ${cat.id === ativa ? 'active' : ''}`}
+        data-filter={cat.id}
+        aria-pressed={cat.id === ativa}
+        data-filter-target={alvo}
+      >
+        {cat.label}
+      </button>
+    ))}
+  </div>
+  <button
+    type="button"
+    class="categoria-scroll-hint"
+    aria-label="Ver mais categorias à direita"
+    title="Ver mais categorias"
+    hidden
+  >
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </button>
 </div>
 
 <script is:inline>
-  // Filtro instantâneo por categoria (JS leve, sem dependências)
+  // Filtro instantâneo por categoria e indicador visual de rolagem no mobile
   document.addEventListener('DOMContentLoaded', () => {
-    const filterContainer = document.querySelector('.categoria-filter');
+    const filterWrap = document.querySelector('.categoria-filter-wrap');
+    const filterContainer = filterWrap?.querySelector('.categoria-filter') || document.querySelector('.categoria-filter');
     if (!filterContainer) return;
+
+    const hintBtn = filterWrap?.querySelector('.categoria-scroll-hint');
+    const updateScrollIndicator = () => {
+      if (!filterWrap) return;
+      const maxScrollLeft = filterContainer.scrollWidth - filterContainer.clientWidth;
+      const hasMoreRight = maxScrollLeft > 8 && filterContainer.scrollLeft < maxScrollLeft - 6;
+      filterWrap.classList.toggle('has-more-right', hasMoreRight);
+      if (hintBtn) {
+        hintBtn.hidden = !hasMoreRight;
+      }
+    };
+
+    filterContainer.addEventListener('scroll', updateScrollIndicator, { passive: true });
+    window.addEventListener('resize', updateScrollIndicator, { passive: true });
+    if (hintBtn) {
+      hintBtn.addEventListener('click', () => {
+        const step = Math.max(160, Math.round(filterContainer.clientWidth * 0.6));
+        filterContainer.scrollBy({ left: step, behavior: 'smooth' });
+      });
+    }
+    requestAnimationFrame(updateScrollIndicator);
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(updateScrollIndicator).catch(() => {});
+    }
 
     const filterBtns = filterContainer.querySelectorAll('.filter-btn');
     const targetSelector = filterBtns[0]?.dataset.filterTarget ?? '.card-produto';
     const cards = document.querySelectorAll(targetSelector);
+    const findEmptyMsg = () =>
+      filterContainer.closest('.container, section')?.querySelector('#no-produtos') ||
+      document.querySelector('#no-produtos');
 
     // Função para normalizar strings (remover acentos, &, espaços extras)
     const normalize = (str) => str
@@ -78,8 +120,10 @@ const {
           card.style.display = show ? '' : 'none';
           if (show) visibleCount++;
         });
-        const emptyMsg = filterContainer.parentElement?.querySelector('#no-produtos');
+        const emptyMsg = findEmptyMsg();
         if (emptyMsg) emptyMsg.hidden = visibleCount > 0;
+        btnAtivo.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+        updateScrollIndicator();
       }
     }
 
@@ -101,8 +145,11 @@ const {
           card.style.display = show ? '' : 'none';
           if (show) visibleCount++;
         });
-        const emptyMsg = filterContainer.parentElement?.querySelector('#no-produtos');
+        const emptyMsg = findEmptyMsg();
         if (emptyMsg) emptyMsg.hidden = visibleCount > 0;
+
+        btn.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+        updateScrollIndicator();
 
         // Disparar evento personalizado para buscar input se existir
         document.dispatchEvent(new CustomEvent('categoryChanged', { detail: { categoria } }));
@@ -112,12 +159,17 @@ const {
 </script>
 
 <style>
+  .categoria-filter-wrap {
+    position: relative;
+    margin-bottom: var(--space-8);
+  }
+
   .categoria-filter {
     display: flex;
     gap: 0.5rem;
     justify-content: center;
     flex-wrap: wrap;
-    margin-bottom: var(--space-8);
+    scroll-behavior: smooth;
   }
 
   .filter-btn {
@@ -132,7 +184,13 @@ const {
     cursor: pointer;
     transition: all 0.2s ease;
     white-space: nowrap;
+    flex: 0 0 auto;
+    min-width: max-content;
     text-decoration: none;
+  }
+
+  .categoria-scroll-hint {
+    display: none;
   }
 
   .filter-btn:hover {
@@ -148,24 +206,29 @@ const {
     font-weight: 700;
   }
 
-  .filter-btn:focus-visible {
+  .filter-btn:focus-visible,
+  .categoria-scroll-hint:focus-visible {
     outline: 2px solid var(--color-focus);
     outline-offset: 2px;
   }
 
-  /* No celular, mantém em 1 linha com deslize lateral para não empurrar a Vitrine para baixo */
+  /* No celular, mantém em 1 linha com deslize lateral suave e indicador à direita */
   @media (max-width: 768px) {
     .categoria-filter {
       flex-wrap: nowrap;
       justify-content: flex-start;
       overflow-x: auto;
+      overflow-y: hidden;
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
-      padding-bottom: 0.25rem;
-      margin-left: -0.25rem;
-      margin-right: -0.25rem;
-      padding-left: 0.25rem;
-      padding-right: 0.25rem;
+      scroll-snap-type: x proximity;
+      padding: 0.125rem 0.25rem 0.25rem;
+    }
+
+    .categoria-filter-wrap.has-more-right .categoria-filter {
+      padding-right: 2.5rem;
+      -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.75rem), transparent 100%);
+      mask-image: linear-gradient(to right, #000 calc(100% - 2.75rem), transparent 100%);
     }
 
     .categoria-filter::-webkit-scrollbar {
@@ -173,7 +236,35 @@ const {
     }
 
     .filter-btn {
-      flex-shrink: 0;
+      flex: 0 0 auto;
+      white-space: nowrap;
+      min-width: max-content;
+      scroll-snap-align: start;
+    }
+
+    .categoria-scroll-hint:not([hidden]) {
+      position: absolute;
+      right: 0.125rem;
+      top: 50%;
+      transform: translateY(-54%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--color-border-hover);
+      background: var(--color-card);
+      color: var(--color-text-muted);
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      z-index: 2;
+      transition: transform 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .categoria-scroll-hint:hover {
+      color: var(--color-primary);
+      border-color: var(--color-primary);
     }
   }
 </style>
