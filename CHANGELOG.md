@@ -16,3 +16,4 @@
 - 2026-12-19: Fase 6 (Bloco 5) — reorganização da página de Produto (`produtos/[slug].astro`) na ordem natural de compra (Categoria → Título → Preço em destaque → Botões → Descrição).
 - 2026-12-19: Fase 6 (Bloco 6) — conexão automática Produto ↔ Review (`mesmoProduto` em `src/data/site.ts`) e seção `ContinueExplorando.astro` nas páginas de Produto, Review e Categoria.
 - 2026-12-19: Correção mobile — conserto do menu hambúrguer (`hidden` + botão fechar e trava de scroll em `Header.astro`), botões de loja confortáveis em 360px (`BotoesLoja.astro`) e proteção de largura na ficha de review.
+- 2026-12-22: Importação do lote `2026-12-22_10-54-58` do robô — adicionados 8 novos produtos na Vitrine, 8 reviews completos no padrão editorial do site e suas imagens otimizadas.
