@@ -26,3 +26,4 @@
 - 2026-12-22: Importação dos 10 produtos inéditos e reviews completos do lote `2026-12-22_15-02-41`, inaugurando a categoria **Celulares** com Samsung Galaxy A17 5G e Motorola Moto G37 5G.
 - 2026-12-22: Adição dos 8 links de afiliado do Mercado Livre (`meli.la/...`) do lote `2026-12-22_15-02-41` nos produtos e reviews correspondentes (incluindo os 2 smartphones).
 - 2026-12-22: Adição do link do Mercado Livre (`https://meli.la/29xAW2V`) na Air Fryer Gaabor 4,2L AF-45T01A (produto e review).
+- 2026-12-22: Atualização do domínio oficial do projeto para `https://oguiadodesconto.com.br` em `astro.config.mjs`, `src/data/site.ts`, `robots.txt`, `BaseLayout.astro`, páginas de produto/review e `BRIEFING.md`.

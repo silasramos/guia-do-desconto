@@ -7,7 +7,7 @@ import BotoesLoja from '../../components/BotoesLoja.astro';
 import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
 
 export async function getStaticPaths() {
   const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
@@ -28,7 +28,7 @@ const temMl = linkAfiliadoValido(linkMl);
 const temShopee = linkAfiliadoValido(linkShopeeFinal);
 const temAlgumLink = temMl || temShopee;
 
-const site = 'https://guiadodesconto.com.br';
+const site = siteConfig.url;
 
 // Imagem otimizada via import.meta.glob (mesma mecânica do CardProduto)
 const productImages = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });

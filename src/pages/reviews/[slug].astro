@@ -7,7 +7,7 @@ import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import BannerGrupoOfertas from '../../components/BannerGrupoOfertas.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
 
 // Generate static paths for all reviews
 export async function getStaticPaths() {
@@ -36,7 +36,7 @@ const temProsContras = Boolean((pros && pros.length > 0) || (contras && contras.
 const temArtigo = Boolean(review.body && review.body.trim().length > 0);
 const topicosArtigo = (headings || []).filter((h: { depth: number; slug: string; text: string }) => h.depth === 2);
 
-const site = 'https://guiadodesconto.com.br';
+const site = siteConfig.url;
 
 // Imagens do review/produto resolvidas via import.meta.glob com query: '?url' e import: 'default'
 // Busca em src/assets/reviews/ e src/assets/produtos/ (caminhos gravados pelo CMS como "@/assets/...")
@@ -117,7 +117,7 @@ const outrosProdutos = todosProdutos
         "author": {
           "@type": "Organization",
           "name": "Guia do Desconto",
-          "url": "https://guiadodesconto.com.br"
+          "url": siteConfig.url
         },
         "reviewRating": avaliacao ? {
           "@type": "Rating",

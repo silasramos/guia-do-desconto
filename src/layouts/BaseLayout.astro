@@ -1,4 +1,6 @@
 ---
+import { siteConfig } from '../data/site';
+
 interface Props {
   title: string;
   description: string;
@@ -15,7 +17,7 @@ const {
   noindex = false,
 } = Astro.props;
 
-const site = 'https://guiadodesconto.com.br';
+const site = siteConfig.url;
 const url = canonicalURL ? `${site}${canonicalURL}` : `${site}${Astro.url.pathname}`;
 const imageUrl = ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`;
 ---

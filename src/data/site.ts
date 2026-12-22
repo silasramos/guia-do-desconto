@@ -1,6 +1,6 @@
 export const siteConfig = {
   nome: 'Guia do Desconto',
-  url: 'https://guiadodesconto.com.br',
+  url: 'https://oguiadodesconto.com.br',
   slogan: 'Curadoria de achadinhos e reviews sinceros da Shopee e Mercado Livre',
   // TODO: dado real — cole abaixo o link da Comunidade/Grupo do WhatsApp (e Telegram, opcional) quando criar
   grupoWhatsappUrl: '',
