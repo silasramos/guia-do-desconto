@@ -25,6 +25,11 @@ content:
             - ferramentas
             - eletronicos
             - celulares
+            - informatica-gamer
+            - automotivo
+            - beleza-cuidados
+            - esporte-fitness
+            - pets
             - utilidades
       - name: precoMedio
         label: Preço Médio
@@ -72,6 +77,11 @@ content:
             - ferramentas
             - eletronicos
             - celulares
+            - informatica-gamer
+            - automotivo
+            - beleza-cuidados
+            - esporte-fitness
+            - pets
             - utilidades
       - name: produtoNome
         label: Produto Nome

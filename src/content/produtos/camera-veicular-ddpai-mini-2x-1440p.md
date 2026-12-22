@@ -15,7 +15,7 @@ description: >-
   • Lente rotativa 360° e supercapacitor (mais seguro que bateria comum sob sol forte)
 
   • Opções no anúncio: somente câmera ou kits com cartão SD (32GB, 64GB, 128GB ou 256GB)
-categoria: utilidades
+categoria: automotivo
 precoMedio: 369.99
 unidade: unidade
 loja: shopee

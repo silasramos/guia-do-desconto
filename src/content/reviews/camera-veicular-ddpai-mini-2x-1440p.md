@@ -5,7 +5,7 @@ description: >-
   gravação nítida em 1440P 2K QHD, WiFi 5GHz rápido e supercapacitor resistente
   ao calor dentro do carro. Não é recomendada para quem quer uma câmera com
   tela grande embutida no para-brisa.
-categoria: utilidades
+categoria: automotivo
 produtoNome: "Câmera Veicular DDPAI Mini 2X 1440P 2K QHD"
 produtoMarca: "DDPAI"
 precoAtual: 369.99

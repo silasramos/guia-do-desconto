@@ -5,7 +5,7 @@ description: >-
   (Uber/99) e quem quer registrar tanto a frente do carro (1296p) quanto a
   cabine/traseira (1080p) ao mesmo tempo com visão noturna. Não é indicada para
   quem precisa apenas de uma câmera frontal simples mais barata.
-categoria: utilidades
+categoria: automotivo
 produtoNome: "Câmera Veicular DDPAI N1 Dual 1296p + 1080p"
 produtoMarca: "DDPAI"
 precoAtual: 579.99

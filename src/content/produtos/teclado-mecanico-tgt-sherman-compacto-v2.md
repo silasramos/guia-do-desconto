@@ -15,7 +15,7 @@ description: >-
   • Iluminação Rainbow e formato compacto para liberar espaço para o mouse
 
   • Vendido pela loja oficial Pichau na Shopee (nota 4,96/5)
-categoria: eletronicos
+categoria: informatica-gamer
 precoMedio: 114.90
 unidade: unidade
 loja: shopee

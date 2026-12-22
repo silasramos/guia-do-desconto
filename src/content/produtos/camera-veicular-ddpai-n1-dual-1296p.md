@@ -15,7 +15,7 @@ description: >-
   • Wi-Fi integrado com aplicativo DDPAI para ver, baixar e compartilhar vídeos
 
   • Opções no anúncio: câmera avulsa ou kits com cartão SD (32GB a 256GB)
-categoria: utilidades
+categoria: automotivo
 precoMedio: 579.99
 unidade: unidade
 loja: shopee

@@ -5,7 +5,7 @@ description: >-
   a mesa limpa sem fios, com teclado ABNT2 completo (107 teclas + numérico) para
   trabalho e estudos gastando menos de R$ 80. Não é indicado para jogos
   competitivos de alta velocidade nem para quem prefere modelos recarregáveis via USB.
-categoria: eletronicos
+categoria: informatica-gamer
 produtoNome: "Kit Teclado e Mouse Sem Fio Inova KV-800 ABNT2"
 produtoMarca: "Inova"
 precoAtual: 79.99

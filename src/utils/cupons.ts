@@ -48,6 +48,11 @@ function normalizarCategoriaCupom(valor: string): string {
   if (limpo.startsWith('casa') && limpo.includes('cozinha')) return 'casa cozinha';
   if (limpo.startsWith('ferramenta')) return 'ferramentas';
   if (limpo.startsWith('celular')) return 'celulares';
+  if (limpo.startsWith('informatica') || limpo.includes('gamer')) return 'informatica gamer';
+  if (limpo.startsWith('automotivo') || limpo.includes('veicular')) return 'automotivo';
+  if (limpo.startsWith('beleza')) return 'beleza cuidados';
+  if (limpo.startsWith('esporte') || limpo.includes('fitness')) return 'esporte fitness';
+  if (limpo.startsWith('pet')) return 'pets';
   if (limpo.startsWith('utilidade')) return 'utilidades';
   return limpo;
 }

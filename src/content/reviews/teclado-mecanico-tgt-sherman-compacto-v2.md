@@ -5,7 +5,7 @@ description: >-
   teclado mecânico barato, em padrão brasileiro ABNT2 e formato compacto para
   ganhar espaço na mesa. Não é indicado para quem precisa de teclado silencioso
   em escritório compartilhado ou de teclado numérico dedicado.
-categoria: eletronicos
+categoria: informatica-gamer
 produtoNome: "Teclado Mecânico Gamer TGT Sherman Compacto V2 Rainbow ABNT2"
 produtoMarca: "TGT / Pichau"
 precoAtual: 114.90

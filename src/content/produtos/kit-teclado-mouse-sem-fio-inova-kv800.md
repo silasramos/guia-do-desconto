@@ -15,7 +15,7 @@ description: >-
   • Teclado resistente a pequenos respingos acidentais (operação a pilhas)
 
   • Vendido pela Inova Loja Oficial (nota 4,87/5)
-categoria: eletronicos
+categoria: informatica-gamer
 precoMedio: 79.99
 unidade: kit
 loja: shopee

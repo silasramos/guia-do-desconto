@@ -12,6 +12,11 @@ const {
     { id: 'ferramentas', label: 'Ferramentas' },
     { id: 'eletronicos', label: 'Eletrônicos' },
     { id: 'celulares', label: 'Celulares' },
+    { id: 'informatica-gamer', label: 'Informática & Gamer' },
+    { id: 'automotivo', label: 'Automotivo' },
+    { id: 'beleza-cuidados', label: 'Beleza & Cuidados' },
+    { id: 'esporte-fitness', label: 'Esporte & Fitness' },
+    { id: 'pets', label: 'Pets' },
     { id: 'utilidades', label: 'Utilidades' },
   ],
   ativa = 'todas',
@@ -146,5 +151,29 @@ const {
   .filter-btn:focus-visible {
     outline: 2px solid var(--color-focus);
     outline-offset: 2px;
+  }
+
+  /* No celular, mantém em 1 linha com deslize lateral para não empurrar a Vitrine para baixo */
+  @media (max-width: 768px) {
+    .categoria-filter {
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding-bottom: 0.25rem;
+      margin-left: -0.25rem;
+      margin-right: -0.25rem;
+      padding-left: 0.25rem;
+      padding-right: 0.25rem;
+    }
+
+    .categoria-filter::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-btn {
+      flex-shrink: 0;
+    }
   }
 </style>

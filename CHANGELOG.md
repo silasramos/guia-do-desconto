@@ -33,3 +33,4 @@
 - 2026-12-22: Sistema automático de cupons (`src/data/cupons.json` e `src/utils/cupons.ts`) com selo e botão Copiar nos cards/páginas de detalhe (`CupomBadge.astro`), seção na Home e página `/cupons/` listando apenas cupons ativos e dentro da validade.
 - 2026-12-22: Limpeza de `src/data/cupons.json` (`[]`) ocultando selos e seção de cupons de exemplo até o cadastro de códigos reais.
 - 2026-12-22: Adição de ampliador de imagem ao clicar (lightbox leve em `LightboxImagem.astro`) nas páginas de Produto e Review com opção de zoom extra.
+- 2026-12-22: Criação de 5 novas categorias (**Automotivo**, **Beleza & Cuidados**, **Esporte & Fitness**, **Informática & Gamer** e **Pets**), ajuste de rolagem lateral no filtro mobile (`CategoriaFilter.astro`), recategorização de 4 itens existentes e configuração no robô (`categorias.txt`).
