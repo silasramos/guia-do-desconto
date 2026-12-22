@@ -19,3 +19,4 @@
 - 2026-12-22: Importação do lote `2026-12-22_10-54-58` do robô — adicionados 8 novos produtos na Vitrine, 8 reviews completos no padrão editorial do site e suas imagens otimizadas.
 - 2026-12-22: Compactação do Hero na Home (`src/pages/index.astro`) e movimentação dos 3 selos de confiança para acima do rodapé, destacando a Vitrine de Achados acima da dobra no desktop e celular.
 - 2026-12-22: Normalização automática de links da Shopee (`normalizarLinkShopee` em `src/data/site.ts`) convertendo `/product/{shop}/{item}` para `/product-i.{shop}.{item}` para abrir o anúncio direto no celular sem perder o código de afiliado.
+- 2026-12-22: Importação dos 5 produtos inéditos e reviews completos do lote `2026-12-22_12-52-08` (pulando 3 itens repetidos) + melhoria na trava anti-repetição do robô (`C:\Robo-Guia-Do-Desconto\buscar_ofertas.py`) por similaridade de título.
