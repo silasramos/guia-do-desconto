@@ -1,7 +1,7 @@
-# BRIEFING.md — Guia do Desconto
+# BRIEFING.md — Guia dos Descontos
 
 ## 1. Dados do Projeto
-- **Nome do site:** Guia do Desconto
+- **Nome do site:** Guia dos Descontos
 - **Domínio previsto:** `https://guiadosdescontos.com.br`
 - **URL temporária (Cloudflare):** `https://guia-do-desconto.somarsalis.workers.dev`
 - **Tipo de negócio:** Portal de achadinhos, ofertas selecionadas e blog de reviews (Marketing de Afiliados — Mercado Livre e Shopee)

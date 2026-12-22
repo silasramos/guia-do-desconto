@@ -1,4 +1,4 @@
-# robots.txt for Guia do Desconto
+# robots.txt for Guia dos Descontos
 User-agent: *
 Allow: /
 
