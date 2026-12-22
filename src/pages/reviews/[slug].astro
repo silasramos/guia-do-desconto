@@ -9,7 +9,7 @@ import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import CupomBadge from '../../components/CupomBadge.astro';
 import LightboxImagem from '../../components/LightboxImagem.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, mesmoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
+import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, encontrarProdutoDoReview, normalizarLinkShopee, siteConfig } from '../../data/site';
 import { obterMelhorCupom } from '../../utils/cupons';
 
 // Generate static paths for all reviews
@@ -76,7 +76,7 @@ const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find(
 const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicado(data));
 const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
 
-const produtoRelacionado = todosProdutos.find((p) => mesmoProduto(p.data, review.data));
+const produtoRelacionado = encontrarProdutoDoReview(review, todosProdutos);
 
 const outrosReviews = todosReviews
   .filter((r) => r.slug !== review.slug)

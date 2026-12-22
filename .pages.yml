@@ -54,6 +54,9 @@ content:
       - name: tags
         type: string
         list: true
+      - name: reviewSlug
+        label: Slug do Review Completo (opcional)
+        type: string
       - name: linkMl
         label: Link Mercado Livre
         type: string
@@ -103,6 +106,9 @@ content:
       - name: verdito
         label: Veredito
         type: text
+      - name: produtoSlug
+        label: Slug do Produto na Vitrine (opcional)
+        type: string
       - name: linkMl
         label: Link Mercado Livre
         type: string

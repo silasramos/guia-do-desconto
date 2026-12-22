@@ -79,6 +79,7 @@ tags:
   - compacta
   - cafeteira
   - elétrica
+reviewSlug: review-1
 linkMl: https://meli.la/2kSNsmd
 linkShopee: https://s.shopee.com.br/6VQHb8yGFf
 ---
