@@ -35,5 +35,6 @@ tags:
   - basike
   - boombox
   - ipx6
+linkMl: "https://meli.la/2gWqzPT"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F992612253%2F41368657771&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 ---

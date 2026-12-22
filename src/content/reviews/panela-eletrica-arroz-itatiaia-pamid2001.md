@@ -23,6 +23,7 @@ verdito: >-
   Ótima panela elétrica de arroz de marca tradicional na faixa de R$ 170,
   unindo acabamento em inox, tamanho prático de 8 xícaras e nota quase máxima
   dos compradores.
+linkMl: "https://meli.la/2DsYYLM"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F342086228%2F45871012637&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "panela elétrica, panela de arroz, itatiaia, inox, cozinha"
 imagens:

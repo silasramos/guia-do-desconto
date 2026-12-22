@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Excelente opção barata na faixa de R$ 100 para receber notificações, atender
   chamadas no pulso e acompanhar caminhadas e treinos leves com visual atual.
+linkMl: "https://meli.la/2V86r5h"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1494273370%2F22393933720&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 tag: "smartwatch, microwear s11, relógio inteligente, eletrônicos"
 imagens:

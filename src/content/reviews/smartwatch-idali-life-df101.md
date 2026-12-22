@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Boa opção econômica abaixo de R$ 80 para quem prioriza visual clássico em
   alumínio, horas, notificações Bluetooth e funções básicas no dia a dia.
+linkMl: "https://meli.la/1ckEKyL"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1175743084%2F23292874685&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 tag: "smartwatch, idali life, relógio bluetooth, barato, eletrônicos"
 imagens:

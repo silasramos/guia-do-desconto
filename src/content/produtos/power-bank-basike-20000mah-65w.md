@@ -33,5 +33,6 @@ tags:
   - basike
   - 65w
   - usb-c
+linkMl: "https://meli.la/1dAPA6N"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1371911195%2F47053339491&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 ---

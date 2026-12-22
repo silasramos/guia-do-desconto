@@ -28,5 +28,6 @@ tags:
   - gaabor
   - fritadeira elétrica
   - cozinha
+linkMl: "https://meli.la/2PLJEhq"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F21399772815&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 ---

@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Excelente custo-benefício para quem precisa de potência real (65W) e
   autonomia de 20000mAh com display digital — atende do smartphone ao notebook.
+linkMl: "https://meli.la/1dAPA6N"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1371911195%2F47053339491&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 tag: "power bank, basike, carregador portátil, 65w, usb-c"
 imagens:

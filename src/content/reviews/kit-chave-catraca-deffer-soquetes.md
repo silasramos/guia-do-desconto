@@ -22,6 +22,7 @@ verdito: >-
   Excelente custo-benefício abaixo de R$ 160 para quem precisa de uma catraca
   reversível de 1/2" com extensões de 5" e 10" para serviços automotivos e
   manutenção pesada em casa.
+linkMl: "https://meli.la/28uviJx"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F709990445%2F22094229391&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 tag: "chave catraca, soquetes, deffer, ferramentas, manutenção"
 imagens:

@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Ótima opção intermediária para animar churrascos e reuniões ao ar livre com
   80W de potência, bateria generosa de 8000mAh e proteção IPX6 contra água.
+linkMl: "https://meli.la/2gWqzPT"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F992612253%2F41368657771&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 tag: "caixa de som, bluetooth, basike, boombox, ipx6"
 imagens:

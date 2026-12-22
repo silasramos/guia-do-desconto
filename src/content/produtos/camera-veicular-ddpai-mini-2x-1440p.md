@@ -28,5 +28,6 @@ tags:
   - ddpai
   - carro
   - 1440p
+linkMl: "https://meli.la/2M1xoNy"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1331140261%2F23098204599&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 ---

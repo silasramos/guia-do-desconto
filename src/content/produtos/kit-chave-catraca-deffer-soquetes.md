@@ -30,5 +30,6 @@ tags:
   - ferramentas
   - deffer
   - manutenção
+linkMl: "https://meli.la/28uviJx"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F709990445%2F22094229391&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 ---

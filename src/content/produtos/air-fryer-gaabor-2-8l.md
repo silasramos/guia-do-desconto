@@ -35,5 +35,6 @@ tags:
   - gaabor
   - cozinha
   - compacta
+linkMl: "https://meli.la/29xAW2V"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1574084758%2F58205868634&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 ---

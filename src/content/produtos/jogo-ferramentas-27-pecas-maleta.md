@@ -31,5 +31,6 @@ tags:
   - kit reparos
   - aço carbono
   - casa
+linkMl: "https://meli.la/12Wq56V"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F22599449175&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 ---

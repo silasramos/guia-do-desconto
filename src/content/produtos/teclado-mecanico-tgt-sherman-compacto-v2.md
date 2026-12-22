@@ -28,5 +28,6 @@ tags:
   - abnt2
   - tgt sherman
   - pichau
+linkMl: "https://meli.la/1LU5M9Q"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F58200362396&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 ---

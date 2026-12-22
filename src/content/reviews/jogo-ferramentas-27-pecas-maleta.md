@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Para ter em casa, apartamento ou porta-malas e resolver imprevistos sem gastar
   muito, o kit de 27 peças entrega exatamente o essencial em uma maleta prática.
+linkMl: "https://meli.la/12Wq56V"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F22599449175&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 tag: "ferramentas, maleta, reparos domésticos, aço carbono"
 imagens:

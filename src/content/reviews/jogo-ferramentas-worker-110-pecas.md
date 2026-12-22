@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Kit robusto e muito bem avaliado (4,96/5) em aço cromo-vanádio para quem quer
   resolver manutenções automotivas leves, de moto e domésticas com qualidade.
+linkMl: "https://meli.la/1zXUTm1"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F445163047%2F41222554324&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 tag: "ferramentas, worker, cromo-vanádio, soquetes, oficina"
 imagens:
