@@ -31,3 +31,4 @@
 - 2026-12-22: Atualização do nome da marca para **Guia dos Descontos** em todo o site (Header, Footer, títulos, textos institucionais/legais, dados estruturados e `public/og-default.jpg`).
 - 2026-12-22: Auditoria final de SEO técnico confirmando `https://guiadosdescontos.com.br` em `astro.config.mjs`, `sitemap`, `public/robots.txt`, `canonical`, Open Graph e remoção de referência `.workers.dev` em `BRIEFING.md`.
 - 2026-12-22: Sistema automático de cupons (`src/data/cupons.json` e `src/utils/cupons.ts`) com selo e botão Copiar nos cards/páginas de detalhe (`CupomBadge.astro`), seção na Home e página `/cupons/` listando apenas cupons ativos e dentro da validade.
+- 2026-12-22: Limpeza de `src/data/cupons.json` (`[]`) ocultando selos e seção de cupons de exemplo até o cadastro de códigos reais.
