@@ -28,5 +28,6 @@ tags:
   - celular 5g
   - celulares
   - 128gb
+linkMl: "https://meli.la/2xMaQG7"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F564780452%2F42479683672&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 ---

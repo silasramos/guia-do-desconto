@@ -27,5 +27,6 @@ tags:
   - batedeira
   - mondial
   - kit cozinha
+linkMl: "https://meli.la/2SxpHXn"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F489001115%2F22994673009&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 ---

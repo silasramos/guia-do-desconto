@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Excelente kit econômico para home office, estudos e uso diário no notebook ou
   PC, unindo teclado ABNT2 completo, mouse sem fio e preço abaixo de R$ 80.
+linkMl: "https://meli.la/1gLmb7g"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F58255860212&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 tag: "teclado e mouse, sem fio, inova, abnt2, home office"
 imagens:

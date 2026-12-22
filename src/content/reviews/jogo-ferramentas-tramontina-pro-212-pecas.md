@@ -20,6 +20,7 @@ contras:
 verdito: >-
   Investimento de nível profissional para oficina, garagem ou manutenção pesada
   com a confiabilidade da linha Tramontina PRO e nota máxima dos compradores.
+linkMl: "https://meli.la/298jnwX"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1287093777%2F54712115373&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 tag: "ferramentas, tramontina pro, 212 peças, maleta, oficina"
 imagens:

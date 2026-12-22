@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Excelente concorrente na faixa de R$ 1.199 para quem prefere a fluidez do
   Android da Motorola, câmera de 50MP, 5G e nota quase perfeita dos compradores.
+linkMl: "https://meli.la/12sNSmU"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F829012010%2F48219793286&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 tag: "smartphone, motorola, moto g37, celular 5g, celulares"
 imagens:

@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Ótima porta de entrada no 5G da Samsung na faixa de R$ 1.199, unindo tela
   ampla de 6,7", 128GB de espaço e avaliação quase máxima dos compradores.
+linkMl: "https://meli.la/2xMaQG7"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F564780452%2F42479683672&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 tag: "smartphone, samsung galaxy a17, celular 5g, celulares"
 imagens:

@@ -27,5 +27,6 @@ tags:
   - britânia
   - 1400w
   - cozinha
+linkMl: "https://meli.la/2CXNRDm"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F23097346417&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 ---

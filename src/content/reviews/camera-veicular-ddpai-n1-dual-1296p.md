@@ -21,6 +21,7 @@ contras:
 verdito: >-
   Excelente investimento em segurança para quem trabalha dirigindo (Uber, 99,
   táxi) ou viaja muito e quer proteção dupla em alta definição dia e noite.
+linkMl: "https://meli.la/1ojioLu"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1331140261%2F26789145021&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 tag: "câmera veicular, dashcam dupla, ddpai n1, uber, segurança"
 imagens:

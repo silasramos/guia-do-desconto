@@ -28,5 +28,6 @@ tags:
   - moto g37
   - celular 5g
   - celulares
+linkMl: "https://meli.la/12sNSmU"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F829012010%2F48219793286&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 ---

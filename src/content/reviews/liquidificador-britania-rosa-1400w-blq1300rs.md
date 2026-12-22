@@ -20,6 +20,7 @@ contras:
 verdito: >-
   Um dos melhores custo-benefício em liquidificadores potentes na faixa de
   R$ 140, unindo 1400W, jarra de 3L e venda direta na loja oficial Britânia.
+linkMl: "https://meli.la/2CXNRDm"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F23097346417&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "liquidificador, britânia, 1400w, cozinha"
 imagens:
