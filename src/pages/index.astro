@@ -29,33 +29,31 @@ const cuponsAtivos = listarCuponsValidos();
       <div class="container">
         <span class="hero-kicker">✓ Curadoria independente • Mercado Livre &amp; Shopee</span>
         <h1>Curadoria de achadinhos e reviews sinceros da Shopee e Mercado Livre</h1>
-        <p class="hero-subtitle">Ofertas reais, análise sincera e links diretos das lojas.</p>
-        <div class="hero-cta">
-          <Botao href="#vitrine" variant="primary" size="sm">Ver Vitrine de Achados</Botao>
-          <Botao href="/reviews/" variant="outline" size="sm">Ler Últimos Reviews</Botao>
+        <div class="hero-sub-row">
+          <p class="hero-subtitle">Ofertas reais, análise sincera e links diretos das lojas.</p>
+          <Botao href="/reviews/" variant="outline" size="sm" class="hero-review-btn">Ler Últimos Reviews</Botao>
         </div>
       </div>
     </section>
 
     <section id="vitrine" class="section vitrine">
       <div class="container">
-        <div class="section-header-centered">
+        <div class="vitrine-topo">
           <h2>Vitrine de Achados</h2>
-          <p>Produtos selecionados com badge da loja e link direto de afiliado</p>
-        </div>
-        <div class="vitrine-busca-wrap" role="search" aria-label="Buscar produtos na vitrine">
-          <label for="search-vitrine" class="sr-only">Buscar achados na vitrine</label>
-          <div class="vitrine-busca-box">
-            <svg class="vitrine-busca-icone" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="8"/>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
-            </svg>
-            <input
-              type="search"
-              id="search-vitrine"
-              class="vitrine-busca-input"
-              placeholder="Buscar produto ou marca..."
-            />
+          <div class="vitrine-busca-wrap" role="search" aria-label="Buscar produtos na vitrine">
+            <label for="search-vitrine" class="sr-only">Buscar achados na vitrine</label>
+            <div class="vitrine-busca-box">
+              <svg class="vitrine-busca-icone" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                type="search"
+                id="search-vitrine"
+                class="vitrine-busca-input"
+                placeholder="Buscar produto ou marca..."
+              />
+            </div>
           </div>
         </div>
         <CategoriaFilter ativa="todas" alvo=".card-produto" />
@@ -223,19 +221,19 @@ const cuponsAtivos = listarCuponsValidos();
 </BaseLayout>
 
 <style>
-  /* Hero compacto para destacar a Vitrine acima da dobra */
+  /* Hero enxuto para trazer a Vitrine para a primeira dobra */
   .hero {
-    padding: 1.5rem 0;
+    padding: 0.75rem 0;
     text-align: center;
-    background: radial-gradient(circle at 50% 0%, #fff7ed 0%, var(--color-bg) 65%);
+    background: radial-gradient(circle at 50% 0%, #fff7ed 0%, var(--color-bg) 70%);
     border-bottom: 1px solid var(--color-border);
   }
 
   .hero-kicker {
     display: inline-flex;
     align-items: center;
-    padding: 0.25rem 0.75rem;
-    margin-bottom: 0.5rem;
+    padding: 0.1875rem 0.625rem;
+    margin-bottom: 0.3125rem;
     border-radius: var(--radius-full);
     background: #ecfdf5;
     border: 1px solid #a7f3d0;
@@ -245,34 +243,34 @@ const cuponsAtivos = listarCuponsValidos();
   }
 
   .hero h1 {
-    max-width: 780px;
+    max-width: 820px;
     margin: 0 auto 0.375rem;
-    font-size: clamp(1.25rem, 2.5vw, 1.875rem);
+    font-size: clamp(1.125rem, 2.2vw, 1.5625rem);
     line-height: 1.2;
     color: var(--color-text);
     font-weight: 800;
     letter-spacing: -0.02em;
   }
 
-  .hero-subtitle {
-    font-size: clamp(0.8125rem, 1.2vw, 0.9375rem);
-    color: var(--color-text-muted);
-    max-width: 680px;
-    margin: 0 auto 0.75rem;
-    line-height: 1.4;
-  }
-
-  .hero-cta {
+  .hero-sub-row {
     display: flex;
-    gap: 0.625rem;
+    align-items: center;
     justify-content: center;
+    gap: 0.75rem;
     flex-wrap: wrap;
   }
 
-  .hero-cta :global(.gd-btn--sm) {
-    padding: 0.4375rem 0.9375rem;
-    font-size: 0.8125rem;
-    border-width: 1.5px;
+  .hero-subtitle {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    margin: 0;
+    line-height: 1.35;
+  }
+
+  .hero-sub-row :global(.gd-btn--sm) {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    border-width: 1px;
   }
 
   /* Section */
@@ -281,30 +279,28 @@ const cuponsAtivos = listarCuponsValidos();
   }
 
   .vitrine {
-    padding-top: var(--space-5);
+    padding-top: var(--space-4);
   }
 
-  /* Section Header centralizado */
-  .section-header-centered {
-    text-align: center;
-    max-width: 700px;
-    margin: 0 auto var(--space-4);
+  /* Cabeçalho da Vitrine: título e busca lado a lado no desktop */
+  .vitrine-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
   }
 
-  .section-header-centered h2 {
-    margin-bottom: var(--space-1);
-    font-size: clamp(1.375rem, 2.5vw, 1.875rem);
-  }
-
-  .section-header-centered p {
-    color: var(--color-text-muted);
-    font-size: clamp(0.875rem, 1.3vw, 0.9375rem);
-    line-height: 1.4;
+  .vitrine-topo h2 {
+    margin: 0;
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    white-space: nowrap;
   }
 
   .vitrine-busca-wrap {
-    max-width: 560px;
-    margin: 0 auto var(--space-3);
+    flex: 0 1 360px;
+    width: 100%;
+    margin: 0;
   }
 
   .vitrine-busca-box {
@@ -322,7 +318,7 @@ const cuponsAtivos = listarCuponsValidos();
 
   .vitrine-busca-input {
     width: 100%;
-    padding: 0.625rem 1rem 0.625rem 2.5rem;
+    padding: 0.5rem 0.875rem 0.5rem 2.375rem;
     border: 1px solid var(--color-border-hover);
     border-radius: var(--radius-full);
     background: var(--color-card);
@@ -333,11 +329,31 @@ const cuponsAtivos = listarCuponsValidos();
   }
 
   .vitrine :global(.categoria-filter-wrap) {
-    margin-bottom: var(--space-5);
+    margin-bottom: 1rem;
   }
 
   .vitrine :global(.categoria-filter) {
-    gap: 0.4375rem;
+    gap: 0.25rem;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .vitrine :global(.categoria-filter::-webkit-scrollbar) {
+    display: none;
+  }
+
+  .vitrine :global(.filter-btn) {
+    padding: 0.3125rem 0.5625rem;
+    font-size: 0.75rem;
+    line-height: 1.3;
+  }
+
+  @media (min-width: 1120px) {
+    .vitrine :global(.categoria-filter) {
+      justify-content: center;
+    }
   }
 
   .vitrine-busca-input:focus {
@@ -472,7 +488,7 @@ const cuponsAtivos = listarCuponsValidos();
   /* Mobile */
   @media (max-width: 768px) {
     .hero {
-      padding: 0.625rem 0;
+      padding: 0.5rem 0;
     }
 
     .hero-kicker {
@@ -484,16 +500,11 @@ const cuponsAtivos = listarCuponsValidos();
       margin-bottom: 0.25rem;
     }
 
+    .hero-sub-row {
+      gap: 0.375rem;
+    }
+
     .hero-subtitle {
-      margin-bottom: 0.5rem;
-    }
-
-    .hero-cta {
-      gap: 0.5rem;
-    }
-
-    .hero-cta :global(.gd-btn--sm) {
-      padding: 0.375rem 0.75rem;
       font-size: 0.8125rem;
     }
 
@@ -501,12 +512,19 @@ const cuponsAtivos = listarCuponsValidos();
       padding-top: 0.625rem;
     }
 
-    .section-header-centered {
+    .vitrine-topo {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.5rem;
       margin-bottom: 0.5rem;
     }
 
+    .vitrine-topo h2 {
+      text-align: center;
+    }
+
     .vitrine-busca-wrap {
-      margin-bottom: 0.5rem;
+      flex: none;
     }
 
     .vitrine-busca-icone {
