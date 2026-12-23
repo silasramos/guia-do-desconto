@@ -21,7 +21,7 @@ contras:
 verdito: >-
   Ótimo aliado para manter patinhas, barriga e higiene do pet em dia em casa,
   pagando em uma única compra o equivalente a poucos banhos e tosas.
-linkMl: ""
+linkMl: "https://meli.la/2ggCcP7"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F23216197045&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 tag: "aparador de pelos, maquina de tosa, kemei, cachorro, pets"
 imagens:

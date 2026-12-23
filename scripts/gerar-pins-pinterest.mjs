@@ -178,6 +178,7 @@ const PASTAS_PINTEREST_UTM = {
   'Eletroportáteis': 'eletroportateis',
   'Linha Branca': 'linha-branca',
   'TV, Som e Imagem': 'tv-som-e-imagem',
+  'Informática & Gamer': 'informatica-e-gamer',
   'Cozinha Pequena Organizada': 'cozinha-pequena-organizada',
   'Ferramentas para Casa': 'ferramentas-para-casa',
   Automotivo: 'automotivo',
@@ -187,6 +188,21 @@ const PASTAS_PINTEREST_UTM = {
 };
 
 const EXCLUSOES_LINHA_BRANCA = [
+  'air fryer',
+  'airfryer',
+  'fritadeira',
+  'portatil',
+  'ima de geladeira',
+  'imas de geladeira',
+  'cortador',
+  'scrapbook',
+  'bottons',
+  'organizador',
+  'prateleira',
+  'dispenser',
+  'termometro',
+  'pote ',
+  'tigela',
   'capa ',
   'capa para',
   'capa de',
@@ -280,6 +296,7 @@ const EXCLUSOES_ELETROPORTATEIS = [
   'capa para',
   'capa de',
   'cesto descartavel',
+  'automotiv',
 ];
 
 const TERMOS_ELETROPORTATEIS = [
@@ -293,6 +310,36 @@ const TERMOS_ELETROPORTATEIS = [
   'panela eletrica',
   'aspirador portatil',
   'aspirador de po portatil',
+];
+
+const EXCLUSOES_INFORMATICA_GAMER = [
+  'monitor cardiaco',
+  'monitor de pressao',
+  'monitor pressao',
+  'monitor de glicemia',
+  'monitor bebe',
+  'baba eletronica',
+  'monitor selfie',
+  'capa ',
+  'capa para',
+  'capa de',
+  'pelicula',
+  'adesivo',
+];
+
+const TERMOS_INFORMATICA_GAMER = [
+  'notebook',
+  'monitor',
+  'teclado mecanico',
+  'mouse gamer',
+  'headset',
+  'cadeira gamer',
+  'webcam',
+  'ssd',
+  'roteador',
+  'suporte para notebook',
+  'suporte notebook',
+  'mouse sem fio',
 ];
 
 function normalizarSemAcento(texto) {
@@ -319,8 +366,20 @@ function ehEletroportatilReal(textoNorm) {
   return TERMOS_ELETROPORTATEIS.some((termo) => textoNorm.includes(termo));
 }
 
+function ehInformaticaGamerReal(textoNorm) {
+  if (EXCLUSOES_INFORMATICA_GAMER.some((exc) => textoNorm.includes(exc))) return false;
+  if (
+    textoNorm.includes('notebook') &&
+    ['mochila', 'bolsa', 'pasta', 'maleta'].some((w) => textoNorm.includes(w)) &&
+    !textoNorm.includes('suporte')
+  ) {
+    return false;
+  }
+  return TERMOS_INFORMATICA_GAMER.some((termo) => textoNorm.includes(termo));
+}
+
 /**
- * Mapeia categorias e produtos do site para as 9 pastas exatas do Pinterest
+ * Mapeia categorias e produtos do site para as 10 pastas exatas do Pinterest
  * (alinhadas ao 01_Buscador_de_Ofertas).
  */
 function mapearPastaPinterest(produto) {
@@ -336,18 +395,25 @@ function mapearPastaPinterest(produto) {
   if (ehEletroportatilReal(textoNorm)) {
     return 'Eletroportáteis';
   }
+  if (cat === 'informatica-gamer' || ehInformaticaGamerReal(textoNorm)) {
+    if (textoNorm.includes('monitor') && textoNorm.includes('selfie')) {
+      return 'Celulares e Eletrônicos';
+    }
+    return 'Informática & Gamer';
+  }
   if (
     cat === 'pets' ||
-    /(comedouro|bebedouro pet|maquina de tosa|arranhador|casinha|caixa de areia|caixa transporte pet|aparador de pelos)/.test(
+    /(comedouro|bebedouro pet|fonte pet|fonte bebedouro|fonte para gato|fonte para cachorro|cama pet|maquina de tosa|arranhador|caminha|casinha|caixa de areia|caixa transporte pet|aparador de pelos)/.test(
       textoNorm
     ) ||
-    /\b(pet|pets|gato|gatos|cachorro|caes)\b/.test(textoNorm)
+    (/\b(pet|pets|gato|gatos|cachorro|caes)\b/.test(textoNorm) &&
+      /(cama|fonte|tosa)/.test(textoNorm))
   ) {
     return 'Achadinhos para Pets';
   }
   if (
     cat === 'ferramentas' ||
-    /(parafusadeira|furadeira|jogo de ferramentas|chave catraca|chave de impacto|trena laser|lavadora de alta pressao|lavadora de pressao)/.test(
+    /(parafusadeira|furadeira|jogo de ferramentas|kit de ferramentas|catraca|chave de impacto|trena laser|lavadora de alta pressao|lavadora de pressao)/.test(
       textoNorm
     )
   ) {
@@ -355,7 +421,7 @@ function mapearPastaPinterest(produto) {
   }
   if (
     cat === 'automotivo' ||
-    /(camera veicular|multimidia|compressor de ar|aspirador automotivo|suporte celular veicular|capacete)/.test(
+    /(capacete|suporte veicular|suporte celular veicular|aspirador automotivo|multimidia|camera veicular|compressor de ar)/.test(
       textoNorm
     )
   ) {
@@ -364,13 +430,17 @@ function mapearPastaPinterest(produto) {
   if (
     cat === 'beleza-cuidados' ||
     cat === 'esporte-fitness' ||
-    /(escova secadora|secador de cabelo|chapinha|alisador|barbeador|maquina de cortar cabelo|massageador|porta joias)/.test(
+    /(escova secadora|secador|chapinha|alisador|barbeador|maquina de cortar cabelo|massageador|porta joias)/.test(
       textoNorm
     )
   ) {
     return 'Beleza e Cuidados Pessoais';
   }
-  if (cat === 'celulares' || cat === 'eletronicos' || cat === 'informatica-gamer') {
+  if (
+    cat === 'celulares' ||
+    cat === 'eletronicos' ||
+    /(smartphone|fone bluetooth|smartwatch|carregador turbo|power bank)/.test(textoNorm)
+  ) {
     return 'Celulares e Eletrônicos';
   }
 
@@ -499,6 +569,7 @@ function descreverAmbienteParaPrompt(pasta) {
     'Eletroportáteis': 'bancada moderna e bem organizada de uma cozinha brasileira limpa',
     'Linha Branca': 'cozinha ou área de serviço moderna, ampla e bem iluminada',
     'TV, Som e Imagem': 'sala de estar moderna e aconchegante com iluminação equilibrada',
+    'Informática & Gamer': 'setup moderno e limpo de escritório ou quarto gamer bem iluminado',
     'Cozinha Pequena Organizada': 'cozinha compacta ou ambiente residencial moderno, limpo e organizado',
     'Ferramentas para Casa': 'bancada limpa de oficina doméstica com madeira clara',
     Automotivo: 'ambiente automotivo limpo e bem iluminado',
