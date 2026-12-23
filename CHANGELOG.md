@@ -38,3 +38,4 @@
 - 2026-12-22: Importação dos 9 produtos inéditos e reviews completos do lote `2026-12-22_18-13-40` (pulando a Air Fryer Oven Gaabor já existente), preenchendo as novas categorias **Beleza & Cuidados**, **Esporte & Fitness**, **Pets**, **Informática & Gamer** e **Automotivo**.
 - 2026-12-22: Correção do vínculo Produto ↔ Review (`encontrarReviewDoProduto` e `encontrarProdutoDoReview` em `src/data/site.ts`), removendo qualquer fallback por marca/categoria/tokens e passando a exigir correspondência exata (`reviewSlug`, `produtoSlug` ou slug idêntico).
 - 2026-12-22: Correção do zoom extra no `LightboxImagem.astro`, substituindo `transform: scale()` e centralização travada por redimensionamento real da imagem com `margin: auto` e rolagem livre até as bordas superiores e laterais.
+- 2026-12-23: Publicação dos 10 novos produtos e 10 reviews completos do lote `2026-12-23_18-42-11` (links afiliados Shopee e imagens otimizadas).
