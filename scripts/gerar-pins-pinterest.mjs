@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -8,7 +9,11 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 
 const DEFAULT_PRODUTOS_DIR = path.join(ROOT_DIR, 'src', 'content', 'produtos');
 const DEFAULT_OUTPUT_FILE = path.join(ROOT_DIR, 'pinterest_pins.txt');
+const DEFAULT_IMAGES_DIR = path.join(ROOT_DIR, 'imagens_pins');
 const SITE_URL = 'https://guiadosdescontos.com.br';
+
+const PIN_WIDTH = 1000;
+const PIN_HEIGHT = 1500;
 
 /**
  * Remove acentos e normaliza texto para uso seguro em parâmetros UTM.
@@ -20,6 +25,15 @@ function slugify(texto) {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
+}
+
+function escapeXml(texto) {
+  return String(texto || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
 }
 
 function unquote(valor) {
@@ -66,7 +80,6 @@ function parseFrontmatter(conteudo) {
     const key = kvMatch[1];
     const rest = kvMatch[2].trim();
 
-    // Bloco multilinha (>- ou |-)
     if (rest === '>-' || rest === '>' || rest === '|-' || rest === '|') {
       const isLiteral = rest.startsWith('|');
       const blockLines = [];
@@ -89,7 +102,6 @@ function parseFrontmatter(conteudo) {
       if (isLiteral) {
         data[key] = blockLines.join('\n').trim();
       } else {
-        // Junta linhas dentro de cada parágrafo preservando quebras duplas
         const paragrafos = [];
         let atual = [];
         for (const bl of blockLines) {
@@ -108,7 +120,6 @@ function parseFrontmatter(conteudo) {
       continue;
     }
 
-    // Lista YAML indentada
     if (rest === '') {
       const items = [];
       i++;
@@ -128,7 +139,6 @@ function parseFrontmatter(conteudo) {
       continue;
     }
 
-    // Lista inline: ["a", "b"]
     if (rest.startsWith('[') && rest.endsWith(']')) {
       const inner = rest.slice(1, -1).trim();
       data[key] = inner
@@ -138,7 +148,6 @@ function parseFrontmatter(conteudo) {
       continue;
     }
 
-    // Booleano ou número
     if (rest === 'true') {
       data[key] = true;
     } else if (rest === 'false') {
@@ -223,9 +232,6 @@ function mapearPastaPinterest(produto) {
   return 'Organização de Casa';
 }
 
-/**
- * Extrai o resumo principal e as especificações (bullets) da descrição do produto.
- */
 function extrairResumoEEspecificacoes(description) {
   const texto = String(description || '').replace(/\r\n/g, '\n').trim();
   const linhas = texto.split('\n').map((l) => l.trim()).filter(Boolean);
@@ -268,7 +274,6 @@ function truncarSemCortarPalavra(texto, limite) {
 function montarTituloSEO(title) {
   const limpo = String(title || '').replace(/\s+/g, ' ').trim();
   if (limpo.length <= 100) return limpo;
-  // Tenta cortar antes de separadores longos (" — ", " | ", " - ") se couber bem
   const partes = limpo.split(/\s+[—|]\s+/);
   if (partes[0] && partes[0].length >= 25 && partes[0].length <= 100) {
     return partes[0].trim();
@@ -276,12 +281,58 @@ function montarTituloSEO(title) {
   return truncarSemCortarPalavra(limpo, 100);
 }
 
+/**
+ * Título curto (até ~54 caracteres) para ficar grande e legível dentro da arte 1000x1500.
+ */
+function montarTituloCurtoArte(title) {
+  let limpo = String(title || '').replace(/\s+/g, ' ').trim();
+  const primeiraParte = limpo.split(/\s+[—–|]\s+/)[0]?.trim() || limpo;
+  if (primeiraParte.length >= 18) {
+    limpo = primeiraParte;
+  }
+  if (limpo.length <= 58) return limpo;
+  return truncarSemCortarPalavra(limpo, 58);
+}
+
+function quebrarLinhas(texto, maxCharsPorLinha, maxLinhas) {
+  const palavras = String(texto || '').split(/\s+/).filter(Boolean);
+  const linhas = [];
+  let atual = '';
+
+  for (const palavra of palavras) {
+    const tentativa = atual ? `${atual} ${palavra}` : palavra;
+    if (tentativa.length <= maxCharsPorLinha) {
+      atual = tentativa;
+    } else {
+      if (atual) linhas.push(atual);
+      atual = palavra;
+      if (linhas.length === maxLinhas - 1) {
+        break;
+      }
+    }
+  }
+
+  if (atual && linhas.length < maxLinhas) {
+    linhas.push(atual);
+  }
+
+  // Se sobrou texto além de maxLinhas, ajusta última linha com reticências se necessário
+  const consumidas = linhas.join(' ').split(/\s+/).length;
+  if (consumidas < palavras.length && linhas.length > 0) {
+    const ultima = linhas[linhas.length - 1];
+    linhas[linhas.length - 1] = ultima.length > maxCharsPorLinha - 1
+      ? `${ultima.slice(0, maxCharsPorLinha - 3)}...`
+      : `${ultima}...`;
+  }
+
+  return linhas;
+}
+
 function montarDescricaoPin(produto) {
   const { resumo, especificacoes } = extrairResumoEEspecificacoes(produto.description);
   const prefixo = '#publi (link de afiliado). ';
   const sufixo = ' Veja detalhes e link da oferta no site.';
 
-  // Pega a primeira frase do resumo + até 2 especificações curtas
   const primeiraFrase = (resumo.match(/^[^.!?]+[.!?]/) || [resumo])[0].trim();
   const destaques = especificacoes.slice(0, 2).join('; ');
 
@@ -290,7 +341,6 @@ function montarDescricaoPin(produto) {
     corpo = `${primeiraFrase} Destaques: ${destaques}.`;
   }
 
-  // Remove qualquer menção eventual a valores em R$
   corpo = corpo.replace(/R\$\s*\d+(?:[.,]\d+)?/gi, '').replace(/\s+/g, ' ').trim();
 
   const maxCorpo = 480 - prefixo.length - sufixo.length;
@@ -302,8 +352,34 @@ function montarDescricaoPin(produto) {
   return `${prefixo}${corpo}${sufixo}`;
 }
 
-function resolverImagemLocal(imagemCampo) {
-  if (!imagemCampo || typeof imagemCampo !== 'string') return '';
+function descreverAmbienteParaPrompt(pasta) {
+  const mapa = {
+    'Air Fryer e Eletroportáteis': 'bancada moderna e bem organizada de uma cozinha brasileira limpa',
+    'Cozinha Pequena Organizada': 'cozinha compacta moderna e bem iluminada',
+    'Organização de Casa': 'ambiente residencial organizado e minimalista com decoração acolhedora',
+    'Móveis para Espaços Pequenos': 'quarto ou hall de apartamento compacto bem iluminado e organizado',
+    'Ferramentas para Casa': 'bancada limpa de oficina doméstica com madeira clara',
+    'Celulares e Eletrônicos': 'mesa moderna e limpa de home office ou setup minimalista',
+    'Beleza e Cuidados Pessoais': 'bancada clara e elegante de cuidados pessoais ou ambiente de treino em casa',
+    'Cuidados com Pets': 'sala de estar clara, limpa e acolhedora',
+    Automotivo: 'ambiente automotivo limpo e bem iluminado',
+  };
+  return mapa[pasta] || 'ambiente residencial claro, limpo e organizado';
+}
+
+function montarPromptImagemIA(produto, pasta, tituloCurto) {
+  const ambiente = descreverAmbienteParaPrompt(pasta);
+  return (
+    `Use a foto do produto anexada como referência obrigatória e mantenha o produto exatamente idêntico (mesmo formato, cor, marca e detalhes, sem inventar peças). ` +
+    `Crie uma imagem vertical no formato Pinterest 2:3 (1000 x 1500 px) colocando o produto em destaque em ${ambiente}, com iluminação natural suave e fundo limpo. ` +
+    `Deixe o produto ocupando cerca de 2/3 do quadro, com uma área superior clara e livre para título ("${tituloCurto}"), sem escrever nenhum preço (R$), sem selos falsos e sem marcas d'água.`
+  );
+}
+
+function resolverImagem(imagemCampo) {
+  if (!imagemCampo || typeof imagemCampo !== 'string') {
+    return { relativo: '', absoluto: '' };
+  }
   const limpo = imagemCampo.trim();
   let relativo = '';
 
@@ -318,7 +394,89 @@ function resolverImagemLocal(imagemCampo) {
   }
 
   const absoluto = path.join(ROOT_DIR, relativo);
-  return fs.existsSync(absoluto) ? relativo.replace(/\\/g, '/') : '';
+  if (!fs.existsSync(absoluto)) {
+    return { relativo: '', absoluto: '' };
+  }
+  return { relativo: relativo.replace(/\\/g, '/'), absoluto };
+}
+
+/**
+ * Gera uma imagem pronta de 1000 x 1500 px (formato 2:3 do Pinterest)
+ * combinando layout limpo + foto real do produto sem cortes.
+ */
+async function gerarImagemPin({
+  absolutoImagem,
+  destinoArquivo,
+  pasta,
+  tituloCurto,
+}) {
+  const linhasTitulo = quebrarLinhas(tituloCurto, 24, 3);
+  const fontSize = linhasTitulo.length >= 3 ? 50 : 58;
+  const lineHeight = Math.round(fontSize * 1.2);
+  const startY = linhasTitulo.length === 1 ? 265 : linhasTitulo.length === 2 ? 235 : 210;
+
+  const badgeTexto = `ACHADO • ${pasta.toUpperCase()}`;
+  const badgeWidth = Math.min(880, Math.max(360, badgeTexto.length * 16 + 72));
+  const badgeX = Math.round((PIN_WIDTH - badgeWidth) / 2);
+
+  const tituloSvg = linhasTitulo
+    .map(
+      (linha, i) =>
+        `<text x="500" y="${startY + i * lineHeight}" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="${fontSize}" font-weight="800" fill="#0F172A">${escapeXml(linha)}</text>`
+    )
+    .join('\n    ');
+
+  const svgOverlay = Buffer.from(`
+<svg width="${PIN_WIDTH}" height="${PIN_HEIGHT}" viewBox="0 0 ${PIN_WIDTH} ${PIN_HEIGHT}" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="32%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="${PIN_WIDTH}" height="${PIN_HEIGHT}" fill="url(#bgGrad)"/>
+
+  <!-- Faixa superior discreta da marca -->
+  <rect x="0" y="0" width="${PIN_WIDTH}" height="16" fill="#EA580C"/>
+
+  <!-- Selo da pasta -->
+  <rect x="${badgeX}" y="68" width="${badgeWidth}" height="56" rx="28" fill="#EA580C"/>
+  <text x="500" y="104" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="1" fill="#FFFFFF">${escapeXml(badgeTexto)}</text>
+
+  <!-- Título grande legível no celular -->
+  ${tituloSvg}
+
+  <!-- Moldura branca para a foto real do produto -->
+  <rect x="64" y="428" width="872" height="900" rx="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="3"/>
+
+  <!-- Rodapé com domínio -->
+  <rect x="200" y="1372" width="600" height="68" rx="34" fill="#0F172A"/>
+  <text x="500" y="1415" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">guiadosdescontos.com.br</text>
+</svg>
+  `);
+
+  const fotoRedimensionada = await sharp(absolutoImagem)
+    .resize(800, 820, {
+      fit: 'contain',
+      background: { r: 255, g: 255, b: 255, alpha: 1 },
+    })
+    .png()
+    .toBuffer();
+
+  fs.mkdirSync(path.dirname(destinoArquivo), { recursive: true });
+
+  await sharp(svgOverlay)
+    .composite([
+      {
+        input: fotoRedimensionada,
+        left: 100,
+        top: 468,
+      },
+    ])
+    .png({ compressionLevel: 9 })
+    .toFile(destinoArquivo);
 }
 
 function parseCsvLine(line) {
@@ -374,7 +532,6 @@ function carregarProdutosDeArquivo(caminho) {
     });
   }
 
-  // Markdown
   const slug = path.basename(caminho, ext);
   const { data } = parseFrontmatter(bruto);
   return [{ slug, ...data }];
@@ -393,19 +550,28 @@ function carregarProdutos(entrada) {
 }
 
 function parseArgs(argv) {
-  const args = { input: DEFAULT_PRODUTOS_DIR, output: DEFAULT_OUTPUT_FILE };
+  const args = {
+    input: DEFAULT_PRODUTOS_DIR,
+    output: DEFAULT_OUTPUT_FILE,
+    imagesDir: DEFAULT_IMAGES_DIR,
+    semImagens: false,
+  };
   for (let i = 0; i < argv.length; i++) {
     if ((argv[i] === '--input' || argv[i] === '-i') && argv[i + 1]) {
       args.input = path.resolve(argv[++i]);
     } else if ((argv[i] === '--output' || argv[i] === '-o') && argv[i + 1]) {
       args.output = path.resolve(argv[++i]);
+    } else if (argv[i] === '--images-dir' && argv[i + 1]) {
+      args.imagesDir = path.resolve(argv[++i]);
+    } else if (argv[i] === '--sem-imagens') {
+      args.semImagens = true;
     }
   }
   return args;
 }
 
-function main() {
-  const { input, output } = parseArgs(process.argv.slice(2));
+async function main() {
+  const { input, output, imagesDir, semImagens } = parseArgs(process.argv.slice(2));
   if (!fs.existsSync(input)) {
     console.error(`Caminho de entrada não encontrado: ${input}`);
     process.exit(1);
@@ -414,19 +580,37 @@ function main() {
   const todosProdutos = carregarProdutos(input);
   const publicados = todosProdutos.filter(produtoPublicado);
 
-  const pins = publicados.map((produto, idx) => {
+  const pins = [];
+  for (let idx = 0; idx < publicados.length; idx++) {
+    const produto = publicados[idx];
+    const numero = String(idx + 1).padStart(2, '0');
     const pasta = mapearPastaPinterest(produto);
     const utmCampaign = slugify(pasta);
     const slug = produto.slug;
     const urlComUtm = `${SITE_URL}/produtos/${slug}/?utm_source=pinterest&utm_medium=organico&utm_campaign=${utmCampaign}&utm_content=${slug}`;
     const tituloSeo = montarTituloSEO(produto.title);
+    const tituloCurtoArte = montarTituloCurtoArte(produto.title);
     const descricao = montarDescricaoPin(produto);
     const altText = String(produto.imagemAlt || produto.title || '').replace(/\s+/g, ' ').trim();
-    const imagemLocal = resolverImagemLocal(produto.imagem);
+    const { relativo: imagemLocal, absoluto: imagemAbsoluta } = resolverImagem(produto.imagem);
     const { especificacoes } = extrairResumoEEspecificacoes(produto.description);
+    const promptIA = montarPromptImagemIA(produto, pasta, tituloCurtoArte);
 
-    return {
-      numero: String(idx + 1).padStart(2, '0'),
+    let imagemPinPronta = '(não gerada — imagem de origem ausente)';
+    if (!semImagens && imagemAbsoluta) {
+      const nomeArquivoPin = `${numero}_${slug}.png`;
+      const destinoPin = path.join(imagesDir, nomeArquivoPin);
+      await gerarImagemPin({
+        absolutoImagem: imagemAbsoluta,
+        destinoArquivo: destinoPin,
+        pasta,
+        tituloCurto: tituloCurtoArte,
+      });
+      imagemPinPronta = destinoPin;
+    }
+
+    pins.push({
+      numero,
       slug,
       categoriaSite: produto.categoria || '',
       pasta,
@@ -436,10 +620,11 @@ function main() {
       urlComUtm,
       altText,
       imagemLocal: imagemLocal || '(imagem local não encontrada)',
-    };
-  });
+      imagemPinPronta,
+      promptIA,
+    });
+  }
 
-  // Contagem por pasta
   const contagemPorPasta = {};
   for (const pin of pins) {
     contagemPorPasta[pin.pasta] = (contagemPorPasta[pin.pasta] || 0) + 1;
@@ -450,6 +635,7 @@ function main() {
     'PACOTE DE PINS DO PINTEREST — GUIA DOS DESCONTOS',
     `Gerado em: ${new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' })}`,
     `Total de produtos publicados processados: ${pins.length}`,
+    `Pasta das imagens prontas (1000 x 1500 px): ${semImagens ? '(desativado)' : imagesDir}`,
     '====================================================================',
     '',
     'RESUMO POR PASTA:',
@@ -471,19 +657,28 @@ function main() {
       `Especificações principais: ${pin.especificacoes.join(' | ') || '(ver descrição)'}`,
       `Link com UTM: ${pin.urlComUtm}`,
       `Texto alternativo (alt text): ${pin.altText}`,
-      `Imagem local de referência: ${pin.imagemLocal}`,
+      `Imagem pronta Pinterest (1000x1500): ${pin.imagemPinPronta}`,
+      `Imagem original de referência: ${pin.imagemLocal}`,
+      `Prompt para imagem (IA): ${pin.promptIA}`,
       '--------------------------------------------------------------------',
       ''
     );
   }
 
+  fs.mkdirSync(path.dirname(output), { recursive: true });
   fs.writeFileSync(output, linhasSaida.join('\n'), 'utf8');
 
   console.log(`Pacote gerado com sucesso: ${output}`);
+  if (!semImagens) {
+    console.log(`Imagens 1000x1500 geradas em: ${imagesDir}`);
+  }
   console.log(`Total de Pins: ${pins.length}`);
   for (const [pasta, qtd] of Object.entries(contagemPorPasta).sort((a, b) => b[1] - a[1])) {
     console.log(`  - ${pasta}: ${qtd}`);
   }
 }
 
-main();
+main().catch((err) => {
+  console.error('Erro ao gerar pacote de Pins:', err);
+  process.exit(1);
+});
