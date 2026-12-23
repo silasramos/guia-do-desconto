@@ -21,7 +21,7 @@ contras:
 verdito: >-
   Ótimo custo-benefício para deslocamentos urbanos e estrada
   leve, com marca conhecida e forro fácil de higienizar.
-linkMl: ""
+linkMl: "https://meli.la/1PRDihr"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F18297368342&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 tag: "capacete, pro tork, stealth hawk, moto, automotivo"
 imagens:

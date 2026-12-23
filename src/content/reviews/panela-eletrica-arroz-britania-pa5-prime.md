@@ -20,7 +20,7 @@ pros:
   - "Avaliação média de 4,90 de 5 com mais de 31 mil curtidas no anúncio"
 contras:
   - "Não é bivolt: exige atenção ao escolher 127V ou 220V no anúncio"
-linkMl: ""
+linkMl: "https://meli.la/2vhfYJB"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F21698665949&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "panela elétrica, britânia, cozinha"
 imagens:

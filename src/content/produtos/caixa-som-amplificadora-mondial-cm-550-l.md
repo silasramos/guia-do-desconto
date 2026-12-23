@@ -28,6 +28,6 @@ tags:
   - mondial
   - 550w
   - som
-linkMl: ""
+linkMl: "https://meli.la/24VCD2K"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F359168917%2F41664619195&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 ---

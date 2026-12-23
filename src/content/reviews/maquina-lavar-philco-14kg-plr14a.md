@@ -21,7 +21,7 @@ contras:
 verdito: >-
   Excelente opção de linha branca com capacidade família (14 kg), cesto em aço
   inox e avaliação altíssima dos compradores.
-linkMl: ""
+linkMl: "https://meli.la/1wo9Yde"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F554629856%2F23598063627&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "máquina de lavar, lavadora, philco, 14kg, linha branca"
 imagens:

@@ -18,7 +18,7 @@ pros:
   - "Avaliação média de 4,96 de 5 entre compradores verificados"
 contras:
   - "Instalação e recorte da pedra da bancada exigem profissional ou medidas corretas"
-linkMl: ""
+linkMl: "https://meli.la/1JW2MPp"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F984366979%2F23892760698&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "cooktop, itatiaia, linha branca"
 imagens:

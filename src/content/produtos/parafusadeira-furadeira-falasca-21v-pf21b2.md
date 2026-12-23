@@ -30,6 +30,6 @@ tags:
   - falasca
   - bateria 21v
   - ferramentas
-linkMl: ""
+linkMl: "https://meli.la/2MkFvxq"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F335244857%2F41018235013&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 ---

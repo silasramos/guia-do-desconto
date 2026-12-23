@@ -18,7 +18,7 @@ pros:
   - "Avaliação média de 4,92 de 5 com mais de 80 mil curtidas no anúncio"
 contras:
   - "Por ser um kit único, confira as capacidades de cada pote antes da compra"
-linkMl: ""
+linkMl: "https://meli.la/1BUYdJS"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F359168917%2F23592639933&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "potes herméticos, cozinha organizada, despensa"
 imagens:

@@ -21,7 +21,7 @@ contras:
 verdito: >-
   Excelente cafeteira individual de marca tradicional para ter café passado na
   hora direto na sua caneca favorita ocupando espaço mínimo.
-linkMl: ""
+linkMl: "https://meli.la/2nwBDa2"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1608214292%2F58261884456&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "cafeteira, cadence, single up, café, cozinha"
 imagens:

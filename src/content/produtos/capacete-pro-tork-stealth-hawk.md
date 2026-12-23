@@ -28,6 +28,6 @@ tags:
   - stealth hawk
   - moto
   - automotivo
-linkMl: ""
+linkMl: "https://meli.la/1PRDihr"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F18297368342&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 ---

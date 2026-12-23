@@ -20,7 +20,7 @@ contras:
 verdito: >-
   Ótima opção de caixa amplificadora versátil para animar festas e reuniões em
   casa com potência de 550W e excelente avaliação dos compradores.
-linkMl: ""
+linkMl: "https://meli.la/24VCD2K"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F359168917%2F41664619195&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 tag: "caixa de som, amplificadora, mondial, 550w, som"
 imagens:

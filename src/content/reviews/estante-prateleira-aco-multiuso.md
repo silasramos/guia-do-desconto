@@ -21,7 +21,7 @@ contras:
 verdito: >-
   Solução prática, resistente e econômica para multiplicar o espaço vertical na
   despensa, cozinha pequena, lavanderia ou depósito.
-linkMl: ""
+linkMl: "https://meli.la/14NeNpf"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F263388321%2F21547806436&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 tag: "estante, prateleira, aço, organização, cozinha"
 imagens:

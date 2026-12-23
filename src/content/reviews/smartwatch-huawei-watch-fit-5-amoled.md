@@ -18,7 +18,7 @@ pros:
   - "Vendido pela HUAWEI Loja Oficial com nota 4,97 de 5"
 contras:
   - "Valor acima dos relógios genéricos simples de entrada"
-linkMl: ""
+linkMl: "https://meli.la/26WyFpe"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1494995608%2F56559188991&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 tag: "smartwatch, huawei, eletrônicos"
 imagens:

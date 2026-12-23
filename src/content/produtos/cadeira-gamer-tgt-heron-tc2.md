@@ -30,6 +30,6 @@ tags:
   - setup
   - pichau
   - informática
-linkMl: ""
+linkMl: "https://meli.la/1SBKGvo"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F22393661739&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 ---

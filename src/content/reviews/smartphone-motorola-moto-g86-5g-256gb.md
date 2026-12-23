@@ -21,7 +21,7 @@ contras:
 verdito: >-
   Opção muito equilibrada para quem prioriza tela pOLED, 256GB de memória,
   proteção IP69 e compra segura direto em grande varejista oficial.
-linkMl: ""
+linkMl: "https://meli.la/17pmePT"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1083800536%2F58256288690&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 tag: "smartphone, motorola, moto g86, celular 5g, celulares"
 imagens:

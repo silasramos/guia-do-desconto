@@ -21,7 +21,7 @@ contras:
 verdito: >-
   Um dos melhores secadores de 2000W em custo-benefício para ter potência de
   salão em casa com ótimo custo-benefício.
-linkMl: ""
+linkMl: "https://meli.la/233QJBC"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1186779187%2F21199205245&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 tag: "secador de cabelo, taiff, style pro, 2000w, beleza"
 imagens:

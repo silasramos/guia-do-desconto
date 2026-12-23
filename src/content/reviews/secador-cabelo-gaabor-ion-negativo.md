@@ -18,7 +18,7 @@ pros:
   - "Garantia de 1 ano direto com o fabricante para defeitos de fábrica"
 contras:
   - "Não é bivolt: atenção para selecionar 127V ou 220V junto com a cor desejada"
-linkMl: ""
+linkMl: "https://meli.la/1Kiq2YB"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F22094064220&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 tag: "secador de cabelo, gaabor, beleza"
 imagens:

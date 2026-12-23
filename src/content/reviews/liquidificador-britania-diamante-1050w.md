@@ -20,7 +20,7 @@ contras:
 verdito: >-
   Ótima escolha de entrada-intermediária com jarra grande de 2,6L, potência de
   1050W e compra direta na loja oficial da Britânia.
-linkMl: ""
+linkMl: "https://meli.la/2DUF2Fb"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F20975432900&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "liquidificador, britânia, diamante, 1050w, cozinha"
 imagens:

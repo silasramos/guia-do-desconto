@@ -19,7 +19,7 @@ pros:
   - "Loja 70mai oficial com nota máxima 5,00 de 5 no produto"
 contras:
   - "Cartão de memória não acompanha a opção padrão (exige microSD de no mínimo 32 GB)"
-linkMl: ""
+linkMl: "https://meli.la/1YbHziA"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1645033694%2F58259884287&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 tag: "câmera veicular, 70mai, automotivo"
 imagens:

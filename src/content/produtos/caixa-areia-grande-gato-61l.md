@@ -28,6 +28,6 @@ tags:
   - pets
   - 61 litros
   - organizadora
-linkMl: ""
+linkMl: "https://meli.la/1ZwTRx7"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F601021305%2F55203786564&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 ---

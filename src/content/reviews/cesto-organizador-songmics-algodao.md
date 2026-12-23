@@ -21,7 +21,7 @@ contras:
 verdito: >-
   Excelente peça de organização que também decora o ambiente, com ótimo
   acabamento e aprovação altíssima dos compradores.
-linkMl: ""
+linkMl: "https://meli.la/1AKCuXG"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1730265575%2F43680012426&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 tag: "cesto organizador, songmics, lavanderia, algodão, utilidades"
 imagens:

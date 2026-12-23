@@ -28,6 +28,6 @@ tags:
   - inova
   - go5
   - ip67
-linkMl: ""
+linkMl: "https://meli.la/2a6d2pj"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F22398953893&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 ---
