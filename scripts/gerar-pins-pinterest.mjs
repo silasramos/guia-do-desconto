@@ -174,62 +174,207 @@ function produtoPublicado(produto) {
   return linkValido(produto.linkMl) || linkValido(produto.linkShopee);
 }
 
+const PASTAS_PINTEREST_UTM = {
+  'Eletroportáteis': 'eletroportateis',
+  'Linha Branca': 'linha-branca',
+  'TV, Som e Imagem': 'tv-som-e-imagem',
+  'Cozinha Pequena Organizada': 'cozinha-pequena-organizada',
+  'Ferramentas para Casa': 'ferramentas-para-casa',
+  Automotivo: 'automotivo',
+  'Celulares e Eletrônicos': 'celulares-e-eletronicos',
+  'Beleza e Cuidados Pessoais': 'beleza-e-cuidados-pessoais',
+  'Achadinhos para Pets': 'achadinhos-para-pets',
+};
+
+const EXCLUSOES_LINHA_BRANCA = [
+  'capa ',
+  'capa para',
+  'capa de',
+  'adesivo',
+  'suporte ',
+  'base ',
+  'rodinha',
+  'amortecedor',
+  'coxim',
+  'batente',
+  'homocinetica',
+  'cambio',
+  'mangueira',
+  'borracha',
+  'puxador',
+  'peca ',
+  'pecas ',
+  'kit reparo',
+  'termostato',
+  'placa ',
+  'rede eletrica',
+  'brinquedo',
+  'infantil',
+  'mini ',
+  'alta pressao',
+  'de pressao',
+  'pressao',
+  'lbf',
+  'psi',
+  'vonder',
+  'karcher',
+  'wap',
+  'jato',
+  'automotiv',
+  'carro',
+  'fiesta',
+  'corsa',
+  'palio',
+];
+
+const TERMOS_LINHA_BRANCA = [
+  'geladeira',
+  'refrigerador',
+  'duplex',
+  'frost free',
+  'fogao',
+  'cooktop',
+  'forno de embutir',
+  'freezer',
+  'maquina de lavar',
+  'lavadora',
+  'tanquinho',
+  'lava-loucas',
+  'lava loucas',
+  'coifa',
+  'depurador',
+];
+
+const EXCLUSOES_TV_SOM = [
+  'farol',
+  'automotiv',
+  'carro',
+  'moto ',
+  'hb20',
+  'milha',
+  'estrela',
+  'galaxia',
+  'astronauta',
+  'luz noturna',
+  'luminaria',
+];
+
+const TERMOS_TV_SOM = [
+  'smart tv',
+  'televisao',
+  'soundbar',
+  'caixa de som',
+  'home theater',
+  'projetor',
+  'suporte de tv',
+  'suporte tv',
+  'suporte para tv',
+];
+
+const EXCLUSOES_ELETROPORTATEIS = [
+  'papel manteiga',
+  'forma de silicone',
+  'forma silicone',
+  'tapete silicone',
+  'capa ',
+  'capa para',
+  'capa de',
+  'cesto descartavel',
+];
+
+const TERMOS_ELETROPORTATEIS = [
+  'air fryer',
+  'airfryer',
+  'fritadeira eletrica',
+  'fritadeira sem oleo',
+  'liquidificador',
+  'cafeteira',
+  'batedeira',
+  'panela eletrica',
+  'aspirador portatil',
+  'aspirador de po portatil',
+];
+
+function normalizarSemAcento(texto) {
+  return String(texto || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+}
+
+function ehLinhaBrancaReal(textoNorm, cat) {
+  if (cat === 'automotivo') return false;
+  if (EXCLUSOES_LINHA_BRANCA.some((exc) => textoNorm.includes(exc))) return false;
+  return TERMOS_LINHA_BRANCA.some((termo) => textoNorm.includes(termo));
+}
+
+function ehTvSomImagemReal(textoNorm, cat) {
+  if (cat === 'automotivo') return false;
+  if (EXCLUSOES_TV_SOM.some((exc) => textoNorm.includes(exc))) return false;
+  return TERMOS_TV_SOM.some((termo) => textoNorm.includes(termo));
+}
+
+function ehEletroportatilReal(textoNorm) {
+  if (EXCLUSOES_ELETROPORTATEIS.some((exc) => textoNorm.includes(exc))) return false;
+  return TERMOS_ELETROPORTATEIS.some((termo) => textoNorm.includes(termo));
+}
+
 /**
- * Mapeia categorias e produtos do site para as pastas do Pinterest.
+ * Mapeia categorias e produtos do site para as 9 pastas exatas do Pinterest
+ * (alinhadas ao 01_Buscador_de_Ofertas).
  */
 function mapearPastaPinterest(produto) {
   const cat = String(produto.categoria || '').toLowerCase().trim();
-  const texto = `${produto.slug || ''} ${produto.title || ''}`.toLowerCase();
+  const textoNorm = normalizarSemAcento(`${produto.slug || ''} ${produto.title || ''}`);
 
-  if (cat === 'casa-cozinha') {
-    if (
-      /(air fryer|fritadeira|cafeteira|liquidificador|batedeira|panela el[eé]trica|mixer|processador|sanduicheira|torradeira)/.test(
-        texto
-      )
-    ) {
-      return 'Air Fryer e Eletroportáteis';
-    }
-    return 'Cozinha Pequena Organizada';
+  if (ehLinhaBrancaReal(textoNorm, cat)) {
+    return 'Linha Branca';
   }
-
-  if (cat === 'utilidades') {
-    if (/(arm[aá]rio|c[oô]moda|sapateira|estante|prateleira)/.test(texto) && /(cozinha)/.test(texto)) {
-      return 'Cozinha Pequena Organizada';
-    }
-    if (/(c[oô]moda|sapateira|arm[aá]rio|guarda-roupa|mesa|rack)/.test(texto)) {
-      return 'Móveis para Espaços Pequenos';
-    }
-    return 'Organização de Casa';
+  if (ehTvSomImagemReal(textoNorm, cat)) {
+    return 'TV, Som e Imagem';
   }
-
-  if (cat === 'ferramentas') {
+  if (ehEletroportatilReal(textoNorm)) {
+    return 'Eletroportáteis';
+  }
+  if (
+    cat === 'pets' ||
+    /(comedouro|bebedouro pet|maquina de tosa|arranhador|casinha|caixa de areia|caixa transporte pet|aparador de pelos)/.test(
+      textoNorm
+    ) ||
+    /\b(pet|pets|gato|gatos|cachorro|caes)\b/.test(textoNorm)
+  ) {
+    return 'Achadinhos para Pets';
+  }
+  if (
+    cat === 'ferramentas' ||
+    /(parafusadeira|furadeira|jogo de ferramentas|chave catraca|chave de impacto|trena laser|lavadora de alta pressao|lavadora de pressao)/.test(
+      textoNorm
+    )
+  ) {
     return 'Ferramentas para Casa';
   }
-
+  if (
+    cat === 'automotivo' ||
+    /(camera veicular|multimidia|compressor de ar|aspirador automotivo|suporte celular veicular|capacete)/.test(
+      textoNorm
+    )
+  ) {
+    return 'Automotivo';
+  }
+  if (
+    cat === 'beleza-cuidados' ||
+    cat === 'esporte-fitness' ||
+    /(escova secadora|secador de cabelo|chapinha|alisador|barbeador|maquina de cortar cabelo|massageador|porta joias)/.test(
+      textoNorm
+    )
+  ) {
+    return 'Beleza e Cuidados Pessoais';
+  }
   if (cat === 'celulares' || cat === 'eletronicos' || cat === 'informatica-gamer') {
     return 'Celulares e Eletrônicos';
   }
 
-  if (cat === 'beleza-cuidados') {
-    return 'Beleza e Cuidados Pessoais';
-  }
-
-  if (cat === 'automotivo') {
-    if (/(c[aâ]mera|dashcam|gps|som|carregador)/.test(texto)) {
-      return 'Celulares e Eletrônicos';
-    }
-    return 'Automotivo';
-  }
-
-  if (cat === 'pets') {
-    return 'Cuidados com Pets';
-  }
-
-  if (cat === 'esporte-fitness') {
-    return 'Beleza e Cuidados Pessoais';
-  }
-
-  return 'Organização de Casa';
+  return 'Cozinha Pequena Organizada';
 }
 
 function extrairResumoEEspecificacoes(description) {
@@ -351,20 +496,20 @@ function montarDescricaoPin(produto) {
 
 function descreverAmbienteParaPrompt(pasta) {
   const mapa = {
-    'Air Fryer e Eletroportáteis': 'bancada moderna e bem organizada de uma cozinha brasileira limpa',
-    'Cozinha Pequena Organizada': 'cozinha compacta moderna e bem iluminada',
-    'Organização de Casa': 'ambiente residencial organizado e minimalista com decoração acolhedora',
-    'Móveis para Espaços Pequenos': 'quarto ou hall de apartamento compacto bem iluminado e organizado',
+    'Eletroportáteis': 'bancada moderna e bem organizada de uma cozinha brasileira limpa',
+    'Linha Branca': 'cozinha ou área de serviço moderna, ampla e bem iluminada',
+    'TV, Som e Imagem': 'sala de estar moderna e aconchegante com iluminação equilibrada',
+    'Cozinha Pequena Organizada': 'cozinha compacta ou ambiente residencial moderno, limpo e organizado',
     'Ferramentas para Casa': 'bancada limpa de oficina doméstica com madeira clara',
+    Automotivo: 'ambiente automotivo limpo e bem iluminado',
     'Celulares e Eletrônicos': 'mesa moderna e limpa de home office ou setup minimalista',
     'Beleza e Cuidados Pessoais': 'bancada clara e elegante de cuidados pessoais ou ambiente de treino em casa',
-    'Cuidados com Pets': 'sala de estar clara, limpa e acolhedora',
-    Automotivo: 'ambiente automotivo limpo e bem iluminado',
+    'Achadinhos para Pets': 'sala de estar clara, limpa e acolhedora',
   };
   return mapa[pasta] || 'ambiente residencial claro, limpo e organizado';
 }
 
-function montarPromptImagemIA(produto, pasta, tituloCurto) {
+function montarPromptImagemIA(pasta, tituloCurto) {
   const ambiente = descreverAmbienteParaPrompt(pasta);
   return (
     `Use a foto do produto anexada como referência obrigatória e mantenha o produto exatamente idêntico (mesmo formato, cor, marca e detalhes, sem inventar peças). ` +
@@ -659,7 +804,7 @@ async function main() {
     const produto = selecionados[idx];
     const numero = String(idx + 1).padStart(2, '0');
     const pasta = mapearPastaPinterest(produto);
-    const utmCampaign = slugify(pasta);
+    const utmCampaign = PASTAS_PINTEREST_UTM[pasta] || slugify(pasta);
     const slug = produto.slug;
     const urlComUtm = `${SITE_URL}/produtos/${slug}/?utm_source=pinterest&utm_medium=organico&utm_campaign=${utmCampaign}&utm_content=${slug}`;
     const tituloSeo = montarTituloSEO(produto.title);
@@ -668,7 +813,7 @@ async function main() {
     const altText = String(produto.imagemAlt || produto.title || '').replace(/\s+/g, ' ').trim();
     const { relativo: imagemLocal, absoluto: imagemAbsoluta } = resolverImagem(produto.imagem);
     const { especificacoes } = extrairResumoEEspecificacoes(produto.description);
-    const promptIA = montarPromptImagemIA(produto, pasta, tituloCurtoArte);
+    const promptIA = montarPromptImagemIA(pasta, tituloCurtoArte);
 
     let imagemPinPronta = '(não gerada — imagem de origem ausente)';
     if (!semImagens && imagemAbsoluta) {
