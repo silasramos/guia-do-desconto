@@ -19,7 +19,7 @@ contras:
   - "4GB de RAM atendem bem o uso cotidiano, mas não são voltados para jogos pesados simultâneos."
   - "Verifique sempre a política de garantia e nota fiscal da loja antes da compra."
 verdito: >-
-  Ótima porta de entrada no 5G da Samsung na faixa de R$ 1.199, unindo tela
+  Ótima porta de entrada no 5G da Samsung com ótimo custo-benefício, unindo tela
   ampla de 6,7", 128GB de espaço e avaliação quase máxima dos compradores.
 linkMl: "https://meli.la/2xMaQG7"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F564780452%2F42479683672&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
@@ -30,7 +30,7 @@ imagens:
 
 ## Visão geral e proposta do Samsung Galaxy A17 5G
 
-Para quem procura um celular confiável na faixa de **R$ 1.200** sem abrir mão de **conectividade 5G** e tela grande, o **Samsung Galaxy A17 5G (128GB / 4GB RAM)** aparece como uma das escolhas mais equilibradas da linha de entrada-intermediária da marca.
+Para quem procura um celular confiável de entrada-intermediária sem abrir mão de **conectividade 5G** e tela grande, o **Samsung Galaxy A17 5G (128GB / 4GB RAM)** aparece como uma das escolhas mais equilibradas da marca.
 
 Na loja **123 Comprou!** na Shopee, o aparelho acumula mais de **2.200 curtidas** e avaliação média **4,95 de 5,0**.
 
@@ -47,4 +47,4 @@ Na loja **123 Comprou!** na Shopee, o aparelho acumula mais de **2.200 curtidas*
 
 ## Para quem vale a pena?
 
-Vale muito a pena para quem quer um Samsung novo com 5G, tela grande e 128GB para uso diário equilibrado por volta de R$ 1.199.
+Vale muito a pena para quem quer um Samsung novo com 5G, tela grande e 128GB para uso diário equilibrado.

@@ -12,7 +12,7 @@ precoAtual: 299.90
 avaliacao: 4.7
 pros:
   - "Reúne gavetas tradicionais e porta grande com espaço sapateira em um único móvel funcional."
-  - "Preço competitivo na faixa de R$ 299,90 frente a cômodas e sapateiras vendidas separadamente."
+  - "Preço competitivo frente a cômodas e sapateiras vendidas separadamente."
   - "Grande variedade de acabamentos no anúncio (linhas Bréscia e Mileto em Branco, Canela e Canela Off)."
   - "Popularidade expressiva na Shopee: mais de 117 mil curtidas e avaliação média 4,73/5."
 contras:
@@ -20,8 +20,7 @@ contras:
   - "Acabamento pensado para uso em quarto seco; umidade excessiva ou excesso de peso nas gavetas deve ser evitado."
 verdito: >-
   Ótima opção econômica para quartos de casal ou solteiro que precisam concentrar
-  roupas e calçados em um móvel único, moderno e muito bem avaliado na faixa de
-  R$ 300.
+  roupas e calçados em um móvel único, moderno e muito bem avaliado.
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F402598512%2F24393204495&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 tag: "cômoda, sapateira, quarto, organizador, móveis"
 imagens:
@@ -32,7 +31,7 @@ imagens:
 
 Em quartos menores, encontrar lugar para roupas dobradas e pares de tênis sem lotar o ambiente é um desafio diário. A **Cômoda Bréscia** aposta na combinação de **gavetas + porta lateral grande com função sapateira**, entregando dois móveis em um só espaço.
 
-Na loja **Max Do Brasil**, o anúncio ultrapassa **117 mil curtidas** na Shopee e mantém média **4,73/5**, sendo uma das alternativas mais procuradas na faixa de R$ 299,90.
+Na loja **Max Do Brasil**, o anúncio ultrapassa **117 mil curtidas** na Shopee e mantém média **4,73/5**, sendo uma das alternativas mais procuradas da categoria.
 
 ## Variações disponíveis no anúncio
 

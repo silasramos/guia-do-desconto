@@ -16,7 +16,7 @@ pros:
   - "Disponível em duas cores neutras clássicas (Branco e Preto)."
   - "Grande sucesso de público: mais de 17 mil curtidas na loja KODI com nota média 4,76/5."
 contras:
-  - "Valor na faixa de R$ 229,99 é mais alto que organizadores plásticos simples (foco em acabamento)."
+  - "Investimento mais alto que organizadores plásticos simples (foco em acabamento)."
   - "Tamanho grande é feito para ficar fixo no quarto, não para levar na bolsa."
 verdito: >-
   Excelente organizador de quarto (e ótima ideia de presente) para acabar de vez

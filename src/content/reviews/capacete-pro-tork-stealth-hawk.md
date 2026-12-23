@@ -3,7 +3,7 @@ title: "Capacete Pro Tork Stealth Hawk - Review Completo"
 description: >-
   O Capacete Pro Tork Stealth Hawk vale a pena para motociclistas urbanos que
   querem visual esportivo com estabilizador aerodinâmico, forro lavável e fecho
-  micrométrico na faixa de R$ 239,99. Não é indicado para quem busca modelo
+  micrométrico com bom custo-benefício. Não é indicado para quem busca modelo
   escamoteável/articulado ou uso em pista profissional.
 categoria: automotivo
 produtoNome: "Capacete Pro Tork Stealth Hawk Moto Visor 2mm Fecho Micrométrico"
@@ -19,7 +19,7 @@ contras:
   - "É um capacete fechado tradicional com casco esportivo simples, sem viseira solar interna embutida."
   - "Exige medir corretamente a circunferência da cabeça (tamanhos 56, 58, 60 e 62) antes da compra."
 verdito: >-
-  Ótimo custo-benefício abaixo de R$ 250 para deslocamentos urbanos e estrada
+  Ótimo custo-benefício para deslocamentos urbanos e estrada
   leve, com marca conhecida e forro fácil de higienizar.
 linkMl: ""
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F18297368342&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
@@ -30,7 +30,7 @@ imagens:
 
 ## Visão geral e proposta do Pro Tork Stealth Hawk
 
-Para quem usa moto todos os dias para trabalhar ou circular pela cidade, segurança e higiene do forro fazem toda a diferença. O **Capacete Pro Tork Stealth Hawk** traz acabamento moderno com grafismos brilhantes por **R$ 239,99** na loja **Sportbay**, somando mais de **44.600 curtidas** e nota **4,75 de 5,0**.
+Para quem usa moto todos os dias para trabalhar ou circular pela cidade, segurança e higiene do forro fazem toda a diferença. O **Capacete Pro Tork Stealth Hawk** traz acabamento moderno com grafismos brilhantes na loja **Sportbay**, somando mais de **44.600 curtidas** e nota **4,75 de 5,0**.
 
 ## O que ele entrega na pilotagem diária
 
@@ -44,4 +44,4 @@ Para quem usa moto todos os dias para trabalhar ou circular pela cidade, seguran
 
 ## Para quem vale a pena?
 
-Vale muito a pena para motociclistas que querem um capacete fechado estiloso, com manutenção simples e preço acessível perto de R$ 240.
+Vale muito a pena para motociclistas que querem um capacete fechado estiloso, com manutenção simples e preço acessível.

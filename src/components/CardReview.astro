@@ -1,5 +1,5 @@
 ---
-import { formatarMoeda, nomeCategoria, linkAfiliadoValido, normalizarLinkShopee } from '../data/site';
+import { nomeCategoria, linkAfiliadoValido, normalizarLinkShopee } from '../data/site';
 
 interface Props {
   title: string;
@@ -22,7 +22,6 @@ const {
   description,
   categoria,
   produtoNome,
-  precoAtual,
   avaliacao,
   imagemFundo,
   imagens,
@@ -88,9 +87,6 @@ const temShopee = linkAfiliadoValido(linkShopeeFinal);
     <p class="card-review-resumo">{description}</p>
 
     <div class="card-review-preco-linha">
-      {precoAtual && (
-        <span class="card-review-preco">Ref.: <strong>{formatarMoeda(precoAtual)}</strong></span>
-      )}
       <a href={urlReview} class="btn-link">Ler análise completa →</a>
     </div>
 
@@ -241,17 +237,6 @@ const temShopee = linkAfiliadoValido(linkShopeeFinal);
     margin-top: auto;
     padding-top: 0.5rem;
     border-top: 1px solid var(--color-border);
-  }
-
-  .card-review-preco {
-    font-size: 0.8125rem;
-    color: var(--color-text-muted);
-  }
-
-  .card-review-preco strong {
-    font-size: 0.9375rem;
-    font-weight: 800;
-    color: var(--color-text);
   }
 
   .btn-link {

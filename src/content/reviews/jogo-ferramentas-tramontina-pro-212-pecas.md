@@ -15,7 +15,7 @@ pros:
   - "Maleta estruturada para manter centenas de soquetes, chaves e acessórios organizados."
   - "Avaliação máxima de 5,00/5 pelos compradores na loja Palácio das Ferramentas 01."
 contras:
-  - "Investimento alto (R$ 872,90) para uso exclusivamente esporádico."
+  - "Investimento mais alto para uso exclusivamente esporádico."
   - "Maleta grande e pesada pelo volume de 212 peças."
 verdito: >-
   Investimento de nível profissional para oficina, garagem ou manutenção pesada
@@ -31,7 +31,7 @@ imagens:
 
 Para quem trabalha com manutenção ou quer montar uma garagem completa sem precisar ficar comprando chaves avulsas toda semana, o **Jogo de Ferramentas Tramontina PRO 212 Peças (código 46000408)** é um pacote robusto e definitivo.
 
-Na loja **Palácio das Ferramentas 01** na Shopee, o kit está com desconto para **R$ 872,90** e mantém nota máxima **5,00 de 5,0**.
+Na loja **Palácio das Ferramentas 01** na Shopee, o kit mantém nota máxima **5,00 de 5,0**.
 
 ## Por que escolher a linha Tramontina PRO?
 

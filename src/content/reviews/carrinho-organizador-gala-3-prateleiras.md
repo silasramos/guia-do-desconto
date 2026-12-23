@@ -2,7 +2,7 @@
 title: "Carrinho Organizador Multiuso Gala 3 Prateleiras - Review Completo"
 description: >-
   O Carrinho Organizador Gala vale a pena para aproveitar cantinhos estreitos na
-  cozinha, lavanderia, banheiro ou quarto pagando menos de R$ 80. Não é indicado
+  cozinha, lavanderia, banheiro ou quarto com ótimo custo-benefício. Não é indicado
   para guardar objetos muito pesados sem checar o encaixe da montagem ou para
   quem precisa do móvel já montado.
 categoria: utilidades
@@ -14,7 +14,7 @@ pros:
   - "Estrutura feita em ferro (não é plástico frágil), garantindo firmeza e fácil limpeza."
   - "Medidas compactas (82,5 x 42,5 x 33 cm) cabem entre geladeira, pia, máquina de lavar ou mesa."
   - "Rodinhas facilitam puxar o carrinho para limpar o chão ou levar itens de um cômodo ao outro."
-  - "Nota altíssima dos compradores (4,95 de 5,0) com ótimo preço abaixo de R$ 80."
+  - "Nota altíssima dos compradores (4,95 de 5,0) com ótimo custo-benefício."
 contras:
   - "É enviado desmontado, exigindo montagem manual pelo comprador."
   - "As prateleiras são em grade vazada, então itens muito pequenos podem precisar de potes."

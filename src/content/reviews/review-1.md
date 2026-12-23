@@ -31,7 +31,7 @@ contras:
 verdito: >-
   O custo-benefício se paga rápido pela combinação de alta capacidade (19
   xícaras) com o filtro permanente, que corta o gasto mensal com papel.
-produtoSlug: item-1
+produtoSlug: cafeteira-oster-ocaf300
 linkMl: https://meli.la/2kSNsmd
 linkShopee: https://s.shopee.com.br/6VQHb8yGFf
 tag: café, cafeteira, filtro de café

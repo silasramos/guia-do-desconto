@@ -9,7 +9,7 @@ import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import CupomBadge from '../../components/CupomBadge.astro';
 import LightboxImagem from '../../components/LightboxImagem.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, encontrarProdutoDoReview, normalizarLinkShopee, siteConfig } from '../../data/site';
+import { itemPublicado, nomeCategoria, linkAfiliadoValido, encontrarProdutoDoReview, normalizarLinkShopee, siteConfig } from '../../data/site';
 import { obterMelhorCupom } from '../../utils/cupons';
 
 // Generate static paths for all reviews
@@ -190,13 +190,6 @@ const outrosProdutos = todosProdutos
                   <span class="rating-value">{estrelas.toFixed(1).replace('.', ',')}</span>
                 </div>
               )}
-
-              <div class="review-price">
-                {precoAtual && (
-                  <span class="preco-atual">{formatarMoeda(precoAtual)}</span>
-                )}
-                <span class="preco-aviso">Preço sujeito a alteração. Confira no site da loja.</span>
-              </div>
 
               {melhorCupom && (
                 <div class="hero-cupom">
@@ -390,12 +383,6 @@ const outrosProdutos = todosProdutos
                   )}
                   <dt>Categoria</dt>
                   <dd>{nomeCategoria(categoria)}</dd>
-                  {precoAtual && (
-                    <>
-                      <dt>Preço Referência</dt>
-                      <dd>{formatarMoeda(precoAtual)}</dd>
-                    </>
-                  )}
                 </dl>
                 {produtoRelacionado && (
                   <div class="ficha-vitrine-link">
@@ -481,7 +468,7 @@ const outrosProdutos = todosProdutos
     />
   </main>
 
-  <BarraCompraMobile preco={precoAtual} linkMl={linkMl} linkShopee={linkShopeeFinal} />
+  <BarraCompraMobile linkMl={linkMl} linkShopee={linkShopeeFinal} />
   <LightboxImagem />
   <Footer />
 
@@ -643,20 +630,6 @@ const outrosProdutos = todosProdutos
     font-size: 1.5rem;
     font-weight: 700;
     color: var(--color-text);
-  }
-
-  .review-price {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: var(--space-4);
-  }
-
-  .preco-atual {
-    font-family: var(--font-heading);
-    font-size: 2rem;
-    font-weight: 800;
-    color: var(--color-primary);
   }
 
   .preco-aviso {

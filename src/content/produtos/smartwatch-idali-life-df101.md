@@ -3,7 +3,7 @@ title: "Smartwatch Idali Life DF101 Bluetooth À Prova D'água com Modo Esportiv
 description: >-
   O Smartwatch Idali Life DF101 (DT101) aposta em caixa metálica em alumínio com
   coroa giratória e acabamento esportivo clássico, oferecendo conexão Bluetooth,
-  modos esportivos e calculadora por menos de R$ 80.
+  modos esportivos e calculadora integrada com ótimo custo-benefício.
 
 
   🔹 Principais características:

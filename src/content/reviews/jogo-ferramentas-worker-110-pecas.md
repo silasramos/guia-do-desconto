@@ -16,7 +16,7 @@ pros:
   - "Acompanha chaves combinadas de 8mm a 19mm, soquetes variados e ampla linha de bits (Torx, Phillips, Fenda, Pozi e Allen)."
   - "Avaliação altíssima dos compradores (4,96/5) e envio com nota fiscal."
 contras:
-  - "Investimento maior (cerca de R$ 390) comparado a kits simples de entrada."
+  - "Investimento maior comparado a kits simples de entrada."
   - "Não inclui ferramentas de impacto como martelo ou arco de serra (foco total em aperto, soquetes e chaves)."
 verdito: >-
   Kit robusto e muito bem avaliado (4,96/5) em aço cromo-vanádio para quem quer

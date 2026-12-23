@@ -3,7 +3,7 @@ title: "Smartwatch LIGE Bluetooth com Chamada, Modo Esportivo e Pulseira Extra"
 description: >-
   O Smartwatch LIGE (loja oficial LIGE na Shopee) oferece chamadas via Bluetooth,
   monitoramento esportivo e opções com pulseira de silicone ou malha metálica +
-  pulseira extra por menos de R$ 90.
+  pulseira extra com ótimo custo-benefício.
 
 
   🔹 Principais características:

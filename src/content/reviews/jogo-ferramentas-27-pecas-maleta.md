@@ -14,7 +14,7 @@ pros:
   - "Reúne os itens mais usados no dia a dia (martelo, chave inglesa, alicates, trena, estilete e fita isolante)."
   - "Acompanha maleta rígida organizadora (32,5 x 26 x 6 cm) fácil de guardar em armários ou no carro."
   - "Inclui testador de voltagem e chaves de precisão para pequenos ajustes elétricos e eletrônicos."
-  - "Ótimo custo-benefício abaixo de R$ 80,00 com avaliação 4,80/5 na Shopee."
+  - "Ótimo custo-benefício com avaliação 4,80/5 na Shopee."
 contras:
   - "Aço carbono atende bem reparos leves, mas tem menor resistência que linhas profissionais em cromo-vanádio."
   - "Não inclui jogo de soquetes ou catraca para trabalhos mecânicos mais complexos."

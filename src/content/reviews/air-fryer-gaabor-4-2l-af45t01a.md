@@ -19,7 +19,7 @@ contras:
   - "Não é bivolt: é indispensável escolher 127V ou 220V corretamente na hora da compra."
   - "Apesar de o anúncio citar touchscreen no título, a ficha técnica especifica controle analógico por dois botões giratórios."
 verdito: >-
-  Excelente custo-benefício na faixa dos R$ 250 para quem quer sair dos modelos
+  Excelente custo-benefício para quem quer sair dos modelos
   mini de 2,8L e ganhar cesto família (4,2L) com ajuste de temperatura real.
 linkMl: "https://meli.la/29xAW2V"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F853344905%2F54052948385&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
@@ -30,7 +30,7 @@ imagens:
 
 ## Visão geral e proposta da Gaabor 4,2L AF-45T01A
 
-Enquanto os modelos de entrada de 2,8L ficam apertados para mais de duas pessoas, a **Gaabor AF-45T01A de 4,2 litros** entrega espaço suficiente para assar frango, batatas, carnes e legumes em quantidade familiar — mantendo o preço na faixa dos R$ 249,00.
+Enquanto os modelos de entrada de 2,8L ficam apertados para mais de duas pessoas, a **Gaabor AF-45T01A de 4,2 litros** entrega espaço suficiente para assar frango, batatas, carnes e legumes em quantidade familiar — mantendo um preço competitivo na categoria.
 
 Na curadoria feita com base na ficha técnica e na avaliação dos compradores (**4,94/5** na loja Spaceyy Oficial, com mais de 22 mil curtidas), ela chama atenção por combinar maior capacidade e potência com controles simples de usar.
 

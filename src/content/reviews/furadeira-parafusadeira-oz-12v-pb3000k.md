@@ -17,9 +17,9 @@ pros:
   - "Já vem em maleta organizadora com acessórios essenciais e nota 4,96/5 na loja Ismafer."
 contras:
   - "Torque de 19 Nm e bateria de 12V são para uso doméstico/leve — não substitui martelete em concreto duro."
-  - "Por ser kit de entrada abaixo de R$ 120, acompanha apenas 1 bateria (carregue antes de tarefas longas)."
+  - "Por ser kit de entrada acessível, acompanha apenas 1 bateria (carregue antes de tarefas longas)."
 verdito: >-
-  Excelente custo-benefício abaixo de R$ 120 para ter em casa uma
+  Excelente custo-benefício para ter em casa uma
   parafusadeira e furadeira sem fio completa na maleta, ideal para montar móveis
   e resolver manutenções leves.
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1617570446%2F23794668814&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
@@ -30,7 +30,7 @@ imagens:
 
 ## Visão geral e proposta da Oz PB3000K
 
-Montar um guarda-roupa na chave de fenda manual cansa rápido — e puxar fio pela casa só para apertar meia dúzia de parafusos também não é prático. A **Furadeira e Parafusadeira Sem Fio 12V Oz PB3000K**, distribuída pela **Ismafer Ferramentas**, entrega mobilidade completa com maleta e acessórios na faixa de **R$ 119,90**.
+Montar um guarda-roupa na chave de fenda manual cansa rápido — e puxar fio pela casa só para apertar meia dúzia de parafusos também não é prático. A **Furadeira e Parafusadeira Sem Fio 12V Oz PB3000K**, distribuída pela **Ismafer Ferramentas**, entrega mobilidade completa com maleta e acessórios.
 
 Mesmo sendo um anúncio mais recente na loja, já registra avaliação **4,96 de 5,0** pelos compradores.
 

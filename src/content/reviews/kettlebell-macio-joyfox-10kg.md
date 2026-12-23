@@ -16,7 +16,7 @@ pros:
   - "Disponível em diferentes pesos (4kg, 6kg, 8kg e 10kg) e cores para evoluir nos treinos."
   - "Avaliação altíssima de 4,97/5 pelos compradores na loja JOYFOX."
 contras:
-  - "O preço inicial de R$ 79,00 varia conforme o peso selecionado (4kg até 10kg)."
+  - "O preço varia conforme o peso selecionado (4kg até 10kg)."
   - "Estrutura macia com areia interna tem volume ligeiramente maior que peças equivalentes de ferro puro."
 verdito: >-
   Excelente escolha para treinar em apartamento sem medo de danificar o piso ou
@@ -39,7 +39,7 @@ Um dos maiores receios de montar treino funcional em casa é deixar um peso esco
 
 ## Pontos de atenção antes de comprar
 
-1. **Preços por variação de peso:** o anúncio traz opções **Rosa (4kg, 6kg, 8kg)**, **Azul (4kg, 6kg, 8kg)**, **Verde (6kg, 8kg)** e **Roxo (10kg)** — o valor de **R$ 79,00** pode mudar quando você escolhe os pesos maiores (como 10kg), então selecione sua carga exata antes de fechar o carrinho.
+1. **Preços por variação de peso:** o anúncio traz opções **Rosa (4kg, 6kg, 8kg)**, **Azul (4kg, 6kg, 8kg)**, **Verde (6kg, 8kg)** e **Roxo (10kg)** — o valor pode mudar quando você escolhe os pesos maiores (como 10kg), então selecione sua carga exata antes de fechar o carrinho.
 2. **Alça rígida superior:** embora a base seja macia, apoie sempre com controle para preservar a costura e o revestimento ao longo dos meses.
 
 ## Para quem vale a pena?

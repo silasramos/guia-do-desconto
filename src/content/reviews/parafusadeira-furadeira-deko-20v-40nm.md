@@ -17,7 +17,7 @@ pros:
   - "Avaliação sólida de 4,90/5 entre os compradores na Shopee."
 contras:
   - "Bateria de 1.5Ah tem capacidade enxuta para serviços muito longos longe da tomada."
-  - "Investimento maior (R$ 373,99) frente a parafusadeiras domésticas de 12V sem impacto."
+  - "Investimento maior frente a parafusadeiras domésticas de 12V sem impacto."
 verdito: >-
   Excelente salto de potência para quem precisa de 20V, 40 Nm de torque e função
   impacto para resolver madeira, metal e furos leves em alvenaria sem fio.

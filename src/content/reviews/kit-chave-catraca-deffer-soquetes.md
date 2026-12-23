@@ -19,7 +19,7 @@ contras:
   - "Encaixe 1/2\" é voltado a porcas e parafusos médios/grandes, não substituindo kits de precisão de 1/4\"."
   - "Não inclui ferramentas avulsas como martelo, alicate ou chaves de fenda comuns."
 verdito: >-
-  Excelente custo-benefício abaixo de R$ 160 para quem precisa de uma catraca
+  Excelente custo-benefício para quem precisa de uma catraca
   reversível de 1/2" com extensões de 5" e 10" para serviços automotivos e
   manutenção pesada em casa.
 linkMl: "https://meli.la/28uviJx"
@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta do Kit Catraca Deffer
 
-Enquanto kits domésticos simples trazem apenas chaves de fenda e alicates, serviços em bicicletas, motos, carros, portões e máquinas exigem **encaixe de 1/2 polegada** e uma boa **chave catraca reversível**. O **Jogo de Soquetes Reversível 1/2" da Deffer** entra exatamente nessa faixa intermediária, entregando praticidade e organização na faixa de R$ 155,94.
+Enquanto kits domésticos simples trazem apenas chaves de fenda e alicates, serviços em bicicletas, motos, carros, portões e máquinas exigem **encaixe de 1/2 polegada** e uma boa **chave catraca reversível**. O **Jogo de Soquetes Reversível 1/2" da Deffer** entra exatamente nessa faixa intermediária, entregando praticidade e organização.
 
 Na loja **Deffer Ferramentas**, o anúncio soma mais de **3.500 curtidas** e mantém avaliação **4,92 de 5,0**, indicando boa aceitação entre compradores que buscam custo-benefício.
 

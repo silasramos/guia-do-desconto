@@ -16,7 +16,7 @@ pros:
   - "Certificação IP69 traz proteção reforçada contra água e poeira no uso diário."
   - "Vendido pela loja Casas Bahia Oficial com mais de 7.500 curtidas e nota 4,88/5."
 contras:
-  - "Preço na faixa de R$ 2.221 fica acima dos modelos de entrada, exigindo comparar promoções."
+  - "Preço fica acima dos modelos de entrada, exigindo comparar promoções."
   - "Anúncio não detalha na descrição resumida todos os acessórios inclusos na embalagem."
 verdito: >-
   Opção muito equilibrada para quem prioriza tela pOLED, 256GB de memória,
@@ -39,7 +39,7 @@ Subindo um degrau acima dos modelos básicos de 128GB, o **Motorola Moto G86 5G*
 
 ## Pontos de atenção antes de comprar
 
-1. **Faixa de preço:** em **R$ 2.221,11**, vale acompanhar eventuais cupons da plataforma ou comparar com outros intermediários da própria marca se você não precisar de 256GB ou IP69.
+1. **Faixa de preço:** vale acompanhar eventuais cupons da plataforma ou comparar com outros intermediários da própria marca se você não precisar de 256GB ou IP69.
 2. **Cores e kit da caixa:** disponível nas variações **Vermelho** e **Grafite**; confira na página oficial da Casas Bahia os detalhes sobre carregador incluso e prazo de entrega para seu CEP.
 
 ## Para quem vale a pena?

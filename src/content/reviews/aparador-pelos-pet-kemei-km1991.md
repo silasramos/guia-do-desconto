@@ -2,8 +2,8 @@
 title: "Aparador de Pelos Pet Kemei KM-1991 - Review Completo"
 description: >-
   O Aparador de Pelos Kemei KM-1991 vale a pena para tutores que querem
-  economizar fazendo manutenção e tosa higiênica de cães e gatos em casa por
-  R$ 134,00. Não é indicado para uso contínuo em pet shops comerciais de grande
+  economizar fazendo manutenção e tosa higiênica de cães e gatos em casa. Não é
+  indicado para uso contínuo em pet shops comerciais de grande
   movimento com pelos muito embolados.
 categoria: pets
 produtoNome: "Aparador de Pelos Profissional Kemei KM-1991 para Pets (5W Bivolt)"
@@ -30,7 +30,7 @@ imagens:
 
 ## Visão geral e proposta da Kemei KM-1991
 
-Manter a tosa higiênica em dia no pet shop todo mês pesa no orçamento. O **Aparador de Pelos Recarregável Kemei KM-1991** oferece uma alternativa prática para fazer retoques em casa por **R$ 134,00** direto na **loja fábrica kemei**, avaliado com nota **4,88 de 5,0** pelos compradores.
+Manter a tosa higiênica em dia no pet shop todo mês pesa no orçamento. O **Aparador de Pelos Recarregável Kemei KM-1991** oferece uma alternativa prática para fazer retoques em casa direto na **loja fábrica kemei**, avaliado com nota **4,88 de 5,0** pelos compradores.
 
 ## Pontos práticos no cuidado com o pet
 

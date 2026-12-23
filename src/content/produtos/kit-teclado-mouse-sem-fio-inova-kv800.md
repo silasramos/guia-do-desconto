@@ -3,7 +3,7 @@ title: "Kit Teclado e Mouse Sem Fio Inova KV-800 ABNT2 Preto"
 description: >-
   O Kit Teclado e Mouse Sem Fio Inova KV-800 oferece conexão sem fio 2.4G,
   teclado silencioso no padrão brasileiro ABNT2 (107 teclas + 13 atalhos) e
-  proteção contra respingos por menos de R$ 80 para trabalho e home office.
+  proteção contra respingos, com ótimo custo-benefício para trabalho e home office.
 
 
   🔹 Principais características:

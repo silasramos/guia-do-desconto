@@ -19,8 +19,8 @@ contras:
   - "Switch Azul é naturalmente barulhento (clique audível), o que pode incomodar em ambientes silenciosos."
   - "Iluminação Rainbow possui efeito fixo por fileiras de cor, sem RGB personalizável por software."
 verdito: >-
-  Excelente porta de entrada no mundo dos teclados mecânicos por volta de
-  R$ 115, unindo padrão ABNT2, switches Huano Azul e a segurança da loja oficial
+  Excelente porta de entrada no mundo dos teclados mecânicos com bom
+  custo-benefício, unindo padrão ABNT2, switches Huano Azul e a segurança da loja oficial
   Pichau.
 linkMl: "https://meli.la/1LU5M9Q"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F58200362396&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta do TGT Sherman Compacto V2
 
-Encontrar um teclado mecânico de entrada que já venha no **padrão brasileiro ABNT2** e com procedência confiável abaixo de R$ 120 nem sempre é fácil. O **TGT Sherman Compacto V2** resolve isso apostando em um formato enxuto, iluminação **Rainbow** e switches mecânicos **Huano Azul**, vendido pela própria loja da **Pichau** na Shopee.
+Encontrar um teclado mecânico de entrada que já venha no **padrão brasileiro ABNT2** e com procedência confiável e preço acessível nem sempre é fácil. O **TGT Sherman Compacto V2** resolve isso apostando em um formato enxuto, iluminação **Rainbow** e switches mecânicos **Huano Azul**, vendido pela própria loja da **Pichau** na Shopee.
 
 Com mais de **11.600 curtidas** e avaliação **4,96 de 5,0**, ele se destaca como uma das opções mais bem avaliadas na faixa de preço.
 

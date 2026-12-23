@@ -16,7 +16,7 @@ pros:
   - "Boa aceitação na loja DOMUS STORE_, com nota média 4,85/5 e mais de 3 mil curtidas."
 contras:
   - "Não é bivolt: exige escolher corretamente entre 127V e 220V no anúncio."
-  - "Preço mais elevado (na faixa de R$ 509) e porte maior que air fryers de cesto simples."
+  - "Preço mais elevado e porte maior que air fryers de cesto simples."
 verdito: >-
   Boa escolha para quem já superou a fase da air fryer pequena e quer a
   praticidade do formato forno (Oven) com porta frontal e avaliação positiva
@@ -43,7 +43,7 @@ Além disso, eletrodomésticos do tipo *Oven* ocupam mais altura e profundidade 
 ## Pontos de atenção antes de comprar
 
 1. **Escolha correta da voltagem:** confira se a opção marcada é **127V** ou **220V**, pois o aparelho não é bivolt.
-2. **Investimento maior:** na faixa de **R$ 509,00**, ela custa mais que o dobro de uma air fryer de entrada de 2,8L — só faz sentido se você realmente vai usar o formato estilo forno.
+2. **Investimento maior:** ela custa bem mais que uma air fryer de entrada de 2,8L — só faz sentido se você realmente vai usar o formato estilo forno.
 
 ## Para quem vale a pena?
 

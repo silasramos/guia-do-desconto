@@ -2,8 +2,8 @@
 title: "Chave de Impacto Brushless Nakasaki 48V - Review Completo"
 description: >-
   A Chave de Impacto Parafusadeira sem Fio Brushless Nakasaki 48V vale a pena
-  para manutenção automotiva leve, montagens e aperto/desaperto de porcas na
-  faixa de R$ 297,90. Não é indicada para uso industrial pesado contínuo sem
+  para manutenção automotiva leve, montagens e aperto/desaperto de porcas com
+  bom custo-benefício. Não é indicada para uso industrial pesado contínuo sem
   conferir o torque real especificado na ficha técnica.
 categoria: ferramentas
 produtoNome: "Chave de Impacto Parafusadeira sem Fio Brushless Nakasaki 48V"
@@ -19,7 +19,7 @@ contras:
   - "Divergência no anúncio: o título cita 620 N.m enquanto a descrição técnica informa torque máximo de 350 N.m."
   - "Volume ainda pequeno de avaliações publicadas no anúncio (77 curtidas até o momento)."
 verdito: >-
-  Boa opção custo-benefício abaixo de R$ 300 para garagem, oficina doméstica e
+  Boa opção custo-benefício para garagem, oficina doméstica e
   manutenção geral, considerando o torque real de 350 N.m descrito na ficha.
 linkMl: ""
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177369665%2F27044460911&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
@@ -30,7 +30,7 @@ imagens:
 
 ## Visão geral e proposta da Chave de Impacto Nakasaki 48V
 
-Soltar parafusos enferrujados ou porcas de roda na força manual costuma exigir esforço desnecessário. A **Chave de Impacto Parafusadeira sem Fio Brushless Nakasaki** chega na faixa de **R$ 297,90** trazendo mobilidade sem fio, **motor brushless** e encaixe padrão de **1/2 polegada** na loja **Led Tools Oficial** (nota **5,00/5,0** no produto).
+Soltar parafusos enferrujados ou porcas de roda na força manual costuma exigir esforço desnecessário. A **Chave de Impacto Parafusadeira sem Fio Brushless Nakasaki** chega trazendo mobilidade sem fio, **motor brushless** e encaixe padrão de **1/2 polegada** na loja **Led Tools Oficial** (nota **5,00/5,0** no produto).
 
 ## Especificações e pontos fortes na prática
 
@@ -44,4 +44,4 @@ Soltar parafusos enferrujados ou porcas de roda na força manual costuma exigir 
 
 ## Para quem vale a pena?
 
-Vale a pena para hobbistas, mecânica doméstica, troca de pneus de carros leves e serviços de montagem que exigem encaixe de **1/2"** e carregador **bivolt** por menos de R$ 300.
+Vale a pena para hobbistas, mecânica doméstica, troca de pneus de carros leves e serviços de montagem que exigem encaixe de **1/2"** e carregador **bivolt**.

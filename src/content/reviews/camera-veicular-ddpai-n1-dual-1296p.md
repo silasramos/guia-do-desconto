@@ -16,7 +16,7 @@ pros:
   - "Wi-Fi integrado com aplicativo DDPAI permite ver, baixar e compartilhar vídeos rápido no celular."
   - "Mais de 3,6 mil curtidas e nota 4,88/5 diretamente na loja oficial DDPAI."
 contras:
-  - "Preço mais alto (R$ 579,99) em comparação com dashcams de lente única."
+  - "Investimento mais alto em comparação com dashcams de lente única."
   - "A versão base não inclui cartão microSD — escolha um kit com cartão se ainda não tiver."
 verdito: >-
   Excelente investimento em segurança para quem trabalha dirigindo (Uber, 99,
