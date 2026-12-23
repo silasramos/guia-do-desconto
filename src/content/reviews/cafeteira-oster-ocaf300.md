@@ -3,8 +3,8 @@ title: Cafeteira Elétrica Oster OCAF300 Inox - Review Completo
 description: >-
   A Oster OCAF300 Inox vale a pena para famílias maiores ou pequenos escritórios
   que precisam de café sempre quente e querem economizar com filtros de papel.
-  Não é a melhor escolha para quem prefere jarra térmica de inox ou tem apenas
-  tomadas 127V/110V (mas o link tem opção 127V).
+  Não é a melhor escolha para quem prefere jarra térmica de inox ou busca um
+  aparelho bivolt (é necessário escolher entre 127V ou 220V no anúncio).
 categoria: casa-cozinha
 produtoNome: Cafeteira Elétrica Oster OCAF300 Inox
 produtoMarca: Oster
@@ -24,7 +24,9 @@ pros:
     O visual em aço inox facilita a integração na cozinha, e o sistema
     corta-pingos evita sujeira ao tirar a jarra.
 contras:
-  - Este modelo não é bivolt, mas no link tem opção para modelo com 127v.
+  - >-
+    Este modelo não é bivolt: escolha corretamente entre 127V ou 220V na hora
+    da compra.
   - >-
     Apesar de resistente, jarras de vidro exigem mais cuidado no manuseio e na
     lavagem para evitar quebras acidentais.

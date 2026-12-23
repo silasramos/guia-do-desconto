@@ -1,9 +1,9 @@
 ---
 title: >-
-  Cafeteira Elétrica Oster OCAF300 Inox 220V – 19 Xícaras | Jarra de Vidro |
+  Cafeteira Elétrica Oster OCAF300 Inox – 19 Xícaras | Jarra de Vidro |
   Filtro Permanente
 description: >-
-  A Cafeteira Elétrica Oster OCAF300 Inox 220V combina elegância, praticidade e
+  A Cafeteira Elétrica Oster OCAF300 Inox combina elegância, praticidade e
   eficiência para o seu dia a dia. Com capacidade para até 19 xícaras, ela é
   ideal para famílias, escritórios e quem não abre mão de um café sempre quente.
   Possui jarra de vidro resistente, filtro permanente removível e placa
@@ -20,7 +20,7 @@ description: >-
 
 
 
-  • Voltagem: 220V
+  • Voltagem: disponível em 127V ou 220V (não é bivolt — selecione no anúncio)
 
 
 
@@ -53,7 +53,7 @@ description: >-
 
 
 
-  • 1 Cafeteira Elétrica Oster OCAF300 Inox 220v
+  • 1 Cafeteira Elétrica Oster OCAF300 Inox (127V ou 220V, conforme escolha)
 
 
 
@@ -79,7 +79,7 @@ tags:
   - compacta
   - cafeteira
   - elétrica
-reviewSlug: review-1
+reviewSlug: cafeteira-oster-ocaf300
 linkMl: https://meli.la/2kSNsmd
 linkShopee: https://s.shopee.com.br/6VQHb8yGFf
 ---
