@@ -61,6 +61,53 @@ const imageUrl = ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`;
     <slot />
     <script is:inline>
       document.addEventListener('DOMContentLoaded', () => {
+        // Preserva origem do Pinterest na sessão e adiciona "-pinterest" ao sub_id da Shopee
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const utmSource = (params.get('utm_source') || '').trim().toLowerCase();
+          const STORAGE_KEY = 'gd_utm_source';
+
+          if (utmSource) {
+            try {
+              sessionStorage.setItem(STORAGE_KEY, utmSource);
+            } catch {
+              // Ignora caso o navegador bloqueie sessionStorage
+            }
+          }
+
+          let origemAtual = utmSource;
+          if (!origemAtual) {
+            try {
+              origemAtual = sessionStorage.getItem(STORAGE_KEY) || '';
+            } catch {
+              origemAtual = '';
+            }
+          }
+
+          if (origemAtual === 'pinterest') {
+            document.querySelectorAll('a[href*="s.shopee.com.br"]').forEach((link) => {
+              if (!(link instanceof HTMLAnchorElement)) return;
+              try {
+                const url = new URL(link.href);
+                if (!url.hostname.toLowerCase().endsWith('shopee.com.br')) return;
+                if (!url.pathname.includes('/an_redir') && !url.searchParams.has('sub_id')) return;
+
+                const subId = (url.searchParams.get('sub_id') || '').trim();
+                if (!subId) {
+                  url.searchParams.set('sub_id', 'pinterest');
+                } else if (!subId.endsWith('-pinterest')) {
+                  url.searchParams.set('sub_id', `${subId}-pinterest`);
+                }
+                link.href = url.toString();
+              } catch {
+                // Ignora URLs inválidas
+              }
+            });
+          }
+        } catch {
+          // Silencioso em navegadores antigos
+        }
+
         // Oculta no navegador qualquer cupom que vença após o build estático
         const hoje = new Intl.DateTimeFormat('en-CA', {
           timeZone: 'America/Sao_Paulo',
