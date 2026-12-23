@@ -554,6 +554,9 @@ function parseArgs(argv) {
     input: DEFAULT_PRODUTOS_DIR,
     output: DEFAULT_OUTPUT_FILE,
     imagesDir: DEFAULT_IMAGES_DIR,
+    batchDir: '',
+    historyFile: '',
+    ignorarHistorico: false,
     semImagens: false,
   };
   for (let i = 0; i < argv.length; i++) {
@@ -563,6 +566,12 @@ function parseArgs(argv) {
       args.output = path.resolve(argv[++i]);
     } else if (argv[i] === '--images-dir' && argv[i + 1]) {
       args.imagesDir = path.resolve(argv[++i]);
+    } else if (argv[i] === '--batch-dir' && argv[i + 1]) {
+      args.batchDir = path.resolve(argv[++i]);
+    } else if (argv[i] === '--history-file' && argv[i + 1]) {
+      args.historyFile = path.resolve(argv[++i]);
+    } else if (argv[i] === '--ignorar-historico') {
+      args.ignorarHistorico = true;
     } else if (argv[i] === '--sem-imagens') {
       args.semImagens = true;
     }
@@ -570,8 +579,57 @@ function parseArgs(argv) {
   return args;
 }
 
+function formatarDataPasta(data = new Date()) {
+  const partes = new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'America/Sao_Paulo',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: false,
+  })
+    .format(data)
+    .replace(' ', '_')
+    .replace(/:/g, '-');
+  return partes;
+}
+
+function carregarHistorico(historyFile) {
+  const vistos = new Set();
+  if (!historyFile || !fs.existsSync(historyFile)) return vistos;
+  const linhas = fs.readFileSync(historyFile, 'utf8').split(/\r?\n/);
+  for (const linha of linhas) {
+    const limpo = linha.trim();
+    if (!limpo || limpo.startsWith('#')) continue;
+    vistos.add(limpo);
+  }
+  return vistos;
+}
+
+function salvarNovosNoHistorico(historyFile, slugs) {
+  if (!historyFile || slugs.length === 0) return;
+  fs.mkdirSync(path.dirname(historyFile), { recursive: true });
+  const existe = fs.existsSync(historyFile);
+  const cabecalho = existe
+    ? ''
+    : [
+        '# Historico de produtos que ja tiveram Pins gerados (1 slug por linha).',
+        '# Para gerar novamente um produto, apague a linha dele ou rode com --ignorar-historico.',
+        '',
+      ].join('\n');
+
+  const conteudo = fs.existsSync(historyFile) ? fs.readFileSync(historyFile, 'utf8') : '';
+  const precisaQuebra = conteudo.length > 0 && !conteudo.endsWith('\n');
+  const bloco = `${cabecalho}${precisaQuebra ? '\n' : ''}${slugs.join('\n')}\n`;
+  fs.appendFileSync(historyFile, bloco, 'utf8');
+}
+
 async function main() {
-  const { input, output, imagesDir, semImagens } = parseArgs(process.argv.slice(2));
+  const { input, output, imagesDir, batchDir, historyFile, ignorarHistorico, semImagens } = parseArgs(
+    process.argv.slice(2)
+  );
   if (!fs.existsSync(input)) {
     console.error(`Caminho de entrada não encontrado: ${input}`);
     process.exit(1);
@@ -579,10 +637,29 @@ async function main() {
 
   const todosProdutos = carregarProdutos(input);
   const publicados = todosProdutos.filter(produtoPublicado);
+  const historico = !ignorarHistorico && historyFile ? carregarHistorico(historyFile) : new Set();
+  const selecionados = publicados.filter((p) => !historico.has(p.slug));
+
+  if (selecionados.length === 0) {
+    console.log(
+      `Nenhum produto novo para gerar. Todos os ${publicados.length} produtos publicados já estão no histórico (${historyFile}).`
+    );
+    return;
+  }
+
+  let outputFinal = output;
+  let imagesDirFinal = imagesDir;
+  let pastaLoteCriada = '';
+
+  if (batchDir) {
+    pastaLoteCriada = path.join(batchDir, formatarDataPasta());
+    outputFinal = path.join(pastaLoteCriada, 'pinterest_pins.txt');
+    imagesDirFinal = path.join(pastaLoteCriada, 'imagens_pins');
+  }
 
   const pins = [];
-  for (let idx = 0; idx < publicados.length; idx++) {
-    const produto = publicados[idx];
+  for (let idx = 0; idx < selecionados.length; idx++) {
+    const produto = selecionados[idx];
     const numero = String(idx + 1).padStart(2, '0');
     const pasta = mapearPastaPinterest(produto);
     const utmCampaign = slugify(pasta);
@@ -599,7 +676,7 @@ async function main() {
     let imagemPinPronta = '(não gerada — imagem de origem ausente)';
     if (!semImagens && imagemAbsoluta) {
       const nomeArquivoPin = `${numero}_${slug}.png`;
-      const destinoPin = path.join(imagesDir, nomeArquivoPin);
+      const destinoPin = path.join(imagesDirFinal, nomeArquivoPin);
       await gerarImagemPin({
         absolutoImagem: imagemAbsoluta,
         destinoArquivo: destinoPin,
@@ -634,8 +711,8 @@ async function main() {
     '====================================================================',
     'PACOTE DE PINS DO PINTEREST — GUIA DOS DESCONTOS',
     `Gerado em: ${new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' })}`,
-    `Total de produtos publicados processados: ${pins.length}`,
-    `Pasta das imagens prontas (1000 x 1500 px): ${semImagens ? '(desativado)' : imagesDir}`,
+    `Total de novos Pins neste lote: ${pins.length} (de ${publicados.length} publicados no site)`,
+    `Pasta das imagens prontas (1000 x 1500 px): ${semImagens ? '(desativado)' : imagesDirFinal}`,
     '====================================================================',
     '',
     'RESUMO POR PASTA:',
@@ -665,16 +742,24 @@ async function main() {
     );
   }
 
-  fs.mkdirSync(path.dirname(output), { recursive: true });
-  fs.writeFileSync(output, linhasSaida.join('\n'), 'utf8');
+  fs.mkdirSync(path.dirname(outputFinal), { recursive: true });
+  fs.writeFileSync(outputFinal, linhasSaida.join('\n'), 'utf8');
 
-  console.log(`Pacote gerado com sucesso: ${output}`);
-  if (!semImagens) {
-    console.log(`Imagens 1000x1500 geradas em: ${imagesDir}`);
+  if (historyFile && !ignorarHistorico) {
+    const novosSlugs = selecionados.map((p) => p.slug).filter((s) => !historico.has(s));
+    salvarNovosNoHistorico(historyFile, novosSlugs);
   }
-  console.log(`Total de Pins: ${pins.length}`);
+
+  console.log(`Pacote gerado com sucesso: ${outputFinal}`);
+  if (!semImagens) {
+    console.log(`Imagens 1000x1500 geradas em: ${imagesDirFinal}`);
+  }
+  console.log(`Total de Pins gerados: ${pins.length}`);
   for (const [pasta, qtd] of Object.entries(contagemPorPasta).sort((a, b) => b[1] - a[1])) {
     console.log(`  - ${pasta}: ${qtd}`);
+  }
+  if (pastaLoteCriada) {
+    console.log(`LOTE_CRIADO=${pastaLoteCriada}`);
   }
 }
 
