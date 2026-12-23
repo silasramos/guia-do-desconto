@@ -329,27 +329,24 @@ function quebrarLinhas(texto, maxCharsPorLinha, maxLinhas) {
 }
 
 function montarDescricaoPin(produto) {
-  const { resumo, especificacoes } = extrairResumoEEspecificacoes(produto.description);
-  const prefixo = '#publi (link de afiliado). ';
-  const sufixo = ' Veja detalhes e link da oferta no site.';
+  const { resumo } = extrairResumoEEspecificacoes(produto.description);
+  const sufixo = ' Veja os detalhes no site. #publi (link de afiliado)';
 
-  const primeiraFrase = (resumo.match(/^[^.!?]+[.!?]/) || [resumo])[0].trim();
-  const destaques = especificacoes.slice(0, 2).join('; ');
+  // Pega apenas a primeira frase objetiva e limita para ficar curta no celular
+  let primeiraFrase = (resumo.match(/^[^.!?]+[.!?]/) || [resumo])[0]
+    .replace(/R\$\s*\d+(?:[.,]\d+)?/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
 
-  let corpo = primeiraFrase;
-  if (destaques) {
-    corpo = `${primeiraFrase} Destaques: ${destaques}.`;
+  const maxFrase = 140;
+  if (primeiraFrase.length > maxFrase) {
+    primeiraFrase = truncarSemCortarPalavra(primeiraFrase, maxFrase);
+    if (!/[.!?]$/.test(primeiraFrase)) primeiraFrase += '.';
+  } else if (primeiraFrase && !/[.!?]$/.test(primeiraFrase)) {
+    primeiraFrase += '.';
   }
 
-  corpo = corpo.replace(/R\$\s*\d+(?:[.,]\d+)?/gi, '').replace(/\s+/g, ' ').trim();
-
-  const maxCorpo = 480 - prefixo.length - sufixo.length;
-  if (corpo.length > maxCorpo) {
-    corpo = truncarSemCortarPalavra(corpo, maxCorpo);
-    if (!/[.!?]$/.test(corpo)) corpo += '.';
-  }
-
-  return `${prefixo}${corpo}${sufixo}`;
+  return `${primeiraFrase}${sufixo}`.trim();
 }
 
 function descreverAmbienteParaPrompt(pasta) {
@@ -728,10 +725,8 @@ async function main() {
     linhasSaida.push(
       `PIN ${pin.numero} (${pin.slug})`,
       `Pasta de destino: ${pin.pasta}`,
-      `Categoria no site: ${pin.categoriaSite}`,
       `Título SEO: ${pin.tituloSeo}`,
       `Descrição: ${pin.descricao}`,
-      `Especificações principais: ${pin.especificacoes.join(' | ') || '(ver descrição)'}`,
       `Link com UTM: ${pin.urlComUtm}`,
       `Texto alternativo (alt text): ${pin.altText}`,
       `Imagem pronta Pinterest (1000x1500): ${pin.imagemPinPronta}`,
