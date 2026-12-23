@@ -4,15 +4,14 @@ description: >-
   Análise do Fogão Cooktop 4 Bocas Bivolt Itatiaia Essencial Preto: design para
   bancada, instalação bivolt, pontos de atenção sobre montagem e veredito.
 produtoNome: "Fogão Cooktop 4 Bocas Bivolt Itatiaia Essencial Preto"
+produtoMarca: "Itatiaia"
+precoAtual: 311.99
 produtoSlug: "fogao-cooktop-4-bocas-itatiaia-essencial"
 categoria: casa-cozinha
-veredito: >-
+verdito: >-
   Alternativa acessível e bem avaliada para quem está montando ou reformando a
   cozinha com cooktop de 4 bocas em acabamento preto e alimentação bivolt.
-nota: 4.9
-data: 2026-12-23
-imagem: "@/assets/produtos/fogao-cooktop-4-bocas-itatiaia-essencial.jpg"
-imagemAlt: "Fogão Cooktop 4 Bocas Bivolt Itatiaia Essencial Preto"
+avaliacao: 4.9
 pros:
   - "Formato compacto de 4 bocas que aproveita melhor o espaço da bancada"
   - "Alimentação bivolt para adaptação simples na cozinha"
@@ -21,10 +20,9 @@ contras:
   - "Instalação e recorte da pedra da bancada exigem profissional ou medidas corretas"
 linkMl: ""
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F984366979%2F23892760698&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
-tags:
-  - cooktop
-  - itatiaia
-  - linha branca
+tag: "cooktop, itatiaia, linha branca"
+imagens:
+  - "@/assets/produtos/fogao-cooktop-4-bocas-itatiaia-essencial.jpg"
 ---
 
 O **Fogão Cooktop 4 Bocas Itatiaia Essencial** foi feito para quem quer liberar espaço abaixo da pia ou do balcão e modernizar a cozinha gastando menos do que em modelos de vidro premium importados.

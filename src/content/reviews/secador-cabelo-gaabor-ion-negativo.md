@@ -4,15 +4,14 @@ description: >-
   Análise do Secador Gaabor com íons negativos e motor de alta rotação (110.000
   RPM): agilidade na secagem, opções de voltagem e cuidados na escolha.
 produtoNome: "Secador de Cabelo Gaabor Íon Negativo — Alta Rotação 110.000 RPM"
+produtoMarca: "Gaabor"
+precoAtual: 239.00
 produtoSlug: "secador-cabelo-gaabor-ion-negativo"
 categoria: beleza-cuidados
-veredito: >-
+verdito: >-
   Secador moderno de alta rotação com tecnologia de íons negativos e garantia de
   1 ano pelo fabricante para secar o cabelo mais rápido no dia a dia.
-nota: 4.6
-data: 2026-12-23
-imagem: "@/assets/produtos/secador-cabelo-gaabor-ion-negativo.jpg"
-imagemAlt: "Secador de Cabelo Gaabor Íon Negativo"
+avaliacao: 4.6
 pros:
   - "Fluxo de vento forte (110.000 RPM) reduz o tempo de secagem"
   - "Emissão de íons negativos ajuda a diminuir o frizz nos fios"
@@ -21,10 +20,9 @@ contras:
   - "Não é bivolt: atenção para selecionar 127V ou 220V junto com a cor desejada"
 linkMl: ""
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F22094064220&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
-tags:
-  - secador de cabelo
-  - gaabor
-  - beleza
+tag: "secador de cabelo, gaabor, beleza"
+imagens:
+  - "@/assets/produtos/secador-cabelo-gaabor-ion-negativo.jpg"
 ---
 
 O **Secador de Cabelo Gaabor Íon Negativo** segue o formato compacto moderno dos secadores de **alta rotação (110.000 RPM)**, apostando em fluxo de ar veloz para secar sem depender apenas de calor extremo.

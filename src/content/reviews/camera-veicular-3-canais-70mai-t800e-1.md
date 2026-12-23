@@ -4,15 +4,14 @@ description: >-
   Análise da Câmera Veicular 70mai T800E-1 com câmera dianteira e traseira RC21,
   abertura F1.55, HDR, GPS e alimentação por supercapacitor.
 produtoNome: "Câmera Veicular 70mai T800E-1 4K — Dianteira + Traseira RC21, GPS e Visão Noturna"
+produtoMarca: "70mai"
+precoAtual: 1388.99
 produtoSlug: "camera-veicular-3-canais-70mai-t800e-1"
 categoria: automotivo
-veredito: >-
+verdito: >-
   Dashcam avançada da loja oficial 70mai para quem busca gravação dianteira e
   traseira de alta nitidez dia e noite com supercapacitor e GPS integrado.
-nota: 5.0
-data: 2026-12-23
-imagem: "@/assets/produtos/camera-veicular-3-canais-70mai-t800e-1.jpg"
-imagemAlt: "Câmera Veicular 70mai T800E-1 com câmera traseira RC21"
+avaliacao: 5.0
 pros:
   - "Kit inclui câmera dianteira T800E e câmera traseira RC21"
   - "Abertura F1.55 com HDR e visão noturna para placas legíveis à noite"
@@ -22,10 +21,9 @@ contras:
   - "Cartão de memória não acompanha a opção padrão (exige microSD de no mínimo 32 GB)"
 linkMl: ""
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1645033694%2F58259884287&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
-tags:
-  - câmera veicular
-  - 70mai
-  - automotivo
+tag: "câmera veicular, 70mai, automotivo"
+imagens:
+  - "@/assets/produtos/camera-veicular-3-canais-70mai-t800e-1.jpg"
 ---
 
 Para motoristas de aplicativo, viajantes ou quem passa muitas horas no trânsito, ter registro dianteiro e traseiro confiável evita prejuízos enormes em batidas ou discussões. A **70mai T800E-1** entrega um pacote completo diretamente da **loja oficial da marca**.

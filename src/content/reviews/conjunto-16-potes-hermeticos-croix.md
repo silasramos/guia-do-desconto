@@ -4,15 +4,14 @@ description: >-
   Análise do Conjunto com 16 Potes Herméticos Croix com tampa transparente e
   trava: organização de despensa e geladeira e conservação de alimentos.
 produtoNome: "Conjunto 16 Potes Herméticos Croix com Tampa Transparente e Trava"
+produtoMarca: "Croix"
+precoAtual: 99.99
 produtoSlug: "conjunto-16-potes-hermeticos-croix"
 categoria: casa-cozinha
-veredito: >-
+verdito: >-
   Kit prático e bem avaliado para padronizar armários e geladeira de uma vez só,
   mantendo grãos, frutas e refeições protegidos contra umidade.
-nota: 4.9
-data: 2026-12-23
-imagem: "@/assets/produtos/conjunto-16-potes-hermeticos-croix.jpg"
-imagemAlt: "Conjunto 16 Potes Herméticos Croix com tampa transparente e trava"
+avaliacao: 4.9
 pros:
   - "16 peças no mesmo padrão facilitam empilhar e ganhar espaço no armário"
   - "Tampas transparentes com travas permitem ver o conteúdo sem abrir"
@@ -21,10 +20,9 @@ contras:
   - "Por ser um kit único, confira as capacidades de cada pote antes da compra"
 linkMl: ""
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F359168917%2F23592639933&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
-tags:
-  - potes herméticos
-  - cozinha organizada
-  - despensa
+tag: "potes herméticos, cozinha organizada, despensa"
+imagens:
+  - "@/assets/produtos/conjunto-16-potes-hermeticos-croix.jpg"
 ---
 
 Trocar pacotes abertos e potes sem tampa por um jogo uniforme muda completamente a praticidade de uma cozinha pequena. O **Conjunto de 16 Potes Herméticos Croix** resolve essa organização em uma única compra.

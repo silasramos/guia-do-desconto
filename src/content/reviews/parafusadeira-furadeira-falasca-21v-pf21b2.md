@@ -4,15 +4,14 @@ description: >-
   Análise da Parafusadeira e Furadeira a Bateria Falasca PF21B2 21V com duas
   baterias e mandril de aperto rápido para manutenções em casa.
 produtoNome: "Parafusadeira e Furadeira Falasca PF21B2 21V — Com 2 Baterias e Maleta"
+produtoMarca: "Falasca"
+precoAtual: 114.90
 produtoSlug: "parafusadeira-furadeira-falasca-21v-pf21b2"
 categoria: ferramentas
-veredito: >-
+verdito: >-
   Conjunto econômico e completo para tarefas domésticas e montagem de móveis,
   com vantagem de já vir com duas baterias recarregáveis de 21V.
-nota: 4.9
-data: 2026-12-23
-imagem: "@/assets/produtos/parafusadeira-furadeira-falasca-21v-pf21b2.jpg"
-imagemAlt: "Parafusadeira e Furadeira Falasca PF21B2 21V com duas baterias"
+avaliacao: 4.9
 pros:
   - "Vem com duas baterias de 21V para continuar o serviço enquanto uma carrega"
   - "Mandril de aperto rápido dispensa chave para trocar pontas e brocas"
@@ -21,10 +20,9 @@ contras:
   - "Indicada para uso geral doméstico e montagens, não para obra pesada contínua"
 linkMl: ""
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F335244857%2F41018235013&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
-tags:
-  - parafusadeira
-  - furadeira
-  - ferramentas
+tag: "parafusadeira, furadeira, ferramentas"
+imagens:
+  - "@/assets/produtos/parafusadeira-furadeira-falasca-21v-pf21b2.jpg"
 ---
 
 A **Falasca PF21B2 21V** chama atenção por resolver um problema comum em ferramentas de entrada: ficar na mão quando a única bateria acaba no meio de uma montagem de guarda-roupa ou instalação de prateleira.
