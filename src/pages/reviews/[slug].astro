@@ -66,17 +66,25 @@ const resolveImagem = (caminho: string): string | undefined => {
   return chave ? (allImageFiles[chave] as string) : undefined;
 };
 
-// Foto principal do produto: primeiro item válido de `imagens`, depois `imagemFundo`, depois `/og-default.jpg`
-const imagensArray = imagens || [];
-const resolveImagemValida = (caminho?: string) => (!caminho || caminho.includes('[[')) ? undefined : resolveImagem(caminho);
-const imagemPrincipalUrl = resolveImagemValida(imagensArray[0]) || resolveImagemValida(imagemFundo) || '/og-default.jpg';
-const imagemFundoUrl = resolveImagemValida(imagemFundo);
-const ogReviewUrl = [resolveImagemValida(imagensArray[0]), imagemFundoUrl].find((u) => u && !u.endsWith('.svg')) || '/og-default.jpg';
-
 const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicado(data));
 const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
 
 const produtoRelacionado = encontrarProdutoDoReview(review, todosProdutos);
+
+// Foto principal do produto: primeiro item válido de `imagens`, depois `imagemFundo`, depois imagem do produto vinculado, depois `/og-default.jpg`
+const imagensArray = imagens || [];
+const resolveImagemValida = (caminho?: string) => (!caminho || caminho.includes('[[')) ? undefined : resolveImagem(caminho);
+const imagemProdutoRelacionadoUrl = resolveImagemValida(produtoRelacionado?.data?.imagem);
+const imagemPrincipalUrl =
+  resolveImagemValida(imagensArray[0]) ||
+  resolveImagemValida(imagemFundo) ||
+  imagemProdutoRelacionadoUrl ||
+  '/og-default.jpg';
+const imagemFundoUrl = resolveImagemValida(imagemFundo);
+const ogReviewUrl =
+  [resolveImagemValida(imagensArray[0]), imagemFundoUrl, imagemProdutoRelacionadoUrl].find(
+    (u) => u && !u.endsWith('.svg')
+  ) || '/og-default.jpg';
 
 const outrosReviews = todosReviews
   .filter((r) => r.slug !== review.slug)
