@@ -25,11 +25,13 @@ const imageUrl = ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`;
 <!doctype html>
 <html lang="pt-BR">
   <head>
-    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQ8C2CZM"></script>
+    <!-- Google tag (gtag.js) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-5XXQWBVQYZ"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('config', 'G-5XXQWBVQYZ');
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
