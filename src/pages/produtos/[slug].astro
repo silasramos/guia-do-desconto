@@ -9,7 +9,7 @@ import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import CupomBadge from '../../components/CupomBadge.astro';
 import LightboxImagem from '../../components/LightboxImagem.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, formatarMoeda, nomeCategoria, linkAfiliadoValido, encontrarReviewDoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
+import { itemPublicado, nomeCategoria, linkAfiliadoValido, encontrarReviewDoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
 import { obterMelhorCupom } from '../../utils/cupons';
 
 export async function getStaticPaths() {
@@ -24,7 +24,7 @@ interface Props {
   produto: any;
 }
 const { produto } = Astro.props;
-const { title, description, categoria, precoMedio, unidade, loja, imagem, imagemAlt, destaque, tags, linkMl, linkShopee } = produto.data;
+const { title, description, categoria, precoMedio, loja, imagem, imagemAlt, destaque, tags, linkMl, linkShopee } = produto.data;
 
 const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 const temMl = linkAfiliadoValido(linkMl);
@@ -133,17 +133,6 @@ const outrosReviews = todosReviews
 
             <h1>{title}</h1>
 
-            {precoMedio && (
-              <div class="produto-preco">
-                <div class="produto-preco-linha">
-                  <span class="preco-rotulo">Preço médio de referência</span>
-                  <span class="preco">{formatarMoeda(precoMedio)}</span>
-                  {unidade && <span class="unidade">/ {unidade}</span>}
-                </div>
-                <span class="preco-aviso">Valor sujeito a alteração. Confira o preço atualizado diretamente na loja.</span>
-              </div>
-            )}
-
             <div class="produto-ctas-bloco">
               <CupomBadge cupom={melhorCupom} />
               <div class="produto-ctas">
@@ -204,7 +193,7 @@ const outrosReviews = todosReviews
     />
   </main>
 
-  <BarraCompraMobile preco={precoMedio} linkMl={linkMl} linkShopee={linkShopeeFinal} />
+  <BarraCompraMobile linkMl={linkMl} linkShopee={linkShopeeFinal} />
   <LightboxImagem />
   <Footer />
 </BaseLayout>
@@ -339,52 +328,6 @@ const outrosReviews = todosReviews
     line-height: 1.25;
     margin: 0;
     letter-spacing: -0.02em;
-  }
-
-  .produto-preco {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-    padding: var(--space-4) var(--space-5);
-    background: var(--color-card);
-    border: 1px solid var(--color-border);
-    border-left: 4px solid var(--color-primary);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-sm);
-  }
-
-  .produto-preco-linha {
-    display: flex;
-    align-items: baseline;
-    gap: var(--space-2);
-    flex-wrap: wrap;
-  }
-
-  .preco-rotulo {
-    width: 100%;
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--color-text-muted);
-  }
-
-  .produto-preco .preco {
-    font-size: clamp(1.875rem, 4vw, 2.25rem);
-    font-weight: 800;
-    color: var(--color-primary);
-    line-height: 1.1;
-  }
-
-  .produto-preco .unidade {
-    color: var(--color-text-muted);
-    font-size: 0.9375rem;
-    font-weight: 500;
-  }
-
-  .preco-aviso {
-    font-size: 0.8125rem;
-    color: var(--color-text-light);
   }
 
   .produto-ctas-bloco {

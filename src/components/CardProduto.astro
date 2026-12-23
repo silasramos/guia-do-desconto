@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import { formatarMoeda, linkAfiliadoValido, normalizarLinkShopee } from '../data/site';
+import { linkAfiliadoValido, normalizarLinkShopee } from '../data/site';
 import { obterMelhorCupom } from '../utils/cupons';
 import CupomBadge from './CupomBadge.astro';
 
@@ -24,7 +24,6 @@ const {
   description,
   categoria,
   precoMedio,
-  unidade,
   loja,
   imagem,
   imagemAlt = title,
@@ -118,12 +117,6 @@ const textoBusca = [title, description, categoria, loja, ...(tags || [])].join('
       )}
     </h3>
     <p class="card-descricao">{description}</p>
-
-    <div class="card-info">
-      {precoMedio && (
-        <span class="card-preco">{formatarMoeda(precoMedio)} {unidade && `(${unidade})`}</span>
-      )}
-    </div>
 
     <CupomBadge cupom={melhorCupom} compacto />
 
@@ -274,12 +267,6 @@ const textoBusca = [title, description, categoria, loja, ...(tags || [])].join('
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
-  }
-
-  .card-info {
-    font-size: 0.9375rem;
-    color: var(--color-text);
-    font-weight: 600;
   }
 
   .card-botoes {
