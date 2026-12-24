@@ -18,7 +18,7 @@ pros:
   - "GPS integrado, Wi-Fi 5.8GHz rápido, G-Sensor e alertas ADAS direto no app"
 contras:
   - "Monitoramento de estacionamento 24h exige kit hardwire à parte e cartão microSD conforme variação"
-linkMl: ""
+linkMl: "https://meli.la/2KjMTJX"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1331140261%2F20899358087&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 tag: "câmera veicular, ddpai, automotivo"
 imagens:

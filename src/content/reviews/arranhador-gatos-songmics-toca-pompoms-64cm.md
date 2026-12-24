@@ -18,7 +18,7 @@ pros:
   - "Inclui kit antitombamento e tem nota 4,92 de 5 na loja SONGMICS"
 contras:
   - "Altura de 64 cm e peso de 5,4 kg são voltados para filhotes e gatos de porte pequeno a médio"
-linkMl: ""
+linkMl: "https://meli.la/1pfKCtk"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1730265575%2F56111838085&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 tag: "arranhador, songmics, gatos"
 imagens:

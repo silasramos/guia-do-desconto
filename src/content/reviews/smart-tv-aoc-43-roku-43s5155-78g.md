@@ -18,7 +18,7 @@ pros:
   - "Avaliação média de 4,93 de 5 com mais de 17 mil curtidas na loja LOI BRASIL"
 contras:
   - "Resolução Full HD (não é 4K), ideal para quem busca custo-benefício em 43 polegadas"
-linkMl: ""
+linkMl: "https://meli.la/2YN9aQP"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F359168917%2F56611856308&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 tag: "smart tv, aoc, roku tv"
 imagens:

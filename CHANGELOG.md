@@ -39,3 +39,4 @@
 - 2026-12-22: Correção do vínculo Produto ↔ Review (`encontrarReviewDoProduto` e `encontrarProdutoDoReview` em `src/data/site.ts`), removendo qualquer fallback por marca/categoria/tokens e passando a exigir correspondência exata (`reviewSlug`, `produtoSlug` ou slug idêntico).
 - 2026-12-22: Correção do zoom extra no `LightboxImagem.astro`, substituindo `transform: scale()` e centralização travada por redimensionamento real da imagem com `margin: auto` e rolagem livre até as bordas superiores e laterais.
 - 2026-12-23: Publicação dos 10 novos produtos e 10 reviews completos do lote `2026-12-23_18-42-11` (links afiliados Shopee e imagens otimizadas).
+- 2026-12-24: Adição de 4 links de afiliado do Mercado Livre (`meli.la/...`) do lote `2026-12-23_18-42-11` (Smart TV AOC 43", Cadeira Gamer Orion, Câmera Veicular DDPAI N3 Pro e Arranhador SONGMICS 64 cm) nos produtos e reviews correspondentes.

@@ -28,6 +28,6 @@ tags:
   - roku tv
   - 43 polegadas
   - eletrônicos
-linkMl: ""
+linkMl: "https://meli.la/2YN9aQP"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F359168917%2F56611856308&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 ---
