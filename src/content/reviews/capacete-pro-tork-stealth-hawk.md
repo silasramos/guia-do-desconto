@@ -20,7 +20,7 @@ contras:
   - "Exige medir corretamente a circunferência da cabeça (56, 58, 60 ou 62 cm) para evitar folga após o molde do forro."
   - "Não permite secagem ao sol forte ou calor nem uso de produtos aerossóis na limpeza interna."
 verdito: >-
-  Excelente custo-benefício abaixo dos R$ 250 para deslocamentos diários e
+  Excelente custo-benefício para deslocamentos diários e
   entregas, unindo visual esportivo da Pro Tork, certificação obrigatória e
   forro fácil de higienizar.
 linkMl: "https://meli.la/1PRDihr"
@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do Pro Tork Stealth Hawk
 
-Para quem usa motocicleta diariamente no trabalho, faculdade ou deslocamentos urbanos, combinar proteção homologada e facilidade de limpeza sem gastar alto é fundamental. O **Capacete Pro Tork Stealth Hawk** (na faixa de R$ 239,99) entrega visual esportivo moderno mantendo o foco no custo-benefício.
+Para quem usa motocicleta diariamente no trabalho, faculdade ou deslocamentos urbanos, combinar proteção homologada e facilidade de limpeza sem gastar alto é fundamental. O **Capacete Pro Tork Stealth Hawk** entrega visual esportivo moderno mantendo o foco no custo-benefício.
 
 Em nossa curadoria — baseada na ficha técnica oficial e na enorme base de compradores da loja **Sportbay** na Shopee, onde acumula **44.630 curtidas** e nota **4,75/5** — o modelo se consolida como uma das escolhas mais populares da categoria de entrada.
 

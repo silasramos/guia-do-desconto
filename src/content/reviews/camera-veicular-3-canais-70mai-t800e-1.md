@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da 70mai T800E-1
 
-Para motoristas de aplicativo, executivos e viajantes que passam horas no trânsito, registrar apenas a frente do carro já não basta em muitas ocorrências. A **Câmera Veicular 70mai T800E-1** (na faixa de R$ 1.388,99) resolve essa lacuna reunindo gravação frontal 4K, câmera interna de cabine e câmera traseira RC21 no mesmo conjunto.
+Para motoristas de aplicativo, executivos e viajantes que passam horas no trânsito, registrar apenas a frente do carro já não basta em muitas ocorrências. A **Câmera Veicular 70mai T800E-1** resolve essa lacuna reunindo gravação frontal 4K, câmera interna de cabine e câmera traseira RC21 no mesmo conjunto.
 
 Em nossa curadoria — baseada na ficha técnica oficial do catálogo e no desempenho real da loja **70mai oficial** na Shopee, onde o produto soma nota máxima **5,00/5** e **2.384 curtidas** — o modelo se destaca pela construção térmica segura e pela amplitude de cobertura.
 

@@ -34,7 +34,7 @@ imagens:
 
 O **Secador de Cabelo Gaabor (modelos HD-M02B / HD-M02C)** segue a linha moderna de secadores compactos de alta velocidade. Em vez de apostar só em resistência muito quente e carcaça pesada, ele usa um motor de **110.000 RPM** para empurrar o ar com rapidez e diminuir o tempo de exposição dos fios ao calor.
 
-Em nossa curadoria — baseada na ficha técnica oficial e nos dados da loja **DOMUS STORE_** (**nota 4,57 de 5** no produto, **4,92 de 5** na loja e **649 curtidas**) — ele chama atenção por entregar recursos avançados na faixa dos R$ 239,00.
+Em nossa curadoria — baseada na ficha técnica oficial e nos dados da loja **DOMUS STORE_** (**nota 4,57 de 5** no produto, **4,92 de 5** na loja e **649 curtidas**) — ele chama atenção por entregar recursos avançados.
 
 ## Desempenho, temperatura e uso no dia a dia
 

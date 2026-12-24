@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da Cadence Single Up
 
-Quando só uma ou duas pessoas tomam café em casa — ou quando você quer apenas uma dose quentinha durante o expediente — ligar uma cafeteira tradicional de jarra grande gera desperdício e mais louça. A **Cafeteira Elétrica Cadence Single Up** resolve isso por cerca de R$ 99,90.
+Quando só uma ou duas pessoas tomam café em casa — ou quando você quer apenas uma dose quentinha durante o expediente — ligar uma cafeteira tradicional de jarra grande gera desperdício e mais louça. A **Cafeteira Elétrica Cadence Single Up** resolve isso com praticidade.
 
 Em nossa curadoria — baseada na ficha técnica oficial e nos dados reais da loja **Cadence Oficial** na Shopee (**nota 4,94/5** e **21.021 curtidas**) — o modelo se destaca pelo tamanho compacto, pelo filtro lavável e pelo ajuste de altura exclusivo.
 

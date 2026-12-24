@@ -21,7 +21,7 @@ pros:
   - "Foco automático, Keystone até ±35° e alinhamento inteligente facilitam instalar em qualquer parede."
   - "Avaliação máxima de 5,00/5 na BYINTEK Brazil Official Store (1.125 curtidas)."
 contras:
-  - "Investimento próximo de R$ 1.990 fica bem acima de projetores básicos portáteis."
+  - "Investimento mais alto fica bem acima de projetores básicos portáteis."
   - "Memória interna de 1 GB RAM + 8 GB ROM é focada em streaming leve, sem sobra para muitos apps."
 linkMl: "https://meli.la/1yirwyT"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1262273730%2F40230561970&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do VEVSHAO A24 Zero 1 Max
 
-Projetores de entrada costumam frustrar por dois motivos: imagem lavada assim que acende qualquer abajur e ausência de sistema certificado para streaming. O **VEVSHAO A24 Zero 1 Max** ataca os dois pontos oferecendo **1700 ANSI lúmens**, resolução **Full HD 1080p** e **Google TV licenciado** na faixa de R$ 1.989,86.
+Projetores de entrada costumam frustrar por dois motivos: imagem lavada assim que acende qualquer abajur e ausência de sistema certificado para streaming. O **VEVSHAO A24 Zero 1 Max** ataca os dois pontos oferecendo **1700 ANSI lúmens**, resolução **Full HD 1080p** e **Google TV licenciado**.
 
 Em nossa curadoria — construída com a ficha técnica oficial e os dados da **BYINTEK Brazil Official Store** (**nota 5,00 de 5** e **1.125 curtidas**) — o aparelho aparece como solução robusta para quem deseja tela de cinema em casa com praticidade de Smart TV.
 

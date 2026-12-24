@@ -43,3 +43,4 @@
 - 2026-12-24: Publicação dos 10 novos produtos e 10 reviews completos do lote `2026-12-24_11-19-16` (todos com link afiliado Shopee, 8 com link afiliado Mercado Livre e imagens otimizadas).
 - 2026-12-24: Publicação dos 9 produtos inéditos e 9 reviews completos do lote `2026-12-24_17-12-50` (pulando a Air Fryer Gaabor 4,2L repetida; todos com link Shopee e 6 com link Mercado Livre).
 - 2026-12-24: Reescrita completa e enriquecimento de todas as 67 análises editoriais curtas/médias do site para o padrão completo (4 a 5 seções, ficha técnica real e pontos de atenção antes da compra) e reforço do padrão no robô (`buscar_ofertas.py` e `GEMINI.md`).
+- 2026-12-24: Remoção de todas as menções de preços (`R$`) dos textos das 65 análises editoriais que citavam valores, mantendo a conferência de preço direto nos marketplaces e reforçando a regra no `GEMINI.md`.

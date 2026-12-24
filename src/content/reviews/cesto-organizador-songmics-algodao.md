@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do Cesto Songmics
 
-Cestos plásticos comuns resolvem a lavanderia, mas raramente ficam harmônicos quando precisam ficar à vista no quarto, no closet ou ao lado do sofá. O **Cesto Organizador Songmics** (na faixa de R$ 99,99) une função organizadora e estética aconchegante em **algodão trançado** com tons neutros.
+Cestos plásticos comuns resolvem a lavanderia, mas raramente ficam harmônicos quando precisam ficar à vista no quarto, no closet ou ao lado do sofá. O **Cesto Organizador Songmics** une função organizadora e estética aconchegante em **algodão trançado** com tons neutros.
 
 Em nossa curadoria — baseada na ficha técnica oficial e nas avaliações da loja **SONGMICS** na Shopee, onde acumula nota **4,96/5** e **5.077 curtidas** — o produto se destaca pelo acabamento macio e pela versatilidade para diferentes cômodos.
 

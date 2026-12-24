@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do Arranhador SONGMICS 64 cm
 
-Nem todo apartamento comporta uma torre gigante para gatos, mas deixar o felino sem um ponto próprio para arranhar costuma custar caro ao sofá. O **Arranhador SONGMICS de 64 cm** entrega toca, cama superior, postes em sisal e brinquedos em um conjunto compacto na faixa de R$ 329,99.
+Nem todo apartamento comporta uma torre gigante para gatos, mas deixar o felino sem um ponto próprio para arranhar costuma custar caro ao sofá. O **Arranhador SONGMICS de 64 cm** entrega toca, cama superior, postes em sisal e brinquedos em um conjunto compacto.
 
 Em nossa curadoria — feita com base nas especificações oficiais do anúncio e nos números da loja **SONGMICS** na Shopee (**nota 4,92/5** no produto, **4,94/5** na loja e **862 curtidas**) — o modelo se destaca pelo acabamento e pela estabilidade para espaços menores.
 

@@ -34,7 +34,7 @@ imagens:
 
 ## Visão geral e proposta do Kit Gaabor 1,4L + Sanduicheira
 
-Para quem está montando a primeira cozinha ou quer preparar lanches rápidos sem ocupar metade da bancada, o **Kit Air Fryer Gaabor Pocket 1,4L (AF20M-YE01A) + Sanduicheira Dupla Face (EH-M02A)** reúne dois eletroportáteis essenciais por cerca de R$ 328,00.
+Para quem está montando a primeira cozinha ou quer preparar lanches rápidos sem ocupar metade da bancada, o **Kit Air Fryer Gaabor Pocket 1,4L (AF20M-YE01A) + Sanduicheira Dupla Face (EH-M02A)** reúne dois eletroportáteis essenciais.
 
 Em nossa curadoria — feita com base na ficha técnica oficial do fabricante e nos dados reais da loja **Kazza** na Shopee, onde o conjunto soma **1.973 curtidas** e nota **4,96 de 5,0** — o kit se destaca pelo equilíbrio entre tamanho enxuto e praticidade diária.
 

@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da Deko 20V 40Nm
 
-Quem já trabalhou com parafusadeira simples de 12V sabe que ela monta móveis bem, mas trava na hora de apertar parafusos longos em madeira dura ou furar paredes. A **Parafusadeira e Furadeira de Impacto Deko 20V (40 Nm)** sobe esse degrau na faixa de R$ 373,99. Em nossa curadoria — baseada na ficha técnica oficial e na avaliação da **Loja do Mecânico** (nota **4,90/5** e **2.030 curtidas**) — o destaque vai para o conjunto completo pronto para uso.
+Quem já trabalhou com parafusadeira simples de 12V sabe que ela monta móveis bem, mas trava na hora de apertar parafusos longos em madeira dura ou furar paredes. A **Parafusadeira e Furadeira de Impacto Deko 20V (40 Nm)** sobe esse degrau. Em nossa curadoria — baseada na ficha técnica oficial e na avaliação da **Loja do Mecânico** (nota **4,90/5** e **2.030 curtidas**) — o destaque vai para o conjunto completo pronto para uso.
 
 ## Torque de 40 Nm, velocidades e capacidades de perfuração
 

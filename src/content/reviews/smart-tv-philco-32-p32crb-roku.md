@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da Smart TV Philco 32" P32CRB
 
-Nem todo cômodo comporta ou precisa de uma tela gigante. Para quartos, cozinhas, escritórios ou apartamentos menores, a **Smart TV Philco 32" P32CRB** entrega o essencial sem complicação: um painel compacto de 32 polegadas aliado à interface leve do **Roku TV**, na faixa de R$ 1.157,99.
+Nem todo cômodo comporta ou precisa de uma tela gigante. Para quartos, cozinhas, escritórios ou apartamentos menores, a **Smart TV Philco 32" P32CRB** entrega o essencial sem complicação: um painel compacto de 32 polegadas aliado à interface leve do **Roku TV**.
 
 Em nossa curadoria — baseada na ficha técnica oficial e na avaliação da loja **LOI BRASIL** na Shopee (**nota 4,92 de 5** no produto e **4.579 curtidas**) — o destaque fica pela facilidade de uso e pelo pacote equilibrado de conexões.
 

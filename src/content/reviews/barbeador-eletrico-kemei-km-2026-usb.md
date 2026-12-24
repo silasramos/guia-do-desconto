@@ -35,7 +35,7 @@ imagens:
 
 O **Kemei KM-2026** é um barbeador elétrico estilo *shaver* muito procurado tanto para uso doméstico quanto em barbearias para fazer acabamento rente no rosto, pescoço e contornos sem a irritação comum das lâminas descartáveis.
 
-Em nossa curadoria — baseada na ficha técnica do anúncio e nos dados da **loja fábrica kemei** na Shopee (**nota 4,75/5**, **3.217 curtidas** e faixa de **R$ 124,65**) — ele se destaca por combinar visor LCD, bateria longa e carregamento USB por um custo acessível.
+Em nossa curadoria — baseada na ficha técnica do anúncio e nos dados da **loja fábrica kemei** na Shopee (**nota 4,75/5**, **3.217 curtidas**) — ele se destaca por combinar visor LCD, bateria longa e carregamento USB por um custo acessível.
 
 ## Desempenho, bateria e uso no dia a dia
 

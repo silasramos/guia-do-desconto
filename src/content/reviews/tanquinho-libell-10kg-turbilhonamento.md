@@ -2,7 +2,7 @@
 title: "Review: Tanquinho Libell 10 kg com Turbilhonamento — Vale a pena?"
 description: >-
   O Tanquinho Libell 10 kg vale a pena para quem precisa lavar grandes volumes
-  de roupa com economia de água, energia e investimento na faixa de R$ 367. Não
+  de roupa com economia de água, energia e investimento. Não
   é indicado para quem busca máquina automática que centrifuga e enxágua
   sozinha, nem é um aparelho bivolt.
 categoria: casa-cozinha
@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta do Tanquinho Libell 10 kg
 
-Para quem precisa lavar grandes volumes de roupa semanalmente ou peças mais pesadas gastando bem menos do que em uma máquina automática, o **Tanquinho Libell 10 kg** entrega uma solução direta e confiável na faixa de **R$ 367,37**.
+Para quem precisa lavar grandes volumes de roupa semanalmente ou peças mais pesadas gastando bem menos do que em uma máquina automática, o **Tanquinho Libell 10 kg** entrega uma solução direta e confiável.
 
 Na nossa curadoria com base nas especificações oficiais e no desempenho na loja **Engage Eletro** na Shopee, o modelo impressiona pela popularidade: são **mais de 65.300 curtidas** e **nota média de 4,87 de 5**.
 

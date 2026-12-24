@@ -11,7 +11,7 @@ produtoMarca: "Evolux"
 precoAtual: 299.90
 avaliacao: 4.7
 pros:
-  - "Preço econômico na faixa de entrada (cerca de R$ 299,90) com suporte para até 120 kg."
+  - "Preço econômico na faixa de entrada com suporte para até 120 kg."
   - "Traz almofada de apoio cervical, espuma de alta densidade e base estrela de nylon com 5 rodízios."
   - "Revestimento sintético de limpeza simples em três cores (Preto, Azul ou Vermelho)."
   - "Boa aceitação na loja Linha Evolux Oficial na Shopee: nota 4,74/5 e 5.126 curtidas."
@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da Cadeira Gamer Orion
 
-Montar um cantinho de estudos ou home office nem sempre permite investir alto em uma cadeira. A **Cadeira Gamer Orion** da **Linha Evolux** surge na faixa de R$ 299,90 como porta de entrada para sair de cadeiras rígidas mantendo o orçamento sob controle.
+Montar um cantinho de estudos ou home office nem sempre permite investir alto em uma cadeira. A **Cadeira Gamer Orion** da **Linha Evolux** surge como porta de entrada para sair de cadeiras rígidas mantendo o orçamento sob controle.
 
 Em nossa curadoria — feita com base na ficha técnica oficial e na avaliação real na loja **Linha Evolux Oficial** na Shopee (**nota 4,74/5** no produto, **4,84/5** na loja e **5.126 curtidas**) — o modelo chama atenção pelo preço econômico e pela capacidade de até 120 kg.
 
@@ -52,7 +52,7 @@ O revestimento **sintético** facilita a limpeza cotidiana com pano levemente um
 Antes de fechar o pedido, vale conferir três limitações reais da categoria de entrada:
 
 1. **Medidas mais compactas:** com encosto de **55 cm** e altura máxima do assento de **42 cm**, usuários muito altos devem conferir a altura da mesa e o apoio das costas antes da compra.
-2. **Braços fixos e estrutura simples:** por custar menos de R$ 300, não oferece braços articulados 3D nem reclinação avançada de modelos intermediários.
+2. **Braços fixos e estrutura simples:** pela proposta de entrada, não oferece braços articulados 3D nem reclinação avançada de modelos intermediários.
 3. **Envio desmontado:** exige montar a base, pistão, assento e encosto seguindo o manual incluso.
 
 ## Para quem vale a pena?

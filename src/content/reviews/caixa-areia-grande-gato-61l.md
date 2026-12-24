@@ -21,8 +21,7 @@ contras:
   - "Ocupa 60,3 × 39 cm no piso, exigindo espaço planejado na lavanderia ou banheiro."
 verdito: >-
   Excelente bandeja gigante, firme e econômica de 61 litros para substituir
-  caixinhas apertadas e garantir mais conforto aos gatos gastando cerca de
-  R$ 74,99.
+  caixinhas apertadas e garantir mais conforto aos gatos gastando pouco.
 produtoSlug: "caixa-areia-grande-gato-61l"
 linkMl: "https://meli.la/1ZwTRx7"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F601021305%2F55203786564&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
@@ -33,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da Caixa Grande 61L
 
-Quem tem gato adulto sabe que muitas caixas sanitárias vendidas em pet shops são estreitas e rasas, deixando o animal desconfortável na hora de girar e cavar. A **Caixa Plástica Grande de 61 Litros** oferece uma alternativa ampla e muito resistente na faixa de R$ 74,99.
+Quem tem gato adulto sabe que muitas caixas sanitárias vendidas em pet shops são estreitas e rasas, deixando o animal desconfortável na hora de girar e cavar. A **Caixa Plástica Grande de 61 Litros** oferece uma alternativa ampla e muito resistente.
 
 Em nossa curadoria — feita com base nas especificações técnicas reais e na avaliação da loja **Sombrisul Equipamentos** na Shopee (**nota 4,96/5** e **1.270 curtidas**) — ela se destaca pela robustez estrutural superior às bandejas plásticas finas comuns.
 

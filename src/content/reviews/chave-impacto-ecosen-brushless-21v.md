@@ -3,7 +3,7 @@ title: "Review: Chave de Impacto Brushless Ecosen 21V — Vale a pena?"
 description: >-
   A Chave de Impacto Brushless Ecosen 21V vale a pena para manutenção
   automotiva caseira, oficinas leves e serviços gerais, entregando motor sem
-  escovas, 2 baterias 4.0Ah e soquetes por menos de R$ 300. Não é indicada para
+  escovas, 2 baterias 4.0Ah e soquetes gastando pouco. Não é indicada para
   uso industrial pesado contínuo nem para quem exige maleta rígida inclusa.
 categoria: ferramentas
 produtoNome: "Chave de Impacto Brushless Ecosen 21V com 2 Baterias e Soquetes"
@@ -20,7 +20,7 @@ contras:
   - "Ferramenta voltada a porcas e parafusos médios/grandes, não substituindo parafusadeiras compactas de marcenaria fina."
   - "O anúncio possui duas variações (21V e 21V Atualização) que devem ser conferidas antes do pagamento."
 verdito: >-
-  Um dos kits sem fio mais completos e econômicos abaixo de R$ 300, trazendo
+  Um dos kits sem fio mais completos e econômicos, trazendo
   motor Brushless, duas baterias 4.0Ah e os principais soquetes de roda para
   resolver manutenções sem esforço manual.
 produtoSlug: "chave-impacto-ecosen-brushless-21v"
@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da Ecosen 21V Brushless
 
-Soltar parafusos de roda ou estruturas metálicas travadas na força do braço consome tempo e cansa rápido. A **Chave de Impacto Brushless Ecosen 21V** (na faixa de R$ 280,99) mira quem quer migrar para uma ferramenta a bateria sem investir valores altos de marcas industriais.
+Soltar parafusos de roda ou estruturas metálicas travadas na força do braço consome tempo e cansa rápido. A **Chave de Impacto Brushless Ecosen 21V** mira quem quer migrar para uma ferramenta a bateria sem investir valores altos de marcas industriais.
 
 Em nossa curadoria — baseada na ficha técnica do anúncio e na alta procura dentro da loja **Ecosen Tools** na Shopee, com **11.901 curtidas** e nota **4,81/5** — o modelo se destaca por já entregar um kit completo pronto para uso imediato.
 
@@ -59,4 +59,4 @@ Antes de fechar sua compra, verifique três detalhes importantes:
 
 ## Para quem vale a pena?
 
-A **Ecosen 21V Brushless** vale muito a pena para hobbistas, donos de carro e profissionais autônomos que precisam de uma chave de impacto sem fio completa (2 baterias + soquetes) pagando menos de R$ 300. Para oficinas pesadas de caminhões, modelos industriais superiores são mais indicados.
+A **Ecosen 21V Brushless** vale muito a pena para hobbistas, donos de carro e profissionais autônomos que precisam de uma chave de impacto sem fio completa (2 baterias + soquetes) gastando pouco. Para oficinas pesadas de caminhões, modelos industriais superiores são mais indicados.

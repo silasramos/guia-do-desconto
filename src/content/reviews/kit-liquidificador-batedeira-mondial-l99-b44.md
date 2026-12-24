@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta do Kit Mondial L-99-FR + B-44-R
 
-Equipar uma cozinha nova ou substituir eletroportáteis gastos costuma pesar no orçamento quando cada item é comprado separado. O **Kit Mondial L-99-FR + B-44-R** reúne liquidificador e batedeira na cor vermelha por cerca de R$ 229,90. Na loja **Dutra Máquinas**, o conjunto ultrapassa **24.470 curtidas** com nota média **4,94/5**, dados que orientam esta curadoria junto às especificações oficiais.
+Equipar uma cozinha nova ou substituir eletroportáteis gastos costuma pesar no orçamento quando cada item é comprado separado. O **Kit Mondial L-99-FR + B-44-R** reúne liquidificador e batedeira na cor vermelha. Na loja **Dutra Máquinas**, o conjunto ultrapassa **24.470 curtidas** com nota média **4,94/5**, dados que orientam esta curadoria junto às especificações oficiais.
 
 ## Potência, capacidades e uso na rotina
 

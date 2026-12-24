@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do Britânia BLQ1300RS
 
-Quem já tentou bater polpas congeladas ou massa pesada em um liquidificador básico de entrada sabe como o motor perde força rápido. O **Britânia Rosa BLQ1300RS** resolve esse gargalo oferecendo **1400W** e copo de **3 litros** na faixa de R$ 139,90. Em nossa curadoria — feita a partir da ficha técnica e dos dados da loja **Britânia Oficial** na Shopee, onde soma nota **4,93/5** e mais de **61.600 curtidas** — o modelo se destaca pelo equilíbrio entre potência e preço.
+Quem já tentou bater polpas congeladas ou massa pesada em um liquidificador básico de entrada sabe como o motor perde força rápido. O **Britânia Rosa BLQ1300RS** resolve esse gargalo oferecendo **1400W** e copo de **3 litros**. Em nossa curadoria — feita a partir da ficha técnica e dos dados da loja **Britânia Oficial** na Shopee, onde soma nota **4,93/5** e mais de **61.600 curtidas** — o modelo se destaca pelo equilíbrio entre potência e preço.
 
 ## Potência, capacidade real e uso na cozinha
 

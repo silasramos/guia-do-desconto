@@ -20,7 +20,7 @@ contras:
   - "Autonomia de 5 a 8 horas varia bastante conforme o volume escolhido."
   - "Acompanha cabo de carregamento, mas não inclui fonte de tomada na embalagem."
 verdito: >-
-  Excelente achado portátil na faixa de R$ 79,99 para ouvir música no banho,
+  Excelente achado portátil para ouvir música no banho,
   quintal, praia ou pedaladas com proteção IP67 e múltiplas conexões.
 produtoSlug: "caixa-som-inova-go5-bluetooth-ip67"
 linkMl: "https://meli.la/2a6d2pj"
@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da Inova GO5
 
-Quem gosta de ouvir música perto da pia, no banho, na praia ou na beira da piscina sem arriscar um aparelho caro encontra na **Inova GO5** uma opção compacta e acessível na faixa de R$ 79,99.
+Quem gosta de ouvir música perto da pia, no banho, na praia ou na beira da piscina sem arriscar um aparelho caro encontra na **Inova GO5** uma opção compacta e acessível.
 
 Em nossa curadoria — baseada na ficha técnica oficial e nos dados reais da **Inova Loja Oficial** na Shopee (**nota 4,93/5** e **5.272 curtidas**) — ela chama atenção por combinar certificação **IP67**, **Bluetooth 5.4** e várias opções de entrada de áudio.
 

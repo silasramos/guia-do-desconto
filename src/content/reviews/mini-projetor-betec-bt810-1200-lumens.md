@@ -16,7 +16,7 @@ verdito: >-
   Só não espere nitidez Full HD nativa nem visibilidade sob luz forte.
 avaliacao: 4.7
 pros:
-  - "Projeta até 120 polegadas em ambiente escuro custando na faixa de R$ 199, com fonte bivolt (100-240V)."
+  - "Projeta até 120 polegadas em ambiente escuro com custo acessível, com fonte bivolt (100-240V)."
   - "Conexões amplas: HDMI, VGA, USB, Micro SD, A/V, saída P2 para som e Bluetooth."
   - "Marca nacional Betec Brasil oferece garantia de 1 ano, manual em português e peças de reposição."
   - "Kit completo já inclui controle remoto, 2 pilhas AAA, cabo A/V e pézinho ajustável."
@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta do Betec BT810
 
-Transformar a parede do quarto em cinema costuma exigir investimento alto, mas o **Mini Projetor Betec BT810 (2ª geração)** aparece como alternativa de entrada na faixa de R$ 199,00. Em nossa curadoria — baseada na ficha técnica oficial e nas avaliações da loja **Betec Brasil** (nota **4,73/5** no produto e mais de **1.000 curtidas**) — o destaque é oferecer marca nacional com **garantia de 1 ano** e assistência técnica no país.
+Transformar a parede do quarto em cinema costuma exigir investimento alto, mas o **Mini Projetor Betec BT810 (2ª geração)** aparece como alternativa de entrada. Em nossa curadoria — baseada na ficha técnica oficial e nas avaliações da loja **Betec Brasil** (nota **4,73/5** no produto e mais de **1.000 curtidas**) — o destaque é oferecer marca nacional com **garantia de 1 ano** e assistência técnica no país.
 
 ## Brilho, resolução nativa e projeção de até 120 polegadas
 

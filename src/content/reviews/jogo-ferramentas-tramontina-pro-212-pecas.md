@@ -34,7 +34,7 @@ imagens:
 
 ## Visão geral e proposta da Tramontina PRO 212 Peças
 
-Para quem trabalha com manutenção ou quer montar uma garagem completa sem depender de ferramentas avulsas, o **Jogo de Ferramentas Tramontina PRO 212 Peças (código 46000408)** é uma referência robusta na faixa de R$ 872,90. Na loja **Palácio das Ferramentas 01**, o kit soma **596 curtidas** e avaliação máxima **5,00/5**, base desta análise curada a partir da ficha técnica.
+Para quem trabalha com manutenção ou quer montar uma garagem completa sem depender de ferramentas avulsas, o **Jogo de Ferramentas Tramontina PRO 212 Peças (código 46000408)** é uma referência robusta. Na loja **Palácio das Ferramentas 01**, o kit soma **596 curtidas** e avaliação máxima **5,00/5**, base desta análise curada a partir da ficha técnica.
 
 ## Três encaixes, materiais e desempenho profissional
 

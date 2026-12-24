@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da Estante Casinha Casatema
 
-Na organização de quartos infantis, manter livros e brinquedos ao alcance dos pequenos incentiva a autonomia na hora de brincar e guardar. A **Estante Infantil Casinha da Casatema** une essa proposta funcional a um visual lúdico em branco e tom amadeirado natural, na faixa de R$ 584.
+Na organização de quartos infantis, manter livros e brinquedos ao alcance dos pequenos incentiva a autonomia na hora de brincar e guardar. A **Estante Infantil Casinha da Casatema** une essa proposta funcional a um visual lúdico em branco e tom amadeirado natural.
 
 Em nossa curadoria — baseada na ficha técnica oficial e na reputação real do anúncio na loja **MadeiraMadeira** (nota máxima **5,00/5** e mais de **5.030 curtidas**) — o móvel se destaca pelo acabamento caprichado e pela proposta prática para o quarto das crianças.
 

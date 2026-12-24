@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do Inova KV-800
 
-Organizar a mesa de home office ou melhorar a ergonomia ao usar um notebook fica bem mais simples ao eliminar cabos. O **Kit Teclado e Mouse Sem Fio Inova KV-800** entrega teclado completo no padrão brasileiro **ABNT2** e mouse ergonômico por cerca de R$ 79,99. Na **Inova Loja Oficial**, o kit soma mais de **3.470 curtidas** e nota **4,87/5**, dados que sustentam esta análise.
+Organizar a mesa de home office ou melhorar a ergonomia ao usar um notebook fica bem mais simples ao eliminar cabos. O **Kit Teclado e Mouse Sem Fio Inova KV-800** entrega teclado completo no padrão brasileiro **ABNT2** e mouse ergonômico. Na **Inova Loja Oficial**, o kit soma mais de **3.470 curtidas** e nota **4,87/5**, dados que sustentam esta análise.
 
 ## Ergonomia, digitação e uso no dia a dia
 

@@ -4,7 +4,7 @@ description: >-
   O Smartwatch HUAWEI WATCH FIT vale a pena para quem busca conforto prolongado
   no pulso, tela AMOLED de alta nitidez e compra garantida na HUAWEI Loja
   Oficial. Não é a melhor escolha para quem procura um relógio básico de entrada
-  ou quer gastar menos de R$ 300.
+  ou busca um modelo básico de entrada.
 categoria: eletronicos
 produtoNome: "Smartwatch HUAWEI WATCH FIT — Tela AMOLED Leve e Modos de Treino"
 produtoMarca: "HUAWEI"
@@ -16,7 +16,7 @@ pros:
   - "Variações de cor em Preto, Branco e Roxo com GPS e 64 GB indicados no anúncio."
   - "Vendido pela HUAWEI Loja Oficial com nota 4,97/5 e mais de 11,7 mil curtidas."
 contras:
-  - "Preço na faixa de R$ 999 fica bem acima dos smartwatches simples de entrada."
+  - "Preço fica bem acima dos smartwatches simples de entrada."
   - "Descrição importada resumida no anúncio exige conferir detalhes extras de bateria e compatibilidade na loja oficial."
 verdito: >-
   Excelente relógio inteligente leve com tela AMOLED de alto contraste e compra
@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do HUAWEI WATCH FIT
 
-Para quem já se frustrou com smartwatches genéricos de aplicativo instável e tela apagada ao ar livre, o **HUAWEI WATCH FIT** foca em acabamento refinado, conforto prolongado e legibilidade superior na faixa dos **R$ 999,00**. Ele foi pensado para acompanhar a rotina sem pesar no braço.
+Para quem já se frustrou com smartwatches genéricos de aplicativo instável e tela apagada ao ar livre, o **HUAWEI WATCH FIT** foca em acabamento refinado, conforto prolongado e legibilidade superior. Ele foi pensado para acompanhar a rotina sem pesar no braço.
 
 Em nossa curadoria, avaliamos as informações do catálogo e a reputação do anúncio na **HUAWEI Loja Oficial** na Shopee, onde o produto registra **nota 4,97 de 5** e mais de **11.700 curtidas**.
 
@@ -52,7 +52,7 @@ Antes de adicionar ao carrinho, vale conferir as **três opções de cor** dispo
 
 Antes de fechar o pedido, observe três pontos importantes:
 
-1. **Preço de categoria superior:** próximo de R$ 1.000, custa bem mais do que relógios de entrada; faz sentido para quem valoriza tela AMOLED de alto nível e sistema mais sólido.
+1. **Categoria superior:** custa mais do que relógios de entrada; faz sentido para quem valoriza tela AMOLED de alto nível e sistema mais sólido.
 2. **Ficha resumida no catálogo:** a descrição importada do anúncio é enxuta e não detalha itens da caixa ou autonomia exata de bateria — confira esses dados e a compatibilidade com seu celular diretamente na página oficial.
 3. **Seleção da cor:** verifique se escolheu corretamente entre Preto, Branco ou Roxo antes de finalizar a compra.
 

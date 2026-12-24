@@ -36,7 +36,7 @@ imagens:
 
 ## Visão geral e proposta do Jogo WAP WF M110
 
-Contar com um conjunto organizado de chaves, catracas e alicates evita improvisos na hora de apertar parafusos no carro, na moto ou nos móveis de casa. O **Jogo de Ferramentas 110 Peças WAP WF M110** entrega peças em **aço cromo-vanádio** na faixa de R$ 299,90. Na loja **Bwinx** na Shopee, o anúncio mantém **nota 5,00/5**, embora ainda tenha volume inicial de curtidas (30).
+Contar com um conjunto organizado de chaves, catracas e alicates evita improvisos na hora de apertar parafusos no carro, na moto ou nos móveis de casa. O **Jogo de Ferramentas 110 Peças WAP WF M110** entrega peças em **aço cromo-vanádio**. Na loja **Bwinx** na Shopee, o anúncio mantém **nota 5,00/5**, embora ainda tenha volume inicial de curtidas (30).
 
 ## Versatilidade, materiais e uso no dia a dia
 

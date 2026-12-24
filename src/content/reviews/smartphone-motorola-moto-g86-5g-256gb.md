@@ -16,7 +16,7 @@ pros:
   - "Resistência reforçada com certificações IP68, IP69 e padrão militar MIL-STD 810H."
   - "Kit completo na caixa com carregador TurboPower 33W e venda pela Casas Bahia Oficial (nota 4,88/5)."
 contras:
-  - "Preço mais elevado (cerca de R$ 2.221), exigindo comparar se você realmente precisa de IP69."
+  - "Preço mais elevado, exigindo comparar se você realmente precisa de IP69."
   - "Não possui Rádio FM integrado, segundo a ficha técnica oficial."
 verdito: >-
   Intermediário muito completo para quem planeja ficar vários anos com o mesmo
@@ -51,7 +51,7 @@ Na embalagem oficial vão o **Moto G86 5G**, **carregador TurboPower 33 W**, **c
 
 Antes de fechar o pedido, considere três pontos práticos:
 
-1. **Faixa de investimento:** por volta de R$ 2.221, vale confirmar se você aproveitará a tela pOLED e a proteção IP69; quem busca apenas o básico economiza bastante em linhas abaixo.
+1. **Faixa de investimento:** vale confirmar se você aproveitará a tela pOLED e a proteção IP69; quem busca apenas o básico economiza bastante em linhas abaixo.
 2. **Cores no anúncio:** o vendedor disponibiliza variações em **Vermelho** e **Grafite**; confira a cor selecionada antes de pagar.
 3. **Sem Rádio FM:** o aparelho não traz sintonizador FM integrado, dependendo de internet para ouvir rádios.
 

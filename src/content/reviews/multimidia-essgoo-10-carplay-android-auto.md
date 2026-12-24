@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da Multimídia ESSGOO 10"
 
-Trocar o rádio original do carro por uma central embutida costuma exigir molduras caras, chicotes específicos e mão de obra elétrica. A **Multimídia Portátil ESSGOO (modelo 1026SCP)** resolve isso com instalação universal sobre o painel na faixa de R$ 552,99. Em nossa curadoria — baseada na ficha técnica e nos dados da **Essgoo Official Store** (nota **4,91/5** e **7.808 curtidas**) — ela se destaca por modernizar veículos antigos em minutos.
+Trocar o rádio original do carro por uma central embutida costuma exigir molduras caras, chicotes específicos e mão de obra elétrica. A **Multimídia Portátil ESSGOO (modelo 1026SCP)** resolve isso com instalação universal sobre o painel. Em nossa curadoria — baseada na ficha técnica e nos dados da **Essgoo Official Store** (nota **4,91/5** e **7.808 curtidas**) — ela se destaca por modernizar veículos antigos em minutos.
 
 ## Tela IPS de 10,26", CarPlay/Android Auto sem fio e câmeras
 

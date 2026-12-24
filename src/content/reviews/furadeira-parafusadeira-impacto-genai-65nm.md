@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da GENAI 3 em 1 Brushless
 
-Ter uma única ferramenta sem fio capaz de montar móveis, furar madeira, trabalhar em chapas metálicas e ainda encarar alvenaria economiza tempo e espaço. A **Furadeira e Parafusadeira de Impacto GENAI 21V** entrega **motor Brushless (sem escovas)** e pacote completo com maleta na faixa de R$ 174,99. Na loja **IISANK** na Shopee, o anúncio soma mais de **5.320 curtidas** e nota **4,78/5**, base desta curadoria.
+Ter uma única ferramenta sem fio capaz de montar móveis, furar madeira, trabalhar em chapas metálicas e ainda encarar alvenaria economiza tempo e espaço. A **Furadeira e Parafusadeira de Impacto GENAI 21V** entrega **motor Brushless (sem escovas)** e pacote completo com maleta. Na loja **IISANK** na Shopee, o anúncio soma mais de **5.320 curtidas** e nota **4,78/5**, base desta curadoria.
 
 ## Torque de 65 N.m, velocidades e uso na prática
 

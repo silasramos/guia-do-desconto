@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do Massageador de Pernas
 
-Passar horas em pé no trabalho, voltar de caminhadas ou encerrar treinos intensos costuma deixar a musculatura da panturrilha pesada à noite. O **Massageador Elétrico para Pernas e Panturrilhas Oi Vida** busca resolver esse desconforto com sessões rápidas de relaxamento em casa, na faixa de R$ 146,99. Em nossa curadoria — baseada na ficha do anúncio e na avaliação da **Oi Vida Oficial** (nota **4,85/5** e **6.972 curtidas**) — o destaque vai para a facilidade de uso.
+Passar horas em pé no trabalho, voltar de caminhadas ou encerrar treinos intensos costuma deixar a musculatura da panturrilha pesada à noite. O **Massageador Elétrico para Pernas e Panturrilhas Oi Vida** busca resolver esse desconforto com sessões rápidas de relaxamento em casa. Em nossa curadoria — baseada na ficha do anúncio e na avaliação da **Oi Vida Oficial** (nota **4,85/5** e **6.972 curtidas**) — o destaque vai para a facilidade de uso.
 
 ## Vibração, aquecimento e conforto no dia a dia
 

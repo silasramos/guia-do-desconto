@@ -3,7 +3,7 @@ title: "Review: Smartwatch Haylou Velo AMOLED 1,96\" — Vale a pena?"
 description: >-
   O Smartwatch Haylou Velo vale a pena para quem busca tela AMOLED grande de
   1,96", chamadas via Bluetooth 5.4, integração com Strava e bateria longa em uma
-  marca oficial na faixa dos R$ 229. Não é indicado para quem precisa nadar ou
+  marca oficial. Não é indicado para quem precisa nadar ou
   mergulhar com o relógio (proteção 1 ATM suporta apenas respingos e chuva
   leve).
 categoria: eletronicos
@@ -21,7 +21,7 @@ contras:
   - "Caixa de 49 x 42,5 mm pode ficar grande em pulsos muito finos."
   - "Respostas rápidas do WhatsApp no relógio funcionam apenas no Android (no iOS exibe notificações)."
 verdito: >-
-  Ótima pedida na faixa dos R$ 229 para quem quer tela AMOLED brilhante,
+  Ótima pedida para quem quer tela AMOLED brilhante,
   chamadas Bluetooth e bateria duradoura com suporte de marca oficial. Só evite
   se a prioridade for usar o relógio dentro da piscina ou do mar.
 produtoSlug: "smartwatch-haylou-velo-amoled-bluetooth"
@@ -34,7 +34,7 @@ imagens:
 
 ## Visão geral e proposta do Haylou Velo
 
-Entre relógios genéricos sem suporte e modelos esportivos de alto custo, o **Smartwatch Haylou Velo** entrega tela AMOLED ampla, chamadas no pulso e boa bateria na faixa de **R$ 229,00**. Ele foi pensado para quem deseja um acessório elegante para o trabalho e versátil para os treinos diários.
+Entre relógios genéricos sem suporte e modelos esportivos de alto custo, o **Smartwatch Haylou Velo** entrega tela AMOLED ampla, chamadas no pulso e boa bateria. Ele foi pensado para quem deseja um acessório elegante para o trabalho e versátil para os treinos diários.
 
 Nossa curadoria cruzou a ficha técnica oficial com o desempenho real na **HAYLOU Lojas Oficiais** na Shopee, onde o modelo soma **nota 4,78 de 5** e mais de **240 curtidas** no catálogo.
 
@@ -60,4 +60,4 @@ Antes de concluir a compra, considere três pontos práticos:
 
 ## Para quem vale a pena?
 
-O **Haylou Velo** vale a pena para quem busca um smartwatch de marca oficial com tela AMOLED grande, chamadas Bluetooth, integração ao Strava e ótima autonomia sem passar dos R$ 250. Se você precisa de relógio para nadar, procure modelos com 5 ATM.
+O **Haylou Velo** vale a pena para quem busca um smartwatch de marca oficial com tela AMOLED grande, chamadas Bluetooth, integração ao Strava e ótima autonomia com ótimo custo-benefício. Se você precisa de relógio para nadar, procure modelos com 5 ATM.

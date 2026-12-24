@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta da Torre SONGMICS 2 Tocas
 
-Para evitar que os gatos escolham sofás, poltronas ou cortinas para afiar as unhas, oferecer um arranhador alto e firme faz diferença imediata. O **Arranhador Torre SONGMICS** combina múltiplos níveis para escalar, poleiro superior largo e **duas tocas** fechadas na faixa de R$ 369,99.
+Para evitar que os gatos escolham sofás, poltronas ou cortinas para afiar as unhas, oferecer um arranhador alto e firme faz diferença imediata. O **Arranhador Torre SONGMICS** combina múltiplos níveis para escalar, poleiro superior largo e **duas tocas** fechadas.
 
 Em nossa curadoria — baseada na ficha técnica oficial e na reputação real da loja **SONGMICS** na Shopee (**nota 4,96/5** no produto, **4,94/5** na loja e **2.013 curtidas**) — o destaque fica para o peso elevado da base e para as opções de tamanho P e G.
 

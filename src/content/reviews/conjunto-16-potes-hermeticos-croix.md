@@ -2,7 +2,7 @@
 title: "Review: Conjunto 16 Potes Herméticos Croix — Vale a pena?"
 description: >-
   O Conjunto de 16 Potes Herméticos Croix vale a pena para quem quer padronizar
-  armários, despensa e geladeira gastando menos de R$ 100 com tampas
+  armários, despensa e geladeira gastando pouco com tampas
   transparentes e travas laterais. Não é indicado para armazenar sacos inteiros
   de 2 kg a 5 kg de alimentos nem há especificação para forno ou micro-ondas.
 categoria: casa-cozinha
@@ -20,7 +20,7 @@ contras:
   - "A soma das capacidades listadas na descrição detalhada totaliza 15 potes (confira a conferência ao abrir)."
   - "A ficha técnica não informa resistência térmica para uso em micro-ondas ou lava-louças em alta temperatura."
 verdito: >-
-  Ótimo kit custo-benefício abaixo dos R$ 100 para organizar despensa,
+  Ótimo kit custo-benefício para organizar despensa,
   geladeira e porções semanais de forma uniforme, com aprovação altíssima de
   dezenas de milhares de compradores.
 produtoSlug: "conjunto-16-potes-hermeticos-croix"
@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta do Conjunto Croix
 
-Armários cheios de embalagens abertas presas com pregador e potes de tamanhos incompatíveis desperdiçam espaço e deixam alimentos expostos à umidade. O **Conjunto de Potes Herméticos Croix** (fabricado pela Decoteam, na faixa de R$ 99,99) propõe padronizar despensa e geladeira em uma única compra acessível.
+Armários cheios de embalagens abertas presas com pregador e potes de tamanhos incompatíveis desperdiçam espaço e deixam alimentos expostos à umidade. O **Conjunto de Potes Herméticos Croix** (fabricado pela Decoteam) propõe padronizar despensa e geladeira em uma única compra acessível.
 
 Em nossa curadoria — analisando a ficha técnica e o volume impressionante de feedback na loja **LOI BRASIL** na Shopee, com **80.698 curtidas** e nota **4,92/5** — o kit se destaca pela praticidade de visualização e pelo bom encaixe em cozinhas pequenas.
 

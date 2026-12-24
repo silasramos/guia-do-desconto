@@ -2,7 +2,7 @@
 title: "Smartwatch Idali Life DF101 Bluetooth - Review Completo"
 description: >-
   O Smartwatch Idali Life DF101 vale a pena para quem procura um relógio de
-  entrada econômico (cerca de R$ 79,99) com caixa metálica em alumínio, coroa
+  entrada econômico com caixa metálica em alumínio, coroa
   giratória e funções básicas do dia a dia. Não é indicado para quem precisa de
   GPS próprio ou recursos avançados de relógios esportivos caros.
 categoria: eletronicos
@@ -11,7 +11,7 @@ produtoMarca: "Idali Life"
 precoAtual: 79.99
 avaliacao: 4.8
 pros:
-  - "Acabamento metálico em liga de alumínio com coroa giratória funcional por menos de R$ 80."
+  - "Acabamento metálico em liga de alumínio com coroa giratória funcional gastando pouco."
   - "Tela IPS UHD de 1,9 polegada (454 x 454) com três estilos de menu e cores Prata, Rosa e Preto."
   - "Chamadas Bluetooth mãos livres, modo esportivo, calculadora, música e controle de sono."
   - "Mais de 3,3 mil curtidas na loja oficial IDALI LIFE com nota média 4,76/5."
@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta do Idali Life DF101
 
-Quem procura um relógio inteligente econômico com visual mais próximo de um modelo clássico esportivo encontra no **Idali Life DF101 (DT101)** uma opção chamativa na faixa dos **R$ 79,99**. Ele aposta em revestimento metálico em **liga de alumínio** com coroa giratória funcional e detalhes esportivos.
+Quem procura um relógio inteligente econômico com visual mais próximo de um modelo clássico esportivo encontra no **Idali Life DF101 (DT101)** uma opção chamativa. Ele aposta em revestimento metálico em **liga de alumínio** com coroa giratória funcional e detalhes esportivos.
 
 Na curadoria feita com base na ficha técnica oficial e nos dados da loja **IDALI LIFE** na Shopee, o anúncio soma **mais de 3.300 curtidas** e avaliação média de **4,76 de 5**.
 
@@ -53,7 +53,7 @@ O anúncio oferece variações nas cores **Prata**, **Rosa** e **Preto**, com op
 
 Antes de finalizar sua compra, vale considerar três cuidados práticos:
 
-1. **Expectativa de categoria:** por cerca de R$ 80, é um modelo de entrada sem GPS próprio independente para corridas longe do celular.
+1. **Expectativa de categoria:** por ser um modelo de entrada sem GPS próprio independente para corridas longe do celular.
 2. **Proteção IP68 na prática:** embora conte com resistência a água e poeira IP68, evite banho quente (por causa do vapor), sauna e água salgada para preservar as vedações.
 3. **Medições estimativas:** os sensores de saúde servem apenas como referência cotidiana e não substituem aparelhos médicos.
 

@@ -15,7 +15,7 @@ verdito: >-
   levando dois capacetes fechados Pro Tork certificados pelo INMETRO.
 avaliacao: 4.9
 pros:
-  - "Leva 2 capacetes fechados Pro Tork R8 no mesmo pedido por menos de R$ 190 cada."
+  - "Leva 2 capacetes fechados Pro Tork R8 no mesmo pedido em pacote econômico."
   - "Casco em ABS de alto impacto com aletas internas, fecho micrométrico e aprovação INMETRO."
   - "Viseira fumê em policarbonato de 2 mm, forro antialérgico e adesivo refletivo inclusos."
   - "Mais de 14.590 curtidas e nota média 4,85/5 na loja Sportbay."
@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta do Kit 2 Capacetes Pro Tork R8
 
-Quem pilota com garupa no dia a dia ou quer manter um capacete reserva em casa economiza bastante comprando em combo. O **Kit com 2 Capacetes Pro Tork R8** sai na faixa de R$ 379,11 (menos de R$ 190 por unidade) e permite pagar um único frete. Na loja **Sportbay**, o anúncio soma mais de **14.590 curtidas** e nota **4,85/5**, base desta curadoria com os dados oficiais.
+Quem pilota com garupa no dia a dia ou quer manter um capacete reserva em casa economiza bastante comprando em combo. O **Kit com 2 Capacetes Pro Tork R8** oferece ótimo custo-benefício no combo e permite pagar um único frete. Na loja **Sportbay**, o anúncio soma mais de **14.590 curtidas** e nota **4,85/5**, base desta curadoria com os dados oficiais.
 
 ## Segurança, conforto e uso no trajeto urbano
 

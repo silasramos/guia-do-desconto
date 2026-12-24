@@ -30,7 +30,7 @@ imagens:
 
 ## Visão geral e proposta do Motorola Moto G37 5G
 
-A linha Moto G segue popular no Brasil por entregar um Android limpo e direto, sem excesso de aplicativos pré-instalados. O **Motorola Moto G37 5G (128GB)** na cor **Azul Náutico** atualiza essa fórmula na faixa de R$ 1.199,00 com **rede 5G**, **tela de 120 Hz** e **bateria de 5200 mAh**.
+A linha Moto G segue popular no Brasil por entregar um Android limpo e direto, sem excesso de aplicativos pré-instalados. O **Motorola Moto G37 5G (128GB)** na cor **Azul Náutico** atualiza essa fórmula com **rede 5G**, **tela de 120 Hz** e **bateria de 5200 mAh**.
 
 Em nossa curadoria — apoiada na ficha técnica oficial e na avaliação da loja **Webfones** na Shopee (**nota 4,98 de 5** e **775 curtidas**) — o aparelho se posiciona como um dos intermediários mais equilibrados para uso cotidiano.
 

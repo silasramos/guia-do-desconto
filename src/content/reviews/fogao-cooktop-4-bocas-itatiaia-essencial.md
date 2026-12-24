@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do Cooktop Itatiaia Essencial
 
-Para quem está montando ou reformando a cozinha e quer liberar o espaço abaixo da bancada sem gastar o valor de linhas premium, o **Fogão Cooktop 4 Bocas Itatiaia Essencial** é uma das opções de entrada mais procuradas da categoria. Na faixa de R$ 311,99 na loja **Maxi Ferramentas**, o modelo reúne mais de **24.620 curtidas** e excelente nota média **4,96/5**, base desta análise curada pela ficha técnica oficial.
+Para quem está montando ou reformando a cozinha e quer liberar o espaço abaixo da bancada sem gastar o valor de linhas premium, o **Fogão Cooktop 4 Bocas Itatiaia Essencial** é uma das opções de entrada mais procuradas da categoria. Disponível na loja **Maxi Ferramentas**, o modelo reúne mais de **24.620 curtidas** e excelente nota média **4,96/5**, base desta análise curada pela ficha técnica oficial.
 
 ## Desempenho, dimensões e uso na cozinha
 

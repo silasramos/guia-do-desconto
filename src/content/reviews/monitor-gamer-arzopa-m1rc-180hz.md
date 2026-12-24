@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta do Arzopa M1RC 27"
 
-Quem atualiza o setup geralmente precisa escolher entre resolução maior ou taxa de atualização rápida — ou pagar caro pelos dois juntos. O **Monitor Gamer Arzopa M1RC de 27"** entrega **QHD 1440p**, **180Hz** e painel **Fast-IPS** na faixa de R$ 1.179,00. Em nossa curadoria — feita com base na ficha técnica oficial e nos dados da **ARZOPA Official Store** (nota **4,93/5** e **6.841 curtidas**) — o modelo se destaca pelo salto de definição frente aos monitores Full HD comuns.
+Quem atualiza o setup geralmente precisa escolher entre resolução maior ou taxa de atualização rápida — ou pagar caro pelos dois juntos. O **Monitor Gamer Arzopa M1RC de 27"** entrega **QHD 1440p**, **180Hz** e painel **Fast-IPS**. Em nossa curadoria — feita com base na ficha técnica oficial e nos dados da **ARZOPA Official Store** (nota **4,93/5** e **6.841 curtidas**) — o modelo se destaca pelo salto de definição frente aos monitores Full HD comuns.
 
 ## Painel Fast-IPS 27", resolução QHD e 180Hz na prática
 

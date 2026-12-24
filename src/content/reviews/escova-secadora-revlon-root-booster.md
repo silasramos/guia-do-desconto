@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da Revlon Root Booster
 
-Escovas secadoras ovais gigantes funcionam bem para alongar fios compridos, mas costumam embolar ou ficar longe do couro cabeludo em cortes curtos, camadas e franjas. A **Revlon One-Step Root Booster** (na faixa de R$ 319,90) foi desenhada com tambor cilíndrico mais fino exatamente para pegar os fios desde a raiz.
+Escovas secadoras ovais gigantes funcionam bem para alongar fios compridos, mas costumam embolar ou ficar longe do couro cabeludo em cortes curtos, camadas e franjas. A **Revlon One-Step Root Booster** foi desenhada com tambor cilíndrico mais fino exatamente para pegar os fios desde a raiz.
 
 Em nossa curadoria — baseada na ficha técnica oficial da marca e nas avaliações da loja **Revlon Hair Tools** na Shopee, com nota **4,86/5** e **6.852 curtidas** — o modelo se destaca como alternativa original e durável dentro da linha One-Step.
 

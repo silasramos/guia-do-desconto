@@ -35,7 +35,7 @@ imagens:
 
 A **TGT Heron TC2 (TGT-HRTC-BL03)** é uma das cadeiras mais procuradas na faixa de entrada por entregar acabamento todo preto — que combina tanto com setup gamer quanto com home office discreto — e venda direta pela loja oficial da **Pichau**.
 
-Em nossa curadoria — baseada na ficha técnica completa e nos dados reais da loja **Pichau** na Shopee (**nota 4,95/5** e impressionantes **59.521 curtidas**, na faixa de **R$ 496,90**) — ela se destaca pela espuma de alta densidade no assento e pelo pistão Classe 4.
+Em nossa curadoria — baseada na ficha técnica completa e nos dados reais da loja **Pichau** na Shopee (**nota 4,95/5** e impressionantes **59.521 curtidas**) — ela se destaca pela espuma de alta densidade no assento e pelo pistão Classe 4.
 
 ## Conforto, dimensões e construção no dia a dia
 

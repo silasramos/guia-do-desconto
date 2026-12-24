@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da Chave de Impacto GENAI 700 N.m
 
-Manter uma chave de impacto elétrica no porta-malas ou na bancada da garagem elimina o esforço físico na troca de pneus e reduz o tempo em manutenções mecânicas. A **Chave de Impacto Brushless GENAI 700 N.m** (na faixa de R$ 409,99) aposta em um kit organizado em **maleta rígida** para quem já quer tudo guardado e pronto para transporte.
+Manter uma chave de impacto elétrica no porta-malas ou na bancada da garagem elimina o esforço físico na troca de pneus e reduz o tempo em manutenções mecânicas. A **Chave de Impacto Brushless GENAI 700 N.m** aposta em um kit organizado em **maleta rígida** para quem já quer tudo guardado e pronto para transporte.
 
 Em nossa curadoria — analisando as fichas técnicas do anúncio e a nota **4,75/5** na loja **IISANK** na Shopee — o modelo chama atenção por unir motor sem escovas, duas baterias e acessórios de proteção no mesmo pacote.
 

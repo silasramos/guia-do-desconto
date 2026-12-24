@@ -35,7 +35,7 @@ imagens:
 
 Para quem acha o cesto de uma air fryer comum apertado na hora de cozinhar para a família, a **Mondial AFO-12L-BI** une o preparo rápido sem óleo à versatilidade de um forno elétrico de bancada.
 
-Em nossa curadoria — baseada na ficha técnica oficial e nos dados reais da loja **NegociuN** na Shopee, onde o modelo soma **1.452 curtidas** e nota **4,89 de 5,0** (média de 4,92 na loja) — o aparelho se destaca na faixa de R$ 627,90 pelo espaço interno de 12 litros e pelo painel digital completo.
+Em nossa curadoria — baseada na ficha técnica oficial e nos dados reais da loja **NegociuN** na Shopee, onde o modelo soma **1.452 curtidas** e nota **4,89 de 5,0** (média de 4,92 na loja) — o aparelho se destaca pelo espaço interno de 12 litros e pelo painel digital completo.
 
 ## Desempenho, capacidade e rotina na cozinha
 

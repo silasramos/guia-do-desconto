@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta do Samsung Galaxy A17 5G
 
-Para quem quer entrar na rede **5G** pagando pouco sem abrir mão da interface familiar da Samsung, o **Galaxy A17 5G (128GB / 4GB RAM)** aparece como uma opção muito consistente na faixa de R$ 1.199,00. Na loja **123 Comprou!** na Shopee, ele soma **2.231 curtidas** e excelente avaliação **4,95 de 5**.
+Para quem quer entrar na rede **5G** pagando pouco sem abrir mão da interface familiar da Samsung, o **Galaxy A17 5G (128GB / 4GB RAM)** aparece como uma opção muito consistente. Na loja **123 Comprou!** na Shopee, ele soma **2.231 curtidas** e excelente avaliação **4,95 de 5**.
 
 Em nossa curadoria, o maior diferencial do aparelho está na longevidade: além de trazer tela **Super AMOLED** e câmera com **estabilização óptica**, ele promete suporte prolongado raro nessa faixa de preço.
 

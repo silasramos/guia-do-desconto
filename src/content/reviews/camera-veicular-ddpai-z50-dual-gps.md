@@ -16,7 +16,7 @@ pros:
   - "Tela IPS de 2,3 polegadas, GPS integrado, alertas ADAS e supercapacitor com 3 a 4 segundos de reserva."
   - "Avaliação máxima 5,00/5 com 579 curtidas na loja oficial DDPAI."
 contras:
-  - "Investimento elevado (acima de R$ 1.100) e pacote padrão não acompanha cartão SD nem Hardwire Kit."
+  - "Investimento elevado e pacote padrão não acompanha cartão SD nem Hardwire Kit."
   - "Wi-Fi integrado trabalha em 2.4GHz (mais lento para arquivos 4K que modelos 5.8GHz) e suporte oficial de SD vai até 128GB."
   - "Presença da tela de 2,3\" torna a unidade frontal mais visível no para-brisa que modelos tubulares."
 verdito: >-
@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da DDPAI Z50 Dual
 
-Quando o objetivo é extrair máxima nitidez de placas e ter redundância caso o cartão de memória falhe em um acidente, modelos intermediários podem não bastar. A **DDPAI Z50 Dual** (na faixa de R$ 1.109,99) entrega gravação frontal 4K com sensor Sony, câmera traseira rotativa e tela integrada em um pacote voltado à proteção completa.
+Quando o objetivo é extrair máxima nitidez de placas e ter redundância caso o cartão de memória falhe em um acidente, modelos intermediários podem não bastar. A **DDPAI Z50 Dual** entrega gravação frontal 4K com sensor Sony, câmera traseira rotativa e tela integrada em um pacote voltado à proteção completa.
 
 Em nossa curadoria — analisando a ficha técnica oficial e o histórico real na loja **DDPAI** na Shopee, onde mantém nota máxima **5,00/5** e **579 curtidas** — a Z50 se diferencia principalmente pelo conjunto óptico e pela segurança extra no armazenamento.
 

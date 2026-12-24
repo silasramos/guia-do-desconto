@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta da Estante Mecolour
 
-Quem produz personalizados, adesivos ou papelaria criativa sabe o quanto rolos de vinil, tesouras e máquinas de corte ocupam a bancada principal. A **Estante Organizadora Mecolour** foi criada exatamente para centralizar esses insumos na vertical por cerca de R$ 199,00. Em nossa curadoria — baseada na ficha técnica oficial e nos dados da **Mecolour loja oficial**, onde alcança nota máxima **5,00/5** e **1.040 curtidas** — ela se destaca pela praticidade no ateliê.
+Quem produz personalizados, adesivos ou papelaria criativa sabe o quanto rolos de vinil, tesouras e máquinas de corte ocupam a bancada principal. A **Estante Organizadora Mecolour** foi criada exatamente para centralizar esses insumos na vertical. Em nossa curadoria — baseada na ficha técnica oficial e nos dados da **Mecolour loja oficial**, onde alcança nota máxima **5,00/5** e **1.040 curtidas** — ela se destaca pela praticidade no ateliê.
 
 ## Capacidade, estabilidade e organização do ateliê
 

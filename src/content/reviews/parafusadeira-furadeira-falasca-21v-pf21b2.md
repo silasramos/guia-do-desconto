@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da Falasca PF21B2 21V
 
-A **Parafusadeira e Furadeira Falasca PF21B2 (21V)** foi pensada para quem precisa montar móveis, instalar prateleiras e resolver manutenções em casa sem ficar preso a fios e extensões. Na faixa de entrada (cerca de R$ 114,90), ela entrega um pacote funcional que atende bem a rotina doméstica e pequenos serviços.
+A **Parafusadeira e Furadeira Falasca PF21B2 (21V)** foi pensada para quem precisa montar móveis, instalar prateleiras e resolver manutenções em casa sem ficar preso a fios e extensões. Na faixa de entrada, ela entrega um pacote funcional que atende bem a rotina doméstica e pequenos serviços.
 
 Em nossa curadoria — feita com base na ficha técnica do anúncio e nos indicadores reais da loja **Falasca Ferramentas** na Shopee (**nota 4,91 de 5** e **17.204 curtidas**) — o grande atrativo é resolver o gargalo mais comum das ferramentas baratas: vir equipada com duas baterias logo de fábrica.
 

@@ -19,7 +19,7 @@ pros:
   - "25+1 níveis de torque e 2 velocidades (0–450 e 0–1700 rpm) dão bom controle em móveis e reparos."
   - "Função de impacto e torque máximo de até 30 Nm ampliam o uso para madeira, aço e tijolo leve."
   - "Luz LED integrada e empunhadura ergonômica antiderrapante facilitam o uso dentro de armários."
-  - "Preço bem acessível (cerca de R$ 79,98) com nota 4,84/5 na loja Belin Life."
+  - "Preço bem acessível com nota 4,84/5 na loja Belin Life."
 contras:
   - "Acompanha apenas 1 bateria de lítio 12V, exigindo pausa para recarga em tarefas longas."
   - "Capacidade de 8 mm em tijolo e porte de 12V não substituem furadeira elétrica em concreto duro."
@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da Luatek LWJ-273 12V
 
-A **Luatek LWJ-273 12V** entra como porta de entrada acessível para quem quer resolver apertos de dobradiças, instalação de prateleiras e montagem de móveis sem gastar muito. Na faixa de R$ 79,98, ela substitui chaves manuais cansativas por um equipamento compacto com bateria de lítio.
+A **Luatek LWJ-273 12V** entra como porta de entrada acessível para quem quer resolver apertos de dobradiças, instalação de prateleiras e montagem de móveis sem gastar muito. Com ótimo custo-benefício, ela substitui chaves manuais cansativas por um equipamento compacto com bateria de lítio.
 
 Em nossa curadoria — baseada na ficha técnica oficial e na avaliação da loja **Belin Life** (**nota 4,84 de 5** no produto e **2.391 curtidas**) — o modelo chama atenção por oferecer recursos de controle acima da média para essa faixa de preço.
 

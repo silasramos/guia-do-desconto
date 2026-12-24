@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da Mondial CM-550-L
 
-Caixinhas Bluetooth compactas funcionam bem no quarto, mas perdem fôlego rapidamente em varandas, quintais ou reuniões com muita gente. A **Caixa de Som Amplificadora Mondial CM-550-L** entra nessa faixa (R$ 519,99) entregando **550W RMS**, bateria interna e luzes LED.
+Caixinhas Bluetooth compactas funcionam bem no quarto, mas perdem fôlego rapidamente em varandas, quintais ou reuniões com muita gente. A **Caixa de Som Amplificadora Mondial CM-550-L** entra nessa faixa entregando **550W RMS**, bateria interna e luzes LED.
 
 Em nossa curadoria — baseada na ficha técnica completa e nos números reais da loja **LOI BRASIL** na Shopee (**nota 4,93/5** e **18.767 curtidas**) — ela se destaca por ser bivolt, homologada pela Anatel (`01609-25-11704`) e equipada com alto-falante de 12 polegadas.
 

@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta do Suggar Neo Glass 4 Bocas
 
-Fogões de piso com mesa de vidro costumam encarecer o orçamento da cozinha, mas o **Suggar Neo Glass 4 Bocas (FGVNG410PT)** entrega esse acabamento em uma faixa competitiva, por volta de R$ 825. Em nossa curadoria — construída com base na ficha técnica oficial e nos dados reais da loja **Engage Eletro**, onde o modelo soma mais de **15.420 curtidas** e nota **4,88/5** — ele se destaca pelo equilíbrio entre visual moderno e praticidade.
+Fogões de piso com mesa de vidro costumam encarecer o orçamento da cozinha, mas o **Suggar Neo Glass 4 Bocas (FGVNG410PT)** entrega esse acabamento em uma faixa competitiva. Em nossa curadoria — construída com base na ficha técnica oficial e nos dados reais da loja **Engage Eletro**, onde o modelo soma mais de **15.420 curtidas** e nota **4,88/5** — ele se destaca pelo equilíbrio entre visual moderno e praticidade.
 
 ## Desempenho, forno de 56L e uso no dia a dia
 

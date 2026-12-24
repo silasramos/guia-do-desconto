@@ -3,7 +3,7 @@ title: "Review: Smartwatch Microwear W11 Mini 41mm — Vale a pena?"
 description: >-
   O Smartwatch Microwear W11 Mini 41mm vale a pena para quem tem pulso fino
   (até 16 cm) e quer receber um kit completo com duas pulseiras, capinha e
-  película por cerca de R$ 129,99. Não é indicado para quem precisa molhar o
+  película. Não é indicado para quem precisa molhar o
   relógio ou usar carregamento rápido em fontes turbo.
 categoria: eletronicos
 produtoNome: "Smartwatch Microwear W11 Mini 41mm Série 11 com 2 Pulseiras"
@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta do Microwear W11 Mini 41mm
 
-A maioria dos smartwatches baratos traz caixas grandes de 45 mm ou 46 mm, que sobram em braços menores. O **Microwear W11 Mini Série 11** resolve exatamente esse incômodo com sua **caixa compacta de 41 mm**, indicada pelo anúncio para pulsos com circunferência de até **16 cm**, na faixa de **R$ 129,99**.
+A maioria dos smartwatches baratos traz caixas grandes de 45 mm ou 46 mm, que sobram em braços menores. O **Microwear W11 Mini Série 11** resolve exatamente esse incômodo com sua **caixa compacta de 41 mm**, indicada pelo anúncio para pulsos com circunferência de até **16 cm**.
 
 Na nossa curadoria baseada na ficha técnica e no anúncio da loja **benedo** na Shopee, o modelo registra **nota 4,84 de 5** e mais de **930 curtidas**.
 

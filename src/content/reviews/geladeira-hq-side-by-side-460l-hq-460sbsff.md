@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da HQ Side by Side 460L
 
-Geladeiras no formato **Side by Side** costumam custar bem acima da média do mercado, mas a **HQ-460SBSFF** chama atenção por reunir duas portas verticais, **460 litros** e **Frost Free** em uma faixa bem mais acessível, na casa de R$ 3.346. Na loja **Belmicro Oficial**, o anúncio ultrapassa **91.700 curtidas** com nota média **4,91/5**, dados que embasam esta análise ao lado da ficha técnica oficial.
+Geladeiras no formato **Side by Side** costumam custar bem acima da média do mercado, mas a **HQ-460SBSFF** chama atenção por reunir duas portas verticais, **460 litros** e **Frost Free** em uma faixa bem mais acessível. Na loja **Belmicro Oficial**, o anúncio ultrapassa **91.700 curtidas** com nota média **4,91/5**, dados que embasam esta análise ao lado da ficha técnica oficial.
 
 ## Capacidade interna, consumo e desempenho no dia a dia
 

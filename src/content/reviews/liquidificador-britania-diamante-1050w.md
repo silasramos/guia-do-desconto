@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta do Britânia Diamante 1050W
 
-Para quem prepara vitaminas, sucos, molhos e sopas com frequência, modelos básicos abaixo de 500W costumam travar com ingredientes mais densos. O **Liquidificador Britânia Diamante 1050W** entrega alta potência e jarra ampla na faixa de R$ 119,90. Vendido pela loja **Britânia Oficial** na Shopee, ele soma mais de **36.680 curtidas** e nota **4,90/5**, base desta curadoria técnica.
+Para quem prepara vitaminas, sucos, molhos e sopas com frequência, modelos básicos abaixo de 500W costumam travar com ingredientes mais densos. O **Liquidificador Britânia Diamante 1050W** entrega alta potência e jarra ampla. Vendido pela loja **Britânia Oficial** na Shopee, ele soma mais de **36.680 curtidas** e nota **4,90/5**, base desta curadoria técnica.
 
 ## Potência de 1050W, jarra de 2,6L e uso na cozinha
 

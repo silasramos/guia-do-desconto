@@ -32,7 +32,7 @@ imagens:
 
 ## Visão geral e proposta da Smart TV AOC 43S5155/78G
 
-Quem procura uma TV de **43 polegadas** para o quarto ou para uma sala média geralmente quer ligar o aparelho e abrir os aplicativos sem travamentos. A **Smart TV AOC 43S5155/78G** aposta justamente na leveza do sistema **Roku TV** aliada ao acabamento moderno sem bordas na faixa de R$ 1.517,99.
+Quem procura uma TV de **43 polegadas** para o quarto ou para uma sala média geralmente quer ligar o aparelho e abrir os aplicativos sem travamentos. A **Smart TV AOC 43S5155/78G** aposta justamente na leveza do sistema **Roku TV** aliada ao acabamento moderno sem bordas.
 
 Em nossa curadoria — construída a partir da ficha técnica oficial (homologação Anatel 03258-24-13626) e do desempenho na loja **LOI BRASIL** (**nota 4,93 de 5** e **17.276 curtidas**) — o modelo aparece como opção segura de bom custo-benefício.
 

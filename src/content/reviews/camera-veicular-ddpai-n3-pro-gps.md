@@ -33,7 +33,7 @@ imagens:
 
 ## Visão geral e proposta da DDPAI N3 Pro GPS
 
-Para quem pega rodovias com frequência ou precisa documentar velocidade e localização junto com o vídeo, uma dashcam simples sem GPS deixa lacunas importantes. A **DDPAI N3 Pro GPS** (cerca de R$ 799,99) posiciona-se justamente acima dos modelos de entrada ao entregar registro frontal 3K, câmera traseira 1080P e rastreamento por satélite.
+Para quem pega rodovias com frequência ou precisa documentar velocidade e localização junto com o vídeo, uma dashcam simples sem GPS deixa lacunas importantes. A **DDPAI N3 Pro GPS** posiciona-se justamente acima dos modelos de entrada ao entregar registro frontal 3K, câmera traseira 1080P e rastreamento por satélite.
 
 Em nossa curadoria — baseada nas especificações oficiais e nas avaliações da loja **DDPAI** na Shopee (nota **4,81/5** com **2.704 curtidas**) — o conjunto se destaca pelo equilíbrio entre nitidez óptica, Wi-Fi mais rápido e resistência térmica.
 

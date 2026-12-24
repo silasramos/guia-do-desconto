@@ -31,7 +31,7 @@ imagens:
 
 ## Visão geral e proposta da Estante de Aço Multiuso
 
-Quando faltam armários na despensa, lavanderia, escritório ou depósito, uma **estante de aço com prateleiras modulares** resolve a organização vertical sem precisar furar paredes e com baixo investimento. Na faixa de R$ 105,90 (variando conforme a configuração), o modelo anunciado pela loja **PANCADÃO ELETRÔNICOS** soma mais de **26.720 curtidas** e avaliação média **4,76/5** na Shopee, base desta curadoria técnica.
+Quando faltam armários na despensa, lavanderia, escritório ou depósito, uma **estante de aço com prateleiras modulares** resolve a organização vertical sem precisar furar paredes e com baixo investimento. Com ótimo custo-benefício (variando conforme a configuração escolhida), o modelo anunciado pela loja **PANCADÃO ELETRÔNICOS** soma mais de **26.720 curtidas** e avaliação média **4,76/5** na Shopee, base desta curadoria técnica.
 
 ## Capacidade de carga, dimensões e uso prático
 

@@ -21,7 +21,7 @@ contras:
   - "A cuba não possui válvula escape/ladrão contra transbordamento e é feita em aço inox 201 (espessura 0,8 mm)."
   - "Demanda recorte específico na pedra/bancada (35 mm para torneira e medidas compatíveis com 50x40 cm)."
 verdito: >-
-  Excelente custo-benefício abaixo dos R$ 270 para modernizar a pia de uma só
+  Excelente custo-benefício para modernizar a pia de uma só
   vez, reunindo cuba espaçosa com fundo antirruído, torneira gourmet metálica e
   kit hidráulico básico.
 produtoSlug: "cuba-gourmet-inox-50x40-torneira-monocomando"
@@ -34,7 +34,7 @@ imagens:
 
 ## Visão geral e proposta do Kit Cuba Gourmet 50x40
 
-Na hora de montar ou reformar a pia da cozinha, comprar a cuba inox, a torneira gourmet, a válvula e os acessórios separados costuma multiplicar o orçamento. Esse **Kit Cuba Gourmet 50x40 + Torneira Spray Monocomando** (na faixa de R$ 269,90) entrega o conjunto coordenado em uma só compra.
+Na hora de montar ou reformar a pia da cozinha, comprar a cuba inox, a torneira gourmet, a válvula e os acessórios separados costuma multiplicar o orçamento. Esse **Kit Cuba Gourmet 50x40 + Torneira Spray Monocomando** entrega o conjunto coordenado em uma só compra.
 
 Em nossa curadoria — baseada na ficha técnica detalhada e nos comentários de compradores da loja **OPACOTE** na Shopee, onde soma **15.787 curtidas** e nota **4,93/5** — o pacote se destaca pelo equilíbrio entre acabamento moderno e custo enxuto.
 
