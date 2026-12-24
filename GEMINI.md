@@ -47,6 +47,7 @@
 
 ## 4. Qualidade e anti-alucinação
 - **Nunca invente** telefones, endereços, preços, depoimentos, números, CNPJ ou links. Se faltar dado no `BRIEFING.md`, use `{/* TODO: dado real */}` com texto neutro e avise.
+- **Padrão obrigatório da Análise Completa (`src/content/reviews/*.md`):** nunca publique reviews rasos ou genéricos (2 tópicos / ~700 caracteres). Todo review deve ter **4 a 5 seções `## `** e **1.700+ caracteres**, cobrindo visão geral e curadoria transparente, uso prático no dia a dia com base nos dados reais, recursos/acessórios/variações, lista numerada de pontos de atenção antes de comprar e "Para quem vale a pena?", além de 3–4 prós e 2–3 contras específicos (sem inventar testes físicos ou números fictícios).
 - **Proibido hotlink** (imagens externas). Se faltar imagem, crie placeholder `.svg` local e anote pendência em `ESTRUTURA.md`.
 - Links externos sempre com `target="_blank" rel="noopener noreferrer"`. Imagens sempre com `alt`, `width` e `height`.
 - Mobile-first (sem scroll horizontal em 360px), contraste AA, foco visível, HTML semântico (um único `h1` por página) e português do Brasil bem acentuado.

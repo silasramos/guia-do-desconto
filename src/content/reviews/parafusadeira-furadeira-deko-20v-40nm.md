@@ -1,26 +1,28 @@
 ---
 title: "Parafusadeira e Furadeira de Impacto 20V Deko 40Nm - Review Completo"
 description: >-
-  A Parafusadeira e Furadeira de Impacto 20V Deko vale a pena para quem quer
-  mais força que os modelos de 12V (40 Nm + função impacto) em um kit com
-  maleta e bateria 1.5Ah vendido pela Loja do Mecânico. Não é indicada para
-  perfurações pesadas de grandes diâmetros em concreto estrutural.
+  A Parafusadeira e Furadeira de Impacto 20V Deko 40Nm vale a pena para quem
+  quer sair dos modelos básicos de 12V e ter força para madeira, metal e furos
+  leves em alvenaria em um kit com maleta vendido pela Loja do Mecânico. Não é
+  indicada para perfurações pesadas em concreto estrutural.
 categoria: ferramentas
 produtoNome: "Parafusadeira Furadeira de Impacto 20V Deko 40Nm"
 produtoMarca: "Deko"
 precoAtual: 373.99
 avaliacao: 4.9
 pros:
-  - "Plataforma de 20V com torque máximo de 40 Nm entrega bem mais força que modelos básicos de 12V."
-  - "Conta com função impacto, duas velocidades (0–350 e 0–1350 rpm) e mandril de 3/8\"."
-  - "Acompanha carregador, bateria de 1.5Ah e maleta organizadora pela Loja do Mecânico."
-  - "Avaliação sólida de 4,90/5 entre os compradores na Shopee."
+  - "Motor de 20V com torque máximo de 40 Nm (18+1 posições) oferece bem mais força que modelos de 12V."
+  - "Duas velocidades mecânicas (0–350 e 0–1350 rpm), função impacto, luz LED e rotação reversível."
+  - "Kit completo com maleta, 6 brocas, 6 bits, adaptador magnético, carregador bivolt e baterias de 1.5Ah."
+  - "Vendida pela Loja do Mecânico com nota 4,90/5 e mais de 2.030 curtidas."
 contras:
-  - "Bateria de 1.5Ah tem capacidade enxuta para serviços muito longos longe da tomada."
-  - "Investimento maior frente a parafusadeiras domésticas de 12V sem impacto."
+  - "Mandril de 3/8\" (10 mm) limita o uso de brocas de haste maior e furos em concreto acima de 10 mm."
+  - "Baterias de 1.5Ah são leves, mas exigem revezamento em jornadas contínuas de trabalho pesado."
+  - "Não substitui martelete rompedor para perfurações frequentes em vigas de concreto armado."
 verdito: >-
-  Excelente salto de potência para quem precisa de 20V, 40 Nm de torque e função
-  impacto para resolver madeira, metal e furos leves em alvenaria sem fio.
+  Excelente salto de potência para uso residencial avançado e manutenção,
+  entregando 20V, 40 Nm, função impacto e kit completo na maleta pela Loja do
+  Mecânico. Apenas não exija desempenho de martelete industrial em concreto duro.
 linkMl: "https://meli.la/34hmsMt"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F902146556%2F23092874441&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 tag: "furadeira impacto, parafusadeira, deko 20v, ferramentas"
@@ -30,19 +32,24 @@ imagens:
 
 ## Visão geral e proposta da Deko 20V 40Nm
 
-Quem já usou parafusadeira de entrada de 12V sabe que ela ajuda muito em móveis, mas sente falta de força na hora de furar paredes ou apertar parafusos mais longos em madeira maciça. A **Deko 20V com Impacto (40 Nm)**, vendida pela **Loja do Mecânico**, entra exatamente nesse degrau acima, com nota **4,90/5** e mais de **2 mil curtidas**.
+Quem já trabalhou com parafusadeira simples de 12V sabe que ela monta móveis bem, mas trava na hora de apertar parafusos longos em madeira dura ou furar paredes. A **Parafusadeira e Furadeira de Impacto Deko 20V (40 Nm)** sobe esse degrau na faixa de R$ 373,99. Em nossa curadoria — baseada na ficha técnica oficial e na avaliação da **Loja do Mecânico** (nota **4,90/5** e **2.030 curtidas**) — o destaque vai para o conjunto completo pronto para uso.
 
-## Potência, controle de rotação e impacto
+## Torque de 40 Nm, velocidades e capacidades de perfuração
 
-- **Torque de 40 Nm + 20V:** garante força de sobra para montagens exigentes, ferragens e trabalhos em marcenaria leve.
-- **Duas velocidades (0–350 / 0–1350 rpm):** velocidade baixa para parafusar com controle e alta para perfurar mais rápido.
-- **Função Impacto:** auxilia na perfuração de alvenaria leve e tijolos para instalar buchas, cortinas e prateleiras.
+A plataforma de **20V** com **40 Nm de torque máximo** e seletor de **18+1 níveis** evita espancar parafusos delicados ao mesmo tempo em que entrega força em ferragens mais firmes. As **duas velocidades mecânicas** permitem usar **0–350 rpm** para parafusamento controlado e **0–1350 rpm** para perfurar rápido. Segundo a ficha técnica, a capacidade máxima chega a **50 mm em madeira**, **13 mm em aço** e **10 mm em concreto/alvenaria**, ajudada pelo mandril de **3/8" (10 mm)** de aperto rápido.
+
+## Recursos práticos e kit completo na maleta
+
+Com **1,9 kg**, a ferramenta traz **luz LED** para áreas escuras, indicador de carga, controle de velocidade e rotação reversível. Um ponto forte é o pacote informado pela Loja do Mecânico na embalagem: **1 Parafusadeira/Furadeira**, **2 baterias de íons de lítio 20V 1.5Ah**, **1 carregador bivolt**, **6 brocas**, **6 bits**, **1 adaptador de bit magnético de 60 mm** e **1 maleta organizadora**, além de **12 meses de garantia**.
 
 ## Pontos de atenção antes de comprar
 
-1. **Autonomia de 1.5Ah:** atende muito bem serviços residenciais e instalações pontuais; se você trabalha o dia inteiro em obra, considere ter uma bateria extra carregada.
-2. **Mandril 3/8" (10 mm):** compatível com a maioria das brocas e bits domésticos, mas não aceita brocas com haste acima de 10 mm.
+Antes de fechar o pedido, confira três pontos práticos sobre a ferramenta:
+
+1. **Limite em concreto:** furos ocasionais de até 10 mm em parede de tijolo funcionam bem, mas concreto estrutural denso pede furadeira com fio ou martelete SDS.
+2. **Baterias de 1.5Ah:** são ótimas para manter o peso leve; em montagens longas, alterne o carregamento no carregador bivolt.
+3. **Conferência do kit:** confirme na seleção do anúncio da loja o pacote com as 2 baterias, acessórios e maleta antes de pagar.
 
 ## Para quem vale a pena?
 
-Vale muito a pena para quem quer uma única máquina sem fio capaz de parafusar firme e também fazer furos em parede e madeira com conforto.
+A **Deko 20V 40Nm** vale muito a pena para entusiastas do faça-você-mesmo, montadores e uso residencial completo que precisam de uma única ferramenta sem fio para furar e parafusar com firmeza. Para obra pesada contínua em concreto, um martelete dedicado é mais adequado.

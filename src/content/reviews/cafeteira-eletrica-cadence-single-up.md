@@ -2,25 +2,27 @@
 title: "Cafeteira Elétrica Cadence Single Up - Review Completo"
 description: >-
   A Cafeteira Elétrica Cadence Single Up vale a pena para quem mora sozinho,
-  trabalha em home office ou quer passar café fresco direto na caneca sem
-  desperdício nem sujeira de jarra. Não é indicada para famílias grandes que
-  preparam várias xícaras de uma vez.
+  trabalha em home office ou quer café passado na hora direto na caneca sem
+  desperdício. Não é indicada para famílias grandes que precisam preparar várias
+  xícaras de uma só vez nem para quem busca modelo bivolt.
 categoria: casa-cozinha
 produtoNome: "Cafeteira Elétrica Cadence Single Up"
 produtoMarca: "Cadence"
 precoAtual: 99.90
 avaliacao: 4.9
 pros:
-  - "Prepara o café direto na caneca, evitando desperdício de bebida fria na jarra."
-  - "Possui ajuste de altura para encaixar diferentes tamanhos de canecas ou copos térmicos."
-  - "Super compacta para bancadas pequenas ou mesas de escritório."
-  - "Mais de 21 mil curtidas e nota 4,94/5 na loja Cadence Oficial."
+  - "Prepara até 2 cafezinhos simultâneos ou uma caneca cheia (300 ml) sem desperdício."
+  - "Bandeja removível com ajuste de altura exclusivo evita respingos em canecões ou xícaras."
+  - "Filtro permanente lavável dispensa papel e o kit já inclui 2 xícaras exclusivas e dosador."
+  - "Mais de 21 mil curtidas e nota 4,94/5 na loja Cadence Oficial com 1 ano de garantia."
 contras:
-  - "Não é bivolt: exige escolher corretamente entre 127V e 220V antes da compra."
-  - "Não atende quem precisa fazer 10 a 15 xícaras simultâneas para visitas."
+  - "Não é bivolt: exige selecionar corretamente 127V ou 220V antes de finalizar a compra."
+  - "Reservatório de 300 ml e ausência de jarra térmica não atendem famílias ou muitas visitas."
 verdito: >-
-  Excelente cafeteira individual de marca tradicional para ter café passado na
-  hora direto na sua caneca favorita ocupando espaço mínimo.
+  Excelente cafeteira individual de marca tradicional e preço baixo para ter
+  café fresco direto na caneca em segundos, economizando filtro de papel e
+  espaço na bancada.
+produtoSlug: "cafeteira-eletrica-cadence-single-up"
 linkMl: "https://meli.la/2nwBDa2"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1608214292%2F58261884456&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "cafeteira, cadence, single up, café, cozinha"
@@ -30,18 +32,30 @@ imagens:
 
 ## Visão geral e proposta da Cadence Single Up
 
-Quando só uma pessoa toma café em casa — ou quando você quer apenas uma caneca quentinha durante o trabalho — ligar uma cafeteira grande com jarra de vidro gera desperdício e mais louça para lavar. A **Cadence Single Up** resolve isso passando o café diretamente para a caneca, com **ajuste de altura** e venda direta na **Cadence Oficial** (mais de **21.000 curtidas** e nota **4,94/5**).
+Quando só uma ou duas pessoas tomam café em casa — ou quando você quer apenas uma dose quentinha durante o expediente — ligar uma cafeteira tradicional de jarra grande gera desperdício e mais louça. A **Cafeteira Elétrica Cadence Single Up** resolve isso por cerca de R$ 99,90.
 
-## Praticidade no cantinho do café
+Em nossa curadoria — baseada na ficha técnica oficial e nos dados reais da loja **Cadence Oficial** na Shopee (**nota 4,94/5** e **21.021 curtidas**) — o modelo se destaca pelo tamanho compacto, pelo filtro lavável e pelo ajuste de altura exclusivo.
 
-- **Preparo na dose certa:** menos pó desperdiçado e café sempre fresco.
-- **Bandeja com ajuste de altura:** evita respingos ao usar xícaras baixas ou canecas mais altas.
+## Desempenho, capacidade e uso no dia a dia
+
+Com **600W de potência** e aquecimento rápido, o reservatório de **300 ml** foi dimensionado para preparar **até 2 cafezinhos ao mesmo tempo** ou encher uma caneca maior de uma só vez, garantindo bebida passada na hora sem sobras esfriando na jarra.
+
+O **ajuste de altura na bandeja** permite aproximar xícaras baixas do bico ou baixar o apoio para encaixar seu canecão favorito sem precisar inclinar o copo e sem respingos na bancada.
+
+## Recursos, diferenciais e o que vem na caixa
+
+A Single Up dispensa filtros de papel descartáveis graças ao **filtro permanente lavável**, reduzindo o gasto mensal e facilitando a higienização junto com a **bandeja removível**. O produto conta ainda com **Selo de Segurança OCP SGS** e **1 ano de garantia** de fábrica.
+
+Um diferencial prático do kit é já acompanhar **2 xícaras exclusivas da marca** e **colher dosadora**, permitindo usar assim que tirar da caixa.
 
 ## Pontos de atenção antes de comprar
 
-1. **Voltagem (127V ou 220V):** o aparelho não é bivolt; verifique sua tomada antes de marcar a opção no anúncio.
-2. **Uso individual:** para preparar café para 3 ou mais pessoas ao mesmo tempo, uma cafeteira tradicional com jarra (como a Oster OCAF300) faz mais sentido.
+Antes de fechar o pedido, confira três pontos importantes:
+
+1. **Não é bivolt:** selecione corretamente entre **127V ou 220V** nas variações do anúncio conforme a tomada da sua casa ou escritório.
+2. **Capacidade de 300 ml:** não atende famílias grandes nem quem recebe visitas com frequência e precisa passar 10 a 15 xícaras simultâneas.
+3. **Sem jarra térmica ou placa aquecedora:** a proposta é passar o café direto na xícara ou caneca para consumo imediato.
 
 ## Para quem vale a pena?
 
-Vale muito a pena para quem mora sozinho, estudantes, escritórios individuais ou quem gosta de tomar uma caneca de café passado na hora com rapidez.
+Vale muito a pena para quem mora sozinho, casais, estudantes ou escritórios individuais que querem café passado na hora direto na caneca, gastando pouco e ocupando espaço mínimo.
