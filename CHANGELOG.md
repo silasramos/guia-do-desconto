@@ -51,3 +51,4 @@
 - 2026-12-25: Adicionadas miniaturas WebP lado a lado (Produto A VS Produto B) nos cards da listagem `/comparativos/`.
 - 2026-12-25: Adicionados botões de acesso aos reviews individuais dos 2 produtos logo abaixo do texto de análise em `/comparativos/[slug]/`.
 - 2026-12-25: Reposicionada a barra `ShareButtons` para o ponto de decisão em páginas longas — logo abaixo do veredito rápido nos comparativos, logo abaixo da introdução nos guias e logo abaixo do veredito nos reviews.
+- 2026-12-25: Limpeza técnica (`CaixaOferta.astro`, `cafeteira-1.svg` e `apple-touch-icon.svg` removidos, 0 erros em `npm run check` via `src/utils/guias.ts`) e enriquecimento completo dos 5 comparativos com tabelas técnicas reais, vereditos diretos e textos aprofundados para SEO (sem preços em `R$`).

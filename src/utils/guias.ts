@@ -57,7 +57,7 @@ export function montarGuiaAutomatico(
   const produtosUsados = new Set<string>();
 
   for (const review of reviewsCat) {
-    const produto = encontrarProdutoDoReview(review, todosProdutos);
+    const produto = encontrarProdutoDoReview(review, todosProdutos) as any;
     if (produto) {
       produtosUsados.add(produto.slug);
     }
