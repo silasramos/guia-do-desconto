@@ -25,6 +25,7 @@ const produtos = defineCollection({
       imagem: z.string().optional(), // Caminho relativo para importação
       imagemAlt: z.string().optional(),
       destaque: z.boolean().optional(),
+      dataPublicacao: z.string().optional(),
       tags: z.array(z.string()).optional(),
       reviewSlug: z.string().optional(),
       linkMl: z.string().optional(),
