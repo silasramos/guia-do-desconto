@@ -27,7 +27,7 @@ interface Props {
 }
 const { guia } = Astro.props;
 const { Content } = await guia.render();
-const { title, description, categoria, atualizadoEm, itens, resumoPros, resumoContras } = guia.data;
+const { title, description, categoria, atualizadoEm, itens } = guia.data;
 
 const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/reviews/*', { eager: true });
 const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
@@ -82,6 +82,7 @@ const ogImage = itensComImagem
   description={description}
   ogImage={ogImage}
   canonicalURL={`/guias/${guia.slug}/`}
+  ogType="article"
 >
   <Header currentPage="guias" />
   <main id="main-content">
@@ -112,6 +113,15 @@ const ogImage = itensComImagem
               : `${site}/guias/${guia.slug}/`,
         })),
       })} />
+      <script type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": `${site}/` },
+          { "@type": "ListItem", "position": 2, "name": "Guias", "item": `${site}/guias/` },
+          { "@type": "ListItem", "position": 3, "name": nomeCategoria(categoria), "item": `${site}/guias/${guia.slug}/` },
+        ],
+      })} />
 
       <section class="guia-hero">
         <div class="container">
@@ -129,26 +139,38 @@ const ogImage = itensComImagem
           <Content />
         </section>
 
-        {(resumoPros?.length > 0 || resumoContras?.length > 0) && (
+        {itens.length > 0 && (
           <section class="resumo-categoria" aria-labelledby="resumo-cat-titulo">
-            <h2 id="resumo-cat-titulo">Resumo rápido: prós e pontos de atenção</h2>
-            <div class="resumo-grid">
-              {resumoPros && resumoPros.length > 0 && (
-                <div class="resumo-box pros">
-                  <h3>O que se destaca na categoria</h3>
-                  <ul>
-                    {resumoPros.map((item: string) => <li>{item}</li>)}
-                  </ul>
-                </div>
-              )}
-              {resumoContras && resumoContras.length > 0 && (
-                <div class="resumo-box contras">
-                  <h3>O que observar antes de comprar</h3>
-                  <ul>
-                    {resumoContras.map((item: string) => <li>{item}</li>)}
-                  </ul>
-                </div>
-              )}
+            <h2 id="resumo-cat-titulo">Resumo rápido por produto</h2>
+            <p class="resumo-subtitulo">Clique no nome do produto para ir direto à análise, prós, contras e links de oferta.</p>
+            <div class="resumo-lista-produtos">
+              {itens.map((item: any, index: number) => (
+                <a href={`#item-${index + 1}`} class="resumo-item-card">
+                  <div class="resumo-item-topo">
+                    <span class="resumo-item-num">#{index + 1}</span>
+                    <strong class="resumo-item-nome">{item.titulo}</strong>
+                    {item.avaliacao && (
+                      <span class="resumo-item-nota" aria-label={`Avaliação ${item.avaliacao} de 5`}>
+                        ★ {item.avaliacao.toFixed(1).replace('.', ',')}
+                      </span>
+                    )}
+                  </div>
+                  <div class="resumo-item-detalhes">
+                    {item.pros?.[0] && (
+                      <p class="resumo-linha pros">
+                        <span class="resumo-tag">Destaque</span>
+                        <span>{item.pros[0]}</span>
+                      </p>
+                    )}
+                    {item.contras?.[0] && (
+                      <p class="resumo-linha contras">
+                        <span class="resumo-tag">Atenção</span>
+                        <span>{item.contras[0]}</span>
+                      </p>
+                    )}
+                  </div>
+                </a>
+              ))}
             </div>
           </section>
         )}
@@ -355,43 +377,120 @@ const ogImage = itensComImagem
   .resumo-categoria h2,
   .lista-achados h2,
   .bloco-comparativos h2 {
-    margin-bottom: var(--space-4);
+    margin-bottom: var(--space-3);
     font-size: clamp(1.375rem, 2.5vw, 1.75rem);
   }
 
-  .resumo-grid {
+  .resumo-subtitulo {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    margin-bottom: var(--space-4);
+  }
+
+  .resumo-lista-produtos {
     display: grid;
     grid-template-columns: 1fr;
-    gap: var(--space-4);
+    gap: var(--space-3);
   }
 
-  .resumo-box {
-    background: var(--color-card);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-    padding: var(--space-5);
-  }
-
-  .resumo-box.pros {
-    border-left: 4px solid #16a34a;
-  }
-
-  .resumo-box.contras {
-    border-left: 4px solid #dc2626;
-  }
-
-  .resumo-box h3 {
-    font-size: 1rem;
-    margin-bottom: var(--space-3);
-  }
-
-  .resumo-box ul {
-    padding-left: 1.25rem;
+  .resumo-item-card {
     display: flex;
     flex-direction: column;
     gap: var(--space-2);
-    font-size: 0.9375rem;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4);
+    color: var(--color-text);
+    text-decoration: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+
+  .resumo-item-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-sm);
+    transform: translateY(-1px);
+    color: var(--color-text);
+  }
+
+  .resumo-item-topo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .resumo-item-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: var(--radius-full);
+    background: var(--color-primary);
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 800;
+  }
+
+  .resumo-item-nome {
+    flex: 1 1 200px;
+    font-size: 1rem;
+    line-height: 1.3;
+    color: var(--color-text);
+  }
+
+  .resumo-item-card:hover .resumo-item-nome {
+    color: var(--color-primary);
+  }
+
+  .resumo-item-nota {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: #b45309;
+    background: #fef3c7;
+    padding: 0.15rem 0.55rem;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+  }
+
+  .resumo-item-detalhes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-2);
+    padding-top: var(--space-2);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .resumo-linha {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    font-size: 0.875rem;
+    line-height: 1.5;
     color: var(--color-text-muted);
+    margin: 0;
+  }
+
+  .resumo-tag {
+    flex-shrink: 0;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    padding: 0.15rem 0.45rem;
+    border-radius: var(--radius-sm);
+    margin-top: 0.1rem;
+  }
+
+  .resumo-linha.pros .resumo-tag {
+    background: #dcfce7;
+    color: #15803d;
+  }
+
+  .resumo-linha.contras .resumo-tag {
+    background: #fee2e2;
+    color: #b91c1c;
   }
 
   .achados-stack {
@@ -574,8 +673,9 @@ const ogImage = itensComImagem
   }
 
   @media (min-width: 768px) {
-    .resumo-grid {
+    .resumo-item-detalhes {
       grid-template-columns: 1fr 1fr;
+      gap: var(--space-4);
     }
 
     .achado-grid {

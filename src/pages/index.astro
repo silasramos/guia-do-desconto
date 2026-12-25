@@ -11,12 +11,40 @@ import BannerGrupoOfertas from '../components/BannerGrupoOfertas.astro';
 import SelosConfianca from '../components/SelosConfianca.astro';
 import CardCupom from '../components/CardCupom.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado } from '../data/site';
+import { itemPublicado, linkAfiliadoValido } from '../data/site';
 import { listarCuponsValidos } from '../utils/cupons';
 
-const produtos = await getCollection('produtos', ({ data }) => itemPublicado(data));
-const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+const produtosRaw = await getCollection('produtos', ({ data }) => itemPublicado(data));
+const produtos = [...produtosRaw].sort((a, b) => Number(Boolean(b.data.destaque)) - Number(Boolean(a.data.destaque)));
+
+const reviewsRaw = await getCollection('reviews', ({ data }) => itemPublicado(data));
+const reviewsOrdenados = [...reviewsRaw].sort((a, b) => {
+  const diffNota = (b.data.avaliacao || 0) - (a.data.avaliacao || 0);
+  if (diffNota !== 0) return diffNota;
+  const aDuas = Number(linkAfiliadoValido(a.data.linkMl) && linkAfiliadoValido(a.data.linkShopee));
+  const bDuas = Number(linkAfiliadoValido(b.data.linkMl) && linkAfiliadoValido(b.data.linkShopee));
+  if (bDuas !== aDuas) return bDuas - aDuas;
+  return a.data.title.localeCompare(b.data.title, 'pt-BR');
+});
+
+const reviewsDestaque: typeof reviewsOrdenados = [];
+const categoriasUsadas = new Set<string>();
+for (const r of reviewsOrdenados) {
+  if (reviewsDestaque.length >= 3) break;
+  if (!categoriasUsadas.has(r.data.categoria)) {
+    reviewsDestaque.push(r);
+    categoriasUsadas.add(r.data.categoria);
+  }
+}
+for (const r of reviewsOrdenados) {
+  if (reviewsDestaque.length >= 3) break;
+  if (!reviewsDestaque.some((item) => item.slug === r.slug)) {
+    reviewsDestaque.push(r);
+  }
+}
+
 const cuponsAtivos = listarCuponsValidos();
+const LIMITE_INICIAL_VITRINE = 16;
 ---
 
 <BaseLayout
@@ -78,6 +106,12 @@ const cuponsAtivos = listarCuponsValidos();
             );
           })}
         </div>
+        <div id="vitrine-mais-wrap" class="vitrine-mais-wrap" hidden={produtos.length <= LIMITE_INICIAL_VITRINE}>
+          <button type="button" id="ver-mais-produtos" class="ver-mais-btn" data-step={LIMITE_INICIAL_VITRINE}>
+            Ver mais achados
+          </button>
+          <p id="vitrine-contador" class="vitrine-contador"></p>
+        </div>
         <div id="no-produtos" class="no-results" hidden>
           <p>Novos achados selecionados para este filtro em breve.</p>
           <button type="button" id="limpar-filtro-vitrine" class="limpar-filtro-btn">Ver todos os achados</button>
@@ -92,7 +126,7 @@ const cuponsAtivos = listarCuponsValidos();
           subtitulo="Análises detalhadas com prós, contras e veredito honesto"
         />
         <div class="reviews-grid" id="reviews-grid">
-          {reviews && reviews.slice(0, 3).map((review) => {
+          {reviewsDestaque.map((review) => {
             return (
               <CardReview
                 title={review.data.title}
@@ -162,12 +196,17 @@ const cuponsAtivos = listarCuponsValidos();
   <script is:inline>
     document.addEventListener('DOMContentLoaded', () => {
       const searchInput = document.getElementById('search-vitrine');
-      const cards = document.querySelectorAll('#produtos-grid .card-produto');
+      const cards = Array.from(document.querySelectorAll('#produtos-grid .card-produto'));
       const emptyBox = document.getElementById('no-produtos');
       const resetBtn = document.getElementById('limpar-filtro-vitrine');
       const filterContainer = document.querySelector('#vitrine .categoria-filter');
+      const moreWrap = document.getElementById('vitrine-mais-wrap');
+      const moreBtn = document.getElementById('ver-mais-produtos');
+      const counterEl = document.getElementById('vitrine-contador');
       if (!searchInput || !emptyBox) return;
 
+      const step = Number(moreBtn?.dataset.step || '16');
+      let visibleLimit = step;
       let currentCategory = 'todas';
 
       const normalizeText = (str) => (str || '')
@@ -182,22 +221,50 @@ const cuponsAtivos = listarCuponsValidos();
 
       const applyVitrineFilter = () => {
         const term = normalizeText(searchInput.value);
-        let visibleCount = 0;
+        const paginar = currentCategory === 'todas' && !term;
+        let matchedCount = 0;
+        let shownCount = 0;
 
         cards.forEach((card) => {
           const cardCat = normalizeCat(card.dataset.category || card.dataset.categoria || '');
           const cardText = normalizeText(card.dataset.search || card.textContent || '');
           const matchCat = currentCategory === 'todas' || cardCat === currentCategory;
           const matchSearch = !term || cardText.includes(term);
-          const show = matchCat && matchSearch;
-          card.style.display = show ? '' : 'none';
-          if (show) visibleCount++;
+          const matched = matchCat && matchSearch;
+
+          if (matched) {
+            matchedCount++;
+            const show = !paginar || matchedCount <= visibleLimit;
+            card.style.display = show ? '' : 'none';
+            if (show) shownCount++;
+          } else {
+            card.style.display = 'none';
+          }
         });
 
-        emptyBox.hidden = visibleCount > 0;
+        emptyBox.hidden = matchedCount > 0;
+
+        if (moreWrap && moreBtn && counterEl) {
+          const restantes = matchedCount - shownCount;
+          const mostrarBloco = paginar && restantes > 0;
+          moreWrap.hidden = !mostrarBloco;
+          if (mostrarBloco) {
+            moreBtn.textContent = `Ver mais achados (${restantes} restantes)`;
+            counterEl.textContent = `Mostrando ${shownCount} de ${matchedCount} achados`;
+          }
+        }
       };
 
+      applyVitrineFilter();
+
       searchInput.addEventListener('input', applyVitrineFilter);
+
+      if (moreBtn) {
+        moreBtn.addEventListener('click', () => {
+          visibleLimit += step;
+          applyVitrineFilter();
+        });
+      }
 
       document.addEventListener('categoryChanged', (e) => {
         currentCategory = e.detail?.categoria || 'todas';
@@ -208,6 +275,7 @@ const cuponsAtivos = listarCuponsValidos();
         resetBtn.addEventListener('click', () => {
           searchInput.value = '';
           currentCategory = 'todas';
+          visibleLimit = step;
           const allBtn = filterContainer?.querySelector('.filter-btn[data-filter="todas"]');
           if (allBtn) {
             allBtn.click();
@@ -367,6 +435,45 @@ const cuponsAtivos = listarCuponsValidos();
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
     gap: var(--space-7);
+  }
+
+  .vitrine-mais-wrap {
+    margin-top: var(--space-8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .ver-mais-btn {
+    min-height: 46px;
+    padding: 0.75rem 1.75rem;
+    border-radius: var(--radius-full);
+    border: 2px solid var(--color-primary);
+    background: var(--color-card);
+    color: var(--color-primary);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  }
+
+  .ver-mais-btn:hover {
+    background: var(--color-primary);
+    color: #ffffff;
+    transform: translateY(-1px);
+  }
+
+  .ver-mais-btn:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  .vitrine-contador {
+    margin: 0;
+    font-size: 0.8125rem;
+    color: var(--color-text-light);
   }
 
   .no-results {

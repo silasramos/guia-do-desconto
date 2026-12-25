@@ -106,7 +106,7 @@ const textoBusca = [title, description, categoria, loja, ...(tags || [])].join('
       <span class="badge-loja" style={`background-color: ${lojaBadge[loja].bg}; color: ${lojaBadge[loja].color};`}>
         {lojaBadge[loja].label}
       </span>
-      {destaque && <span class="badge-destaque">Destaques</span>}
+      {destaque && <span class="badge-destaque">Destaque</span>}
     </div>
 
     <h3 class="card-titulo">
@@ -126,7 +126,7 @@ const textoBusca = [title, description, categoria, loja, ...(tags || [])].join('
           href={linkMl}
           class="btn btn-loja btn-ml"
           target="_blank"
-          rel="noopener noreferrer nofollow"
+          rel="noopener noreferrer sponsored"
         >
           Oferta no ML ↗
         </a>
@@ -136,7 +136,7 @@ const textoBusca = [title, description, categoria, loja, ...(tags || [])].join('
           href={linkShopeeFinal}
           class="btn btn-loja btn-shopee"
           target="_blank"
-          rel="noopener noreferrer nofollow"
+          rel="noopener noreferrer sponsored"
         >
           Ver na Shopee ↗
         </a>

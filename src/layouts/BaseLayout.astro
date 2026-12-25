@@ -1,4 +1,9 @@
 ---
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '@fontsource/inter/700.css';
+import '@fontsource/inter/800.css';
 import { siteConfig } from '../data/site';
 
 interface Props {
@@ -7,6 +12,7 @@ interface Props {
   ogImage?: string;
   canonicalURL?: string;
   noindex?: boolean;
+  ogType?: 'website' | 'article';
 }
 
 const {
@@ -15,6 +21,7 @@ const {
   ogImage = '/og-default.jpg',
   canonicalURL,
   noindex = false,
+  ogType = 'website',
 } = Astro.props;
 
 const site = siteConfig.url;
@@ -41,7 +48,7 @@ const imageUrl = ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`;
     {noindex && <meta name="robots" content="noindex, nofollow" />}
 
     <!-- Open Graph -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
@@ -57,11 +64,6 @@ const imageUrl = ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`;
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-    <!-- Fonts: Inter (global) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
     <title>{title}</title>
   </head>
@@ -130,6 +132,30 @@ const imageUrl = ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`;
           if (validade && validade < hoje) {
             el.remove();
           }
+        });
+
+        // Rastreamento leve de cliques em links de afiliado no GA4
+        document.addEventListener('click', (event) => {
+          const target = event.target;
+          if (!(target instanceof Element)) return;
+          const link = target.closest('a[href]');
+          if (!(link instanceof HTMLAnchorElement)) return;
+          if (typeof window.gtag !== 'function') return;
+
+          const href = link.href || '';
+          let loja = '';
+          if (href.includes('meli.la') || href.includes('mercadolivre.com.br')) {
+            loja = 'mercadolivre';
+          } else if (href.includes('shopee.com.br')) {
+            loja = 'shopee';
+          }
+          if (!loja) return;
+
+          window.gtag('event', 'click_afiliado', {
+            loja,
+            page_path: window.location.pathname,
+            link_url: href,
+          });
         });
 
         // Botão rápido "Copiar" para códigos de cupom

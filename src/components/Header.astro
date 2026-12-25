@@ -39,6 +39,16 @@ const { currentPage = 'home' } = Astro.props;
           </a>
         </li>
         <li>
+          <a href="/guias/" class={currentPage === 'guias' ? 'active' : ''} aria-current={currentPage === 'guias' ? 'page' : undefined}>
+            Guias
+          </a>
+        </li>
+        <li>
+          <a href="/comparativos/" class={currentPage === 'comparativos' ? 'active' : ''} aria-current={currentPage === 'comparativos' ? 'page' : undefined}>
+            Comparativos
+          </a>
+        </li>
+        <li>
           <a href="/cupons/" class={currentPage === 'cupons' ? 'active' : ''} aria-current={currentPage === 'cupons' ? 'page' : undefined}>
             Cupons
           </a>
@@ -73,6 +83,8 @@ const { currentPage = 'home' } = Astro.props;
     <ul class="mobile-nav-list">
       <li><a href="/" class={currentPage === 'home' ? 'active' : ''}>Home</a></li>
       <li><a href="/reviews/" class={currentPage === 'reviews' ? 'active' : ''}>Reviews</a></li>
+      <li><a href="/guias/" class={currentPage === 'guias' ? 'active' : ''}>Guias</a></li>
+      <li><a href="/comparativos/" class={currentPage === 'comparativos' ? 'active' : ''}>Comparativos</a></li>
       <li><a href="/cupons/" class={currentPage === 'cupons' ? 'active' : ''}>Cupons</a></li>
       <li><a href="/categorias/" class={currentPage === 'categorias' ? 'active' : ''}>Categorias</a></li>
       <li><a href="/sobre/" class={currentPage === 'sobre' ? 'active' : ''}>Sobre & Transparência</a></li>
@@ -169,7 +181,7 @@ const { currentPage = 'home' } = Astro.props;
 
   .nav-list {
     display: flex;
-    gap: 1.5rem;
+    gap: 1.25rem;
     list-style: none;
   }
 
@@ -182,6 +194,7 @@ const { currentPage = 'home' } = Astro.props;
     position: relative;
     transition: color 0.2s ease;
     text-decoration: none;
+    white-space: nowrap;
   }
 
   .nav-list a::after {
@@ -323,7 +336,7 @@ const { currentPage = 'home' } = Astro.props;
     color: var(--color-primary);
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     .nav {
       display: none;
     }

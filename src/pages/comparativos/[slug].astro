@@ -89,6 +89,7 @@ const site = siteConfig.url;
   description={description}
   ogImage={ogImage}
   canonicalURL={`/comparativos/${comp.slug}/`}
+  ogType="article"
 >
   <Header currentPage="comparativos" />
   <main id="main-content">
@@ -117,6 +118,15 @@ const site = siteConfig.url;
           "@type": "Organization",
           "name": "Guia dos Descontos",
         },
+      })} />
+      <script type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": `${site}/` },
+          { "@type": "ListItem", "position": 2, "name": "Comparativos", "item": `${site}/comparativos/` },
+          { "@type": "ListItem", "position": 3, "name": `${produtoA.nome} vs ${produtoB.nome}`, "item": `${site}/comparativos/${comp.slug}/` },
+        ],
       })} />
 
       <section class="comp-hero">

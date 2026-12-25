@@ -247,6 +247,15 @@ const outrosReviews = todosReviews
     }] : [])
   ].filter(Boolean)
 })} />
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": `${site}/` },
+    { "@type": "ListItem", "position": 2, "name": nomeCategoria(categoria), "item": `${site}/categorias/${categoria}/` },
+    { "@type": "ListItem", "position": 3, "name": title, "item": `${site}/produtos/${produto.slug}/` },
+  ],
+})} />
 
 <style>
   .breadcrumb {
