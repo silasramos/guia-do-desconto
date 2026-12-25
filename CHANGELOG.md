@@ -49,3 +49,4 @@
 - 2026-12-25: Remoção do bloco de resumo no topo de `/guias/[slug]/` (mantendo prós e contras apenas dentro do card de cada produto) e ajuste da frase introdutória dos 10 guias.
 - 2026-12-25: Guias (`/guias/` e `/guias/[slug]/`) agora são montados automaticamente no build via `src/utils/guias.ts` a partir dos produtos e reviews publicados de cada categoria (top 7 por avaliação, duas lojas e destaque).
 - 2026-12-25: Adicionadas miniaturas WebP lado a lado (Produto A VS Produto B) nos cards da listagem `/comparativos/`.
+- 2026-12-25: Adicionados botões de acesso aos reviews individuais dos 2 produtos logo abaixo do texto de análise em `/comparativos/[slug]/`.
