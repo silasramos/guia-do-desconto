@@ -3,7 +3,6 @@ import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-import SectionHeader from '../../components/SectionHeader.astro';
 import CategoriaFilter from '../../components/CategoriaFilter.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
@@ -61,18 +60,20 @@ const comparativos = await Promise.all(
   <main id="main-content">
     <section class="page-hero">
       <div class="container">
-        <span class="hero-kicker">Produto A vs Produto B</span>
         <h1>Comparativos Lado a Lado</h1>
-        <p>Dúvida entre dois modelos parecidos? Compare pontos fortes, atenção, avaliações e descubra qual vale mais a pena para o seu uso.</p>
+        <p>Compare dois modelos parecidos e escolha o melhor custo-benefício.</p>
       </div>
     </section>
 
     <section class="section comps-list">
       <div class="container">
-        <SectionHeader
-          titulo="Todos os Comparativos"
-          subtitulo="Filtre por categoria para encontrar o duelo que você procura"
-        />
+        <div class="comps-share-wrap">
+          <ShareButtons
+            titulo="Comparativos Lado a Lado"
+            url="/comparativos/"
+            rotulo="Compartilhe nossos comparativos:"
+          />
+        </div>
 
         {comparativos.length > 0 ? (
           <>
@@ -136,14 +137,6 @@ const comparativos = await Promise.all(
             <a href="/reviews/" class="comp-cta">Ver todos os Reviews →</a>
           </div>
         )}
-
-        <div class="comps-share-wrap">
-          <ShareButtons
-            titulo="Comparativos Lado a Lado"
-            url="/comparativos/"
-            rotulo="Compartilhar esta página:"
-          />
-        </div>
       </div>
     </section>
   </main>
@@ -152,39 +145,27 @@ const comparativos = await Promise.all(
 
 <style>
   .page-hero {
-    padding: var(--space-12) 0 var(--space-8);
-    text-align: center;
+    padding: var(--space-6) 0 var(--space-5);
+    text-align: left;
     background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
     border-bottom: 1px solid var(--color-border);
   }
 
-  .hero-kicker {
-    display: inline-block;
-    margin-bottom: var(--space-3);
-    padding: 0.25rem 0.75rem;
-    border-radius: var(--radius-full);
-    background: #fff7ed;
-    border: 1px solid #fed7aa;
-    color: var(--color-primary);
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-  }
-
   .page-hero h1 {
-    margin-bottom: var(--space-3);
+    margin-bottom: var(--space-1);
+    font-size: clamp(1.5rem, 3vw, 2.15rem);
   }
 
   .page-hero p {
     color: var(--color-text-muted);
-    font-size: clamp(1rem, 2vw, 1.125rem);
-    max-width: 680px;
-    margin: 0 auto;
+    font-size: 0.96875rem;
+    line-height: 1.45;
+    max-width: 760px;
+    margin: 0;
   }
 
   .comps-list {
-    padding: var(--space-10) 0 var(--space-12);
+    padding: var(--space-5) 0 var(--space-10);
   }
 
   .comps-filter {
@@ -376,6 +357,6 @@ const comparativos = await Promise.all(
   }
 
   .comps-share-wrap {
-    margin-top: var(--space-8);
+    margin-bottom: var(--space-6);
   }
 </style>

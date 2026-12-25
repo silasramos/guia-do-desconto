@@ -28,10 +28,6 @@ const produtosPorCategoria = categoriasDetalhes.map(cat => ({
 
     <section class="section categorias-grid">
       <div class="container">
-        <div class="section-header-centered">
-          <h2>Nossas Categorias</h2>
-          <p>Explore os achados organizados por tipo de produto</p>
-        </div>
         <div class="categorias-list" id="categorias-list">
           {produtosPorCategoria.map((cat) => (
             <a href={`/categorias/${cat.id}/`} class="categoria-card-link">
@@ -53,24 +49,27 @@ const produtosPorCategoria = categoriasDetalhes.map(cat => ({
 
 <style>
   .page-hero {
-    padding: var(--space-8) 0 var(--space-6);
-    text-align: center;
+    padding: var(--space-6) 0 var(--space-5);
+    text-align: left;
     background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
   }
 
   .page-hero h1 {
-    margin-bottom: var(--space-3);
+    margin-bottom: var(--space-1);
+    font-size: clamp(1.5rem, 3vw, 2.15rem);
   }
 
   .page-hero p {
     color: var(--color-text-muted);
-    font-size: clamp(1rem, 2vw, 1.125rem);
-    max-width: 700px;
-    margin: 0 auto;
+    font-size: 0.96875rem;
+    line-height: 1.45;
+    max-width: 760px;
+    margin: 0;
   }
 
   .categorias-grid {
-    padding: var(--space-10) 0 var(--space-12);
+    padding: var(--space-5) 0 var(--space-10);
   }
 
   .categorias-list {

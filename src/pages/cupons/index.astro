@@ -94,25 +94,27 @@ const cuponsValidos = listarCuponsValidos();
 
 <style>
   .page-hero {
-    padding: var(--space-10) 0 var(--space-6);
-    text-align: center;
+    padding: var(--space-6) 0 var(--space-5);
+    text-align: left;
     background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
     border-bottom: 1px solid var(--color-border);
   }
 
   .page-hero h1 {
-    margin-bottom: var(--space-3);
+    margin-bottom: var(--space-1);
+    font-size: clamp(1.5rem, 3vw, 2.15rem);
   }
 
   .page-hero p {
     color: var(--color-text-muted);
-    font-size: clamp(1rem, 2vw, 1.125rem);
-    max-width: 680px;
-    margin: 0 auto;
+    font-size: 0.96875rem;
+    line-height: 1.45;
+    max-width: 760px;
+    margin: 0;
   }
 
   .cupons-page {
-    padding: var(--space-8) 0 var(--space-12);
+    padding: var(--space-5) 0 var(--space-10);
   }
 
   .cupons-filtros {

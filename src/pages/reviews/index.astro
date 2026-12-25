@@ -3,7 +3,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import CardReview from '../../components/CardReview.astro';
-import SectionHeader from '../../components/SectionHeader.astro';
 import CategoriaFilter from '../../components/CategoriaFilter.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado } from '../../data/site';
@@ -19,17 +18,13 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
   <main id="main-content">
     <section class="page-hero">
       <div class="container">
-        <h1>Reviews & Comparativos</h1>
-        <p>Análises detalhadas com prós, contras e veredito honesto para você decidir antes de comprar</p>
+        <h1>Reviews &amp; Análises</h1>
+        <p>Prós, contras e veredito honesto para você decidir antes de comprar.</p>
       </div>
     </section>
 
     <section class="section reviews-list">
       <div class="container">
-        <SectionHeader
-          titulo="Todos os Reviews"
-          subtitulo="Use a busca e os filtros para encontrar a análise que procura"
-        />
         <div class="reviews-filters" role="search" aria-label="Filtrar reviews">
           <label for="search-reviews" class="sr-only">Buscar reviews</label>
           <input
@@ -75,14 +70,14 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
 <style>
   /* Page Hero */
   .page-hero {
-    padding: var(--space-12) 0 var(--space-8);
-    text-align: center;
+    padding: var(--space-6) 0 var(--space-5);
+    text-align: left;
     background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
     border-bottom: 1px solid var(--color-border);
   }
 
   .reviews-list {
-    padding: var(--space-10) 0 var(--space-12);
+    padding: var(--space-5) 0 var(--space-10);
   }
 
   .reviews-grid {
@@ -92,14 +87,16 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
   }
 
   .page-hero h1 {
-    margin-bottom: var(--space-3);
+    margin-bottom: var(--space-1);
+    font-size: clamp(1.5rem, 3vw, 2.15rem);
   }
 
   .page-hero p {
     color: var(--color-text-muted);
-    font-size: clamp(1rem, 2vw, 1.125rem);
-    max-width: 700px;
-    margin: 0 auto;
+    font-size: 0.96875rem;
+    line-height: 1.45;
+    max-width: 760px;
+    margin: 0;
   }
 
   /* Reviews Filters */

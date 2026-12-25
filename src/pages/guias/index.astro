@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-import SectionHeader from '../../components/SectionHeader.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
 import { categoriasDetalhes, itemPublicado, nomeCategoria } from '../../data/site';
@@ -45,18 +44,20 @@ const iconeCategoria = (id: string) =>
   <main id="main-content">
     <section class="page-hero">
       <div class="container">
-        <span class="hero-kicker">Listas Curadas</span>
-        <h1>Guias: Melhores por Categoria</h1>
-        <p>Seleções enxutas com os destaques de cada categoria, resumo de prós e contras e atalhos para os reviews completos.</p>
+        <h1>Guias por Categoria</h1>
+        <p>Listas automáticas com os melhores achados de cada categoria.</p>
       </div>
     </section>
 
     <section class="section guias-list">
       <div class="container">
-        <SectionHeader
-          titulo="Todos os Guias"
-          subtitulo="Escolha uma categoria para ver os produtos mais bem avaliados da nossa curadoria"
-        />
+        <div class="guias-share-wrap">
+          <ShareButtons
+            titulo="Guias: Melhores por Categoria"
+            url="/guias/"
+            rotulo="Compartilhe nossos guias:"
+          />
+        </div>
 
         {guias.length > 0 ? (
           <div class="guias-grid">
@@ -92,14 +93,6 @@ const iconeCategoria = (id: string) =>
             <a href="/reviews/" class="guia-cta">Ver todos os Reviews →</a>
           </div>
         )}
-
-        <div class="guias-share-wrap">
-          <ShareButtons
-            titulo="Guias: Melhores por Categoria"
-            url="/guias/"
-            rotulo="Compartilhar esta página:"
-          />
-        </div>
       </div>
     </section>
   </main>
@@ -108,39 +101,27 @@ const iconeCategoria = (id: string) =>
 
 <style>
   .page-hero {
-    padding: var(--space-12) 0 var(--space-8);
-    text-align: center;
+    padding: var(--space-6) 0 var(--space-5);
+    text-align: left;
     background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
     border-bottom: 1px solid var(--color-border);
   }
 
-  .hero-kicker {
-    display: inline-block;
-    margin-bottom: var(--space-3);
-    padding: 0.25rem 0.75rem;
-    border-radius: var(--radius-full);
-    background: #fff7ed;
-    border: 1px solid #fed7aa;
-    color: var(--color-primary);
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-  }
-
   .page-hero h1 {
-    margin-bottom: var(--space-3);
+    margin-bottom: var(--space-1);
+    font-size: clamp(1.5rem, 3vw, 2.15rem);
   }
 
   .page-hero p {
     color: var(--color-text-muted);
-    font-size: clamp(1rem, 2vw, 1.125rem);
-    max-width: 680px;
-    margin: 0 auto;
+    font-size: 0.96875rem;
+    line-height: 1.45;
+    max-width: 760px;
+    margin: 0;
   }
 
   .guias-list {
-    padding: var(--space-10) 0 var(--space-12);
+    padding: var(--space-5) 0 var(--space-10);
   }
 
   .guias-grid {
@@ -256,6 +237,6 @@ const iconeCategoria = (id: string) =>
   }
 
   .guias-share-wrap {
-    margin-top: var(--space-8);
+    margin-bottom: var(--space-6);
   }
 </style>
