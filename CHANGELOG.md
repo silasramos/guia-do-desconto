@@ -56,3 +56,4 @@
 - 2026-12-25: Visual vibrante e destacado em `ShareButtons.astro` (mantendo posições), textos enxutos e títulos diretos em Guias e Comparativos (site e `robo_seo.py`), com prós/contras/resumos objetivos nos cards de guia.
 - 2026-12-25: Padronizado o topo compacto (`.page-hero`) em todas as páginas do menu (`/guias/`, `/comparativos/`, `/reviews/`, `/cupons/`, `/categorias/`, `/categorias/[slug]/` e `/sobre/`), e barra `ShareButtons` posicionada mais acima nas listagens e detalhes.
 - 2026-12-25: Adicionada a barra `ShareButtons` no topo de `/reviews/` e alinhamento dos filtros no mesmo layout de `/guias/` e `/comparativos/`.
+- 2026-12-25: Página `/sobre/` atualizada com os textos atuais dos botões de afiliado, política real de preços direto na loja (sem valores fixos nos textos), menção a guias automáticos/comparativos/rodízio da vitrine e lista dinâmica das 10 categorias com links.

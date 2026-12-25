@@ -2,11 +2,13 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import { categoriasDetalhes } from '../../data/site';
 ---
 
 <BaseLayout
   title="Sobre & Transparência — Guia dos Descontos"
-  description="Conheça nossa metodologia de análise, como selecionamos achadinhos e nosso compromisso com a transparência total sobre links de afiliado Mercado Livre e Shopee."
+  description="Conheça nossa metodologia de análise, como selecionamos achadinhos em 10 categorias e nosso compromisso com a transparência sobre links de afiliado Mercado Livre e Shopee."
+  canonicalURL="/sobre/"
 >
   <Header currentPage="sobre" />
   <main id="main-content">
@@ -22,8 +24,8 @@ import Footer from '../../components/Footer.astro';
         <article class="sobre-article">
           <section>
             <h2>Quem somos</h2>
-            <p>O <strong>Guia dos Descontos</strong> nasceu da vontade de ajudar consumidores brasileiros a fazerem escolhas melhores sem perder tempo. Pesquisamos a fundo, cruzamos avaliações reais com apoio de Inteligência Artificial e selecionamos achadinhos que entregam custo-benefício real — daqueles que a gente compraria para a própria casa.</p>
-            <p>Não somos uma loja. Somos um portal de curadoria e reviews independentes. Nosso ganho vem de comissões de afiliado quando você clica em nossas ofertas e compra no Mercado Livre ou na Shopee. Isso não custa nada a mais para você e mantém o site no ar.</p>
+            <p>O <strong>Guia dos Descontos</strong> nasceu para ajudar consumidores brasileiros a fazerem escolhas melhores sem perder tempo. Pesquisamos fichas técnicas, cruzamos avaliações reais de compradores com apoio de Inteligência Artificial e selecionamos achadinhos que entregam custo-benefício de verdade — daqueles que a gente compraria para a própria casa.</p>
+            <p>Não somos uma loja. Somos um portal independente com <strong>Vitrine de Achados</strong>, <strong>Reviews completos</strong>, <strong>Guias por categoria</strong> (atualizados automaticamente) e <strong>Comparativos lado a lado</strong>. Nosso ganho vem de comissões de afiliado quando você clica em nossas ofertas e compra no Mercado Livre ou na Shopee — sem nenhum custo extra para você.</p>
           </section>
 
           <section id="metodologia">
@@ -31,72 +33,73 @@ import Footer from '../../components/Footer.astro';
             <ol class="metodologia-lista">
               <li>
                 <h3>Seleção inicial</h3>
-                <p>Buscamos produtos bem avaliados, com volume de vendas relevante e que resolvam problemas reais do dia a dia.</p>
+                <p>Buscamos produtos bem avaliados, com bom volume de interesse/vendas e que resolvam necessidades reais do dia a dia.</p>
               </li>
               <li>
-                <h3>Pesquisa profunda</h3>
-                <p>Analisamos especificações técnicas, comparações com concorrentes, reclamações frequentes e reviews de compradores verificados.</p>
+                <h3>Pesquisa de ficha técnica e avaliações</h3>
+                <p>Conferimos especificações, voltagem, dimensões, acessórios inclusos, divergências comuns em anúncios e relatos de compradores verificados.</p>
               </li>
               <li>
-                <h3>Síntese inteligente de avaliações (com IA)</h3>
-                <p>Não fazemos testes físicos em laboratório próprio: usamos Inteligência Artificial aliada à curadoria humana para cruzar centenas de relatos de compradores reais, ficha técnica e reclamações recorrentes, mostrando como o produto se comporta de verdade no dia a dia.</p>
+                <h3>Síntese inteligente com IA</h3>
+                <p>Não fazemos testes físicos em laboratório próprio: usamos Inteligência Artificial aliada à curadoria humana para cruzar centenas de informações de ficha técnica e avaliações reais, destacando como o produto funciona na prática.</p>
               </li>
               <li>
-                <h3>Veredito honesto</h3>
-                <p>Listamos prós e contras sem maquiagem. Se o produto tem defeito, a gente fala. Se é "bom para o preço", a gente contextualiza.</p>
+                <h3>Veredito honesto e comparativos</h3>
+                <p>Listamos prós e pontos de atenção sem maquiagem. Quando há dois modelos parecidos, criamos <a href="/comparativos/">comparativos lado a lado</a> para facilitar sua escolha.</p>
               </li>
               <li>
-                <h3>Atualização contínua</h3>
-                <p>Preços mudam, novos modelos saem, promoções aparecem. Revisamos reviews periodicamente e mantemos a data de atualização visível.</p>
+                <h3>Curadoria sempre renovada</h3>
+                <p>A vitrine destaca automaticamente os achados mais recentes com rodízio diário dos demais produtos, e os <a href="/guias/">guias por categoria</a> se atualizam sozinhos conforme novos itens entram no site.</p>
               </li>
             </ol>
           </section>
 
           <section id="afiliados">
-            <h2>Aviso de afiliados (Mercado Livre & Shopee)</h2>
+            <h2>Aviso de afiliados (Mercado Livre &amp; Shopee)</h2>
             <div class="aviso-box">
               <p><strong>O Guia dos Descontos participa dos programas de afiliados do Mercado Livre e da Shopee.</strong></p>
-              <p>Isso significa que, quando você clica em um botão "Ver preço no Mercado Livre" ou "Conferir na Shopee" e realiza uma compra, podemos receber uma pequena comissão — <strong>sem nenhum custo adicional para você</strong>.</p>
-              <p>Essas comissões cobrem custos de hospedagem, domínio, ferramentas de análise e o tempo dedicado à produção de conteúdo.</p>
+              <p>Quando você clica nos botões <strong>“Ver oferta no Mercado Livre ↗”</strong> / <strong>“Ver oferta na Shopee ↗”</strong> (ou <strong>“Oferta no ML ↗”</strong> / <strong>“Ver na Shopee ↗”</strong> na vitrine) e conclui uma compra na loja oficial, podemos receber uma pequena comissão — <strong>sem nenhum custo adicional para você</strong>.</p>
+              <p>Essas comissões ajudam a pagar hospedagem, domínio, ferramentas de curadoria e o tempo dedicado à manutenção do portal.</p>
             </div>
             <h3>O que isso NÃO muda:</h3>
             <ul class="checklist">
-              <li>Nossas opiniões e vereditos — recomendamos apenas o que faria sentido para nós</li>
-              <li>A seleção de produtos — não priorizamos quem paga mais comissão</li>
-              <li>O preço que você paga — é o mesmo se acessar direto ou pelo nosso link</li>
+              <li>Nossas análises e pontos de atenção — mostramos sempre o que observar antes de comprar</li>
+              <li>A seleção de produtos — priorizamos avaliação real, utilidade e transparência da ficha técnica</li>
+              <li>O preço que você paga — é o mesmo valor praticado diretamente no Mercado Livre ou na Shopee</li>
             </ul>
             <h3>O que isso GARANTE:</h3>
             <ul class="checklist">
-              <li>Independência editorial — não aceitamos patrocínio para reviews</li>
-              <li>Transparência total — todo link de afiliado é identificado</li>
-              <li>Sustentabilidade — o site continua no ar sem anúncios invasivos ou paywall</li>
+              <li>Independência editorial — não vendemos espaço pago para recomendar produtos</li>
+              <li>Transparência total — todos os links externos de afiliado são identificados</li>
+              <li>Acesso gratuito — sem anúncios invasivos nem conteúdo bloqueado</li>
             </ul>
           </section>
 
           <section id="precos">
-            <h2>Preços e disponibilidade</h2>
-            <p>Todos os preços exibidos são <strong>referenciais</strong>, capturados no momento da publicação ou última atualização do review. <strong>Preços e estoque podem mudar a qualquer momento</strong> — sempre confira o valor final no site da loja antes de comprar.</p>
-            <p>Não nos responsabilizamos por alterações de preço, fim de estoque ou divergências entre o valor mostrado aqui e o praticado pelo varejista.</p>
+            <h2>Preços, cupons e disponibilidade</h2>
+            <p>Como os valores nos marketplaces mudam com frequência, <strong>não fixamos preços nos textos das análises</strong>. Para conferir o preço real, frete, opções de voltagem/cor e disponibilidade atualizados, clique nos botões de oferta e veja diretamente no site do Mercado Livre ou da Shopee.</p>
+            <p>Quando houver códigos promocionais válidos e conferidos, eles são exibidos na seção de <a href="/cupons/">Cupons</a>. Não nos responsabilizamos por alterações de preço, encerramento de estoque ou divergências nas páginas dos vendedores.</p>
           </section>
 
           <aside class="sobre-sidebar">
             <div class="sidebar-card">
               <h3>Resumo rápido</h3>
-              <ul>
-                <li>✅ Reviews independentes</li>
-                <li>✅ Links de afiliado identificados</li>
+              <ul class="resumo-lista">
+                <li>✅ Reviews independentes com apoio de IA</li>
+                <li>✅ Links de afiliado claramente identificados</li>
                 <li>✅ Sem patrocínio oculto</li>
-                <li>✅ Preços de referência</li>
-                <li>✅ Atualização constante</li>
+                <li>✅ Preço atualizado conferido direto na loja</li>
+                <li>✅ Guias automáticos e comparativos diretos</li>
               </ul>
             </div>
             <div class="sidebar-card">
-              <h3>Categorias que cobrimos</h3>
-              <ul>
-                <li>Casa & Cozinha</li>
-                <li>Ferramentas</li>
-                <li>Eletrônicos</li>
-                <li>Utilidades</li>
+              <h3>Categorias que cobrimos ({categoriasDetalhes.length})</h3>
+              <ul class="categorias-links">
+                {categoriasDetalhes.map((cat) => (
+                  <li>
+                    <a href={`/categorias/${cat.id}/`}>{cat.icone} {cat.label}</a>
+                  </li>
+                ))}
               </ul>
             </div>
           </aside>
@@ -130,43 +133,27 @@ import Footer from '../../components/Footer.astro';
   }
 
   .sobre-content {
-    padding: var(--space-5) 0 var(--space-10);
+    padding: var(--space-6) 0 var(--space-10);
   }
 
   .sobre-content .container {
-    max-width: 800px;
+    max-width: 820px;
     margin: 0 auto;
-    padding: var(--space-12) var(--space-6);
-  }
-
-  .sobre-header {
-    text-align: center;
-    margin-bottom: 3rem;
-  }
-
-  .sobre-header h1 {
-    margin-bottom: var(--space-3);
-  }
-
-  .sobre-header p {
-    color: var(--color-text-muted);
-    font-size: clamp(1rem, 2vw, 1.125rem);
-    max-width: 700px;
-    margin: 0 auto;
+    padding: 0 var(--container-padding);
   }
 
   .sobre-article {
-    max-width: 800px;
+    max-width: 820px;
     margin: 0 auto;
   }
 
   .sobre-article section {
-    margin-bottom: 2.5rem;
-    padding-bottom: 2.5rem;
+    margin-bottom: 2.25rem;
+    padding-bottom: 2.25rem;
     border-bottom: 1px solid var(--color-border);
   }
 
-  .sobre-article section:last-child {
+  .sobre-article section:last-of-type {
     border-bottom: none;
     margin-bottom: 0;
     padding-bottom: 0;
@@ -200,9 +187,13 @@ import Footer from '../../components/Footer.astro';
 
   .metodologia-lista li {
     counter-increment: step;
-    margin-bottom: var(--space-6);
+    margin-bottom: var(--space-5);
     padding-left: var(--space-10);
     position: relative;
+  }
+
+  .metodologia-lista li:last-child {
+    margin-bottom: 0;
   }
 
   .metodologia-lista li::before {
@@ -210,25 +201,25 @@ import Footer from '../../components/Footer.astro';
     position: absolute;
     left: 0;
     top: 0;
-    width: 2.5rem;
-    height: 2.5rem;
+    width: 2.25rem;
+    height: 2.25rem;
     background: var(--color-primary);
-    color: white;
+    color: #ffffff;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: 700;
-    font-family: var(--font-heading);
-    font-size: 1.125rem;
+    font-family: var(--font-sans);
+    font-size: 1rem;
   }
 
   .aviso-box {
-    background: rgba(249, 115, 22, 0.08);
-    border: 1px solid rgba(249, 115, 22, 0.3);
+    background: rgba(234, 88, 12, 0.08);
+    border: 1px solid rgba(234, 88, 12, 0.3);
     border-left: 4px solid var(--color-primary);
     border-radius: var(--radius-lg);
-    padding: var(--space-6);
+    padding: var(--space-5) var(--space-6);
     margin: var(--space-4) 0;
   }
 
@@ -241,66 +232,37 @@ import Footer from '../../components/Footer.astro';
     margin-bottom: 0;
   }
 
-  .aviso-box strong {
-    color: var(--color-text);
-  }
-
   .checklist {
     list-style: none;
     display: flex;
     flex-direction: column;
     gap: var(--space-3);
-    margin-top: var(--space-4);
+    margin-top: var(--space-3);
   }
 
   .checklist li {
     display: flex;
     align-items: flex-start;
-    gap: var(--space-3);
-    padding-left: var(--space-2);
+    gap: var(--space-2);
+    color: var(--color-text-muted);
+    line-height: 1.55;
   }
 
   .checklist li::before {
     content: "✓";
     color: var(--color-primary);
-    font-weight: 700;
-    font-size: 1.125rem;
+    font-weight: 800;
+    font-size: 1.0625rem;
     flex-shrink: 0;
-    margin-top: 0.125rem;
-  }
-
-  .contato-links {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-    margin-top: var(--space-4);
-  }
-
-  .contato-links a {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-2);
-    padding: var(--space-2) var(--space-4);
-    background: var(--color-card);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    color: var(--color-text);
-    font-weight: 500;
-    transition: all 0.2s ease;
-  }
-
-  .contato-links a:hover {
-    border-color: var(--color-primary);
-    color: var(--color-primary);
+    margin-top: 0.05rem;
   }
 
   .sobre-sidebar {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: var(--space-4);
-    margin-top: 3rem;
-    padding-top: 2.5rem;
+    margin-top: var(--space-8);
+    padding-top: var(--space-6);
     border-top: 1px solid var(--color-border);
   }
 
@@ -313,42 +275,54 @@ import Footer from '../../components/Footer.astro';
 
   .sidebar-card h3 {
     font-size: 1rem;
-    margin-bottom: var(--space-3);
+    margin: 0 0 var(--space-3);
     padding-bottom: var(--space-2);
     border-bottom: 1px solid var(--color-border);
   }
 
-  .sidebar-card ul {
+  .resumo-lista {
     list-style: none;
     display: flex;
     flex-direction: column;
     gap: var(--space-2);
   }
 
-  .sidebar-card li {
+  .resumo-lista li {
     font-size: 0.9375rem;
     color: var(--color-text-muted);
   }
 
-  .sidebar-card li::before {
-    content: "";
-    display: inline-block;
-    width: 0.5rem;
-    height: 0.5rem;
-    background: var(--color-primary);
-    border-radius: 50%;
-    margin-right: var(--space-2);
-    vertical-align: middle;
+  .categorias-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
   }
 
-  @media (max-width: 768px) {
-    .sobre-content .container {
-      padding: var(--space-8) var(--space-4);
-    }
+  .categorias-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: var(--radius-full);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    font-size: 0.84375rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+  }
 
+  .categorias-links a:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background: #fff7ed;
+  }
+
+  @media (min-width: 768px) {
     .sobre-sidebar {
-      margin-top: var(--space-8);
-      padding-top: var(--space-8);
+      grid-template-columns: 1fr 1fr;
     }
   }
 </style>
