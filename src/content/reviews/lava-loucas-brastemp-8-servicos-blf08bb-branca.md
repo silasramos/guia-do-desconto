@@ -24,7 +24,7 @@ verdito: >-
   alta temperatura, economia real de água e tamanho viável para cozinhas menores,
   com ótima avaliação de quem já colocou no dia a dia.
 produtoSlug: "lava-loucas-brastemp-8-servicos-blf08bb-branca"
-linkMl: ""
+linkMl: "https://meli.la/1aNsM6N"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1009975506%2F20599189372&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 tag: "lava-louças, brastemp, blf08bb, 8 serviços"
 imagens:

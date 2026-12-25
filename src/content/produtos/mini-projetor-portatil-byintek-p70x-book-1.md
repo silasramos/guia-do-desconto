@@ -27,6 +27,6 @@ tags:
   - p70x book 1
   - portátil
   - eletrônicos
-linkMl: ""
+linkMl: "https://meli.la/21pssr1"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1262273730%2F40207850852&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 ---

@@ -27,6 +27,6 @@ tags:
   - cm15
   - jarra inox
   - casa e cozinha
-linkMl: ""
+linkMl: "https://meli.la/1ypmKs7"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F601021305%2F18698283940&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 ---

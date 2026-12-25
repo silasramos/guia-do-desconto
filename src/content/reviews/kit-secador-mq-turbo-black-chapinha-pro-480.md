@@ -24,7 +24,7 @@ verdito: >-
   todos os dias. Combina força real de secagem, leveza no braço e alisamento
   rápido em placas de titânio.
 produtoSlug: "kit-secador-mq-turbo-black-chapinha-pro-480"
-linkMl: ""
+linkMl: "https://meli.la/1spoMK1"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1186779187%2F41804051209&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 tag: "kit secador e chapinha, mq professional, turbo black, pro 480"
 imagens:

@@ -27,6 +27,6 @@ tags:
   - km-2608
   - sem fio
   - beleza e cuidados
-linkMl: ""
+linkMl: "https://meli.la/2DHeXRL"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F17479094872&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 ---

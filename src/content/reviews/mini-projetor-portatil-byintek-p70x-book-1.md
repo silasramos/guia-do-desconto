@@ -24,7 +24,7 @@ verdito: >-
   levar em viagens, quartos e reuniões rápidas. Funciona muito bem à noite e em
   espaços escuros, com a segurança de sair da loja oficial BYINTEK.
 produtoSlug: "mini-projetor-portatil-byintek-p70x-book-1"
-linkMl: ""
+linkMl: "https://meli.la/21pssr1"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1262273730%2F40207850852&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 tag: "mini projetor, byintek, p70x book 1, portátil"
 imagens:

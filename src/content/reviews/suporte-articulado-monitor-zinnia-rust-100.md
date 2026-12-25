@@ -24,7 +24,7 @@ verdito: >-
   mais acolhedor para home office ou setup gamer minimalista. A procedência da
   Pichau reforça a confiança na compra.
 produtoSlug: "suporte-articulado-monitor-zinnia-rust-100"
-linkMl: ""
+linkMl: "https://meli.la/1DwJyTq"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F21399836825&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 tag: "suporte monitor, zinnia rust 100, pistão a gás, ergonomia"
 imagens:

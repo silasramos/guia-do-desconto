@@ -27,6 +27,6 @@ tags:
   - blf08bb
   - 8 serviços
   - cozinha
-linkMl: ""
+linkMl: "https://meli.la/1aNsM6N"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1009975506%2F20599189372&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 ---

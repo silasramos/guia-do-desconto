@@ -59,3 +59,5 @@
 - 2026-12-25: Página `/sobre/` atualizada com os textos atuais dos botões de afiliado, política real de preços direto na loja (sem valores fixos nos textos), menção a guias automáticos/comparativos/rodízio da vitrine e lista dinâmica das 10 categorias com links.
 
 - 2026-12-25: Publicação dos 10 novos produtos e 10 reviews completos do lote `2026-12-25_16-37-25` (links afiliados Shopee, datas de lançamento atualizadas e imagens otimizadas).
+
+- 2026-12-25: Adição dos 8 links de afiliado do Mercado Livre (`meli.la/...`) do lote `2026-12-25_16-37-25` e publicação dos 10 novos produtos e 10 reviews completos do lote `2026-12-25_16-55-49` (todos com link Shopee, 8 com link ML e imagens otimizadas).

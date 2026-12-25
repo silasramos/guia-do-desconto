@@ -24,7 +24,7 @@ verdito: >-
   com liberdade de fio e boa largura de lâmina. Boa pedida para uso doméstico,
   desde que você tenha atenção ao adaptador de tomada e ao óleo lubrificante.
 produtoSlug: "maquina-corte-kemei-km-2608-sem-fio"
-linkMl: ""
+linkMl: "https://meli.la/2DHeXRL"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F17479094872&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 tag: "máquina de cortar cabelo, kemei, km-2608, sem fio"
 imagens:
