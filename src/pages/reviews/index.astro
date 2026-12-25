@@ -4,6 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import CardReview from '../../components/CardReview.astro';
 import CategoriaFilter from '../../components/CategoriaFilter.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado } from '../../data/site';
 
@@ -25,6 +26,14 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
 
     <section class="section reviews-list">
       <div class="container">
+        <div class="reviews-share-wrap">
+          <ShareButtons
+            titulo="Reviews & Análises"
+            url="/reviews/"
+            rotulo="Compartilhe nossos reviews:"
+          />
+        </div>
+
         <div class="reviews-filters" role="search" aria-label="Filtrar reviews">
           <label for="search-reviews" class="sr-only">Buscar reviews</label>
           <input
@@ -99,18 +108,22 @@ const reviews = await getCollection('reviews', ({ data }) => itemPublicado(data)
     margin: 0;
   }
 
+  .reviews-share-wrap {
+    margin-bottom: var(--space-6);
+  }
+
   /* Reviews Filters */
   .reviews-filters {
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
-    margin-bottom: var(--space-8);
-    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+    align-items: stretch;
   }
 
   .search-input {
     width: 100%;
-    max-width: 500px;
+    max-width: 460px;
     padding: var(--space-3) var(--space-4);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
