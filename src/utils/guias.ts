@@ -44,6 +44,16 @@ export interface GuiaAutomatico {
  * 5) Mais prós detalhados
  * 6) Ordem alfabética do título
  */
+function encurtarTexto(texto: string, maxLen: number): string {
+  const limpo = (texto || '').replace(/\s+/g, ' ').trim();
+  if (!limpo) return '';
+  const primeiraFrase = limpo.match(/^[^.!?]+[.!?]/);
+  const base = primeiraFrase && primeiraFrase[0].length <= maxLen + 20 ? primeiraFrase[0].trim() : limpo;
+  if (base.length <= maxLen) return base;
+  const corte = base.slice(0, maxLen).replace(/\s+\S*$/, '').replace(/[,;:\-–—]+$/, '');
+  return `${corte}…`;
+}
+
 export function montarGuiaAutomatico(
   categoria: string,
   todosProdutos: any[],
@@ -82,9 +92,13 @@ export function montarGuiaAutomatico(
       imagem,
       loja,
       avaliacao: review.data.avaliacao,
-      resumo: review.data.description,
-      pros: Array.isArray(review.data.pros) ? review.data.pros : [],
-      contras: Array.isArray(review.data.contras) ? review.data.contras : [],
+      resumo: encurtarTexto(review.data.description, 115),
+      pros: Array.isArray(review.data.pros)
+        ? review.data.pros.map((p: string) => encurtarTexto(p, 92)).filter(Boolean)
+        : [],
+      contras: Array.isArray(review.data.contras)
+        ? review.data.contras.map((c: string) => encurtarTexto(c, 92)).filter(Boolean)
+        : [],
       linkMl: temMl ? linkMl : undefined,
       linkShopee: temShopee ? linkShopee : undefined,
       temReview: true,
@@ -110,7 +124,7 @@ export function montarGuiaAutomatico(
       imagem: produto.data.imagem,
       loja: produto.data.loja,
       avaliacao: undefined,
-      resumo: produto.data.description,
+      resumo: encurtarTexto(produto.data.description, 115),
       pros: [],
       contras: [],
       linkMl: temMl ? linkMl : undefined,
@@ -136,15 +150,12 @@ export function montarGuiaAutomatico(
   const nomeCat = nomeCategoria(categoria);
   const qtd = itens.length;
 
-  const titulo =
-    qtd === 1
-      ? `O Melhor Achado de ${nomeCat} (Shopee e Mercado Livre)`
-      : `Os ${qtd} Melhores Achados de ${nomeCat} (Shopee e Mercado Livre)`;
+  const titulo = `Melhores ${nomeCat} — Shopee e Mercado Livre`;
 
   const descricao =
     qtd === 1
-      ? `Seleção com o melhor produto de ${nomeCat} já analisado no Guia dos Descontos, com prós, contras e links diretos.`
-      : `Seleção automática com os ${qtd} melhores produtos de ${nomeCat} já analisados no Guia dos Descontos, com prós, contras e links diretos.`;
+      ? `Destaque de ${nomeCat}, atualizado automaticamente.`
+      : `Top ${qtd} achados de ${nomeCat}, atualizados automaticamente.`;
 
   return {
     itens,

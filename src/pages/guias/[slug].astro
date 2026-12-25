@@ -33,7 +33,6 @@ const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicad
 const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
 const {
   itens,
-  totalCatalogo,
   titulo: title,
   descricao: description,
 } = montarGuiaAutomatico(categoria, todosProdutos, todosReviews);
@@ -136,7 +135,6 @@ const ogImage = itensComImagem
         <div class="container">
           <div class="guia-meta-topo">
             <a href={`/categorias/${categoria}/`} class="badge-categoria">{nomeCat}</a>
-            <span class="guia-auto-selo">✓ Lista atualizada automaticamente</span>
           </div>
           <h1>{title}</h1>
           <p class="guia-lead">{description}</p>
@@ -144,20 +142,6 @@ const ogImage = itensComImagem
       </section>
 
       <div class="container guia-conteudo">
-        <section class="guia-intro-corpo">
-          <p>
-            Reunimos nesta lista {itens.length === 1 ? (
-              <strong>o melhor achado de {nomeCat}</strong>
-            ) : (
-              <strong>os {itens.length} melhores achados de {nomeCat}</strong>
-            )}{' '}
-            já catalogados no Guia dos Descontos (entre {totalCatalogo}{' '}
-            {totalCatalogo === 1 ? 'produto publicado' : 'produtos publicados'} na categoria).
-            A seleção é atualizada automaticamente priorizando análise completa, melhores avaliações e disponibilidade na Shopee e/ou Mercado Livre.
-          </p>
-          <p>Confira abaixo os prós e pontos de atenção de cada produto antes de clicar para ler o review completo ou ver a oferta atualizada.</p>
-        </section>
-
         <ShareButtons
           titulo={title}
           url={`${site}/guias/${guia.slug}/`}
@@ -167,8 +151,8 @@ const ogImage = itensComImagem
         <section class="lista-achados" aria-labelledby="achados-titulo">
           <h2 id="achados-titulo">
             {itens.length === 1
-              ? `O melhor achado em ${nomeCat}`
-              : `Os ${itens.length} melhores achados em ${nomeCat}`}
+              ? `Destaque em ${nomeCat}`
+              : `Top ${itens.length} em ${nomeCat}`}
           </h2>
           <div class="achados-stack">
             {itensComImagem.map((item: any, index: number) => {
@@ -289,7 +273,7 @@ const ogImage = itensComImagem
   }
 
   .guia-hero {
-    padding: var(--space-10) 0 var(--space-8);
+    padding: var(--space-6) 0 var(--space-5);
     background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
     border-bottom: 1px solid var(--color-border);
   }
@@ -299,7 +283,7 @@ const ogImage = itensComImagem
     flex-wrap: wrap;
     align-items: center;
     gap: var(--space-3);
-    margin-bottom: var(--space-4);
+    margin-bottom: var(--space-2);
   }
 
   .badge-categoria {
@@ -327,23 +311,24 @@ const ogImage = itensComImagem
   }
 
   .guia-hero h1 {
-    margin-bottom: var(--space-4);
+    margin-bottom: var(--space-2);
+    font-size: clamp(1.625rem, 3.2vw, 2.25rem);
     max-width: 820px;
   }
 
   .guia-lead {
-    font-size: clamp(1rem, 2vw, 1.125rem);
+    font-size: 1rem;
     color: var(--color-text-muted);
     max-width: 760px;
-    line-height: 1.7;
+    line-height: 1.5;
   }
 
   .guia-conteudo {
-    padding-top: var(--space-8);
-    padding-bottom: var(--space-12);
+    padding-top: var(--space-5);
+    padding-bottom: var(--space-10);
     display: flex;
     flex-direction: column;
-    gap: var(--space-8);
+    gap: var(--space-6);
   }
 
   .guia-intro-corpo {

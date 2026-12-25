@@ -53,3 +53,4 @@
 - 2026-12-25: Reposicionada a barra `ShareButtons` para o ponto de decisão em páginas longas — logo abaixo do veredito rápido nos comparativos, logo abaixo da introdução nos guias e logo abaixo do veredito nos reviews.
 - 2026-12-25: Limpeza técnica (`CaixaOferta.astro`, `cafeteira-1.svg` e `apple-touch-icon.svg` removidos, 0 erros em `npm run check` via `src/utils/guias.ts`) e enriquecimento completo dos 5 comparativos com tabelas técnicas reais, vereditos diretos e textos aprofundados para SEO (sem preços em `R$`).
 - 2026-12-25: Vitrine da Home agora fixa os 6 lançamentos mais recentes no topo (com datas reais via `src/data/datas-publicacao.json` e campo opcional `dataPublicacao`) e faz rodízio diário automático nos demais produtos.
+- 2026-12-25: Visual vibrante e destacado em `ShareButtons.astro` (mantendo posições), textos enxutos e títulos diretos em Guias e Comparativos (site e `robo_seo.py`), com prós/contras/resumos objetivos nos cards de guia.
