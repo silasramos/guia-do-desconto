@@ -419,6 +419,14 @@ const temVejaTambem = Boolean(guiaCategoria || comparativosRelacionados.length >
                 </section>
               )}
 
+              <div class="veredito-share-wrap">
+                <ShareButtons
+                  titulo={title}
+                  url={`${site}/reviews/${review.slug}/`}
+                  rotulo="Compartilhe esta análise:"
+                />
+              </div>
+
               <section id="ficha-produto" class="info-adicional secao-ancora" aria-labelledby="titulo-ficha">
                 <h2 id="titulo-ficha">Informações do Produto</h2>
                 <dl class="info-lista">
@@ -505,13 +513,6 @@ const temVejaTambem = Boolean(guiaCategoria || comparativosRelacionados.length >
                 >Ver oferta na Shopee ↗</a>
               )}
             </div>
-          </div>
-          <div class="resumo-share-wrap">
-            <ShareButtons
-              titulo={title}
-              url={`${site}/reviews/${review.slug}/`}
-              rotulo="Compartilhe esta análise:"
-            />
           </div>
         </div>
       </section>
@@ -1335,7 +1336,7 @@ const temVejaTambem = Boolean(guiaCategoria || comparativosRelacionados.length >
     gap: var(--space-3);
   }
 
-  .resumo-share-wrap {
+  .veredito-share-wrap {
     margin-top: var(--space-6);
   }
 

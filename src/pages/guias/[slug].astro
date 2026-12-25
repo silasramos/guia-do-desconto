@@ -158,6 +158,12 @@ const ogImage = itensComImagem
           <p>Confira abaixo os prós e pontos de atenção de cada produto antes de clicar para ler o review completo ou ver a oferta atualizada.</p>
         </section>
 
+        <ShareButtons
+          titulo={title}
+          url={`${site}/guias/${guia.slug}/`}
+          rotulo="Compartilhe este guia:"
+        />
+
         <section class="lista-achados" aria-labelledby="achados-titulo">
           <h2 id="achados-titulo">
             {itens.length === 1
@@ -250,12 +256,6 @@ const ogImage = itensComImagem
             </div>
           </section>
         )}
-
-        <ShareButtons
-          titulo={title}
-          url={`${site}/guias/${guia.slug}/`}
-          rotulo="Compartilhe este guia:"
-        />
 
         <p class="aviso-transparencia">
           Este guia contém links de afiliados. Se você comprar por eles, o Guia dos Descontos pode receber uma comissão sem custo adicional para você. Preços e estoque podem variar nas lojas.

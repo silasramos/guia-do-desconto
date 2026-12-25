@@ -50,3 +50,4 @@
 - 2026-12-25: Guias (`/guias/` e `/guias/[slug]/`) agora são montados automaticamente no build via `src/utils/guias.ts` a partir dos produtos e reviews publicados de cada categoria (top 7 por avaliação, duas lojas e destaque).
 - 2026-12-25: Adicionadas miniaturas WebP lado a lado (Produto A VS Produto B) nos cards da listagem `/comparativos/`.
 - 2026-12-25: Adicionados botões de acesso aos reviews individuais dos 2 produtos logo abaixo do texto de análise em `/comparativos/[slug]/`.
+- 2026-12-25: Reposicionada a barra `ShareButtons` para o ponto de decisão em páginas longas — logo abaixo do veredito rápido nos comparativos, logo abaixo da introdução nos guias e logo abaixo do veredito nos reviews.

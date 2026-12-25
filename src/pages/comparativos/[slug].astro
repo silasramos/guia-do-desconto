@@ -195,6 +195,12 @@ const site = siteConfig.url;
           <p>{vereditoRapido}</p>
         </section>
 
+        <ShareButtons
+          titulo={title}
+          url={`${site}/comparativos/${comp.slug}/`}
+          rotulo="Compartilhe este comparativo:"
+        />
+
         <section class="tabela-section" aria-labelledby="tabela-titulo">
           <h2 id="tabela-titulo">Comparação lado a lado</h2>
           <div class="tabela-wrap">
@@ -285,12 +291,6 @@ const site = siteConfig.url;
             <a href={`/guias/${guiaCategoria.slug}/`} class="guia-cta-btn">Ver guia da categoria →</a>
           </div>
         )}
-
-        <ShareButtons
-          titulo={title}
-          url={`${site}/comparativos/${comp.slug}/`}
-          rotulo="Compartilhe este comparativo:"
-        />
 
         <p class="aviso-transparencia">
           Links de afiliados: podemos receber uma comissão se você comprar pela Shopee ou Mercado Livre através dos botões acima, sem custo extra para você.
