@@ -1,0 +1,226 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import SectionHeader from '../../components/SectionHeader.astro';
+import { getCollection } from 'astro:content';
+import { categoriasDetalhes, nomeCategoria } from '../../data/site';
+
+let guias: any[] = [];
+try {
+  guias = await getCollection('guias');
+} catch {
+  guias = [];
+}
+
+guias.sort((a, b) => (b.data.totalProdutos || 0) - (a.data.totalProdutos || 0));
+
+const iconeCategoria = (id: string) =>
+  categoriasDetalhes.find((c) => c.id === id)?.icone || '📌';
+---
+
+<BaseLayout
+  title="Guias de Compra: Melhores por Categoria — Guia dos Descontos"
+  description="Listas curadas com os melhores achadinhos por categoria na Shopee e Mercado Livre, com resumo de prós e contras e links diretos para cada análise."
+  canonicalURL="/guias/"
+>
+  <Header currentPage="guias" />
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="hero-kicker">Listas Curadas</span>
+        <h1>Guias: Melhores por Categoria</h1>
+        <p>Seleções enxutas com os destaques de cada categoria, resumo de prós e contras e atalhos para os reviews completos.</p>
+      </div>
+    </section>
+
+    <section class="section guias-list">
+      <div class="container">
+        <SectionHeader
+          titulo="Todos os Guias"
+          subtitulo="Escolha uma categoria para ver os produtos mais bem avaliados da nossa curadoria"
+        />
+
+        {guias.length > 0 ? (
+          <div class="guias-grid">
+            {guias.map((guia) => (
+              <article class="guia-card">
+                <div class="guia-card-topo">
+                  <span class="guia-icone" aria-hidden="true">{iconeCategoria(guia.data.categoria)}</span>
+                  <span class="badge-categoria">{nomeCategoria(guia.data.categoria)}</span>
+                </div>
+                <h2>
+                  <a href={`/guias/${guia.slug}/`}>{guia.data.title}</a>
+                </h2>
+                <p class="guia-desc">{guia.data.description}</p>
+                <div class="guia-meta">
+                  <span>{guia.data.itens.length} achados selecionados</span>
+                  <span>Atualizado em {guia.data.atualizadoEm}</span>
+                </div>
+                <a href={`/guias/${guia.slug}/`} class="guia-cta">
+                  Ver lista completa →
+                </a>
+              </article>
+            ))}
+          </div>
+        ) : (
+          <div class="empty-state">
+            <p>Nossos guias por categoria estão sendo montados. Volte em breve ou explore os reviews publicados.</p>
+            <a href="/reviews/" class="guia-cta">Ver todos os Reviews →</a>
+          </div>
+        )}
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: var(--space-12) 0 var(--space-8);
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .hero-kicker {
+    display: inline-block;
+    margin-bottom: var(--space-3);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: var(--color-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .page-hero h1 {
+    margin-bottom: var(--space-3);
+  }
+
+  .page-hero p {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .guias-list {
+    padding: var(--space-10) 0 var(--space-12);
+  }
+
+  .guias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    gap: var(--space-6);
+  }
+
+  .guia-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .guia-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
+  }
+
+  .guia-card-topo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .guia-icone {
+    font-size: 1.5rem;
+    line-height: 1;
+  }
+
+  .badge-categoria {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.625rem;
+    border-radius: var(--radius-full);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .guia-card h2 {
+    font-size: 1.25rem;
+    line-height: 1.3;
+  }
+
+  .guia-card h2 a {
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .guia-card h2 a:hover {
+    color: var(--color-primary);
+  }
+
+  .guia-desc {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    flex: 1;
+  }
+
+  .guia-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-2);
+    font-size: 0.8125rem;
+    color: var(--color-text-light);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .guia-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.625rem 1rem;
+    border-radius: var(--radius-md);
+    background: #fff7ed;
+    border: 1px solid #fdba74;
+    color: #c2410c;
+    font-weight: 700;
+    font-size: 0.9375rem;
+    text-decoration: none;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .guia-cta:hover {
+    background: #ffedd5;
+    border-color: var(--color-primary);
+    color: #9a3412;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: var(--space-10);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-4);
+  }
+</style>

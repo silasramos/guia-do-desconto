@@ -1,4 +1,5 @@
 ---
+import { getImage } from 'astro:assets';
 import { nomeCategoria, linkAfiliadoValido, normalizarLinkShopee } from '../data/site';
 
 interface Props {
@@ -34,19 +35,29 @@ const stars = avaliacao || 0;
 const fullStars = Math.floor(stars);
 const urlReview = `/reviews/${slug}/`;
 
-const reviewImageFiles = import.meta.glob('../assets/reviews/*', { query: '?url', import: 'default', eager: true });
-const produtoImageFiles = import.meta.glob('../assets/produtos/*', { query: '?url', import: 'default', eager: true });
+const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../assets/reviews/*', { eager: true });
+const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../assets/produtos/*', { eager: true });
 const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
-const resolveImagemCard = (caminho: string): string | undefined => {
+const resolveImagemCard = (caminho: string): ImageMetadata | undefined => {
   if (!caminho || caminho.includes('[[')) return undefined;
   const nomeArquivo = caminho.split('/').pop()?.split('\\').pop();
   if (!nomeArquivo) return undefined;
   const chave = Object.keys(allImageFiles).find(k => k.endsWith(`/${nomeArquivo}`));
-  return chave ? (allImageFiles[chave] as string) : undefined;
+  return chave ? allImageFiles[chave]?.default : undefined;
 };
 const imagensArray = imagens || [];
 const imagemCardCaminho = imagensArray[0] || imagemFundo || '';
-const imagemCardUrl = resolveImagemCard(imagemCardCaminho);
+const imagemCardMeta = resolveImagemCard(imagemCardCaminho);
+let imagemCardUrl: string | undefined = imagemCardMeta?.src;
+if (imagemCardMeta && imagemCardMeta.format !== 'svg') {
+  const ot = await getImage({
+    src: imagemCardMeta,
+    width: Math.min(imagemCardMeta.width, 400),
+    format: 'webp',
+    quality: 80,
+  });
+  imagemCardUrl = ot.src;
+}
 
 const linkShopeeFinal = normalizarLinkShopee(linkShopee);
 const temMl = linkAfiliadoValido(linkMl);

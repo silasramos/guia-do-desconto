@@ -1,0 +1,582 @@
+---
+import { getImage } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import BotoesLoja from '../../components/BotoesLoja.astro';
+import ContinueExplorando from '../../components/ContinueExplorando.astro';
+import { getCollection } from 'astro:content';
+import { itemPublicado, nomeCategoria, linkAfiliadoValido, normalizarLinkShopee, siteConfig } from '../../data/site';
+
+export async function getStaticPaths() {
+  let guias: any[] = [];
+  try {
+    guias = await getCollection('guias');
+  } catch {
+    guias = [];
+  }
+  return guias.map((guia) => ({
+    params: { slug: guia.slug },
+    props: { guia },
+  }));
+}
+
+interface Props {
+  guia: any;
+}
+const { guia } = Astro.props;
+const { Content } = await guia.render();
+const { title, description, categoria, atualizadoEm, itens, resumoPros, resumoContras } = guia.data;
+
+const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/reviews/*', { eager: true });
+const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
+const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
+
+const resolveImagemMeta = (caminho?: string): ImageMetadata | undefined => {
+  if (!caminho || caminho.includes('[[')) return undefined;
+  const nomeArquivo = caminho.split('/').pop()?.split('\\').pop();
+  if (!nomeArquivo) return undefined;
+  const chave = Object.keys(allImageFiles).find((k) => k.endsWith(`/${nomeArquivo}`));
+  return chave ? allImageFiles[chave]?.default : undefined;
+};
+
+const otimizarWebp = async (caminho?: string, maxWidth = 480): Promise<string | undefined> => {
+  const meta = resolveImagemMeta(caminho);
+  if (!meta) return undefined;
+  if (meta.format === 'svg') return meta.src;
+  const opt = await getImage({
+    src: meta,
+    width: Math.min(meta.width, maxWidth),
+    format: 'webp',
+    quality: 80,
+  });
+  return opt.src;
+};
+
+const itensComImagem = await Promise.all(
+  itens.map(async (item: any) => ({
+    ...item,
+    imagemWebp: await otimizarWebp(item.imagem, 480),
+  }))
+);
+
+const todosComparativos = await getCollection('comparativos').catch(() => []);
+const comparativosCategoria = todosComparativos
+  .filter((c) => c.data.categoria === categoria)
+  .slice(0, 4);
+
+const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+const reviewsCategoria = todosReviews
+  .filter((r) => r.data.categoria === categoria)
+  .slice(0, 3);
+
+const site = siteConfig.url;
+const ogImage = itensComImagem
+  .map((item: any) => item.imagemWebp)
+  .find((u: string | undefined) => u && !u.endsWith('.svg')) || '/og-default.jpg';
+---
+
+<BaseLayout
+  title={`${title} — Guia dos Descontos`}
+  description={description}
+  ogImage={ogImage}
+  canonicalURL={`/guias/${guia.slug}/`}
+>
+  <Header currentPage="guias" />
+  <main id="main-content">
+    <nav class="breadcrumb" aria-label="Navegação estrutural">
+      <div class="container">
+        <a href="/">Home</a> <span aria-hidden="true">›</span>
+        <a href="/guias/">Guias</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">{nomeCategoria(categoria)}</span>
+      </div>
+    </nav>
+
+    <article class="guia-page">
+      <script type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": title,
+        "description": description,
+        "url": `${site}/guias/${guia.slug}/`,
+        "numberOfItems": itens.length,
+        "itemListElement": itens.map((item: any, idx: number) => ({
+          "@type": "ListItem",
+          "position": idx + 1,
+          "name": item.titulo,
+          "url": item.reviewSlug
+            ? `${site}/reviews/${item.reviewSlug}/`
+            : item.produtoSlug
+              ? `${site}/produtos/${item.produtoSlug}/`
+              : `${site}/guias/${guia.slug}/`,
+        })),
+      })} />
+
+      <section class="guia-hero">
+        <div class="container">
+          <div class="guia-meta-topo">
+            <a href={`/categorias/${categoria}/`} class="badge-categoria">{nomeCategoria(categoria)}</a>
+            <span class="guia-data">Atualizado em {atualizadoEm}</span>
+          </div>
+          <h1>{title}</h1>
+          <p class="guia-lead">{description}</p>
+        </div>
+      </section>
+
+      <div class="container guia-conteudo">
+        <section class="guia-intro-corpo">
+          <Content />
+        </section>
+
+        {(resumoPros?.length > 0 || resumoContras?.length > 0) && (
+          <section class="resumo-categoria" aria-labelledby="resumo-cat-titulo">
+            <h2 id="resumo-cat-titulo">Resumo rápido: prós e pontos de atenção</h2>
+            <div class="resumo-grid">
+              {resumoPros && resumoPros.length > 0 && (
+                <div class="resumo-box pros">
+                  <h3>O que se destaca na categoria</h3>
+                  <ul>
+                    {resumoPros.map((item: string) => <li>{item}</li>)}
+                  </ul>
+                </div>
+              )}
+              {resumoContras && resumoContras.length > 0 && (
+                <div class="resumo-box contras">
+                  <h3>O que observar antes de comprar</h3>
+                  <ul>
+                    {resumoContras.map((item: string) => <li>{item}</li>)}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </section>
+        )}
+
+        <section class="lista-achados" aria-labelledby="achados-titulo">
+          <h2 id="achados-titulo">Os {itens.length} melhores achados em {nomeCategoria(categoria)}</h2>
+          <div class="achados-stack">
+            {itensComImagem.map((item: any, index: number) => {
+              const imgUrl = item.imagemWebp;
+              const shopeeUrl = normalizarLinkShopee(item.linkShopee);
+              const temLinks = linkAfiliadoValido(item.linkMl) || linkAfiliadoValido(shopeeUrl);
+              return (
+                <article class="achado-card" id={`item-${index + 1}`}>
+                  <div class="achado-numero" aria-hidden="true">#{index + 1}</div>
+                  <div class="achado-grid">
+                    {imgUrl && (
+                      <div class="achado-imagem">
+                        <img src={imgUrl} alt={item.titulo} width="320" height="240" loading="lazy" />
+                      </div>
+                    )}
+                    <div class="achado-info">
+                      <div class="achado-cabecalho">
+                        <h3>{item.titulo}</h3>
+                        {item.avaliacao && (
+                          <span class="achado-nota" aria-label={`Avaliação ${item.avaliacao} de 5`}>
+                            ★ {item.avaliacao.toFixed(1).replace('.', ',')} / 5
+                          </span>
+                        )}
+                      </div>
+                      <p class="achado-resumo">{item.resumo}</p>
+
+                      {(item.pros?.length > 0 || item.contras?.length > 0) && (
+                        <div class="achado-pc">
+                          {item.pros?.length > 0 && (
+                            <div class="mini-pc pros">
+                              <strong>Prós:</strong>
+                              <ul>
+                                {item.pros.slice(0, 3).map((p: string) => <li>{p}</li>)}
+                              </ul>
+                            </div>
+                          )}
+                          {item.contras?.length > 0 && (
+                            <div class="mini-pc contras">
+                              <strong>Contras:</strong>
+                              <ul>
+                                {item.contras.slice(0, 2).map((c: string) => <li>{c}</li>)}
+                              </ul>
+                            </div>
+                          )}
+                        </div>
+                      )}
+
+                      <div class="achado-links-internos">
+                        {item.reviewSlug && (
+                          <a href={`/reviews/${item.reviewSlug}/`} class="link-interno">
+                            Ler review completo →
+                          </a>
+                        )}
+                        {item.produtoSlug && (
+                          <a href={`/produtos/${item.produtoSlug}/`} class="link-interno secundario">
+                            Ver na vitrine
+                          </a>
+                        )}
+                      </div>
+
+                      {temLinks && (
+                        <div class="achado-botoes">
+                          <BotoesLoja linkMl={item.linkMl} linkShopee={shopeeUrl} />
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+
+        {comparativosCategoria.length > 0 && (
+          <section class="bloco-comparativos" aria-labelledby="comp-cat-titulo">
+            <h2 id="comp-cat-titulo">Comparativos desta categoria</h2>
+            <div class="comp-links-grid">
+              {comparativosCategoria.map((comp: any) => (
+                <a href={`/comparativos/${comp.slug}/`} class="comp-link-card">
+                  <span class="comp-tag">Comparativo</span>
+                  <strong>{comp.data.title}</strong>
+                  <span>Ver tabela lado a lado →</span>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+
+        <p class="aviso-transparencia">
+          Este guia contém links de afiliados. Se você comprar por eles, o Guia dos Descontos pode receber uma comissão sem custo adicional para você. Preços e estoque podem variar nas lojas.
+        </p>
+      </div>
+    </article>
+
+    <ContinueExplorando
+      categoriaAtual={categoria}
+      reviews={reviewsCategoria}
+      subtitulo={`Veja mais análises individuais e ofertas verificadas em ${nomeCategoria(categoria)}.`}
+    />
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .breadcrumb {
+    padding: var(--space-4) 0;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .breadcrumb a {
+    color: var(--color-text-muted);
+  }
+
+  .breadcrumb a:hover {
+    color: var(--color-primary);
+  }
+
+  .guia-hero {
+    padding: var(--space-10) 0 var(--space-8);
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .guia-meta-topo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+
+  .badge-categoria {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #c2410c;
+    font-size: 0.8125rem;
+    font-weight: 700;
+  }
+
+  .guia-data {
+    font-size: 0.8125rem;
+    color: var(--color-text-light);
+  }
+
+  .guia-hero h1 {
+    margin-bottom: var(--space-4);
+    max-width: 820px;
+  }
+
+  .guia-lead {
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    color: var(--color-text-muted);
+    max-width: 760px;
+    line-height: 1.7;
+  }
+
+  .guia-conteudo {
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-12);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  .guia-intro-corpo {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    line-height: 1.75;
+    color: var(--color-text);
+  }
+
+  .guia-intro-corpo :global(p) {
+    margin-bottom: var(--space-3);
+  }
+
+  .guia-intro-corpo :global(p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .guia-intro-corpo :global(h2) {
+    font-size: 1.25rem;
+    margin: var(--space-4) 0 var(--space-2);
+  }
+
+  .resumo-categoria h2,
+  .lista-achados h2,
+  .bloco-comparativos h2 {
+    margin-bottom: var(--space-4);
+    font-size: clamp(1.375rem, 2.5vw, 1.75rem);
+  }
+
+  .resumo-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .resumo-box {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+  }
+
+  .resumo-box.pros {
+    border-left: 4px solid #16a34a;
+  }
+
+  .resumo-box.contras {
+    border-left: 4px solid #dc2626;
+  }
+
+  .resumo-box h3 {
+    font-size: 1rem;
+    margin-bottom: var(--space-3);
+  }
+
+  .resumo-box ul {
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    font-size: 0.9375rem;
+    color: var(--color-text-muted);
+  }
+
+  .achados-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .achado-card {
+    position: relative;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .achado-numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-primary);
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.875rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--radius-full);
+    margin-bottom: var(--space-4);
+  }
+
+  .achado-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    align-items: start;
+  }
+
+  .achado-imagem {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-3);
+  }
+
+  .achado-imagem img {
+    width: 100%;
+    max-height: 240px;
+    object-fit: contain;
+    margin: 0 auto;
+  }
+
+  .achado-cabecalho {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    margin-bottom: var(--space-3);
+  }
+
+  .achado-cabecalho h3 {
+    font-size: 1.25rem;
+    line-height: 1.3;
+  }
+
+  .achado-nota {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #b45309;
+    background: #fef3c7;
+    padding: 0.2rem 0.625rem;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+  }
+
+  .achado-resumo {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    margin-bottom: var(--space-4);
+  }
+
+  .achado-pc {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+
+  .mini-pc {
+    background: var(--color-bg);
+    border-radius: var(--radius-md);
+    padding: var(--space-3) var(--space-4);
+    font-size: 0.875rem;
+  }
+
+  .mini-pc.pros strong {
+    color: #15803d;
+  }
+
+  .mini-pc.contras strong {
+    color: #b91c1c;
+  }
+
+  .mini-pc ul {
+    margin-top: var(--space-1);
+    padding-left: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .achado-links-internos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    margin-bottom: var(--space-4);
+    font-size: 0.9375rem;
+  }
+
+  .link-interno {
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+
+  .link-interno.secundario {
+    color: var(--color-text-muted);
+    font-weight: 600;
+  }
+
+  .achado-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .comp-links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    gap: var(--space-4);
+  }
+
+  .comp-link-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    color: var(--color-text);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .comp-link-card:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+  }
+
+  .comp-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-transform: uppercase;
+  }
+
+  .comp-link-card span:last-child {
+    font-size: 0.875rem;
+    color: var(--color-primary);
+    font-weight: 600;
+  }
+
+  .aviso-transparencia {
+    font-size: 0.8125rem;
+    color: var(--color-text-light);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+  }
+
+  @media (min-width: 768px) {
+    .resumo-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .achado-grid {
+      grid-template-columns: 240px minmax(0, 1fr);
+    }
+
+    .achado-pc {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

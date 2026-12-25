@@ -1,0 +1,258 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import SectionHeader from '../../components/SectionHeader.astro';
+import CategoriaFilter from '../../components/CategoriaFilter.astro';
+import { getCollection } from 'astro:content';
+import { nomeCategoria } from '../../data/site';
+
+let comparativos: any[] = [];
+try {
+  comparativos = await getCollection('comparativos');
+} catch {
+  comparativos = [];
+}
+
+comparativos.sort((a, b) => (b.data.atualizadoEm || '').localeCompare(a.data.atualizadoEm || ''));
+---
+
+<BaseLayout
+  title="Comparativos Lado a Lado — Guia dos Descontos"
+  description="Comparativos diretos entre os achadinhos mais buscados da mesma categoria, com tabela lado a lado, veredito rápido e links para Mercado Livre e Shopee."
+  canonicalURL="/comparativos/"
+>
+  <Header currentPage="comparativos" />
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="hero-kicker">Produto A vs Produto B</span>
+        <h1>Comparativos Lado a Lado</h1>
+        <p>Dúvida entre dois modelos parecidos? Compare pontos fortes, atenção, avaliações e descubra qual vale mais a pena para o seu uso.</p>
+      </div>
+    </section>
+
+    <section class="section comps-list">
+      <div class="container">
+        <SectionHeader
+          titulo="Todos os Comparativos"
+          subtitulo="Filtre por categoria para encontrar o duelo que você procura"
+        />
+
+        {comparativos.length > 0 ? (
+          <>
+            <div class="comps-filter">
+              <CategoriaFilter ativa="todas" alvo=".comp-card" />
+            </div>
+            <div class="comps-grid">
+              {comparativos.map((comp) => (
+                <article
+                  class="comp-card"
+                  data-category={comp.data.categoria}
+                  data-categoria={comp.data.categoria}
+                >
+                  <div class="comp-card-meta">
+                    <span class="badge-categoria">{nomeCategoria(comp.data.categoria)}</span>
+                    <span class="comp-data">{comp.data.atualizadoEm}</span>
+                  </div>
+                  <h2>
+                    <a href={`/comparativos/${comp.slug}/`}>{comp.data.title}</a>
+                  </h2>
+                  <p class="comp-versus">
+                    <span>{comp.data.produtoA.nome}</span>
+                    <span class="vs-pill">VS</span>
+                    <span>{comp.data.produtoB.nome}</span>
+                  </p>
+                  <p class="comp-desc">{comp.data.vereditoRapido}</p>
+                  <a href={`/comparativos/${comp.slug}/`} class="comp-cta">
+                    Ver comparativo completo →
+                  </a>
+                </article>
+              ))}
+            </div>
+            <p id="no-results" class="no-results" hidden>Nenhum comparativo encontrado nesta categoria.</p>
+          </>
+        ) : (
+          <div class="empty-state">
+            <p>Novos comparativos lado a lado estão sendo preparados. Enquanto isso, veja nossas análises individuais.</p>
+            <a href="/reviews/" class="comp-cta">Ver todos os Reviews →</a>
+          </div>
+        )}
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: var(--space-12) 0 var(--space-8);
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .hero-kicker {
+    display: inline-block;
+    margin-bottom: var(--space-3);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: var(--color-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .page-hero h1 {
+    margin-bottom: var(--space-3);
+  }
+
+  .page-hero p {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .comps-list {
+    padding: var(--space-10) 0 var(--space-12);
+  }
+
+  .comps-filter {
+    margin-bottom: var(--space-8);
+  }
+
+  .comps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+    gap: var(--space-6);
+  }
+
+  .comp-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .comp-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
+  }
+
+  .comp-card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+  }
+
+  .badge-categoria {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.625rem;
+    border-radius: var(--radius-full);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .comp-data {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+  }
+
+  .comp-card h2 {
+    font-size: 1.1875rem;
+    line-height: 1.35;
+  }
+
+  .comp-card h2 a {
+    color: var(--color-text);
+  }
+
+  .comp-card h2 a:hover {
+    color: var(--color-primary);
+  }
+
+  .comp-versus {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text);
+    background: var(--color-bg);
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-md);
+  }
+
+  .vs-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.1rem 0.45rem;
+    border-radius: var(--radius-sm);
+    background: var(--color-primary);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 800;
+  }
+
+  .comp-desc {
+    font-size: 0.9375rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+    flex: 1;
+  }
+
+  .comp-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.625rem 1rem;
+    border-radius: var(--radius-md);
+    background: #fff7ed;
+    border: 1px solid #fdba74;
+    color: #c2410c;
+    font-weight: 700;
+    font-size: 0.9375rem;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .comp-cta:hover {
+    background: #ffedd5;
+    border-color: var(--color-primary);
+    color: #9a3412;
+  }
+
+  .no-results {
+    text-align: center;
+    color: var(--color-text-muted);
+    padding: var(--space-8);
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: var(--space-10);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-4);
+  }
+</style>

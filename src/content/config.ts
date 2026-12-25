@@ -87,4 +87,112 @@ const reviews = defineCollection({
     ),
 });
 
-export const collections = { produtos, reviews };
+// Coleção de Guias ("Melhores por Categoria")
+const guias = defineCollection({
+  type: 'content',
+  schema: z
+    .object({
+      title: z.string(),
+      description: z.string(),
+      categoria: z.enum([
+        'casa-cozinha',
+        'ferramentas',
+        'eletronicos',
+        'celulares',
+        'utilidades',
+        'automotivo',
+        'beleza-cuidados',
+        'esporte-fitness',
+        'informatica-gamer',
+        'pets',
+      ]),
+      atualizadoEm: z.string(),
+      totalProdutos: z.number(),
+      produtosSlugs: z.array(z.string()),
+      catalogoSlugs: z.array(z.string()).optional(),
+      itens: z.array(
+        z.object({
+          titulo: z.string(),
+          produtoSlug: z.string().optional(),
+          reviewSlug: z.string().optional(),
+          imagem: z.string().optional(),
+          loja: z.string().optional(),
+          avaliacao: z.number().optional(),
+          resumo: z.string(),
+          pros: z.array(z.string()),
+          contras: z.array(z.string()),
+          linkMl: z.string().optional(),
+          linkShopee: z.string().optional(),
+        })
+      ),
+      resumoPros: z.array(z.string()).optional(),
+      resumoContras: z.array(z.string()).optional(),
+      tags: z.array(z.string()).optional(),
+      pinterestTitulo: z.string().optional(),
+      pinterestDescricao: z.string().optional(),
+    })
+    .strict(),
+});
+
+// Coleção de Comparativos ("Produto A vs Produto B")
+const comparativos = defineCollection({
+  type: 'content',
+  schema: z
+    .object({
+      title: z.string(),
+      description: z.string(),
+      categoria: z.enum([
+        'casa-cozinha',
+        'ferramentas',
+        'eletronicos',
+        'celulares',
+        'utilidades',
+        'automotivo',
+        'beleza-cuidados',
+        'esporte-fitness',
+        'informatica-gamer',
+        'pets',
+      ]),
+      atualizadoEm: z.string(),
+      vereditoRapido: z.string(),
+      vencedorSugerido: z.enum(['A', 'B', 'empate']).optional(),
+      produtoA: z.object({
+        nome: z.string(),
+        marca: z.string().optional(),
+        slug: z.string().optional(),
+        reviewSlug: z.string().optional(),
+        imagem: z.string().optional(),
+        avaliacao: z.number().optional(),
+        lojaPrincipal: z.string().optional(),
+        pontosFortes: z.array(z.string()),
+        pontosAtencao: z.array(z.string()),
+        linkMl: z.string().optional(),
+        linkShopee: z.string().optional(),
+      }),
+      produtoB: z.object({
+        nome: z.string(),
+        marca: z.string().optional(),
+        slug: z.string().optional(),
+        reviewSlug: z.string().optional(),
+        imagem: z.string().optional(),
+        avaliacao: z.number().optional(),
+        lojaPrincipal: z.string().optional(),
+        pontosFortes: z.array(z.string()),
+        pontosAtencao: z.array(z.string()),
+        linkMl: z.string().optional(),
+        linkShopee: z.string().optional(),
+      }),
+      tabelaComparativa: z.array(
+        z.object({
+          criterio: z.string(),
+          valorA: z.string(),
+          valorB: z.string(),
+        })
+      ),
+      pinterestTitulo: z.string().optional(),
+      pinterestDescricao: z.string().optional(),
+    })
+    .strict(),
+});
+
+export const collections = { produtos, reviews, guias, comparativos };

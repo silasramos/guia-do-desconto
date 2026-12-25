@@ -1,4 +1,5 @@
 ---
+import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
@@ -51,19 +52,31 @@ const topicosArtigo = (headings || []).filter((h: { depth: number; slug: string;
 
 const site = siteConfig.url;
 
-// Imagens do review/produto resolvidas via import.meta.glob com query: '?url' e import: 'default'
+// Imagens do review/produto resolvidas via import.meta.glob como ImageMetadata (otimizadas em WebP)
 // Busca em src/assets/reviews/ e src/assets/produtos/ (caminhos gravados pelo CMS como "@/assets/...")
-const reviewImageFiles = import.meta.glob('../../assets/reviews/*', { query: '?url', import: 'default', eager: true });
-const produtoImageFiles = import.meta.glob('../../assets/produtos/*', { query: '?url', import: 'default', eager: true });
+const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/reviews/*', { eager: true });
+const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
 const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
 
 // Resolve a imagem pelo nome real do ficheiro (ignora prefixo/caminho gravado pelo CMS)
-const resolveImagem = (caminho: string): string | undefined => {
-  if (!caminho) return undefined;
+const resolveImagemMeta = (caminho?: string): ImageMetadata | undefined => {
+  if (!caminho || caminho.includes('[[')) return undefined;
   const nomeArquivo = caminho.split('/').pop()?.split('\\').pop();
   if (!nomeArquivo) return undefined;
   const chave = Object.keys(allImageFiles).find(k => k.endsWith(`/${nomeArquivo}`));
-  return chave ? (allImageFiles[chave] as string) : undefined;
+  return chave ? allImageFiles[chave]?.default : undefined;
+};
+
+const otimizarWebp = async (meta: ImageMetadata | undefined, maxWidth: number): Promise<string | undefined> => {
+  if (!meta) return undefined;
+  if (meta.format === 'svg') return meta.src;
+  const opt = await getImage({
+    src: meta,
+    width: Math.min(meta.width, maxWidth),
+    format: 'webp',
+    quality: 82,
+  });
+  return opt.src;
 };
 
 const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicado(data));
@@ -73,18 +86,17 @@ const produtoRelacionado = encontrarProdutoDoReview(review, todosProdutos);
 
 // Foto principal do produto: primeiro item válido de `imagens`, depois `imagemFundo`, depois imagem do produto vinculado, depois `/og-default.jpg`
 const imagensArray = imagens || [];
-const resolveImagemValida = (caminho?: string) => (!caminho || caminho.includes('[[')) ? undefined : resolveImagem(caminho);
-const imagemProdutoRelacionadoUrl = resolveImagemValida(produtoRelacionado?.data?.imagem);
-const imagemPrincipalUrl =
-  resolveImagemValida(imagensArray[0]) ||
-  resolveImagemValida(imagemFundo) ||
-  imagemProdutoRelacionadoUrl ||
-  '/og-default.jpg';
-const imagemFundoUrl = resolveImagemValida(imagemFundo);
-const ogReviewUrl =
-  [resolveImagemValida(imagensArray[0]), imagemFundoUrl, imagemProdutoRelacionadoUrl].find(
-    (u) => u && !u.endsWith('.svg')
-  ) || '/og-default.jpg';
+const metaPrincipal =
+  resolveImagemMeta(imagensArray[0]) ||
+  resolveImagemMeta(imagemFundo) ||
+  resolveImagemMeta(produtoRelacionado?.data?.imagem);
+const metaOg =
+  [resolveImagemMeta(imagensArray[0]), resolveImagemMeta(imagemFundo), resolveImagemMeta(produtoRelacionado?.data?.imagem)].find(
+    (m) => m && m.format !== 'svg'
+  );
+const imagemPrincipalUrl = (await otimizarWebp(metaPrincipal, 720)) || '/og-default.jpg';
+const imagemZoomUrl = (await otimizarWebp(metaPrincipal, 1080)) || imagemPrincipalUrl;
+const ogReviewUrl = (await otimizarWebp(metaOg, 720)) || '/og-default.jpg';
 
 const outrosReviews = todosReviews
   .filter((r) => r.slug !== review.slug)
@@ -95,6 +107,42 @@ const outrosProdutos = todosProdutos
   .filter((p) => p.slug !== produtoRelacionado?.slug)
   .sort((a, b) => Number(b.data.categoria === categoria) - Number(a.data.categoria === categoria))
   .slice(0, 3);
+
+let todosGuias: any[] = [];
+try {
+  todosGuias = await getCollection('guias');
+} catch {
+  todosGuias = [];
+}
+const guiaCategoria = todosGuias.find((g) => g.data.categoria === categoria);
+
+let todosComparativos: any[] = [];
+try {
+  todosComparativos = await getCollection('comparativos');
+} catch {
+  todosComparativos = [];
+}
+const comparativosRelacionados = todosComparativos
+  .filter(
+    (c) =>
+      c.data.produtoA?.reviewSlug === review.slug ||
+      c.data.produtoB?.reviewSlug === review.slug ||
+      (produtoRelacionado && (c.data.produtoA?.slug === produtoRelacionado.slug || c.data.produtoB?.slug === produtoRelacionado.slug)) ||
+      c.data.categoria === categoria
+  )
+  .sort((a, b) => {
+    const aDireto =
+      a.data.produtoA?.reviewSlug === review.slug ||
+      a.data.produtoB?.reviewSlug === review.slug ||
+      Boolean(produtoRelacionado && (a.data.produtoA?.slug === produtoRelacionado.slug || a.data.produtoB?.slug === produtoRelacionado.slug));
+    const bDireto =
+      b.data.produtoA?.reviewSlug === review.slug ||
+      b.data.produtoB?.reviewSlug === review.slug ||
+      Boolean(produtoRelacionado && (b.data.produtoA?.slug === produtoRelacionado.slug || b.data.produtoB?.slug === produtoRelacionado.slug));
+    return Number(bDireto) - Number(aDireto);
+  })
+  .slice(0, 3);
+const temVejaTambem = Boolean(guiaCategoria || comparativosRelacionados.length > 0);
 ---
 
 <BaseLayout
@@ -161,7 +209,7 @@ const outrosProdutos = todosProdutos
               <button
                 type="button"
                 class="imagem-zoom-gatilho"
-                data-zoom-src={imagemPrincipalUrl}
+                data-zoom-src={imagemZoomUrl}
                 data-zoom-alt={title}
                 aria-label={`Ampliar imagem de ${title}`}
               >
@@ -468,6 +516,30 @@ const outrosProdutos = todosProdutos
         </div>
       </section>
     </article>
+
+    {temVejaTambem && (
+      <section class="veja-tambem" aria-labelledby="veja-tambem-titulo">
+        <div class="container">
+          <h2 id="veja-tambem-titulo">Veja também</h2>
+          <div class="veja-tambem-grid">
+            {guiaCategoria && (
+              <a href={`/guias/${guiaCategoria.slug}/`} class="veja-card veja-card-guia">
+                <span class="veja-tag">Guia da Categoria</span>
+                <strong>{guiaCategoria.data.title}</strong>
+                <span class="veja-link">Ver lista completa →</span>
+              </a>
+            )}
+            {comparativosRelacionados.map((comp) => (
+              <a href={`/comparativos/${comp.slug}/`} class="veja-card">
+                <span class="veja-tag">Comparativo</span>
+                <strong>{comp.data.title}</strong>
+                <span class="veja-link">Comparar lado a lado →</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
 
     <ContinueExplorando
       categoriaAtual={categoria}
@@ -1304,6 +1376,69 @@ const outrosProdutos = todosProdutos
     display: flex;
     flex-direction: column;
     gap: var(--space-3);
+  }
+
+  /* Veja também (Guia da categoria e Comparativos relacionados) */
+  .veja-tambem {
+    padding: var(--space-8) 0;
+    background: var(--color-card);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .veja-tambem h2 {
+    font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+    margin: 0 0 var(--space-4);
+  }
+
+  .veja-tambem-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    gap: var(--space-4);
+  }
+
+  .veja-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: var(--space-4) var(--space-5);
+    border-radius: var(--radius-lg);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .veja-card:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+    color: var(--color-text);
+  }
+
+  .veja-card-guia {
+    background: #fff7ed;
+    border-color: #fed7aa;
+  }
+
+  .veja-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-primary);
+  }
+
+  .veja-card strong {
+    font-size: 0.9375rem;
+    line-height: 1.4;
+  }
+
+  .veja-link {
+    margin-top: auto;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-primary);
   }
 
   /* Mobile / Tablet+ */

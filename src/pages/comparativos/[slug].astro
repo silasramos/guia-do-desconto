@@ -1,0 +1,629 @@
+---
+import { getImage } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import BotoesLoja from '../../components/BotoesLoja.astro';
+import ContinueExplorando from '../../components/ContinueExplorando.astro';
+import { getCollection } from 'astro:content';
+import { itemPublicado, nomeCategoria, linkAfiliadoValido, normalizarLinkShopee, siteConfig } from '../../data/site';
+
+export async function getStaticPaths() {
+  let comparativos: any[] = [];
+  try {
+    comparativos = await getCollection('comparativos');
+  } catch {
+    comparativos = [];
+  }
+  return comparativos.map((comp) => ({
+    params: { slug: comp.slug },
+    props: { comp },
+  }));
+}
+
+interface Props {
+  comp: any;
+}
+const { comp } = Astro.props;
+const { Content } = await comp.render();
+const {
+  title,
+  description,
+  categoria,
+  atualizadoEm,
+  vereditoRapido,
+  vencedorSugerido,
+  produtoA,
+  produtoB,
+  tabelaComparativa,
+} = comp.data;
+
+const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/reviews/*', { eager: true });
+const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
+const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
+
+const resolveImagemMeta = (caminho?: string): ImageMetadata | undefined => {
+  if (!caminho || caminho.includes('[[')) return undefined;
+  const nomeArquivo = caminho.split('/').pop()?.split('\\').pop();
+  if (!nomeArquivo) return undefined;
+  const chave = Object.keys(allImageFiles).find((k) => k.endsWith(`/${nomeArquivo}`));
+  return chave ? allImageFiles[chave]?.default : undefined;
+};
+
+const otimizarWebp = async (caminho?: string, maxWidth = 480): Promise<string | undefined> => {
+  const meta = resolveImagemMeta(caminho);
+  if (!meta) return undefined;
+  if (meta.format === 'svg') return meta.src;
+  const opt = await getImage({
+    src: meta,
+    width: Math.min(meta.width, maxWidth),
+    format: 'webp',
+    quality: 80,
+  });
+  return opt.src;
+};
+
+const imgA = await otimizarWebp(produtoA.imagem, 480);
+const imgB = await otimizarWebp(produtoB.imagem, 480);
+const ogImage = [imgA, imgB].find((u) => u && !u.endsWith('.svg')) || '/og-default.jpg';
+
+const shopeeA = normalizarLinkShopee(produtoA.linkShopee);
+const shopeeB = normalizarLinkShopee(produtoB.linkShopee);
+const temLinksA = linkAfiliadoValido(produtoA.linkMl) || linkAfiliadoValido(shopeeA);
+const temLinksB = linkAfiliadoValido(produtoB.linkMl) || linkAfiliadoValido(shopeeB);
+
+const todosGuias = await getCollection('guias').catch(() => []);
+const guiaCategoria = todosGuias.find((g) => g.data.categoria === categoria);
+
+const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+const reviewsRelacionados = todosReviews
+  .filter((r) => r.data.categoria === categoria)
+  .slice(0, 3);
+
+const site = siteConfig.url;
+---
+
+<BaseLayout
+  title={`${title} — Guia dos Descontos`}
+  description={description}
+  ogImage={ogImage}
+  canonicalURL={`/comparativos/${comp.slug}/`}
+>
+  <Header currentPage="comparativos" />
+  <main id="main-content">
+    <nav class="breadcrumb" aria-label="Navegação estrutural">
+      <div class="container">
+        <a href="/">Home</a> <span aria-hidden="true">›</span>
+        <a href="/comparativos/">Comparativos</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">{produtoA.nome} vs {produtoB.nome}</span>
+      </div>
+    </nav>
+
+    <article class="comp-page">
+      <script type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": title,
+        "description": description,
+        "dateModified": atualizadoEm,
+        "mainEntityOfPage": `${site}/comparativos/${comp.slug}/`,
+        "author": {
+          "@type": "Organization",
+          "name": "Guia dos Descontos",
+          "url": site,
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Guia dos Descontos",
+        },
+      })} />
+
+      <section class="comp-hero">
+        <div class="container">
+          <div class="comp-meta-topo">
+            <a href={`/categorias/${categoria}/`} class="badge-categoria">{nomeCategoria(categoria)}</a>
+            <span class="comp-data">Atualizado em {atualizadoEm}</span>
+          </div>
+          <h1>{title}</h1>
+          <p class="comp-lead">{description}</p>
+
+          <div class="duelo-grid">
+            <div class={`duelo-card ${vencedorSugerido === 'A' ? 'destaque' : ''}`}>
+              {vencedorSugerido === 'A' && <span class="selo-vencedor">Melhor escolha geral</span>}
+              {imgA && (
+                <div class="duelo-img">
+                  <img src={imgA} alt={produtoA.nome} width="260" height="200" loading="eager" />
+                </div>
+              )}
+              <h2>{produtoA.nome}</h2>
+              {produtoA.avaliacao && (
+                <span class="duelo-nota">★ {produtoA.avaliacao.toFixed(1).replace('.', ',')} / 5</span>
+              )}
+              <div class="duelo-links">
+                {produtoA.reviewSlug && <a href={`/reviews/${produtoA.reviewSlug}/`}>Ler review →</a>}
+                {produtoA.slug && <a href={`/produtos/${produtoA.slug}/`}>Ver produto</a>}
+              </div>
+              {temLinksA && (
+                <div class="duelo-botoes">
+                  <BotoesLoja linkMl={produtoA.linkMl} linkShopee={shopeeA} />
+                </div>
+              )}
+            </div>
+
+            <div class="duelo-vs" aria-hidden="true">VS</div>
+
+            <div class={`duelo-card ${vencedorSugerido === 'B' ? 'destaque' : ''}`}>
+              {vencedorSugerido === 'B' && <span class="selo-vencedor">Melhor escolha geral</span>}
+              {imgB && (
+                <div class="duelo-img">
+                  <img src={imgB} alt={produtoB.nome} width="260" height="200" loading="eager" />
+                </div>
+              )}
+              <h2>{produtoB.nome}</h2>
+              {produtoB.avaliacao && (
+                <span class="duelo-nota">★ {produtoB.avaliacao.toFixed(1).replace('.', ',')} / 5</span>
+              )}
+              <div class="duelo-links">
+                {produtoB.reviewSlug && <a href={`/reviews/${produtoB.reviewSlug}/`}>Ler review →</a>}
+                {produtoB.slug && <a href={`/produtos/${produtoB.slug}/`}>Ver produto</a>}
+              </div>
+              {temLinksB && (
+                <div class="duelo-botoes">
+                  <BotoesLoja linkMl={produtoB.linkMl} linkShopee={shopeeB} />
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="container comp-conteudo">
+        <section class="veredito-rapido" aria-labelledby="veredito-titulo">
+          <span class="veredito-selo">Qual vale mais a pena?</span>
+          <h2 id="veredito-titulo">Veredito rápido</h2>
+          <p>{vereditoRapido}</p>
+        </section>
+
+        <section class="tabela-section" aria-labelledby="tabela-titulo">
+          <h2 id="tabela-titulo">Comparação lado a lado</h2>
+          <div class="tabela-wrap">
+            <table class="comp-table">
+              <thead>
+                <tr>
+                  <th>Critério</th>
+                  <th>{produtoA.nome}</th>
+                  <th>{produtoB.nome}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {tabelaComparativa.map((linha: { criterio: string; valorA: string; valorB: string }) => (
+                  <tr>
+                    <th scope="row">{linha.criterio}</th>
+                    <td>{linha.valorA}</td>
+                    <td>{linha.valorB}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="pros-contras-duelo" aria-labelledby="pc-duelo-titulo">
+          <h2 id="pc-duelo-titulo">Pontos fortes e atenção de cada modelo</h2>
+          <div class="pc-duelo-grid">
+            <div class="pc-card">
+              <h3>{produtoA.nome}</h3>
+              {produtoA.pontosFortes?.length > 0 && (
+                <div class="pc-grupo pros">
+                  <strong>Prós</strong>
+                  <ul>{produtoA.pontosFortes.map((p: string) => <li>{p}</li>)}</ul>
+                </div>
+              )}
+              {produtoA.pontosAtencao?.length > 0 && (
+                <div class="pc-grupo contras">
+                  <strong>Pontos de atenção</strong>
+                  <ul>{produtoA.pontosAtencao.map((c: string) => <li>{c}</li>)}</ul>
+                </div>
+              )}
+            </div>
+            <div class="pc-card">
+              <h3>{produtoB.nome}</h3>
+              {produtoB.pontosFortes?.length > 0 && (
+                <div class="pc-grupo pros">
+                  <strong>Prós</strong>
+                  <ul>{produtoB.pontosFortes.map((p: string) => <li>{p}</li>)}</ul>
+                </div>
+              )}
+              {produtoB.pontosAtencao?.length > 0 && (
+                <div class="pc-grupo contras">
+                  <strong>Pontos de atenção</strong>
+                  <ul>{produtoB.pontosAtencao.map((c: string) => <li>{c}</li>)}</ul>
+                </div>
+              )}
+            </div>
+          </div>
+        </section>
+
+        <section class="comp-analise">
+          <Content />
+        </section>
+
+        {guiaCategoria && (
+          <div class="guia-cta-faixa">
+            <div>
+              <strong>Quer ver mais opções?</strong>
+              <p>Confira a lista completa com os melhores achados de {nomeCategoria(categoria)}.</p>
+            </div>
+            <a href={`/guias/${guiaCategoria.slug}/`} class="guia-cta-btn">Ver guia da categoria →</a>
+          </div>
+        )}
+
+        <p class="aviso-transparencia">
+          Links de afiliados: podemos receber uma comissão se você comprar pela Shopee ou Mercado Livre através dos botões acima, sem custo extra para você.
+        </p>
+      </div>
+    </article>
+
+    <ContinueExplorando
+      categoriaAtual={categoria}
+      reviews={reviewsRelacionados}
+      subtitulo={`Continue explorando reviews e ofertas de ${nomeCategoria(categoria)}.`}
+    />
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .breadcrumb {
+    padding: var(--space-4) 0;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .breadcrumb a {
+    color: var(--color-text-muted);
+  }
+
+  .comp-hero {
+    padding: var(--space-10) 0 var(--space-8);
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .comp-meta-topo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+
+  .badge-categoria {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #c2410c;
+    font-size: 0.8125rem;
+    font-weight: 700;
+  }
+
+  .comp-data {
+    font-size: 0.8125rem;
+    color: var(--color-text-light);
+  }
+
+  .comp-hero h1 {
+    margin-bottom: var(--space-3);
+  }
+
+  .comp-lead {
+    color: var(--color-text-muted);
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    max-width: 780px;
+    margin-bottom: var(--space-6);
+  }
+
+  .duelo-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+    align-items: stretch;
+  }
+
+  .duelo-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .duelo-card.destaque {
+    border-color: var(--color-success);
+    box-shadow: 0 0 0 2px rgb(5 150 105 / 0.12);
+  }
+
+  .selo-vencedor {
+    align-self: flex-start;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #047857;
+    background: #dcfce7;
+    border: 1px solid #86efac;
+    padding: 0.2rem 0.625rem;
+    border-radius: var(--radius-full);
+  }
+
+  .duelo-img {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-3);
+  }
+
+  .duelo-img img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    margin: 0 auto;
+  }
+
+  .duelo-card h2 {
+    font-size: 1.1875rem;
+    line-height: 1.35;
+  }
+
+  .duelo-nota {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #b45309;
+  }
+
+  .duelo-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  .duelo-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: auto;
+  }
+
+  .duelo-vs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin: 0 auto;
+    border-radius: var(--radius-full);
+    background: var(--color-primary);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1rem;
+  }
+
+  .comp-conteudo {
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-12);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  .veredito-rapido {
+    background: #f0fdf4;
+    border: 1px solid #a7f3d0;
+    border-left: 4px solid var(--color-success);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+  }
+
+  .veredito-selo {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #047857;
+    margin-bottom: var(--space-2);
+  }
+
+  .veredito-rapido h2 {
+    margin-bottom: var(--space-2);
+    font-size: 1.375rem;
+  }
+
+  .veredito-rapido p {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+  }
+
+  .tabela-section h2,
+  .pros-contras-duelo h2 {
+    margin-bottom: var(--space-4);
+    font-size: clamp(1.375rem, 2.5vw, 1.75rem);
+  }
+
+  .tabela-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    background: var(--color-card);
+  }
+
+  .comp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+  }
+
+  .comp-table th,
+  .comp-table td {
+    padding: var(--space-4);
+    border-bottom: 1px solid var(--color-border);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .comp-table thead th {
+    background: var(--color-bg);
+    font-weight: 700;
+    color: var(--color-text);
+  }
+
+  .comp-table tbody th {
+    font-weight: 600;
+    color: var(--color-text-muted);
+    width: 22%;
+    min-width: 140px;
+  }
+
+  .comp-table tbody tr:last-child th,
+  .comp-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .pc-duelo-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+
+  .pc-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .pc-card h3 {
+    font-size: 1.125rem;
+    padding-bottom: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .pc-grupo strong {
+    display: block;
+    margin-bottom: var(--space-2);
+    font-size: 0.875rem;
+  }
+
+  .pc-grupo.pros strong {
+    color: #15803d;
+  }
+
+  .pc-grupo.contras strong {
+    color: #b91c1c;
+  }
+
+  .pc-grupo ul {
+    padding-left: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    font-size: 0.9375rem;
+    color: var(--color-text-muted);
+  }
+
+  .comp-analise {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    line-height: 1.75;
+  }
+
+  .comp-analise :global(h2) {
+    font-size: 1.25rem;
+    margin: var(--space-4) 0 var(--space-2);
+  }
+
+  .comp-analise :global(h2:first-child) {
+    margin-top: 0;
+  }
+
+  .comp-analise :global(p) {
+    margin-bottom: var(--space-3);
+    color: var(--color-text-muted);
+  }
+
+  .comp-analise :global(p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .guia-cta-faixa {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: var(--radius-xl);
+    padding: var(--space-5) var(--space-6);
+  }
+
+  .guia-cta-faixa p {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    margin-top: 0.25rem;
+  }
+
+  .guia-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.625rem 1.25rem;
+    border-radius: var(--radius-md);
+    background: var(--color-primary);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9375rem;
+  }
+
+  .guia-cta-btn:hover {
+    background: var(--color-primary-hover);
+    color: #fff;
+  }
+
+  .aviso-transparencia {
+    font-size: 0.8125rem;
+    color: var(--color-text-light);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+  }
+
+  @media (min-width: 768px) {
+    .duelo-grid {
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: stretch;
+    }
+
+    .duelo-vs {
+      align-self: center;
+    }
+
+    .pc-duelo-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>
