@@ -57,3 +57,5 @@
 - 2026-12-25: Padronizado o topo compacto (`.page-hero`) em todas as páginas do menu (`/guias/`, `/comparativos/`, `/reviews/`, `/cupons/`, `/categorias/`, `/categorias/[slug]/` e `/sobre/`), e barra `ShareButtons` posicionada mais acima nas listagens e detalhes.
 - 2026-12-25: Adicionada a barra `ShareButtons` no topo de `/reviews/` e alinhamento dos filtros no mesmo layout de `/guias/` e `/comparativos/`.
 - 2026-12-25: Página `/sobre/` atualizada com os textos atuais dos botões de afiliado, política real de preços direto na loja (sem valores fixos nos textos), menção a guias automáticos/comparativos/rodízio da vitrine e lista dinâmica das 10 categorias com links.
+
+- 2026-12-25: Publicação dos 10 novos produtos e 10 reviews completos do lote `2026-12-25_16-37-25` (links afiliados Shopee, datas de lançamento atualizadas e imagens otimizadas).
