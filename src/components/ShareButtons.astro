@@ -1,0 +1,347 @@
+---
+import { siteConfig } from '../data/site';
+
+interface Props {
+  titulo?: string;
+  url?: string;
+  rotulo?: string;
+}
+
+const {
+  titulo,
+  url,
+  rotulo = 'Compartilhar:',
+} = Astro.props;
+
+const tituloFinal = (titulo || siteConfig.nome).trim();
+const urlBase = (url || `${siteConfig.url}${Astro.url.pathname}`).trim();
+const urlFinal = /^https?:\/\//i.test(urlBase)
+  ? urlBase
+  : `${siteConfig.url}${urlBase.startsWith('/') ? '' : '/'}${urlBase}`;
+
+const textoPadrao = `Olha esse achado no Guiadodesconto: ${tituloFinal} - ${urlFinal}`;
+const textoSemUrl = `Olha esse achado no Guiadodesconto: ${tituloFinal}`;
+
+const whatsappHref = `https://wa.me/?text=${encodeURIComponent(textoPadrao)}`;
+const telegramHref = `https://t.me/share/url?url=${encodeURIComponent(urlFinal)}&text=${encodeURIComponent(textoSemUrl)}`;
+const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(urlFinal)}`;
+const xHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(textoSemUrl)}&url=${encodeURIComponent(urlFinal)}`;
+---
+
+<div
+  class="share-bar"
+  data-share-root
+  data-share-has-title={titulo ? 'true' : 'false'}
+  data-share-has-url={url ? 'true' : 'false'}
+>
+  <span class="share-label">{rotulo}</span>
+
+  <div class="share-actions" role="group" aria-label="Opções de compartilhamento">
+    <a
+      href={whatsappHref}
+      class="share-item share-whatsapp"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Compartilhar no WhatsApp"
+      data-share-network="whatsapp"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.369-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+
+    <button
+      type="button"
+      class="share-item share-copy"
+      data-share-copy={urlFinal}
+      aria-label="Copiar link desta página"
+    >
+      <svg class="share-icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+      </svg>
+      <svg class="share-icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="20 6 9 17 4 12" />
+      </svg>
+      <span class="share-copy-label">Copiar link</span>
+    </button>
+
+    <a
+      href={telegramHref}
+      class="share-item share-telegram"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Compartilhar no Telegram"
+      data-share-network="telegram"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M21.944 4.33a1.2 1.2 0 0 0-1.6-.22L2.62 11.12a1.15 1.15 0 0 0 .12 2.15l4.47 1.48 1.72 5.41a1.05 1.05 0 0 0 1.72.44l2.53-2.36 4.74 3.49a1.2 1.2 0 0 0 1.88-.73l2.9-15.46a1.2 1.2 0 0 0-.756-1.21zM9.74 14.37l-.34 3.55-1.14-3.59 9.57-6.06-8.09 6.1z"/>
+      </svg>
+      <span>Telegram</span>
+    </a>
+
+    <a
+      href={facebookHref}
+      class="share-item share-facebook"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Compartilhar no Facebook"
+      data-share-network="facebook"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M13.5 22v-8.5h2.85l.43-3.32H13.5V8.06c0-.96.27-1.62 1.65-1.62h1.76V3.47A23.7 23.7 0 0 0 14.34 3.3c-2.55 0-4.3 1.56-4.3 4.42v2.46H7.15v3.32h2.89V22h3.46z"/>
+      </svg>
+      <span>Facebook</span>
+    </a>
+
+    <a
+      href={xHref}
+      class="share-item share-x"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Compartilhar no X (Twitter)"
+      data-share-network="x"
+    >
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/>
+      </svg>
+      <span>X</span>
+    </a>
+  </div>
+
+  <span class="sr-only" role="status" aria-live="polite" data-share-status></span>
+</div>
+
+<script>
+  const win = window as Window & { __gdShareInit?: boolean };
+  if (!win.__gdShareInit) {
+    win.__gdShareInit = true;
+
+    const atualizarLinksDinamicos = () => {
+      document.querySelectorAll<HTMLElement>('[data-share-root]').forEach((root) => {
+        const temTitulo = root.dataset.shareHasTitle === 'true';
+        const temUrl = root.dataset.shareHasUrl === 'true';
+        if (temTitulo && temUrl) return;
+
+        const tituloAtual = document.title;
+        const urlAtual = window.location.href;
+        const textoPadrao = `Olha esse achado no Guiadodesconto: ${tituloAtual} - ${urlAtual}`;
+        const textoSemUrl = `Olha esse achado no Guiadodesconto: ${tituloAtual}`;
+
+        const wa = root.querySelector<HTMLAnchorElement>('[data-share-network="whatsapp"]');
+        const tg = root.querySelector<HTMLAnchorElement>('[data-share-network="telegram"]');
+        const fb = root.querySelector<HTMLAnchorElement>('[data-share-network="facebook"]');
+        const tw = root.querySelector<HTMLAnchorElement>('[data-share-network="x"]');
+        const cp = root.querySelector<HTMLButtonElement>('[data-share-copy]');
+
+        if (wa) wa.href = `https://wa.me/?text=${encodeURIComponent(textoPadrao)}`;
+        if (tg) tg.href = `https://t.me/share/url?url=${encodeURIComponent(urlAtual)}&text=${encodeURIComponent(textoSemUrl)}`;
+        if (fb) fb.href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(urlAtual)}`;
+        if (tw) tw.href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(textoSemUrl)}&url=${encodeURIComponent(urlAtual)}`;
+        if (cp && !temUrl) cp.dataset.shareCopy = urlAtual;
+      });
+    };
+
+    const copiarTexto = async (texto: string): Promise<boolean> => {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(texto);
+          return true;
+        }
+      } catch {
+        // Fallback abaixo
+      }
+
+      try {
+        const campo = document.createElement('textarea');
+        campo.value = texto;
+        campo.setAttribute('readonly', '');
+        campo.style.position = 'fixed';
+        campo.style.opacity = '0';
+        campo.style.pointerEvents = 'none';
+        document.body.appendChild(campo);
+        campo.select();
+        const ok = document.execCommand('copy');
+        campo.remove();
+        return ok;
+      } catch {
+        return false;
+      }
+    };
+
+    document.addEventListener('click', async (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const btn = target.closest<HTMLButtonElement>('[data-share-copy]');
+      if (!btn) return;
+
+      const url = btn.dataset.shareCopy || window.location.href;
+      const ok = await copiarTexto(url);
+      if (!ok) return;
+
+      const label = btn.querySelector<HTMLElement>('.share-copy-label');
+      const status = btn.closest('[data-share-root]')?.querySelector<HTMLElement>('[data-share-status]');
+      const original = btn.dataset.originalLabel || label?.textContent || 'Copiar link';
+      btn.dataset.originalLabel = original;
+
+      btn.classList.add('is-copied');
+      if (label) label.textContent = 'Link copiado!';
+      if (status) status.textContent = 'Link copiado!';
+
+      const timerId = Number(btn.dataset.timerId || '0');
+      if (timerId) window.clearTimeout(timerId);
+      const novoTimer = window.setTimeout(() => {
+        btn.classList.remove('is-copied');
+        if (label) label.textContent = original;
+        if (status) status.textContent = '';
+      }, 2200);
+      btn.dataset.timerId = String(novoTimer);
+    });
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', atualizarLinksDinamicos, { once: true });
+    } else {
+      atualizarLinksDinamicos();
+    }
+  }
+</script>
+
+<style>
+  .share-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-4) var(--space-5);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .share-label {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--color-text);
+    white-space: nowrap;
+  }
+
+  .share-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    flex: 1 1 auto;
+  }
+
+  .share-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 40px;
+    padding: 0.45rem 0.8rem;
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--color-border);
+    background: var(--color-bg);
+    color: var(--color-text);
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    white-space: nowrap;
+  }
+
+  .share-item:hover {
+    transform: translateY(-1px);
+  }
+
+  .share-item:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  .share-item svg {
+    flex-shrink: 0;
+  }
+
+  .share-whatsapp {
+    background: #f0fdf4;
+    border-color: #86efac;
+    color: #15803d;
+  }
+
+  .share-whatsapp:hover {
+    background: #dcfce7;
+    border-color: #22c55e;
+    color: #166534;
+  }
+
+  .share-copy:hover {
+    background: #fff7ed;
+    border-color: #fdba74;
+    color: var(--color-primary);
+  }
+
+  .share-icon-check {
+    display: none;
+  }
+
+  .share-copy.is-copied {
+    background: #ecfdf5;
+    border-color: var(--color-success);
+    color: #047857;
+  }
+
+  .share-copy.is-copied .share-icon-copy {
+    display: none;
+  }
+
+  .share-copy.is-copied .share-icon-check {
+    display: block;
+  }
+
+  .share-telegram:hover {
+    background: #f0f9ff;
+    border-color: #7dd3fc;
+    color: #0369a1;
+  }
+
+  .share-facebook:hover {
+    background: #eff6ff;
+    border-color: #93c5fd;
+    color: #1d4ed8;
+  }
+
+  .share-x:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+    color: #0f172a;
+  }
+
+  @media (max-width: 640px) {
+    .share-bar {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: var(--space-4);
+    }
+
+    .share-actions {
+      width: 100%;
+    }
+
+    .share-item {
+      flex: 1 1 calc(50% - var(--space-2));
+      min-height: 42px;
+      padding: 0.5rem 0.65rem;
+    }
+
+    .share-whatsapp {
+      flex: 1 1 100%;
+    }
+  }
+</style>

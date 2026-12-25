@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import SectionHeader from '../../components/SectionHeader.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
 import { categoriasDetalhes, nomeCategoria } from '../../data/site';
 
@@ -69,6 +70,14 @@ const iconeCategoria = (id: string) =>
             <a href="/reviews/" class="guia-cta">Ver todos os Reviews →</a>
           </div>
         )}
+
+        <div class="guias-share-wrap">
+          <ShareButtons
+            titulo="Guias: Melhores por Categoria"
+            url="/guias/"
+            rotulo="Compartilhar esta página:"
+          />
+        </div>
       </div>
     </section>
   </main>
@@ -222,5 +231,9 @@ const iconeCategoria = (id: string) =>
     flex-direction: column;
     align-items: center;
     gap: var(--space-4);
+  }
+
+  .guias-share-wrap {
+    margin-top: var(--space-8);
   }
 </style>

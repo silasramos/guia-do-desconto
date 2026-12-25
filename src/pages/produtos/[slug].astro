@@ -9,6 +9,7 @@ import BarraCompraMobile from '../../components/BarraCompraMobile.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import CupomBadge from '../../components/CupomBadge.astro';
 import LightboxImagem from '../../components/LightboxImagem.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado, nomeCategoria, linkAfiliadoValido, encontrarReviewDoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
 import { obterMelhorCupom } from '../../utils/cupons';
@@ -196,6 +197,14 @@ const outrosReviews = todosReviews
               <p>Ao clicar em um botão de loja, você será direcionado ao site do Mercado Livre ou da Shopee. O Guia dos Descontos pode receber uma comissão — sem custo adicional para você.</p>
             </div>
           </div>
+        </div>
+
+        <div class="produto-share-wrap">
+          <ShareButtons
+            titulo={title}
+            url={`${site}/produtos/${produto.slug}/`}
+            rotulo="Compartilhe este achado:"
+          />
         </div>
       </div>
     </article>
@@ -493,6 +502,10 @@ const outrosReviews = todosReviews
 
   .produto-transparencia p {
     margin: 0;
+  }
+
+  .produto-share-wrap {
+    margin-top: var(--space-8);
   }
 
   @media (min-width: 900px) {

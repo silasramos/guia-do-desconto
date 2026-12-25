@@ -5,6 +5,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import BotoesLoja from '../../components/BotoesLoja.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado, nomeCategoria, linkAfiliadoValido, normalizarLinkShopee, siteConfig } from '../../data/site';
 
@@ -257,6 +258,12 @@ const site = siteConfig.url;
             <a href={`/guias/${guiaCategoria.slug}/`} class="guia-cta-btn">Ver guia da categoria →</a>
           </div>
         )}
+
+        <ShareButtons
+          titulo={title}
+          url={`${site}/comparativos/${comp.slug}/`}
+          rotulo="Compartilhe este comparativo:"
+        />
 
         <p class="aviso-transparencia">
           Links de afiliados: podemos receber uma comissão se você comprar pela Shopee ou Mercado Livre através dos botões acima, sem custo extra para você.

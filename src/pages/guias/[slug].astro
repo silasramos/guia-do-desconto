@@ -5,6 +5,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import BotoesLoja from '../../components/BotoesLoja.astro';
 import ContinueExplorando from '../../components/ContinueExplorando.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado, nomeCategoria, linkAfiliadoValido, normalizarLinkShopee, siteConfig } from '../../data/site';
 
@@ -240,6 +241,12 @@ const ogImage = itensComImagem
             </div>
           </section>
         )}
+
+        <ShareButtons
+          titulo={title}
+          url={`${site}/guias/${guia.slug}/`}
+          rotulo="Compartilhe este guia:"
+        />
 
         <p class="aviso-transparencia">
           Este guia contém links de afiliados. Se você comprar por eles, o Guia dos Descontos pode receber uma comissão sem custo adicional para você. Preços e estoque podem variar nas lojas.

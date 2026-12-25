@@ -4,6 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import SectionHeader from '../../components/SectionHeader.astro';
 import CategoriaFilter from '../../components/CategoriaFilter.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
 import { nomeCategoria } from '../../data/site';
 
@@ -78,6 +79,14 @@ comparativos.sort((a, b) => (b.data.atualizadoEm || '').localeCompare(a.data.atu
             <a href="/reviews/" class="comp-cta">Ver todos os Reviews →</a>
           </div>
         )}
+
+        <div class="comps-share-wrap">
+          <ShareButtons
+            titulo="Comparativos Lado a Lado"
+            url="/comparativos/"
+            rotulo="Compartilhar esta página:"
+          />
+        </div>
       </div>
     </section>
   </main>
@@ -254,5 +263,9 @@ comparativos.sort((a, b) => (b.data.atualizadoEm || '').localeCompare(a.data.atu
     flex-direction: column;
     align-items: center;
     gap: var(--space-4);
+  }
+
+  .comps-share-wrap {
+    margin-top: var(--space-8);
   }
 </style>
