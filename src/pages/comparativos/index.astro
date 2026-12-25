@@ -1,4 +1,5 @@
 ---
+import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
@@ -8,14 +9,47 @@ import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
 import { nomeCategoria } from '../../data/site';
 
-let comparativos: any[] = [];
+let comparativosRaw: any[] = [];
 try {
-  comparativos = await getCollection('comparativos');
+  comparativosRaw = await getCollection('comparativos');
 } catch {
-  comparativos = [];
+  comparativosRaw = [];
 }
 
-comparativos.sort((a, b) => (b.data.atualizadoEm || '').localeCompare(a.data.atualizadoEm || ''));
+comparativosRaw.sort((a, b) => (b.data.atualizadoEm || '').localeCompare(a.data.atualizadoEm || ''));
+
+const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/reviews/*', { eager: true });
+const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
+const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
+
+const resolveImagemMeta = (caminho?: string): ImageMetadata | undefined => {
+  if (!caminho || caminho.includes('[[')) return undefined;
+  const nomeArquivo = caminho.split('/').pop()?.split('\\').pop();
+  if (!nomeArquivo) return undefined;
+  const chave = Object.keys(allImageFiles).find((k) => k.endsWith(`/${nomeArquivo}`));
+  return chave ? allImageFiles[chave]?.default : undefined;
+};
+
+const otimizarWebp = async (caminho?: string, maxWidth = 280): Promise<string | undefined> => {
+  const meta = resolveImagemMeta(caminho);
+  if (!meta) return undefined;
+  if (meta.format === 'svg') return meta.src;
+  const opt = await getImage({
+    src: meta,
+    width: Math.min(meta.width, maxWidth),
+    format: 'webp',
+    quality: 80,
+  });
+  return opt.src;
+};
+
+const comparativos = await Promise.all(
+  comparativosRaw.map(async (comp) => ({
+    ...comp,
+    imgA: await otimizarWebp(comp.data.produtoA.imagem, 280),
+    imgB: await otimizarWebp(comp.data.produtoB.imagem, 280),
+  }))
+);
 ---
 
 <BaseLayout
@@ -56,6 +90,29 @@ comparativos.sort((a, b) => (b.data.atualizadoEm || '').localeCompare(a.data.atu
                     <span class="badge-categoria">{nomeCategoria(comp.data.categoria)}</span>
                     <span class="comp-data">{comp.data.atualizadoEm}</span>
                   </div>
+                  {(comp.imgA || comp.imgB) && (
+                    <a
+                      href={`/comparativos/${comp.slug}/`}
+                      class="comp-thumbs"
+                      aria-label={`Ver comparativo entre ${comp.data.produtoA.nome} e ${comp.data.produtoB.nome}`}
+                    >
+                      <div class="comp-thumb-box">
+                        {comp.imgA ? (
+                          <img src={comp.imgA} alt={comp.data.produtoA.nome} width="160" height="110" loading="lazy" />
+                        ) : (
+                          <span class="comp-thumb-fallback">{comp.data.produtoA.nome.split(' ')[0]}</span>
+                        )}
+                      </div>
+                      <span class="comp-thumbs-vs" aria-hidden="true">VS</span>
+                      <div class="comp-thumb-box">
+                        {comp.imgB ? (
+                          <img src={comp.imgB} alt={comp.data.produtoB.nome} width="160" height="110" loading="lazy" />
+                        ) : (
+                          <span class="comp-thumb-fallback">{comp.data.produtoB.nome.split(' ')[0]}</span>
+                        )}
+                      </div>
+                    </a>
+                  )}
                   <h2>
                     <a href={`/comparativos/${comp.slug}/`}>{comp.data.title}</a>
                   </h2>
@@ -184,6 +241,59 @@ comparativos.sort((a, b) => (b.data.atualizadoEm || '').localeCompare(a.data.atu
   .comp-card h2 {
     font-size: 1.1875rem;
     line-height: 1.35;
+  }
+
+  .comp-thumbs {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-2);
+    text-decoration: none;
+  }
+
+  .comp-thumb-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 118px;
+    padding: 0.5rem;
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+  }
+
+  .comp-thumb-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+  }
+
+  .comp-card:hover .comp-thumb-box img {
+    transform: scale(1.05);
+  }
+
+  .comp-thumb-fallback {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--color-text-light);
+    text-align: center;
+  }
+
+  .comp-thumbs-vs {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-full);
+    background: var(--color-primary);
+    color: #ffffff;
+    font-size: 0.6875rem;
+    font-weight: 800;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-sm);
   }
 
   .comp-card h2 a {
