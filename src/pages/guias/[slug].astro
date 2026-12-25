@@ -8,6 +8,7 @@ import ContinueExplorando from '../../components/ContinueExplorando.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
 import { itemPublicado, nomeCategoria, linkAfiliadoValido, normalizarLinkShopee, siteConfig } from '../../data/site';
+import { montarGuiaAutomatico } from '../../utils/guias';
 
 export async function getStaticPaths() {
   let guias: any[] = [];
@@ -26,8 +27,17 @@ interface Props {
   guia: any;
 }
 const { guia } = Astro.props;
-const { Content } = await guia.render();
-const { title, description, categoria, atualizadoEm, itens } = guia.data;
+const { categoria } = guia.data;
+
+const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicado(data));
+const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+const {
+  itens,
+  totalCatalogo,
+  titulo: title,
+  descricao: description,
+} = montarGuiaAutomatico(categoria, todosProdutos, todosReviews);
+const nomeCat = nomeCategoria(categoria);
 
 const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/reviews/*', { eager: true });
 const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
@@ -66,7 +76,6 @@ const comparativosCategoria = todosComparativos
   .filter((c) => c.data.categoria === categoria)
   .slice(0, 4);
 
-const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
 const reviewsCategoria = todosReviews
   .filter((r) => r.data.categoria === categoria)
   .slice(0, 3);
@@ -126,8 +135,8 @@ const ogImage = itensComImagem
       <section class="guia-hero">
         <div class="container">
           <div class="guia-meta-topo">
-            <a href={`/categorias/${categoria}/`} class="badge-categoria">{nomeCategoria(categoria)}</a>
-            <span class="guia-data">Atualizado em {atualizadoEm}</span>
+            <a href={`/categorias/${categoria}/`} class="badge-categoria">{nomeCat}</a>
+            <span class="guia-auto-selo">✓ Lista atualizada automaticamente</span>
           </div>
           <h1>{title}</h1>
           <p class="guia-lead">{description}</p>
@@ -136,11 +145,25 @@ const ogImage = itensComImagem
 
       <div class="container guia-conteudo">
         <section class="guia-intro-corpo">
-          <Content />
+          <p>
+            Reunimos nesta lista {itens.length === 1 ? (
+              <strong>o melhor achado de {nomeCat}</strong>
+            ) : (
+              <strong>os {itens.length} melhores achados de {nomeCat}</strong>
+            )}{' '}
+            já catalogados no Guia dos Descontos (entre {totalCatalogo}{' '}
+            {totalCatalogo === 1 ? 'produto publicado' : 'produtos publicados'} na categoria).
+            A seleção é atualizada automaticamente priorizando análise completa, melhores avaliações e disponibilidade na Shopee e/ou Mercado Livre.
+          </p>
+          <p>Confira abaixo os prós e pontos de atenção de cada produto antes de clicar para ler o review completo ou ver a oferta atualizada.</p>
         </section>
 
         <section class="lista-achados" aria-labelledby="achados-titulo">
-          <h2 id="achados-titulo">Os {itens.length} melhores achados em {nomeCategoria(categoria)}</h2>
+          <h2 id="achados-titulo">
+            {itens.length === 1
+              ? `O melhor achado em ${nomeCat}`
+              : `Os ${itens.length} melhores achados em ${nomeCat}`}
+          </h2>
           <div class="achados-stack">
             {itensComImagem.map((item: any, index: number) => {
               const imgUrl = item.imagemWebp;
@@ -291,9 +314,16 @@ const ogImage = itensComImagem
     font-weight: 700;
   }
 
-  .guia-data {
-    font-size: 0.8125rem;
-    color: var(--color-text-light);
+  .guia-auto-selo {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.7rem;
+    border-radius: var(--radius-full);
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+    font-size: 0.75rem;
+    font-weight: 700;
   }
 
   .guia-hero h1 {

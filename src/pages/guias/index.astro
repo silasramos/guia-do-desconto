@@ -5,16 +5,32 @@ import Footer from '../../components/Footer.astro';
 import SectionHeader from '../../components/SectionHeader.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
-import { categoriasDetalhes, nomeCategoria } from '../../data/site';
+import { categoriasDetalhes, itemPublicado, nomeCategoria } from '../../data/site';
+import { montarGuiaAutomatico } from '../../utils/guias';
 
-let guias: any[] = [];
+let guiasRaw: any[] = [];
 try {
-  guias = await getCollection('guias');
+  guiasRaw = await getCollection('guias');
 } catch {
-  guias = [];
+  guiasRaw = [];
 }
 
-guias.sort((a, b) => (b.data.totalProdutos || 0) - (a.data.totalProdutos || 0));
+const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicado(data));
+const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+
+const guias = guiasRaw
+  .map((guia) => {
+    const auto = montarGuiaAutomatico(guia.data.categoria, todosProdutos, todosReviews);
+    return {
+      slug: guia.slug,
+      categoria: guia.data.categoria,
+      titulo: auto.titulo,
+      descricao: auto.descricao,
+      qtdSelecionados: auto.itens.length,
+      totalCatalogo: auto.totalCatalogo,
+    };
+  })
+  .sort((a, b) => b.totalCatalogo - a.totalCatalogo || a.titulo.localeCompare(b.titulo, 'pt-BR'));
 
 const iconeCategoria = (id: string) =>
   categoriasDetalhes.find((c) => c.id === id)?.icone || '📌';
@@ -47,16 +63,22 @@ const iconeCategoria = (id: string) =>
             {guias.map((guia) => (
               <article class="guia-card">
                 <div class="guia-card-topo">
-                  <span class="guia-icone" aria-hidden="true">{iconeCategoria(guia.data.categoria)}</span>
-                  <span class="badge-categoria">{nomeCategoria(guia.data.categoria)}</span>
+                  <span class="guia-icone" aria-hidden="true">{iconeCategoria(guia.categoria)}</span>
+                  <span class="badge-categoria">{nomeCategoria(guia.categoria)}</span>
                 </div>
                 <h2>
-                  <a href={`/guias/${guia.slug}/`}>{guia.data.title}</a>
+                  <a href={`/guias/${guia.slug}/`}>{guia.titulo}</a>
                 </h2>
-                <p class="guia-desc">{guia.data.description}</p>
+                <p class="guia-desc">{guia.descricao}</p>
                 <div class="guia-meta">
-                  <span>{guia.data.itens.length} achados selecionados</span>
-                  <span>Atualizado em {guia.data.atualizadoEm}</span>
+                  <span>
+                    {guia.qtdSelecionados}{' '}
+                    {guia.qtdSelecionados === 1 ? 'achado selecionado' : 'achados selecionados'}
+                  </span>
+                  <span>
+                    de {guia.totalCatalogo}{' '}
+                    {guia.totalCatalogo === 1 ? 'produto' : 'produtos'}
+                  </span>
                 </div>
                 <a href={`/guias/${guia.slug}/`} class="guia-cta">
                   Ver lista completa →
