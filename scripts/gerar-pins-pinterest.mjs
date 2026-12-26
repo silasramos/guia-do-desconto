@@ -405,11 +405,11 @@ function mapearPastaPinterest(produto) {
   }
   if (
     cat === 'pets' ||
-    /(comedouro|bebedouro pet|fonte pet|fonte bebedouro|fonte para gato|fonte para cachorro|cama pet|maquina de tosa|arranhador|caminha|casinha|caixa de areia|caixa transporte pet|aparador de pelos)/.test(
+    /(comedouro|bebedouro pet|fonte pet|fonte bebedouro|fonte para gato|fonte para cachorro|cama pet|maquina de tosa|arranhador|caminha|casinha pet|casinha para cachorro|casinha para gato|casinha cachorro|casinha gato|caixa de areia|caixa transporte pet|aparador de pelos pet)/.test(
       textoNorm
     ) ||
     (/\b(pet|pets|gato|gatos|cachorro|caes)\b/.test(textoNorm) &&
-      /(cama|fonte|tosa)/.test(textoNorm))
+      /(cama|fonte|tosa|casinha|aparador de pelos)/.test(textoNorm))
   ) {
     return 'Achadinhos para Pets';
   }
