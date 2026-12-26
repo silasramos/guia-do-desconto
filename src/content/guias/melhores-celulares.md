@@ -1,17 +1,39 @@
 ---
-title: "Melhores Achados de Celulares: Top 3 Custo-Benefício"
-description: "Seleção com os 3 melhores produtos de Celulares (smartphones 5G e aparelhos com bom custo-benefício) já analisados no Guia dos Descontos, com resumo de prós, contras e links diretos."
+title: "Melhores Celulares — Shopee e Mercado Livre"
+description: "Top 7 achados de Celulares, atualizados automaticamente."
 categoria: "celulares"
-atualizadoEm: "2026-12-25"
-totalProdutos: 3
+atualizadoEm: "2026-12-26"
+totalProdutos: 21
 produtosSlugs:
   - "smartphone-samsung-galaxy-a17-5g-128gb"
   - "smartphone-motorola-moto-g37-5g-128gb"
-  - "smartphone-motorola-moto-g86-5g-256gb"
+  - "smartphone-samsung-galaxy-a57-5g-256gb"
+  - "smartphone-realme-c85-pro-4g-256gb-7000mah"
+  - "smartphone-realme-c100x-256gb-8000mah"
+  - "smartphone-motorola-moto-g06-4g-128gb"
+  - "smartphone-infinix-smart-10-4g-128gb"
 catalogoSlugs:
+  - "apple-iphone-15-256gb-preto-seminovo-trocafy"
+  - "apple-iphone-16e-6-1-48mp-5g"
+  - "apple-iphone-17-256gb-512gb-magalu"
+  - "apple-iphone-17-512gb-preto-mobcom"
+  - "samsung-galaxy-s24-ultra-256gb-seminovo-trocafy"
+  - "samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy"
+  - "smartphone-honor-x7d-256gb-snapdragon-6500mah"
+  - "smartphone-infinix-smart-10-4g-128gb"
+  - "smartphone-infinix-smart-20-4g-128gb"
+  - "smartphone-moto-g47-5g-256gb"
+  - "smartphone-motorola-moto-g06-4g-128gb"
   - "smartphone-motorola-moto-g37-5g-128gb"
+  - "smartphone-motorola-moto-g67-5g-128gb"
   - "smartphone-motorola-moto-g86-5g-256gb"
+  - "smartphone-motorola-moto-g86-5g-512gb"
+  - "smartphone-realme-c100x-256gb-8000mah"
+  - "smartphone-realme-c71-4g-120hz-6300mah"
+  - "smartphone-realme-c85-5g-256gb-7000mah"
+  - "smartphone-realme-c85-pro-4g-256gb-7000mah"
   - "smartphone-samsung-galaxy-a17-5g-128gb"
+  - "smartphone-samsung-galaxy-a57-5g-256gb"
 itens:
   - titulo: "Smartphone Samsung Galaxy A17 5G 128GB 4GB RAM"
     produtoSlug: "smartphone-samsung-galaxy-a17-5g-128gb"
@@ -45,40 +67,103 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/12sNSmU"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.829012010.48219793286&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
-  - titulo: "Smartphone Motorola Moto G86 5G 256GB Tela pOLED Câmera 50MP IP69"
-    produtoSlug: "smartphone-motorola-moto-g86-5g-256gb"
-    resumo: "O Motorola Moto G86 5G (256GB) vale a pena para quem procura um intermediário avançado com tela pOLED brilhante, câmera Sony LYTIA de 50MP, proteção IP68/IP69 e bastante espaço interno comprado em loja oficial."
+  - titulo: "Samsung Galaxy A57 5G 256GB 8GB RAM Câmera 50MP IP68"
+    produtoSlug: "smartphone-samsung-galaxy-a57-5g-256gb"
+    resumo: "O Samsung Galaxy A57 5G reúne tela Super AMOLED 6,7\" 120 Hz, Exynos 1680, 256 GB, câmera tripla 50 MP com OIS, IP68 e até 6 atualizações de Android."
     pros:
-      - "Tela pOLED Super HD de 6,7\" (120 Hz, HDR10+, até 4500 nits) com Gorilla Glass 7i."
-      - "8GB de RAM, 256GB internos (expansível até 1 TB) e chip Dimensity 7300 com Android 15."
-      - "Resistência reforçada com certificações IP68, IP69 e padrão militar MIL-STD 810H."
+      - "Tela Super AMOLED de 6,7\" a 120 Hz, câmera tripla de até 50 MP com estabilização óptica (OIS) e vídeo HDR na frontal de 12 MP."
+      - "Promessa de longevidade: até 6 atualizações de Android e segurança, além de proteção IP68 contra água."
+      - "Bateria de 5.000 mAh com carregamento rápido de até 45W, NFC, leitor digital na tela e recursos de IA."
     contras:
-      - "Preço mais elevado, exigindo comparar se você realmente precisa de IP69."
-      - "Não possui Rádio FM integrado, segundo a ficha técnica oficial."
-    reviewSlug: "smartphone-motorola-moto-g86-5g-256gb"
-    imagem: "@/assets/produtos/smartphone-motorola-moto-g86-5g-256gb.jpg"
+      - "O anúncio não detalha as resoluções exatas das câmeras auxiliares nem se o carregador de 45W vem na caixa."
+      - "Posicionamento de preço elevado dentro da linha intermediária — exige comparar com topos de linha em promoção."
+    reviewSlug: "smartphone-samsung-galaxy-a57-5g-256gb"
+    imagem: "@/assets/produtos/smartphone-samsung-galaxy-a57-5g-256gb.jpg"
     loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/17pmePT"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1083800536.58256288690&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/31faLuF"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1537142489.58258888968&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+  - titulo: "Realme C85 Pro 4G 256GB 8GB RAM Tela AMOLED 7.000 mAh"
+    produtoSlug: "smartphone-realme-c85-pro-4g-256gb-7000mah"
+    resumo: "O Realme C85 Pro 4G reúne tela AMOLED 6,8\" 120 Hz, Snapdragon 685, 256 GB/8 GB, NFC, carregador de 45W e enorme bateria de 7.000 mAh em 8,1 mm."
+    pros:
+      - "Combinação rara: tela AMOLED de 6,8\" (Full HD+, 120 Hz) com bateria gigante de 7.000 mAh em corpo fino de 8,1 mm."
+      - "256 GB de armazenamento, 8 GB de RAM, Snapdragon 685, NFC e Android 15 (Realme UI 6.0)."
+      - "Kit completo na caixa: carregador de 45W, cabo USB-C, capa protetora, extrator de chip e manual."
+    contras:
+      - "Descrição da loja traz aviso confuso de restrição de envio para RN, RS, BA, PE, PB e AL — confirme antes se morar nesses estados."
+      - "Sem 5G (apenas 4G LTE) e sem conector de fone 3,5 mm (P2)."
+    reviewSlug: "smartphone-realme-c85-pro-4g-256gb-7000mah"
+    imagem: "@/assets/produtos/smartphone-realme-c85-pro-4g-256gb-7000mah.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2DGCEyJ"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1708022549.58254474762&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+  - titulo: "Realme C100x Versão Global 256GB 8GB RAM Bateria 8.000 mAh"
+    produtoSlug: "smartphone-realme-c100x-256gb-8000mah"
+    resumo: "O Realme C100x versão global aposta em superbateria de 8.000 mAh com carga rápida até 45W, tela de 6,8\" a 120 Hz com vidro ArmorShell, 256 GB/8 GB, NFC, entrada P2 e Android 16."
+    pros:
+      - "Bateria enorme de 8.000 mAh (típica) com suporte a carregamento rápido de até 45W."
+      - "256 GB de armazenamento, 8 GB de RAM, Android 16 (Realme UI), NFC e entrada P2 de 3,5 mm."
+      - "Tela grande de 6,8\" a 120 Hz com brilho de até 900 nits HBM e vidro ArmorShell."
+    contras:
+      - "Não suporta 5G nem eSIM (apenas Dual SIM físico 4G LTE)."
+      - "Tela LCD com resolução apenas HD+ (720 × 1570) e processador básico T7250 — não focado em jogos pesados."
+    reviewSlug: "smartphone-realme-c100x-256gb-8000mah"
+    imagem: "@/assets/produtos/smartphone-realme-c100x-256gb-8000mah.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1oaZkm3"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1264129310.58216081006&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+  - titulo: "Motorola Moto G06 4G 128GB Tela 6,9\" Câmera 50MP Bateria 5.200 mAh"
+    produtoSlug: "smartphone-motorola-moto-g06-4g-128gb"
+    resumo: "O Motorola Moto G06 4G aposta em tela gigante de 6,9\", 128 GB, câmera de 50 MP, bateria de 5.200 mAh, certificação IP64 e carregador na caixa."
+    pros:
+      - "Tela ampla de 6,9\", bateria de 5.200 mAh, Android 15 e certificação IP64 contra poeira e respingos."
+      - "Vem completo na caixa: smartphone, carregador, cabo USB, extrator de chip e manual (garantia de 12 meses)."
+      - "Bluetooth 6.0, Wi-Fi dual-band (2,4 e 5 GHz), rádio FM, leitor digital lateral e desbloqueio facial."
+    contras:
+      - "Não possui NFC nem 5G — trabalha com rede 4G e Dual Nano SIM."
+      - "4 GB de RAM física (com 8 GB de RAM virtual) e chip Helio G81 Extreme têm foco básico/intermediário leve."
+    reviewSlug: "smartphone-motorola-moto-g06-4g-128gb"
+    imagem: "@/assets/produtos/smartphone-motorola-moto-g06-4g-128gb.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1gWdxPJ"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1082747237.58263424690&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+  - titulo: "Infinix Smart 10 4G X6725 Dual SIM 128GB 4GB RAM"
+    produtoSlug: "smartphone-infinix-smart-10-4g-128gb"
+    resumo: "O Infinix Smart 10 4G (X6725) aposta em tela ampla de 6,67\", Dual SIM, 128 GB de armazenamento e 4 GB de RAM como smartphone de entrada econômico."
+    pros:
+      - "Boa opção de entrada com 128 GB de armazenamento, 4 GB de RAM e suporte Dual SIM para duas operadoras."
+      - "Tela ampla de 6,67\" para redes sociais, vídeos e aplicativos cotidianos."
+      - "Quatro cores disponíveis (Azul, Cinza, Dourado e Preto) e duas opções de memória (64/3 GB e 128/4 GB)."
+    contras:
+      - "Não possui NFC para pagamentos por aproximação nem conectividade 5G."
+      - "Conjunto fotográfico simples (8 MP + 2 MP traseiras e 8 MP frontal), indicado apenas para registros básicos."
+    reviewSlug: "smartphone-infinix-smart-10-4g-128gb"
+    imagem: "@/assets/produtos/smartphone-infinix-smart-10-4g-128gb.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2ZXgHc9"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1442793597.23498853521&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 resumoPros:
   - "Tela Super AMOLED de 6,7\" Full HD+ a 90 Hz entrega ótimo contraste e fluidez na categoria."
   - "Tela de 6,7 polegadas com taxa de atualização de 120 Hz garante navegação bem fluida."
-  - "Tela pOLED Super HD de 6,7\" (120 Hz, HDR10+, até 4500 nits) com Gorilla Glass 7i."
+  - "Tela Super AMOLED de 6,7\" a 120 Hz, câmera tripla de até 50 MP com estabilização óptica (OIS) e vídeo HDR na frontal de 12 MP."
+  - "Combinação rara: tela AMOLED de 6,8\" (Full HD+, 120 Hz) com bateria gigante de 7.000 mAh em corpo fino de 8,1 mm."
 resumoContras:
   - "4GB de RAM atendem redes sociais e uso diário, mas limitam jogos pesados e muitos apps abertos."
   - "4GB de RAM física (auxiliados por 8GB de RAM Boost) são voltados para uso diário, não jogos pesados."
-  - "Preço mais elevado, exigindo comparar se você realmente precisa de IP69."
+  - "O anúncio não detalha as resoluções exatas das câmeras auxiliares nem se o carregador de 45W vem na caixa."
 tags:
   - "celulares"
   - "melhores"
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 3 Melhores de Celulares — Vale a Pena?"
-pinterestDescricao: "Separamos os 3 achadinhos mais bem avaliados de Celulares na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #celulares #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 7 Melhores de Celulares — Vale a Pena?"
+pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Celulares na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #celulares #achadinhos #guiadosdescontos"
 ---
 
-Reunimos nesta lista os **3 melhores achados de Celulares** já catalogados no Guia dos Descontos (entre 3 produtos publicados na categoria). A seleção prioriza produtos com análise completa, melhores avaliações e disponibilidade na Shopee e/ou Mercado Livre.
-
-Confira abaixo os prós e pontos de atenção de cada produto antes de clicar para ler o review completo ou ver a oferta atualizada.
+Top 7 de Celulares selecionados entre 21 produtos publicados.

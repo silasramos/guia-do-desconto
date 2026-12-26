@@ -3,7 +3,7 @@ title: "Melhores Eletrônicos — Shopee e Mercado Livre"
 description: "Top 7 achados de Eletrônicos, atualizados automaticamente."
 categoria: "eletronicos"
 atualizadoEm: "2026-12-26"
-totalProdutos: 21
+totalProdutos: 22
 produtosSlugs:
   - "smartwatch-huawei-watch-fit-5-amoled"
   - "projetor-vevshao-a24-zero-1700-ansi"
@@ -19,6 +19,7 @@ catalogoSlugs:
   - "caixa-som-inova-go5-bluetooth-ip67"
   - "mini-projetor-betec-bt810-1200-lumens"
   - "mini-projetor-portatil-byintek-p70x-book-1"
+  - "mini-projetor-portatil-durawell-n2-1080p"
   - "power-bank-basike-20000mah-65w"
   - "power-bank-hmaston-yd25-10000mah-inducao"
   - "power-bank-i2go-plus-10000mah-4-em-1"
@@ -166,4 +167,4 @@ pinterestTitulo: "Top 7 Melhores de Eletrônicos — Vale a Pena?"
 pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Eletrônicos na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #eletronicos #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Eletrônicos selecionados entre 21 produtos publicados.
+Top 7 de Eletrônicos selecionados entre 22 produtos publicados.
