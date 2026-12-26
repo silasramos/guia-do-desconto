@@ -66,3 +66,4 @@
 - 2026-12-26: Correção da regra de mapeamento de `Achadinhos para Pets` (exigindo contexto pet para `casinha` e `aparador de pelos`) em `scripts/gerar-pins-pinterest.mjs`.
 - 2026-12-26: Publicação dos 10 novos produtos e 10 reviews completos de **Esporte & Fitness** do lote `2026-12-26_10-21-44` (todos com link Shopee, 8 com link ML e imagens otimizadas).
 - 2026-12-26: Publicação dos 10 novos produtos e 10 reviews completos de **Pets** do lote `2026-12-26_10-46-20` (todos com link Shopee + link ML e imagens otimizadas).
+- 2026-12-26: Publicação dos 5 novos comparativos e atualização de 9 guias gerados pelo painel `04_pos_publicacao`.

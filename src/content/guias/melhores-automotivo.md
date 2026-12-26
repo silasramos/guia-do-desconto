@@ -1,24 +1,27 @@
 ---
-title: "Os 7 Melhores Achados de Automotivo (Shopee e Mercado Livre)"
-description: "Seleção com os 7 melhores produtos de Automotivo (câmeras veiculares, multimídia, capacetes e acessórios) já analisados no Guia dos Descontos, com resumo de prós, contras e links diretos."
+title: "Melhores Automotivo — Shopee e Mercado Livre"
+description: "Top 7 achados de Automotivo, atualizados automaticamente."
 categoria: "automotivo"
-atualizadoEm: "2026-12-25"
-totalProdutos: 8
+atualizadoEm: "2026-12-26"
+totalProdutos: 11
 produtosSlugs:
   - "camera-veicular-ddpai-mini-2x-1440p"
   - "camera-veicular-ddpai-z50-dual-gps"
   - "camera-veicular-3-canais-70mai-t800e-1"
+  - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "camera-veicular-ddpai-n1-dual-1296p"
   - "multimidia-essgoo-10-carplay-android-auto"
-  - "camera-veicular-ddpai-n3-pro-gps"
 catalogoSlugs:
   - "camera-veicular-3-canais-70mai-t800e-1"
   - "camera-veicular-ddpai-mini-2x-1440p"
   - "camera-veicular-ddpai-n1-dual-1296p"
   - "camera-veicular-ddpai-n3-pro-gps"
   - "camera-veicular-ddpai-z50-dual-gps"
+  - "capacete-moto-pro-tork-new-liberty-4-viseira-fume"
+  - "capacete-moto-pro-tork-stealth-solid-viseira-fume"
   - "capacete-pro-tork-stealth-hawk"
+  - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "multimidia-essgoo-10-carplay-android-auto"
 itens:
@@ -70,6 +73,21 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1YbHziA"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1645033694.58259884287&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Compressor de Ar Portátil Digital Sem Fio 150 PSI com LED"
+    produtoSlug: "compressor-ar-portatil-digital-sem-fio-150psi"
+    resumo: "O Compressor de Ar Portátil Sem Fio 150 PSI vale a pena para manter no porta-malas ou mochila e calibrar pneus de bike, moto, bolas e emergências em carros sem depender de fios."
+    pros:
+      - "Totalmente sem fio (bateria de 3.600 mAh), leve (536 g) e compacto no formato pistola com display digital."
+      - "Desligamento automático ao atingir a pressão programada, suportando até 150 PSI (10,5 Bar) em 4 unidades (PSI, Bar, kPa e kg/cm²)."
+      - "Lanterna LED integrada para uso noturno e kit de bicos adaptadores para carros, motos, bikes, bolas e infláveis."
+    contras:
+      - "Amostra de popularidade ainda pequena no anúncio (244 curtidas), exigindo leitura das avaliações recentes antes da compra."
+      - "Com 50W e bateria de 3.600 mAh, é ideal para calibração e emergências — não substitui compressores 12V fortes para encher pneus de caminhonete do zero."
+    reviewSlug: "compressor-ar-portatil-digital-sem-fio-150psi"
+    imagem: "@/assets/produtos/compressor-ar-portatil-digital-sem-fio-150psi.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1807752749.49215478412&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
   - titulo: "Kit 2 Capacetes Pro Tork R8 Fechado com Viseira Fumê"
     produtoSlug: "kit-2-capacetes-pro-tork-r8-viseira-fume"
     resumo: "O Kit com 2 Capacetes Pro Tork R8 Fechado com Viseira Fumê vale a pena para piloto e garupa que rodam na cidade e querem economizar comprando o par com selo INMETRO e casco em ABS."
@@ -117,27 +135,11 @@ itens:
     loja: "shopee"
     avaliacao: 4.9
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.753427758.29253133494&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
-  - titulo: "Câmera Veicular DDPAI N3 Pro GPS — Dupla 3K + 1080P, Wi-Fi 5.8GHz e Visão Noturna"
-    produtoSlug: "camera-veicular-ddpai-n3-pro-gps"
-    resumo: "A Câmera Veicular DDPAI N3 Pro GPS vale a pena para quem pega estrada ou dirige diariamente e quer resolução 3K frontal + 1080P traseira, GPS integrado, Wi-Fi 5.8GHz rápido e supercapacitor."
-    pros:
-      - "Gravação dupla em 3K (2880 × 1620P) na frente com abertura F1.55 (143°) e 1080P (125°) na câmera traseira RC1."
-      - "GPS integrado registra velocidade e trajeto, e Wi-Fi 5.8GHz agiliza downloads de vídeo no app DDPAI."
-      - "Supercapacitor opera de -20 °C a 70 °C e sistema ADAS emite alertas de fadiga e saída do carro à frente."
-    contras:
-      - "Cartão microSD e Hardwire Kit DDPAI para monitoramento 24h não acompanham o kit padrão sem cartão."
-      - "Não possui tela física na unidade frontal, exigindo o celular para visualizar enquadramento e gravações."
-    reviewSlug: "camera-veicular-ddpai-n3-pro-gps"
-    imagem: "@/assets/produtos/camera-veicular-ddpai-n3-pro-gps.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkMl: "https://meli.la/2KjMTJX"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1331140261.20899358087&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 resumoPros:
   - "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
   - "Frontal 4K (3840x2160) com sensor Sony IMX415, 7 lentes ópticas (F1.75, 140°) e traseira 1080P rotativa 360°."
   - "Cobertura de 3 canais no kit T800E-1: frontal 4K UHD (3840x2160P), interior 1080P e traseira RC21 1080P."
-  - "Leva 2 capacetes fechados Pro Tork R8 no mesmo pedido em pacote econômico."
+  - "Totalmente sem fio (bateria de 3.600 mAh), leve (536 g) e compacto no formato pistola com display digital."
 resumoContras:
   - "A versão base vem sem cartão de memória — é preciso escolher um kit com cartão SD ou comprar separado."
   - "Investimento elevado e pacote padrão não acompanha cartão SD nem Hardwire Kit."
@@ -152,6 +154,4 @@ pinterestTitulo: "Top 7 Melhores de Automotivo — Vale a Pena?"
 pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Automotivo na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #automotivo #achadinhos #guiadosdescontos"
 ---
 
-Reunimos nesta lista os **7 melhores achados de Automotivo** já catalogados no Guia dos Descontos (entre 8 produtos publicados na categoria). A seleção prioriza produtos com análise completa, melhores avaliações e disponibilidade na Shopee e/ou Mercado Livre.
-
-Confira abaixo os prós e pontos de atenção de cada produto antes de clicar para ler o review completo ou ver a oferta atualizada.
+Top 7 de Automotivo selecionados entre 11 produtos publicados.

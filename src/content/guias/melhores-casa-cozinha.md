@@ -1,33 +1,39 @@
 ---
-title: "Os 7 Melhores Achados de Casa & Cozinha (Shopee e Mercado Livre)"
-description: "Seleção com os 7 melhores produtos de Casa & Cozinha (utensílios, eletroportáteis e itens práticos para o dia a dia) já analisados no Guia dos Descontos, com resumo de prós, contras e links diretos."
+title: "Melhores Casa & Cozinha — Shopee e Mercado Livre"
+description: "Top 7 achados de Casa & Cozinha, atualizados automaticamente."
 categoria: "casa-cozinha"
-atualizadoEm: "2026-12-25"
-totalProdutos: 20
+atualizadoEm: "2026-12-26"
+totalProdutos: 26
 produtosSlugs:
   - "cafeteira-oster-ocaf300"
   - "panela-eletrica-arroz-itatiaia-pamid2001"
+  - "geladeira-electrolux-240l-re31-branca"
   - "maquina-lavar-philco-14kg-plr14a"
   - "kit-liquidificador-batedeira-mondial-l99-b44"
   - "air-fryer-gaabor-4-2l-af45t01a"
   - "tanquinho-libell-10kg-turbilhonamento"
-  - "panela-eletrica-arroz-britania-pa5-prime"
 catalogoSlugs:
+  - "air-fryer-extream-big-family-8l-digital"
   - "air-fryer-gaabor-1-4l-sanduicheira-af20m"
   - "air-fryer-gaabor-2-8l"
   - "air-fryer-gaabor-4-2l-af45t01a"
   - "air-fryer-oven-gaabor"
   - "air-fryer-oven-mondial-afo-12l-bi"
+  - "cafeteira-eletrica-black-decker-cm15-jarra-inox"
   - "cafeteira-eletrica-cadence-single-up"
   - "cafeteira-oster-ocaf300"
   - "conjunto-16-potes-hermeticos-croix"
   - "cuba-gourmet-inox-50x40-torneira-monocomando"
   - "fogao-cooktop-4-bocas-itatiaia-essencial"
   - "fogao-suggar-neo-glass-4-bocas-fgvng410pt"
+  - "geladeira-electrolux-240l-re31-branca"
+  - "geladeira-hq-290l-defrost-hq-290rdf"
   - "geladeira-hq-side-by-side-460l-hq-460sbsff"
   - "kit-liquidificador-batedeira-mondial-l99-b44"
+  - "lava-loucas-brastemp-8-servicos-blf08bb-branca"
   - "liquidificador-britania-diamante-1050w"
   - "liquidificador-britania-rosa-1400w-blq1300rs"
+  - "liquidificador-mondial-easy-power-550w-l550"
   - "maquina-lavar-philco-14kg-plr14a"
   - "panela-eletrica-arroz-britania-pa5-prime"
   - "panela-eletrica-arroz-itatiaia-pamid2001"
@@ -66,6 +72,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2DsYYLM"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.342086228.45871012637&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
+  - titulo: "Geladeira Electrolux 240L RE31 Uma Porta Branca Cycle Defrost"
+    produtoSlug: "geladeira-electrolux-240l-re31-branca"
+    resumo: "A Geladeira Electrolux Cycle Defrost 240L RE31 vale a pena para quem mora sozinho, casais, kitnets ou busca uma segunda geladeira compacta e econômica."
+    pros:
+      - "Baixíssimo consumo informado: classificação A com Selo Procel e apenas 13,1 kWh/mês."
+      - "Capacidade total de 240 L (214 L refrigerador + 26 L congelador) em corpo compacto de uma porta."
+      - "Organização interna funcional: prateleiras reguláveis/removíveis, porta-ovos, porta-latas e separador de garrafas."
+    contras:
+      - "Congelador interno compacto de 26 L e porta não reversível limitam quem estoca muitas carnes ou precisa inverter a abertura."
+      - "Sistema Cycle Defrost não é Frost Free no congelador — embora reduza o acúmulo, ainda exige degelo periódico manual no compartimento frio."
+    reviewSlug: "geladeira-electrolux-240l-re31-branca"
+    imagem: "@/assets/produtos/geladeira-electrolux-240l-re31-branca.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1ZM4AL9"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1009975506.58167234251&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
   - titulo: "Máquina de Lavar Philco 14kg PLR14A Cesto Inox"
     produtoSlug: "maquina-lavar-philco-14kg-plr14a"
     resumo: "A Máquina de Lavar Philco 14kg PLR14A vale a pena para famílias maiores que lavam edredons e grandes lotes de roupas e buscam cesto em aço inox sem agitador central."
@@ -130,31 +152,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1SHTJdo"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1009975506.18499238546&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
-  - titulo: "Panela Elétrica de Arroz Britânia PA5 Prime Preta — 5 Xícaras"
-    produtoSlug: "panela-eletrica-arroz-britania-pa5-prime"
-    resumo: "A Panela Elétrica de Arroz Britânia PA5 Prime vale a pena para casais e famílias pequenas (até 5 xícaras) que querem fazer arroz soltinho sem vigiar o fogão e com fácil limpeza."
-    pros:
-      - "Capacidade de 5 xícaras acerta o tamanho ideal para uso diário de 1 a 4 pessoas sem ocupar muito espaço."
-      - "Tigela com revestimento antiaderente evita que o arroz grude e facilita a lavagem."
-      - "Acompanha copo dosador, espátula que não risca o antiaderente e cordão elétrico removível."
-    contras:
-      - "Não é bivolt: exige atenção para selecionar 127V ou 220V conforme sua tomada."
-      - "Capacidade de 5 xícaras pode ficar justa para famílias numerosas ou quem cozinha grandes lotes."
-    reviewSlug: "panela-eletrica-arroz-britania-pa5-prime"
-    imagem: "@/assets/produtos/panela-eletrica-arroz-britania-pa5-prime.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2vhfYJB"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.811879342.21698665949&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 resumoPros:
   - "A placa aquecedora cumpre bem o papel, sendo destacada nas avaliações de quem quer o café sempre quentinho."
   - "Capacidade de 1,5 litro (8 xícaras) atende muito bem casais e famílias pequenas/médias."
+  - "Baixíssimo consumo informado: classificação A com Selo Procel e apenas 13,1 kWh/mês."
   - "Capacidade de 14 kg e cesto sem agitador central acomodam edredons e peças volumosas preservando os tecidos."
-  - "Leva liquidificador 550W (2,2L totais) e batedeira 400W (tigela 3,6L) no mesmo kit econômico."
 resumoContras:
   - "Este modelo não é bivolt: escolha corretamente entre 127V ou 220V na hora da compra."
   - "Não é bivolt: exige atenção ao escolher entre 127V e 220V antes da compra."
-  - "Não é bivolt: exige selecionar corretamente entre Branco 127V ou Branco 220V."
+  - "Congelador interno compacto de 26 L e porta não reversível limitam quem estoca muitas carnes ou precisa inverter a abertura."
 tags:
   - "casa & cozinha"
   - "melhores"
@@ -165,6 +171,4 @@ pinterestTitulo: "Top 7 Melhores de Casa & Cozinha — Vale a Pena?"
 pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Casa & Cozinha na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #casacozinha #achadinhos #guiadosdescontos"
 ---
 
-Reunimos nesta lista os **7 melhores achados de Casa & Cozinha** já catalogados no Guia dos Descontos (entre 20 produtos publicados na categoria). A seleção prioriza produtos com análise completa, melhores avaliações e disponibilidade na Shopee e/ou Mercado Livre.
-
-Confira abaixo os prós e pontos de atenção de cada produto antes de clicar para ler o review completo ou ver a oferta atualizada.
+Top 7 de Casa & Cozinha selecionados entre 26 produtos publicados.

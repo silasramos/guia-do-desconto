@@ -1,9 +1,9 @@
 ---
-title: "Os 7 Melhores Achados de Ferramentas (Shopee e Mercado Livre)"
-description: "Seleção com os 7 melhores produtos de Ferramentas (ferramentas elétricas, manuais e kits para manutenção) já analisados no Guia dos Descontos, com resumo de prós, contras e links diretos."
+title: "Melhores Ferramentas — Shopee e Mercado Livre"
+description: "Top 7 achados de Ferramentas, atualizados automaticamente."
 categoria: "ferramentas"
-atualizadoEm: "2026-12-25"
-totalProdutos: 14
+atualizadoEm: "2026-12-26"
+totalProdutos: 17
 produtosSlugs:
   - "jogo-ferramentas-worker-110-pecas"
   - "furadeira-parafusadeira-oz-12v-pb3000k"
@@ -24,7 +24,10 @@ catalogoSlugs:
   - "jogo-ferramentas-worker-110-pecas"
   - "kit-chave-catraca-deffer-soquetes"
   - "kit-ferramentas-ampcom-13-pecas-titanium"
+  - "martelete-rotativo-ecosen-800w-26mm"
   - "parafusadeira-furadeira-deko-20v-40nm"
+  - "parafusadeira-furadeira-ecosen-21v-2-baterias"
+  - "parafusadeira-furadeira-ecosen-6500mah-45nm"
   - "parafusadeira-furadeira-falasca-21v-pf21b2"
   - "parafusadeira-furadeira-luatek-lwj-273-12v"
 itens:
@@ -157,6 +160,4 @@ pinterestTitulo: "Top 7 Melhores de Ferramentas — Vale a Pena?"
 pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Ferramentas na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #ferramentas #achadinhos #guiadosdescontos"
 ---
 
-Reunimos nesta lista os **7 melhores achados de Ferramentas** já catalogados no Guia dos Descontos (entre 14 produtos publicados na categoria). A seleção prioriza produtos com análise completa, melhores avaliações e disponibilidade na Shopee e/ou Mercado Livre.
-
-Confira abaixo os prós e pontos de atenção de cada produto antes de clicar para ler o review completo ou ver a oferta atualizada.
+Top 7 de Ferramentas selecionados entre 17 produtos publicados.
