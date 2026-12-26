@@ -61,3 +61,4 @@
 - 2026-12-25: Publicação dos 10 novos produtos e 10 reviews completos do lote `2026-12-25_16-37-25` (links afiliados Shopee, datas de lançamento atualizadas e imagens otimizadas).
 
 - 2026-12-25: Adição dos 8 links de afiliado do Mercado Livre (`meli.la/...`) do lote `2026-12-25_16-37-25` e publicação dos 10 novos produtos e 10 reviews completos do lote `2026-12-25_16-55-49` (todos com link Shopee, 8 com link ML e imagens otimizadas).
+- 2026-12-26: Adicionada a nova pasta **Esporte & Fitness** (`esporte-e-fitness`) no gerador de Pins do Pinterest (`scripts/gerar-pins-pinterest.mjs`) e correção do falso positivo de `aheadset` em `Informática & Gamer`.

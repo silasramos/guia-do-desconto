@@ -184,6 +184,7 @@ const PASTAS_PINTEREST_UTM = {
   Automotivo: 'automotivo',
   'Celulares e Eletrônicos': 'celulares-e-eletronicos',
   'Beleza e Cuidados Pessoais': 'beleza-e-cuidados-pessoais',
+  'Esporte & Fitness': 'esporte-e-fitness',
   'Achadinhos para Pets': 'achadinhos-para-pets',
 };
 
@@ -320,6 +321,7 @@ const EXCLUSOES_INFORMATICA_GAMER = [
   'monitor bebe',
   'baba eletronica',
   'monitor selfie',
+  'aheadset',
   'capa ',
   'capa para',
   'capa de',
@@ -379,7 +381,7 @@ function ehInformaticaGamerReal(textoNorm) {
 }
 
 /**
- * Mapeia categorias e produtos do site para as 10 pastas exatas do Pinterest
+ * Mapeia categorias e produtos do site para as 11 pastas exatas do Pinterest
  * (alinhadas ao 01_Buscador_de_Ofertas).
  */
 function mapearPastaPinterest(produto) {
@@ -412,6 +414,14 @@ function mapearPastaPinterest(produto) {
     return 'Achadinhos para Pets';
   }
   if (
+    cat === 'esporte-fitness' ||
+    /(bicicleta|ergometrica|haltere|barra fixa|mochila trilha|tenis corrida|garrafa termica esportiva|barraca camping|barraca de camping|acampamento|colchonete|tapete de yoga|faixa elastica)/.test(
+      textoNorm
+    )
+  ) {
+    return 'Esporte & Fitness';
+  }
+  if (
     cat === 'ferramentas' ||
     /(parafusadeira|furadeira|jogo de ferramentas|kit de ferramentas|catraca|chave de impacto|trena laser|lavadora de alta pressao|lavadora de pressao)/.test(
       textoNorm
@@ -429,7 +439,6 @@ function mapearPastaPinterest(produto) {
   }
   if (
     cat === 'beleza-cuidados' ||
-    cat === 'esporte-fitness' ||
     /(escova secadora|secador|chapinha|alisador|barbeador|maquina de cortar cabelo|massageador|porta joias)/.test(
       textoNorm
     )
@@ -574,7 +583,8 @@ function descreverAmbienteParaPrompt(pasta) {
     'Ferramentas para Casa': 'bancada limpa de oficina doméstica com madeira clara',
     Automotivo: 'ambiente automotivo limpo e bem iluminado',
     'Celulares e Eletrônicos': 'mesa moderna e limpa de home office ou setup minimalista',
-    'Beleza e Cuidados Pessoais': 'bancada clara e elegante de cuidados pessoais ou ambiente de treino em casa',
+    'Beleza e Cuidados Pessoais': 'bancada clara e elegante de cuidados pessoais',
+    'Esporte & Fitness': 'ambiente moderno de treino em casa, academia ou ar livre bem iluminado',
     'Achadinhos para Pets': 'sala de estar clara, limpa e acolhedora',
   };
   return mapa[pasta] || 'ambiente residencial claro, limpo e organizado';
