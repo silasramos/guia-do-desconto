@@ -1,6 +1,6 @@
 ---
 title: "Melhores Beleza & Cuidados — Shopee e Mercado Livre"
-description: "Top 7 achados de Beleza & Cuidados, atualizados automaticamente."
+description: "Top 10 achados de Beleza & Cuidados, atualizados automaticamente."
 categoria: "beleza-cuidados"
 atualizadoEm: "2026-12-26"
 totalProdutos: 10
@@ -12,6 +12,9 @@ produtosSlugs:
   - "escova-secadora-revlon-root-booster"
   - "chapinha-lizze-profissional-extreme-slim-cinza"
   - "barbeador-aparador-philips-all-in-one-serie-3000"
+  - "barbeador-eletrico-kemei-km-2026-usb"
+  - "chapinha-maimeite-nano-titanium-ceramica"
+  - "secador-cabelo-gaabor-ion-negativo"
 catalogoSlugs:
   - "barbeador-aparador-philips-all-in-one-serie-3000"
   - "barbeador-eletrico-kemei-km-2026-usb"
@@ -136,6 +139,53 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2axCJVw"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1937531063.58271565173&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
+  - titulo: "Barbeador Elétrico Shaver Kemei KM-2026 Recarregável USB"
+    produtoSlug: "barbeador-eletrico-kemei-km-2026-usb"
+    resumo: "O Barbeador Elétrico Shaver Kemei KM-2026 vale a pena para fazer acabamento rente na barba, pescoço e cabelo gastando pouco, com visor LCD e bateria para mais de 120 minutos."
+    pros:
+      - "Malha dupla em aço inoxidável com motor potente de baixo ruído e sistema anti-beliscão."
+      - "Visor LCD indica velocidade do motor e energia restante da bateria de 1400mAh (>120 min)."
+      - "Corpo lavável com recarga via USB em 2 horas e estojo de viagem incluso no kit completo."
+    contras:
+      - "Como todo shaver de tela, exige aparar pelos longos antes para conseguir rentear sem puxar."
+      - "Atenção à variação 'replacement blade' no anúncio, que vende apenas a lâmina avulsa."
+    reviewSlug: "barbeador-eletrico-kemei-km-2026-usb"
+    imagem: "@/assets/produtos/barbeador-eletrico-kemei-km-2026-usb.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkMl: "https://meli.la/1E192Ed"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.450997010.9659467178&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
+  - titulo: "Chapinha Prancha Maimeite 2 em 1 Cerâmica e Íons Negativos — Bivolt (140°C a 220°C)"
+    produtoSlug: "chapinha-maimeite-nano-titanium-ceramica"
+    resumo: "A Chapinha Prancha Maimeite 2 em 1 vale a pena para uso doméstico e viagens pela combinação de 5 temperaturas (140°C a 220°C), placas cerâmicas flutuantes e funcionamento bivolt gastando pouco."
+    pros:
+      - "5 níveis de temperatura (140°C a 220°C) ajustáveis para cabelos finos, normais ou grossos e resistentes."
+      - "Placas flutuantes 3D com revestimento cerâmico, íons negativos antifrizz e aquecimento em cerca de 30 segundos."
+      - "Bivolt (110V/220V) com trava de fechamento e cabo giratório 360°, prática para levar em malas."
+    contras:
+      - "Várias cores e códigos diferentes no mesmo anúncio (638, 665, T665 e 8600) exigem atenção ao selecionar."
+      - "Não substitui chapinhas de titânio de salão voltadas a progressivas químicas em alta demanda."
+    reviewSlug: "chapinha-maimeite-nano-titanium-ceramica"
+    imagem: "@/assets/produtos/chapinha-maimeite-nano-titanium-ceramica.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1720990350.58211876022&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
+  - titulo: "Secador de Cabelo Gaabor Íon Negativo — Alta Rotação 110.000 RPM"
+    produtoSlug: "secador-cabelo-gaabor-ion-negativo"
+    resumo: "O Secador de Cabelo Gaabor Íon Negativo (HD-M02B/HD-M02C) vale a pena para quem busca secagem ágil com motor de alta rotação (110.000 RPM), leveza de 525 g e redução de frizz no dia a dia."
+    pros:
+      - "Motor de 110.000 RPM gera fluxo de ar concentrado e forte para secar mais rápido."
+      - "Emissão de 500 milhões de íons negativos e controle térmico NTC ajudam a reduzir frizz e danos."
+      - "Corpo leve de 525 g e nível de ruído informado de 66,2 dB tornam o manuseio confortável."
+    contras:
+      - "Não é bivolt: exige atenção redobrada para escolher 127V ou 220V na variação correta."
+      - "Possui nota média 4,57/5 no produto, boa mas inferior a modelos tradicionais como Taiff."
+    reviewSlug: "secador-cabelo-gaabor-ion-negativo"
+    imagem: "@/assets/produtos/secador-cabelo-gaabor-ion-negativo.jpg"
+    loja: "shopee"
+    avaliacao: 4.6
+    linkMl: "https://meli.la/1Kiq2YB"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1541348350.22094064220&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 resumoPros:
   - "Uso híbrido com ou sem fio, bivolt automático (100-240V) e recarga de 1,5 hora para até 60 minutos de uso."
   - "Secador com motor AC profissional de 2400W (127V) ou 2500W (220V), tecnologia de íons e peso leve de 580 g."
@@ -151,8 +201,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Beleza & Cuidados — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Beleza & Cuidados na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #belezacuidados #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Beleza & Cuidados — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Beleza & Cuidados na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #belezacuidados #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Beleza & Cuidados selecionados entre 10 produtos publicados.
+Top 10 de Beleza & Cuidados selecionados entre 10 produtos publicados.

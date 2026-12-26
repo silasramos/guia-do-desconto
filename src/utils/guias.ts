@@ -6,7 +6,7 @@ import {
   normalizarLinkShopee,
 } from '../data/site';
 
-export const LIMITE_ITENS_GUIA = 7;
+export const LIMITE_ITENS_GUIA = 10;
 
 export interface GuiaItemAuto {
   titulo: string;

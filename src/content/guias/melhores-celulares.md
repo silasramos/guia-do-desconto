@@ -1,6 +1,6 @@
 ---
 title: "Melhores Celulares — Shopee e Mercado Livre"
-description: "Top 7 achados de Celulares, atualizados automaticamente."
+description: "Top 10 achados de Celulares, atualizados automaticamente."
 categoria: "celulares"
 atualizadoEm: "2026-12-26"
 totalProdutos: 21
@@ -12,6 +12,9 @@ produtosSlugs:
   - "smartphone-realme-c100x-256gb-8000mah"
   - "smartphone-motorola-moto-g06-4g-128gb"
   - "smartphone-infinix-smart-10-4g-128gb"
+  - "apple-iphone-17-512gb-preto-mobcom"
+  - "apple-iphone-17-256gb-512gb-magalu"
+  - "samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy"
 catalogoSlugs:
   - "apple-iphone-15-256gb-preto-seminovo-trocafy"
   - "apple-iphone-16e-6-1-48mp-5g"
@@ -147,6 +150,53 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2ZXgHc9"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1442793597.23498853521&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+  - titulo: "Apple iPhone 17 512GB Preto Tela 6,3\" ProMotion 48MP Chip A19"
+    produtoSlug: "apple-iphone-17-512gb-preto-mobcom"
+    resumo: "O Apple iPhone 17 de 512 GB Preto entrega tela de 6,3\" ProMotion 120 Hz com até 3.000 nits, sistema duplo Fusion 48 MP, frontal de 18 MP, chip A19, iOS 26 e conectividade Wi-Fi 7 e Bluetooth 6."
+    pros:
+      - "512 GB de armazenamento interno — folga ampla para vídeos 4K, fotos em alta resolução e aplicativos por anos."
+      - "Tela de 6,3\" ProMotion até 120 Hz (pico de 3.000 nits, menos reflexos) com Ceramic Shield 2."
+      - "Sistema duplo Fusion de 48 MP (com zoom óptico 2x), frontal Center Stage de 18 MP com Captura Dupla e chip A19."
+    contras:
+      - "Investimento alto para a versão de 512 GB — só compensa para quem realmente usa muito espaço local."
+      - "Sem carregador de parede incluso na caixa padrão (aproveita fontes USB-C ou MagSafe vendidas à parte)."
+    reviewSlug: "apple-iphone-17-512gb-preto-mobcom"
+    imagem: "@/assets/produtos/apple-iphone-17-512gb-preto-mobcom.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1GjT9QZ"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1602856616.58257430995&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+  - titulo: "Apple iPhone 17 256GB Tela 6,3\" ProMotion 48MP Chip A19"
+    produtoSlug: "apple-iphone-17-256gb-512gb-magalu"
+    resumo: "O iPhone 17 de 256 GB vendido pela Magalu traz tela de 6,3\" com ProMotion, Ceramic Shield 2, câmeras traseiras de 48 MP, frontal Center Stage, chip A19 e Wi-Fi 7."
+    pros:
+      - "Tela de 6,3\" com ProMotion (fluidez aprimorada) e frente em Ceramic Shield 2."
+      - "Câmeras traseiras de 48 MP, câmera frontal Center Stage e desempenho do chip A19."
+      - "Conectividade moderna com 5G, Wi-Fi 7, eSIM e recurso Detecção de Acidente."
+    contras:
+      - "Adaptador de tomada (carregador) e acessórios MagSafe são vendidos separadamente."
+      - "Recursos de Apple Intelligence citados em versão beta com disponibilidade variável por idioma/região."
+    reviewSlug: "apple-iphone-17-256gb-512gb-magalu"
+    imagem: "@/assets/produtos/apple-iphone-17-256gb-512gb-magalu.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2guQrEt"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1929663743.58269883550&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+  - titulo: "Samsung Galaxy S25 Plus 512GB Prata (Seminovo Trocafy)"
+    produtoSlug: "samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy"
+    resumo: "O Samsung Galaxy S25 Plus 512GB Prata recondicionado pela Trocafy traz peças originais, IMEI verificado, nota fiscal e 90 dias de garantia técnica."
+    pros:
+      - "512 GB de armazenamento interno em um topo de linha recente revisado pela Trocafy com peças originais."
+      - "Aparelho desbloqueado para todas as operadoras, homologado pela Anatel, com IMEI verificado e nota fiscal."
+      - "7 dias corridos para devolução por arrependimento e 90 dias de garantia contra defeitos técnicos."
+    contras:
+      - "Por ser recondicionado/usado, não mantém certificação de resistência à água (IP68/IP67)."
+      - "Não acompanha carregador, cabo USB-C nem fones — vai apenas o aparelho na caixa personalizada."
+    reviewSlug: "samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy"
+    imagem: "@/assets/produtos/samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1608031728.22994513148&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 resumoPros:
   - "Tela Super AMOLED de 6,7\" Full HD+ a 90 Hz entrega ótimo contraste e fluidez na categoria."
   - "Tela de 6,7 polegadas com taxa de atualização de 120 Hz garante navegação bem fluida."
@@ -162,8 +212,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Celulares — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Celulares na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #celulares #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Celulares — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Celulares na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #celulares #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Celulares selecionados entre 21 produtos publicados.
+Top 10 de Celulares selecionados entre 21 produtos publicados.

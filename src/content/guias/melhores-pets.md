@@ -1,6 +1,6 @@
 ---
 title: "Melhores Pets — Shopee e Mercado Livre"
-description: "Top 7 achados de Pets, atualizados automaticamente."
+description: "Top 10 achados de Pets, atualizados automaticamente."
 categoria: "pets"
 atualizadoEm: "2026-12-26"
 totalProdutos: 14
@@ -12,6 +12,9 @@ produtosSlugs:
   - "alimentador-automatico-elevado-newpet-np5109-6l"
   - "tapete-higienico-ultra-pads-lavanda-80x60-60-unidades"
   - "tapete-higienico-blue-slim-90x60-30-unidades"
+  - "racao-magnus-todo-dia-10-1kg-caes-pequeno-porte"
+  - "kit-tosa-aspirador-newpet-2-5l-baixo-ruido"
+  - "cama-box-bf-pet-lencol-impermeavel-60x60"
 catalogoSlugs:
   - "alimentador-automatico-elevado-newpet-np5109-6l"
   - "alimentador-automatico-wifi-newpet-tuya-tigela-inox"
@@ -140,6 +143,54 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2WSDQjV"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.293152127.23297614319&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
+  - titulo: "Ração Magnus Todo Dia 10,1 kg Cães Adultos Pequeno Porte Carne"
+    produtoSlug: "racao-magnus-todo-dia-10-1kg-caes-pequeno-porte"
+    resumo: "A Ração Magnus Todo Dia (Adimax) em pacote de 10,1 kg sabor carne traz grãos adaptados para cães adultos de pequeno porte, prebióticos, extrato de yucca e auxílio na limpeza dental."
+    pros:
+      - "Pacote econômico de 10,1 kg com partículas em tamanho adequado para cães adultos de pequeno porte."
+      - "Combinação de prebióticos, fibras e extrato de yucca para auxiliar em fezes mais firmes e menor odor."
+      - "Inclui hexametafosfato de sódio (auxílio na limpeza dental) e complexo BIO COMPLEX da Adimax."
+    contras:
+      - "O anúncio não exibe a tabela nutricional completa (níveis de proteína, gordura e lista de ingredientes)."
+      - "Indicada especificamente para cães adultos de pequeno porte — não atende filhotes ou cães de porte grande."
+    reviewSlug: "racao-magnus-todo-dia-10-1kg-caes-pequeno-porte"
+    imagem: "@/assets/produtos/racao-magnus-todo-dia-10-1kg-caes-pequeno-porte.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/1qN5Exg"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.442964228.22692871459&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
+  - titulo: "Kit Tosa e Aspirador Newpet 2,5L com 7 Ferramentas e Baixo Ruído"
+    produtoSlug: "kit-tosa-aspirador-newpet-2-5l-baixo-ruido"
+    resumo: "O kit de tosa e aspiração Newpet coleta pelos automaticamente enquanto você apara ou escova seu pet, com 3 níveis de sucção de baixo ruído, reservatório de 2,5 L e 7 ferramentas inclusas."
+    pros:
+      - "Aspira pelos soltos enquanto apara ou escova, evitando espalhar sujeira pelo chão, roupas e sofás."
+      - "3 níveis de sucção ajustáveis que ajudam a controlar o ruído conforme a sensibilidade do pet."
+      - "Reservatório destacável de 2,5 L com esvaziamento em um clique e kit com 7 acessórios inclusos."
+    contras:
+      - "Não é bivolt: exige escolher corretamente 110–127V ou 220V no momento da compra."
+      - "O anúncio não informa o nível exato de decibéis (dB) nem a potência em watts."
+    reviewSlug: "kit-tosa-aspirador-newpet-2-5l-baixo-ruido"
+    imagem: "@/assets/produtos/kit-tosa-aspirador-newpet-2-5l-baixo-ruido.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2kYCpuq"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.995716400.23892508167&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
+  - titulo: "Cama Box BF Pet 60×60×24 cm com Lençol Impermeável"
+    produtoSlug: "cama-box-bf-pet-lencol-impermeavel-60x60"
+    resumo: "A Cama Box BF Pet da BF Colchões une estrutura elevada com pés cromados, costura reforçada, espuma em polipropileno e lençol 100% impermeável incluso."
+    pros:
+      - "Acompanha lençol 100% impermeável (60 × 60 cm), facilitando a proteção contra acidentes e umidade."
+      - "Base estilo cama box com 4 pés de madeira com acabamento cromado (3 cm) que isolam o pet do piso frio."
+      - "Acabamento sofisticado em preto e cinza claro com costuras laterais reforçadas e tecido poliéster."
+    contras:
+      - "Tamanho compacto de 60 × 60 cm: atende gatos e cães pequenos/médios, ficando pequena para cães grandes."
+      - "O anúncio não especifica o peso máximo suportado nem instruções detalhadas de lavagem da espuma."
+    reviewSlug: "cama-box-bf-pet-lencol-impermeavel-60x60"
+    imagem: "@/assets/produtos/cama-box-bf-pet-lencol-impermeavel-60x60.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/1UWPgGt"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.412482669.13086533026&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 resumoPros:
   - "Sensor de aproximação: liga quando o pet chega perto e desliga após 1 minuto sem movimento."
   - "Capacidade de 61 litros (56 × 35,5 cm internos) dá folga até para gatos grandes girarem."
@@ -155,8 +206,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Pets — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Pets na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #pets #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Pets — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Pets na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #pets #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Pets selecionados entre 14 produtos publicados.
+Top 10 de Pets selecionados entre 14 produtos publicados.

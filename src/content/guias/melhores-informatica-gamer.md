@@ -1,6 +1,6 @@
 ---
 title: "Melhores Informática & Gamer — Shopee e Mercado Livre"
-description: "Top 7 achados de Informática & Gamer, atualizados automaticamente."
+description: "Top 10 achados de Informática & Gamer, atualizados automaticamente."
 categoria: "informatica-gamer"
 atualizadoEm: "2026-12-26"
 totalProdutos: 10
@@ -12,6 +12,9 @@ produtosSlugs:
   - "monitor-vst-22-full-hd-75hz-hdmi-vga"
   - "monitor-gamer-curvo-27-concordia-cz270f-100hz"
   - "kit-teclado-mouse-sem-fio-inova-kv800"
+  - "cadeira-gamer-tgt-heron-tc2"
+  - "monitor-selfie-sem-fio-bettdow"
+  - "cadeira-gamer-orion-evolux"
 catalogoSlugs:
   - "cadeira-gamer-orion-evolux"
   - "cadeira-gamer-tgt-heron-tc2"
@@ -135,6 +138,53 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1gLmb7g"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1573953914.58255860212&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Cadeira Gamer TGT Heron TC2 Reclinável — Fácil Limpeza, Preta"
+    produtoSlug: "cadeira-gamer-tgt-heron-tc2"
+    resumo: "A Cadeira Gamer TGT Heron TC2 vale a pena para quem busca uma cadeira preta discreta, reclinável até 135° e com espuma firme (40 kg/m³ no assento), suportando até 120 kg."
+    pros:
+      - "Assento moldado com espuma de alta densidade (40 kg/m³) que preserva melhor o formato."
+      - "Reclinação de 90° a 135° com modo balanço, braços reclináveis e pistão a gás Classe 4."
+      - "Base metálica de 320 mm suportando até 120 kg (usuários até 190 cm) em visual preto sóbrio."
+    contras:
+      - "Revestimento em couro PVC facilita a limpeza, mas esquenta mais em locais sem ar-condicionado."
+      - "Largura útil interna do assento é de 37 cm por conta das abas esportivas laterais."
+    reviewSlug: "cadeira-gamer-tgt-heron-tc2"
+    imagem: "@/assets/produtos/cadeira-gamer-tgt-heron-tc2.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/1SBKGvo"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.627750190.22393661739&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
+  - titulo: "Monitor de Selfie Sem Fio BETTDOW para Vlogs"
+    produtoSlug: "monitor-selfie-sem-fio-bettdow"
+    resumo: "O Monitor de Selfie Magnético BETTDOW vale a pena para criadores de conteúdo, vlogs e gravações solo que querem usar a câmera traseira do celular vendo o enquadramento em tempo real."
+    pros:
+      - "Tela IPS de 3,97 polegadas com encaixe magnético compatível com MagSafe permite gravar usando a câmera traseira."
+      - "Espelhamento sem fio Wi-Fi 2.4G/5G (alcance de 20 a 30 m) e suporte USB-C com fio para 4K 60fps."
+      - "Traz obturador Bluetooth integrado, brilho ajustável, inversão de imagem e alto-falante de 1,2W."
+    contras:
+      - "Variações Rosa e Branco são versão padrão (apenas o modelo Preto tem tela sensível ao toque)."
+      - "Conexão com fio USB-C não funciona em modelos de iPhone anteriores ao iPhone 15."
+    reviewSlug: "monitor-selfie-sem-fio-bettdow"
+    imagem: "@/assets/produtos/monitor-selfie-sem-fio-bettdow.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1114645438.57457312248&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
+  - titulo: "Cadeira Gamer Orion Ergonômica com Base de Nylon — Linha Evolux"
+    produtoSlug: "cadeira-gamer-orion-evolux"
+    resumo: "A Cadeira Gamer Orion da Linha Evolux vale a pena como opção de entrada para estudos, home office moderado e jogos casuais gastando pouco, suportando até 120 kg."
+    pros:
+      - "Preço econômico na faixa de entrada com suporte para até 120 kg."
+      - "Traz almofada de apoio cervical, espuma de alta densidade e base estrela de nylon com 5 rodízios."
+      - "Revestimento sintético de limpeza simples em três cores (Preto, Azul ou Vermelho)."
+    contras:
+      - "Dimensões compactas (encosto de 55 cm e assento de 35 a 42 cm do chão) podem limitar usuários altos."
+      - "Modelo básico com braços fixos e sem reclinação avançada presente em cadeiras mais caras."
+    reviewSlug: "cadeira-gamer-orion-evolux"
+    imagem: "@/assets/produtos/cadeira-gamer-orion-evolux.jpg"
+    loja: "shopee"
+    avaliacao: 4.7
+    linkMl: "https://meli.la/1r2HnkY"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.582386382.19298019450&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 resumoPros:
   - "Layout brasileiro ABNT2 completo com tecla Ç, facilitando digitação em português."
   - "Painel Fast-IPS de 27 polegadas com resolução QHD (2560x1440p) e 1ms (OD GTG) entrega alta nitidez."
@@ -150,8 +200,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Informática & Gamer — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Informática & Gamer na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #informaticagamer #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Informática & Gamer — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Informática & Gamer na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #informaticagamer #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Informática & Gamer selecionados entre 10 produtos publicados.
+Top 10 de Informática & Gamer selecionados entre 10 produtos publicados.

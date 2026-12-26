@@ -1,6 +1,6 @@
 ---
 title: "Melhores Eletrônicos — Shopee e Mercado Livre"
-description: "Top 7 achados de Eletrônicos, atualizados automaticamente."
+description: "Top 10 achados de Eletrônicos, atualizados automaticamente."
 categoria: "eletronicos"
 atualizadoEm: "2026-12-26"
 totalProdutos: 22
@@ -12,6 +12,9 @@ produtosSlugs:
   - "smartwatch-bettdow-fb027-amoled-bluetooth"
   - "smart-tv-toshiba-qled-4k-55-55m450ss"
   - "smart-tv-philco-32-p32crb-roku"
+  - "smart-tv-aoc-43-roku-43s5155-78g"
+  - "power-bank-i2go-plus-10000mah-4-em-1"
+  - "power-bank-hmaston-yd25-10000mah-inducao"
 catalogoSlugs:
   - "caixa-som-amplificadora-mondial-cm-550-l"
   - "caixa-som-basike-80w-rad337"
@@ -148,6 +151,54 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1TowW1y"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.359168917.47709943869&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Smart TV AOC 43\" Full HD Roku TV Wi-Fi e HDMI (43S5155/78G)"
+    produtoSlug: "smart-tv-aoc-43-roku-43s5155-78g"
+    resumo: "A Smart TV AOC 43S5155/78G vale a pena para salas compactas e quartos que buscam tela Full HD sem bordas e o sistema Roku TV rápido para Netflix, YouTube e Prime Video."
+    pros:
+      - "Sistema Roku TV com processador Quad Core garante navegação simples e rápida nos streamings."
+      - "Tela de 43 polegadas Full HD DLED com design sem bordas e amplo ângulo de visão de 178°."
+      - "Compatível com Alexa, Google Assistant, Apple HomeKit e espelhamento via AirPlay 2."
+    contras:
+      - "Resolução Full HD (1080p) a 60 Hz; quem exige 4K nativo deve buscar modelos superiores."
+      - "Memória interna enxuta (512 MB DRAM e 512 MB Flash), adequada ao Roku, mas sem folga extra."
+    reviewSlug: "smart-tv-aoc-43-roku-43s5155-78g"
+    imagem: "@/assets/produtos/smart-tv-aoc-43-roku-43s5155-78g.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2YN9aQP"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.359168917.56611856308&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Power Bank i2GO Plus 10.000 mAh 4 em 1 com Cabos Acoplados"
+    produtoSlug: "power-bank-i2go-plus-10000mah-4-em-1"
+    resumo: "O Power Bank i2GO Plus de 10.000 mAh elimina a necessidade de carregar fios extras ao integrar 4 cabos acoplados (USB-C, Lightning, Micro-USB e USB-A) em um corpo compacto de 235 g."
+    pros:
+      - "4 cabos integrados (Lightning, USB-C, USB-A e Micro-USB): dispensa levar fios soltos na mochila ou bolsa."
+      - "Corpo leve e compacto (235 g e 15,2 mm de espessura) com bateria Premium tipo A de 10.000 mAh (37 Wh)."
+      - "Garantia de 1 ano pela marca, extensível para 3 anos totais mediante registro no site oficial da i2GO."
+    contras:
+      - "Potência de carregamento limitada a 5V / 2,1A (máximo combinado): não oferece carga ultrarrápida PD de 20W ou 65W."
+      - "Tempo de recarga total do próprio power bank pode levar até 6 horas."
+    reviewSlug: "power-bank-i2go-plus-10000mah-4-em-1"
+    imagem: "@/assets/produtos/power-bank-i2go-plus-10000mah-4-em-1.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2Uaon4Q"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1182069552.22692968286&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Power Bank H'maston YD-25 10.000 mAh com Indução e Cabos"
+    produtoSlug: "power-bank-hmaston-yd25-10000mah-inducao"
+    resumo: "O Power Bank H'maston YD-25 de 10.000 mAh vale a pena para quem quer sair sem cabos extras na bolsa, oferecendo cabos embutidos, carregamento sem fio por indução e visor digital."
+    pros:
+      - "Cabos embutidos e carregamento sem fio por indução eliminam a necessidade de carregar vários fios soltos na bolsa."
+      - "Corpo compacto (14 × 7 × 2 cm e 247 g) com visor digital de porcentagem e acabamento em vidro temperado/plástico resistente."
+      - "Opções em Preto, Vermelho e Verde com imagem destacando homologação Anatel."
+    contras:
+      - "Ficha técnica enxuta: não detalha a potência exata em Watts da indução nem protocolos de carregamento rápido (PD/QC) além da referência '3.1A'."
+      - "Acabamento brilhante em vidro temperado tende a marcar impressões digitais e pede cuidado contra quedas no chão."
+    reviewSlug: "power-bank-hmaston-yd25-10000mah-inducao"
+    imagem: "@/assets/produtos/power-bank-hmaston-yd25-10000mah-inducao.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2daUmob"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1155571749.23093535595&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 resumoPros:
   - "Tela AMOLED brilhante e nítida para leitura confortável mesmo ao ar livre."
   - "Brilho real de 1700 ANSI lúmens e resolução Full HD 1080p com contraste de 20.000:1."
@@ -163,8 +214,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Eletrônicos — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Eletrônicos na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #eletronicos #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Eletrônicos — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Eletrônicos na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #eletronicos #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Eletrônicos selecionados entre 22 produtos publicados.
+Top 10 de Eletrônicos selecionados entre 22 produtos publicados.

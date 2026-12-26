@@ -1,6 +1,6 @@
 ---
 title: "Melhores Esporte & Fitness — Shopee e Mercado Livre"
-description: "Top 7 achados de Esporte & Fitness, atualizados automaticamente."
+description: "Top 10 achados de Esporte & Fitness, atualizados automaticamente."
 categoria: "esporte-fitness"
 atualizadoEm: "2026-12-26"
 totalProdutos: 12
@@ -12,6 +12,9 @@ produtosSlugs:
   - "barraca-camping-joyfox-12-16-pessoas-varanda"
   - "barraca-camping-joyfox-5-8-pessoas-upf50-155cm"
   - "bicicleta-eletrica-honeywhale-k6s-1000w"
+  - "bicicleta-aro-29-ksw-xlt100-24v-disco"
+  - "bicicleta-aro-29-krw-s41-shimano-24v-hidraulico"
+  - "barraca-camping-automatica-forestdog-3-pessoas-upf50"
 catalogoSlugs:
   - "barra-fixa-espaldar-gallant-ges01fe11a-pt"
   - "barraca-camping-automatica-forestdog-3-pessoas-upf50"
@@ -137,6 +140,54 @@ itens:
     avaliacao: 4.8
     linkMl: "https://meli.la/1v2BB1Y"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1461936230.58216338939&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Bicicleta Aro 29 KSW XLT100 Alumínio 24v Freio a Disco"
+    produtoSlug: "bicicleta-aro-29-ksw-xlt100-24v-disco"
+    resumo: "A KSW XLT100 aro 29 combina quadro em alumínio 6061, suspensão de 80 mm, 24 marchas indexadas (3×8) e freios a disco mecânicos de 160 mm."
+    pros:
+      - "Quadro em alumínio 6061 (mesa, canote e guidão também em alumínio) com aros Race de parede dupla."
+      - "Transmissão indexada 3×8 (24 velocidades), suspensão dianteira de 80 mm e freios a disco mecânicos de 160 mm."
+      - "Ampla disponibilidade de cores e quadros (15\", 17\", 19\" e 21\") para diferentes estaturas."
+    contras:
+      - "Câmbios e trocadores são importados genéricos (não Shimano) e os freios são mecânicos a cabo."
+      - "Suspensão de 80 mm sem trava — menos eficiente para subidas longas no asfalto liso."
+    reviewSlug: "bicicleta-aro-29-ksw-xlt100-24v-disco"
+    imagem: "@/assets/produtos/bicicleta-aro-29-ksw-xlt100-24v-disco.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkMl: "https://meli.la/2AoYL1Z"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1055795792.20899497018&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Bicicleta Aro 29 KRW S41 Alumínio 24v Shimano Freio Hidráulico"
+    produtoSlug: "bicicleta-aro-29-krw-s41-shimano-24v-hidraulico"
+    resumo: "A KRW S41 entrega quadro em alumínio 6061, câmbios Shimano TZ de 24 velocidades, freios a disco hidráulicos e aros aero de parede dupla."
+    pros:
+      - "Freios a disco hidráulicos dianteiro e traseiro — frenagem mais suave e progressiva que modelos mecânicos."
+      - "Quadro leve em alumínio 6061 (15 kg totais), aros aero 29\" de parede dupla e câmbios Shimano TZ (24 velocidades)."
+      - "Grande variedade de cores e 4 tamanhos de quadro (15,5, 17, 19 e 21) com tabela por altura do ciclista."
+    contras:
+      - "Peso máximo indicado de 100 kg — abaixo de algumas bikes urbanas reforçadas."
+      - "Suspensão dianteira mecânica básica atende trilhas leves e asfalto irregular, não downhill agressivo."
+    reviewSlug: "bicicleta-aro-29-krw-s41-shimano-24v-hidraulico"
+    imagem: "@/assets/produtos/bicicleta-aro-29-krw-s41-shimano-24v-hidraulico.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkMl: "https://meli.la/1sC3taU"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.530654006.21371709284&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Barraca Automática Forestdog 3 Pessoas UPF 50+ 145 cm"
+    produtoSlug: "barraca-camping-automatica-forestdog-3-pessoas-upf50"
+    resumo: "A barraca automática Forestdog promete montagem em 60 segundos para até 3 pessoas (215 × 215 × 145 cm), tecido poliéster 210T com proteção UPF 50+, duas portas e duas janelas."
+    pros:
+      - "Estrutura automática tipo pop-up que monta em cerca de 60 segundos, mesmo sem experiência."
+      - "Excelente ventilação: 2 portas grandes, 2 janelas e abertura de tela na parte superior."
+      - "Poliéster 210T com proteção solar UPF 50+, costuras seladas e bolsa de transporte inclusa."
+    contras:
+      - "Há divergência de número impermeável entre o título (1.500 mm) e a descrição (PU 1.000 mm) — indicada para chuva leve."
+      - "Espaço interno (215 × 215 cm) comporta 3 pessoas sentadas ou 2 adultos confortáveis com mochilas."
+    reviewSlug: "barraca-camping-automatica-forestdog-3-pessoas-upf50"
+    imagem: "@/assets/produtos/barraca-camping-automatica-forestdog-3-pessoas-upf50.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkMl: "https://meli.la/2ptbvMN"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.27631452521&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
 resumoPros:
   - "Revestimento e base em PVC macio com preenchimento em areia de aço reduzem impactos e barulho no piso."
   - "Estrutura dobrável e leve (2 kg) cabe embaixo da cama ou dentro do armário após o treino."
@@ -152,8 +203,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Esporte & Fitness — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Esporte & Fitness na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #esportefitness #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Esporte & Fitness — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Esporte & Fitness na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #esportefitness #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Esporte & Fitness selecionados entre 12 produtos publicados.
+Top 10 de Esporte & Fitness selecionados entre 12 produtos publicados.

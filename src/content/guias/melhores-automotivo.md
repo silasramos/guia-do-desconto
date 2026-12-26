@@ -1,6 +1,6 @@
 ---
 title: "Melhores Automotivo — Shopee e Mercado Livre"
-description: "Top 7 achados de Automotivo, atualizados automaticamente."
+description: "Top 10 achados de Automotivo, atualizados automaticamente."
 categoria: "automotivo"
 atualizadoEm: "2026-12-26"
 totalProdutos: 11
@@ -12,6 +12,9 @@ produtosSlugs:
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "camera-veicular-ddpai-n1-dual-1296p"
   - "multimidia-essgoo-10-carplay-android-auto"
+  - "camera-veicular-ddpai-n3-pro-gps"
+  - "capacete-pro-tork-stealth-hawk"
+  - "capacete-moto-pro-tork-stealth-solid-viseira-fume"
 catalogoSlugs:
   - "camera-veicular-3-canais-70mai-t800e-1"
   - "camera-veicular-ddpai-mini-2x-1440p"
@@ -135,6 +138,54 @@ itens:
     loja: "shopee"
     avaliacao: 4.9
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.753427758.29253133494&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Câmera Veicular DDPAI N3 Pro GPS — Dupla 3K + 1080P, Wi-Fi 5.8GHz e Visão Noturna"
+    produtoSlug: "camera-veicular-ddpai-n3-pro-gps"
+    resumo: "A Câmera Veicular DDPAI N3 Pro GPS vale a pena para quem pega estrada ou dirige diariamente e quer resolução 3K frontal + 1080P traseira, GPS integrado, Wi-Fi 5.8GHz rápido e supercapacitor."
+    pros:
+      - "Gravação dupla em 3K (2880 × 1620P) na frente com abertura F1.55 (143°) e 1080P (125°) na câmera traseira RC1."
+      - "GPS integrado registra velocidade e trajeto, e Wi-Fi 5.8GHz agiliza downloads de vídeo no app DDPAI."
+      - "Supercapacitor opera de -20 °C a 70 °C e sistema ADAS emite alertas de fadiga e saída do carro à frente."
+    contras:
+      - "Cartão microSD e Hardwire Kit DDPAI para monitoramento 24h não acompanham o kit padrão sem cartão."
+      - "Não possui tela física na unidade frontal, exigindo o celular para visualizar enquadramento e gravações."
+    reviewSlug: "camera-veicular-ddpai-n3-pro-gps"
+    imagem: "@/assets/produtos/camera-veicular-ddpai-n3-pro-gps.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkMl: "https://meli.la/2KjMTJX"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1331140261.20899358087&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Capacete Pro Tork Stealth Hawk Moto Visor 2mm Fecho Micrométrico"
+    produtoSlug: "capacete-pro-tork-stealth-hawk"
+    resumo: "O Capacete Pro Tork Stealth Hawk vale a pena para motociclistas urbanos e de estrada leve que querem casco em ABS com aprovação INMETRO/DOT, forro lavável e fecho micrométrico por preço acessível."
+    pros:
+      - "Casco injetado em ABS de alto impacto com design aerodinâmico, estabilizador traseiro e certificação INMETRO e DOT."
+      - "Forro em cacharrel 100% poliéster antialérgico, totalmente removível e lavável para higiene diária."
+      - "Viseira em policarbonato de 2 mm, sistema de ventilação com narigueira e fecho micrométrico ágil."
+    contras:
+      - "Modelo fechado tradicional sem óculos/viseira solar interna retrátil nem queixeira articulada."
+      - "Exige medir corretamente a circunferência da cabeça (56, 58, 60 ou 62 cm) para evitar folga após o molde do forro."
+    reviewSlug: "capacete-pro-tork-stealth-hawk"
+    imagem: "@/assets/produtos/capacete-pro-tork-stealth-hawk.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkMl: "https://meli.la/1PRDihr"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.436682589.18297368342&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Capacete de Moto Pro Tork Stealth Solid Brilhante Viseira Fumê"
+    produtoSlug: "capacete-moto-pro-tork-stealth-solid-viseira-fume"
+    resumo: "O Capacete Fechado Pro Tork Stealth Solid com viseira fumê vale a pena para quem busca um modelo urbano de visual esportivo, casco em ABS, forro lavável e certificações Inmetro e DOT."
+    pros:
+      - "Casco injetado em ABS de alto impacto com certificações Inmetro e DOT e estabilizador aerodinâmico traseiro."
+      - "Forração antialérgica, removível e lavável, facilitando a higienização no uso diário."
+      - "Sistema de ventilação frontal com saídas de ar traseiras e cinta jugular com fecho micrométrico prático."
+    contras:
+      - "Viseira fumê não é permitida/indicada para pilotagem noturna — quem roda à noite precisará de viseira cristal reserva."
+      - "Por ser um modelo de entrada/intermediário em ABS, não traz viseira solar interna retrátil nem preparação detalhada para intercomunicador."
+    reviewSlug: "capacete-moto-pro-tork-stealth-solid-viseira-fume"
+    imagem: "@/assets/produtos/capacete-moto-pro-tork-stealth-solid-viseira-fume.jpg"
+    loja: "shopee"
+    avaliacao: 4.7
+    linkMl: "https://meli.la/2WEWM4z"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.436682589.19133256048&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 resumoPros:
   - "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
   - "Frontal 4K (3840x2160) com sensor Sony IMX415, 7 lentes ópticas (F1.75, 140°) e traseira 1080P rotativa 360°."
@@ -150,8 +201,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Automotivo — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Automotivo na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #automotivo #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Automotivo — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Automotivo na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #automotivo #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Automotivo selecionados entre 11 produtos publicados.
+Top 10 de Automotivo selecionados entre 11 produtos publicados.

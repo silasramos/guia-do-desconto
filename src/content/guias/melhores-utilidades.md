@@ -1,6 +1,6 @@
 ---
 title: "Melhores Utilidades — Shopee e Mercado Livre"
-description: "Top 7 achados de Utilidades, atualizados automaticamente."
+description: "Top 10 achados de Utilidades, atualizados automaticamente."
 categoria: "utilidades"
 atualizadoEm: "2026-12-26"
 totalProdutos: 15
@@ -12,6 +12,9 @@ produtosSlugs:
   - "carrinho-organizador-brinox-suprema-inox"
   - "porta-joias-organizador-5-gavetas-visor-acrilico"
   - "caixa-organizadora-joias-kodi-3-camadas"
+  - "sapateira-giratoria-esthela-espelho-lopas"
+  - "estante-prateleira-aco-multiuso"
+  - "porta-joias-grande-couro-sintetico"
 catalogoSlugs:
   - "armario-aereo-moveis-bonatto-3-portas"
   - "armario-banheiro-gaveta-multiuso-rodinhas"
@@ -137,6 +140,53 @@ itens:
     loja: "shopee"
     avaliacao: 4.9
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1386771889.20998028420&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
+  - titulo: "Sapateira Giratória Esthela com Espelho Branco Lopas"
+    produtoSlug: "sapateira-giratoria-esthela-espelho-lopas"
+    resumo: "A Sapateira Giratória Esthela com Espelho da Lopas vale a pena para quartos e closets pequenos que precisam guardar até 20 pares de calçados sem abrir mão de um espelho de corpo inteiro."
+    pros:
+      - "Comporta até 20 pares de calçados em 6 nichos amplos e suporta até 60 kg no total."
+      - "Espelho frontal de corpo inteiro em torre de 187 cm dispensa ocupar outra parede do quarto."
+      - "Estrutura em MDF/MDP com pintura UV e sapatas niveladoras traz firmeza e acabamento limpo."
+    contras:
+      - "Pesando 46 kg e entregue desmontada, requer montagem cuidadosa ou montador profissional."
+      - "Exige espaço livre de ao menos 65 x 65 cm (com folga de giro) para rotacionar sem bater."
+    reviewSlug: "sapateira-giratoria-esthela-espelho-lopas"
+    imagem: "@/assets/produtos/sapateira-giratoria-esthela-espelho-lopas.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkMl: "https://meli.la/1F4fkM4"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1372644554.22898454364&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
+  - titulo: "Estante Prateleira de Aço Reforçada Multiuso"
+    produtoSlug: "estante-prateleira-aco-multiuso"
+    resumo: "A Estante Prateleira de Aço Reforçada Multiuso vale a pena para organizar despensa, lavanderia, estoque ou livros com alta capacidade de carga (30 a 35 kg por bandeja) e baixo custo."
+    pros:
+      - "Cada bandeja suporta de 30 a 35 kg, acomodando mantimentos, ferramentas, caixas e livros com firmeza."
+      - "Pintura eletrostática em pó epóxi com cura a 220 °C e ponteiras plásticas para proteger o piso."
+      - "Variações de 2 a 6 prateleiras (larguras de 60 cm ou 70 cm) nas cores Preto, Cinza ou Galvanizada."
+    contras:
+      - "Produto enviado desmontado em kit de colunas e parafusos, exigindo montagem pelo comprador."
+      - "Anúncio limita o envio a no máximo 2 unidades por compra para evitar cancelamento no transporte."
+    reviewSlug: "estante-prateleira-aco-multiuso"
+    imagem: "@/assets/produtos/estante-prateleira-aco-multiuso.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkMl: "https://meli.la/14NeNpf"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.263388321.21547806436&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
+  - titulo: "Porta Joias Grande Organizador em Couro Sintético"
+    produtoSlug: "porta-joias-grande-couro-sintetico"
+    resumo: "O Porta Joias Grande em Couro Sintético vale a pena para quem tem muitas bijuterias, correntes, anéis e relógios espalhados e quer organizar tudo em um só lugar com visual elegante."
+    pros:
+      - "Formato grande em múltiplas camadas evita que correntes embolem e protege anéis e brincos."
+      - "Acabamento em couro sintético valoriza a penteadeira ou o interior do guarda-roupa."
+      - "Disponível em duas cores neutras clássicas (Branco e Preto)."
+    contras:
+      - "Investimento mais alto que organizadores plásticos simples (foco em acabamento)."
+      - "Tamanho grande é feito para ficar fixo no quarto, não para levar na bolsa."
+    reviewSlug: "porta-joias-grande-couro-sintetico"
+    imagem: "@/assets/produtos/porta-joias-grande-couro-sintetico.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1386771889.23299388610&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 resumoPros:
   - "Estrutura feita em ferro (não é plástico frágil), garantindo firmeza e fácil limpeza."
   - "Produzido em algodão trançado de toque suave, seguro para quartos infantis, roupas delicadas e mantas."
@@ -152,8 +202,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Utilidades — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Utilidades na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #utilidades #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Utilidades — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Utilidades na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #utilidades #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Utilidades selecionados entre 15 produtos publicados.
+Top 10 de Utilidades selecionados entre 15 produtos publicados.

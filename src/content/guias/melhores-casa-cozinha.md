@@ -1,6 +1,6 @@
 ---
 title: "Melhores Casa & Cozinha — Shopee e Mercado Livre"
-description: "Top 7 achados de Casa & Cozinha, atualizados automaticamente."
+description: "Top 10 achados de Casa & Cozinha, atualizados automaticamente."
 categoria: "casa-cozinha"
 atualizadoEm: "2026-12-26"
 totalProdutos: 26
@@ -12,6 +12,9 @@ produtosSlugs:
   - "kit-liquidificador-batedeira-mondial-l99-b44"
   - "air-fryer-gaabor-4-2l-af45t01a"
   - "tanquinho-libell-10kg-turbilhonamento"
+  - "panela-eletrica-arroz-britania-pa5-prime"
+  - "liquidificador-mondial-easy-power-550w-l550"
+  - "liquidificador-britania-rosa-1400w-blq1300rs"
 catalogoSlugs:
   - "air-fryer-extream-big-family-8l-digital"
   - "air-fryer-gaabor-1-4l-sanduicheira-af20m"
@@ -152,6 +155,54 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1SHTJdo"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1009975506.18499238546&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
+  - titulo: "Panela Elétrica de Arroz Britânia PA5 Prime Preta — 5 Xícaras"
+    produtoSlug: "panela-eletrica-arroz-britania-pa5-prime"
+    resumo: "A Panela Elétrica de Arroz Britânia PA5 Prime vale a pena para casais e famílias pequenas (até 5 xícaras) que querem fazer arroz soltinho sem vigiar o fogão e com fácil limpeza."
+    pros:
+      - "Capacidade de 5 xícaras acerta o tamanho ideal para uso diário de 1 a 4 pessoas sem ocupar muito espaço."
+      - "Tigela com revestimento antiaderente evita que o arroz grude e facilita a lavagem."
+      - "Acompanha copo dosador, espátula que não risca o antiaderente e cordão elétrico removível."
+    contras:
+      - "Não é bivolt: exige atenção para selecionar 127V ou 220V conforme sua tomada."
+      - "Capacidade de 5 xícaras pode ficar justa para famílias numerosas ou quem cozinha grandes lotes."
+    reviewSlug: "panela-eletrica-arroz-britania-pa5-prime"
+    imagem: "@/assets/produtos/panela-eletrica-arroz-britania-pa5-prime.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2vhfYJB"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.811879342.21698665949&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
+  - titulo: "Liquidificador Mondial Easy Power 550W L-550"
+    produtoSlug: "liquidificador-mondial-easy-power-550w-l550"
+    resumo: "O Liquidificador Mondial Easy Power 550W L-550 vale a pena para receitas diárias como vitaminas, sucos, molhos e massas leves, entregando jarra BPA Free de 1,9 L, lâminas em inox e autolimpeza."
+    pros:
+      - "Jarra BPA Free (não deixa cheiro) com capacidade total de 1,9 L (1,5 L útil), resistente a quedas e riscos."
+      - "Lâminas em aço inox, 2 velocidades mais função pulsar/autolimpeza e trava de segurança com base antiderrapante."
+      - "Pode ir à lava-louças, possui porta-fio integrado e garantia informada de 12 meses pela fabricante."
+    contras:
+      - "Potência de 550W atende bem o uso cotidiano, mas pode exigir pausas em misturas muito grossas ou gelo em excesso."
+      - "Não acompanha filtro para separar sementes de sucos direto na jarra."
+    reviewSlug: "liquidificador-mondial-easy-power-550w-l550"
+    imagem: "@/assets/produtos/liquidificador-mondial-easy-power-550w-l550.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2FMiwKz"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1243712796.20897748534&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
+  - titulo: "Liquidificador Britânia Rosa 3L 1400W BLQ1300RS"
+    produtoSlug: "liquidificador-britania-rosa-1400w-blq1300rs"
+    resumo: "O Liquidificador Britânia BLQ1300RS vale a pena para famílias e quem precisa de 1400W com copo grande de 3 litros para vitaminas, gelo e massas sem gastar muito."
+    pros:
+      - "Motor de 1400W aliado às 6 lâminas Pro Maxx tritura frutas congeladas, gelo e massas densas com agilidade."
+      - "Copo de 3,0 litros (2,0L úteis) com filtro separador de sementes e bagaço atende bem receitas familiares."
+      - "12 velocidades, Função Ice, Pulsar, Autolimpeza e sobretampa dosadora graduada ampliam a praticidade."
+    contras:
+      - "Não é bivolt: exige selecionar corretamente entre 127V ou 220V antes da compra."
+      - "Motores de 1400W produzem mais ruído do que modelos básicos de baixa potência."
+    reviewSlug: "liquidificador-britania-rosa-1400w-blq1300rs"
+    imagem: "@/assets/produtos/liquidificador-britania-rosa-1400w-blq1300rs.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2CXNRDm"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.811879342.23097346417&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 resumoPros:
   - "A placa aquecedora cumpre bem o papel, sendo destacada nas avaliações de quem quer o café sempre quentinho."
   - "Capacidade de 1,5 litro (8 xícaras) atende muito bem casais e famílias pequenas/médias."
@@ -167,8 +218,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Casa & Cozinha — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Casa & Cozinha na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #casacozinha #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Casa & Cozinha — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Casa & Cozinha na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #casacozinha #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Casa & Cozinha selecionados entre 26 produtos publicados.
+Top 10 de Casa & Cozinha selecionados entre 26 produtos publicados.

@@ -1,6 +1,6 @@
 ---
 title: "Melhores Ferramentas — Shopee e Mercado Livre"
-description: "Top 7 achados de Ferramentas, atualizados automaticamente."
+description: "Top 10 achados de Ferramentas, atualizados automaticamente."
 categoria: "ferramentas"
 atualizadoEm: "2026-12-26"
 totalProdutos: 17
@@ -12,6 +12,9 @@ produtosSlugs:
   - "chave-impacto-parafusadeira-nakasaki-48v"
   - "kit-ferramentas-ampcom-13-pecas-titanium"
   - "parafusadeira-furadeira-deko-20v-40nm"
+  - "parafusadeira-furadeira-falasca-21v-pf21b2"
+  - "martelete-rotativo-ecosen-800w-26mm"
+  - "kit-chave-catraca-deffer-soquetes"
 catalogoSlugs:
   - "chave-impacto-ecosen-brushless-21v"
   - "chave-impacto-genai-brushless-700nm"
@@ -141,6 +144,54 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/34hmsMt"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.902146556.23092874441&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
+  - titulo: "Parafusadeira e Furadeira Falasca PF21B2 21V — Com 2 Baterias e Maleta"
+    produtoSlug: "parafusadeira-furadeira-falasca-21v-pf21b2"
+    resumo: "A Parafusadeira e Furadeira Falasca PF21B2 21V vale a pena para uso doméstico, montagem de móveis e pequenos reparos sem depender de tomada, já trazendo duas baterias no conjunto."
+    pros:
+      - "Acompanha duas baterias recarregáveis de 21V, evitando pausas longas no meio do serviço."
+      - "Mandril de aperto rápido dispensa chave para trocar bits e brocas com agilidade."
+      - "Velocidade variável, função reversível e ajuste de torque ampliam a precisão em diferentes materiais."
+    contras:
+      - "Voltada para reparos, madeira e drywall; não substitui martelete em concreto pesado."
+      - "A descrição técnica confirma o kit com duas baterias, mas exige conferir carregador e maleta no anúncio."
+    reviewSlug: "parafusadeira-furadeira-falasca-21v-pf21b2"
+    imagem: "@/assets/produtos/parafusadeira-furadeira-falasca-21v-pf21b2.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2MkFvxq"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.335244857.41018235013&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
+  - titulo: "Martelete Rotativo Ecosen 800W 26 mm com Maleta e Brocas"
+    produtoSlug: "martelete-rotativo-ecosen-800w-26mm"
+    resumo: "O Martelete Rotativo Ecosen de 800W vale a pena para perfurações em concreto, alvenaria, tijolo e madeira em reformas residenciais e instalações, trazendo maleta, alça lateral, brocas e cinzel."
+    pros:
+      - "Motor com fio de 800W, rotação de 0 a 850 RPM e impacto de até 5.500 IPM para concreto (26 mm), madeira (30 mm) e aço (13 mm)."
+      - "Kit pronto para trabalho com maleta rígida, alça auxiliar lateral, guia de profundidade, 3 brocas (6, 8 e 10 mm) e cinzel."
+      - "Seletor prático para alternar entre perfuração comum e perfuração com impacto."
+    contras:
+      - "O próprio anúncio avisa que é um martelo rotativo sem função estática — não serve para quebrar pisos e paredes como martelete rompedor puro."
+      - "Não é bivolt: exige escolher corretamente entre 110V e 220V antes de finalizar o pedido."
+    reviewSlug: "martelete-rotativo-ecosen-800w-26mm"
+    imagem: "@/assets/produtos/martelete-rotativo-ecosen-800w-26mm.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/1tYX8KQ"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1125005184.23293495255&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
+  - titulo: "Jogo de Soquetes Reversível 1/2\" com Chave Catraca Deffer"
+    produtoSlug: "kit-chave-catraca-deffer-soquetes"
+    resumo: "O Jogo de Soquetes Reversível 1/2\" com Catraca da Deffer vale a pena para quem busca um conjunto com encaixe robusto de meia polegada e duas extensões para reparos mecânicos, montagem de estruturas e..."
+    pros:
+      - "Encaixe padrão de 1/2 polegada indicado para apertos que exigem mais torque."
+      - "Acompanha catraca reversível além de duas extensões (5\" e 10\") para alcançar locais fundos."
+      - "Estojo prático focado em organização e facilidade de transporte na oficina ou no carro."
+    contras:
+      - "Encaixe 1/2\" é voltado a porcas e parafusos médios/grandes, não substituindo kits de precisão de 1/4\"."
+      - "Não inclui ferramentas avulsas como martelo, alicate ou chaves de fenda comuns."
+    reviewSlug: "kit-chave-catraca-deffer-soquetes"
+    imagem: "@/assets/produtos/kit-chave-catraca-deffer-soquetes.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/28uviJx"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.709990445.22094229391&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 resumoPros:
   - "110 peças fabricadas em aço cromo-vanádio (CRV) com tratamento anticorrosão."
   - "Funcionamento a bateria de íon de lítio 12V elimina a necessidade de extensões e tomadas próximas."
@@ -156,8 +207,8 @@ tags:
   - "guia de compras"
   - "shopee"
   - "mercado livre"
-pinterestTitulo: "Top 7 Melhores de Ferramentas — Vale a Pena?"
-pinterestDescricao: "Separamos os 7 achadinhos mais bem avaliados de Ferramentas na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #ferramentas #achadinhos #guiadosdescontos"
+pinterestTitulo: "Top 10 Melhores de Ferramentas — Vale a Pena?"
+pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Ferramentas na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #ferramentas #achadinhos #guiadosdescontos"
 ---
 
-Top 7 de Ferramentas selecionados entre 17 produtos publicados.
+Top 10 de Ferramentas selecionados entre 17 produtos publicados.
