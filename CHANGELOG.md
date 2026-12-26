@@ -74,3 +74,4 @@
 - 2026-12-26: Publicação de mais 5 novos comparativos do painel `04_pos_publicacao` (totalizando 30 comparativos; 40/40 URLs no sitemap).
 - 2026-12-26: Publicação em lote dos 113 melhores comparativos restantes do mesmo tipo de produto via `robo_seo.py` (pulando 22 pares sem relação; totalizando 143 comparativos e 153/153 URLs validadas no sitemap, 488 no total).
 - 2026-12-26: Guias ampliados de **Top 7** para **Top 10** nas 10 categorias (`src/utils/guias.ts`, `src/content/guias/*.md` e `04_pos_publicacao`).
+- 2026-12-26: Rodízio diário automático expandido para todo o site: destaques de reviews na Home (3 categorias diferentes por dia, além da vitrine com 6 mais novos fixos + rodízio diário), páginas de `/categorias/[slug]/` (3 mais novos fixos + rodízio diário), `/reviews/` (6 mais novos fixos + rodízio diário) e `/comparativos/` (rodízio diário dentro de cada data).
