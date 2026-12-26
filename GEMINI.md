@@ -56,6 +56,7 @@
 ## 5. Erros e Git
 - Erro de build: leia o erro exato, corrija e rode `npm run build` novamente. Máximo 2 tentativas; na terceira, pare e explique em português simples.
 - Após cada bloco com build OK, rode: `git add . && git commit -m "mensagem curta em português"`.
+- **Fluxo automático pós-lote:** sempre que o usuário pedir para postar um lote de produtos (`01_Buscador_de_Ofertas\saidas\...`), após publicar os produtos, imagens, `datas-publicacao.json` e os reviews completos (sem preços `R$`), execute automaticamente `python "C:\Robo-Guia-Do-Desconto\pos_lote_automatico.py" --auto-push --sem-pausa --mensagem-commit "Publica lote <pasta> com guias, comparativos e pins"` para atualizar os 10 guias (Top 10), gerar todos os novos comparativos bons (mesmo tipo), gerar os Pins do Pinterest, rodar `npm run build`, validar o sitemap e fazer commit/push no GitHub.
 - Se o usuário pedir para desfazer: use `git restore caminho\arquivo` ou confirme antes de usar `git restore .`. Nunca use `git reset --hard`, `git clean -fd` ou `git push --force` sem pedido explícito.
 
 ## 6. Formato de resposta
