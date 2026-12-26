@@ -69,3 +69,4 @@
 - 2026-12-26: Publicação dos 5 novos comparativos e atualização de 9 guias gerados pelo painel `04_pos_publicacao`.
 - 2026-12-26: Publicação de mais 10 novos comparativos inéditos gerados pelo painel `04_pos_publicacao` (totalizando 20 comparativos).
 - 2026-12-26: Publicação dos 10 novos produtos e 10 reviews completos do lote `2026-12-26_11-15-30` (9 em **Celulares** e 1 mini projetor em **Eletrônicos**, com 8 links ML e imagens otimizadas).
+- 2026-12-26: Publicação dos 9 celulares inéditos e 9 reviews completos do lote `2026-12-26_12-03-35` (pulando o HONOR X7d repetido; todos com link Shopee, 7 com link ML e imagens otimizadas).
