@@ -27,6 +27,12 @@ const guias = guiasRaw
       descricao: auto.descricao,
       qtdSelecionados: auto.itens.length,
       totalCatalogo: auto.totalCatalogo,
+      searchText: [
+        auto.titulo,
+        auto.descricao,
+        nomeCategoria(guia.data.categoria),
+        ...auto.itens.map((it: any) => `${it.titulo || ''} ${it.resumo || ''}`),
+      ].join(' '),
     };
   })
   .sort((a, b) => b.totalCatalogo - a.totalCatalogo || a.titulo.localeCompare(b.titulo, 'pt-BR'));
@@ -60,33 +66,48 @@ const iconeCategoria = (id: string) =>
         </div>
 
         {guias.length > 0 ? (
-          <div class="guias-grid">
-            {guias.map((guia) => (
-              <article class="guia-card">
-                <div class="guia-card-topo">
-                  <span class="guia-icone" aria-hidden="true">{iconeCategoria(guia.categoria)}</span>
-                  <span class="badge-categoria">{nomeCategoria(guia.categoria)}</span>
-                </div>
-                <h2>
-                  <a href={`/guias/${guia.slug}/`}>{guia.titulo}</a>
-                </h2>
-                <p class="guia-desc">{guia.descricao}</p>
-                <div class="guia-meta">
-                  <span>
-                    {guia.qtdSelecionados}{' '}
-                    {guia.qtdSelecionados === 1 ? 'achado selecionado' : 'achados selecionados'}
-                  </span>
-                  <span>
-                    de {guia.totalCatalogo}{' '}
-                    {guia.totalCatalogo === 1 ? 'produto' : 'produtos'}
-                  </span>
-                </div>
-                <a href={`/guias/${guia.slug}/`} class="guia-cta">
-                  Ver lista completa →
-                </a>
-              </article>
-            ))}
-          </div>
+          <>
+            <div class="guias-search-row" role="search" aria-label="Buscar guias e produtos">
+              <label for="search-guias" class="sr-only">Buscar guias ou produtos</label>
+              <input
+                type="search"
+                id="search-guias"
+                placeholder="Buscar guia ou produto dentro do Top 10 (ex.: air fryer, iphone, pets)..."
+                class="search-input"
+              />
+              <span id="guias-count" class="search-count" aria-live="polite">
+                {guias.length} guias
+              </span>
+            </div>
+            <div class="guias-grid" id="guias-grid">
+              {guias.map((guia) => (
+                <article class="guia-card" data-search={guia.searchText}>
+                  <div class="guia-card-topo">
+                    <span class="guia-icone" aria-hidden="true">{iconeCategoria(guia.categoria)}</span>
+                    <span class="badge-categoria">{nomeCategoria(guia.categoria)}</span>
+                  </div>
+                  <h2>
+                    <a href={`/guias/${guia.slug}/`}>{guia.titulo}</a>
+                  </h2>
+                  <p class="guia-desc">{guia.descricao}</p>
+                  <div class="guia-meta">
+                    <span>
+                      {guia.qtdSelecionados}{' '}
+                      {guia.qtdSelecionados === 1 ? 'achado selecionado' : 'achados selecionados'}
+                    </span>
+                    <span>
+                      de {guia.totalCatalogo}{' '}
+                      {guia.totalCatalogo === 1 ? 'produto' : 'produtos'}
+                    </span>
+                  </div>
+                  <a href={`/guias/${guia.slug}/`} class="guia-cta">
+                    Ver lista completa →
+                  </a>
+                </article>
+              ))}
+            </div>
+            <p id="no-guias" class="no-results" hidden>Nenhum guia encontrado para essa busca.</p>
+          </>
         ) : (
           <div class="empty-state">
             <p>Nossos guias por categoria estão sendo montados. Volte em breve ou explore os reviews publicados.</p>
@@ -97,6 +118,36 @@ const iconeCategoria = (id: string) =>
     </section>
   </main>
   <Footer />
+
+  <script is:inline>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('search-guias');
+      const cards = Array.from(document.querySelectorAll('#guias-grid .guia-card'));
+      const countEl = document.getElementById('guias-count');
+      const noResults = document.getElementById('no-guias');
+      if (!searchInput || !cards.length) return;
+
+      const normalizar = (str) =>
+        (str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+      const filtrar = () => {
+        const termos = normalizar(searchInput.value).trim().split(/\s+/).filter(Boolean);
+        let visible = 0;
+        cards.forEach((card) => {
+          const texto = normalizar(card.dataset.search || card.textContent || '');
+          const show = termos.every((t) => texto.includes(t));
+          card.style.display = show ? '' : 'none';
+          if (show) visible++;
+        });
+        if (countEl) {
+          countEl.textContent = visible === 1 ? '1 guia' : `${visible} guias`;
+        }
+        if (noResults) noResults.hidden = visible > 0;
+      };
+
+      searchInput.addEventListener('input', filtrar);
+    });
+  </script>
 </BaseLayout>
 
 <style>
@@ -238,5 +289,45 @@ const iconeCategoria = (id: string) =>
 
   .guias-share-wrap {
     margin-bottom: var(--space-6);
+  }
+
+  .guias-search-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+  }
+
+  .search-input {
+    flex: 1 1 280px;
+    max-width: 560px;
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    background: var(--color-card);
+    color: var(--color-text);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .search-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+  }
+
+  .search-count {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+  }
+
+  .no-results {
+    text-align: center;
+    color: var(--color-text-muted);
+    padding: var(--space-8);
   }
 </style>

@@ -77,8 +77,22 @@ const comparativos = await Promise.all(
 
         {comparativos.length > 0 ? (
           <>
-            <div class="comps-filter">
-              <CategoriaFilter ativa="todas" alvo=".comp-card" />
+            <div class="comps-filters" role="search" aria-label="Buscar e filtrar comparativos">
+              <div class="search-row">
+                <label for="search-comparativos" class="sr-only">Buscar comparativos</label>
+                <input
+                  type="search"
+                  id="search-comparativos"
+                  placeholder="Buscar produto, marca ou modelo (ex.: air fryer, samsung, britânia)..."
+                  class="search-input"
+                />
+                <span id="comps-count" class="search-count" aria-live="polite">
+                  {comparativos.length} comparativos
+                </span>
+              </div>
+              <div class="comps-filter">
+                <CategoriaFilter ativa="todas" alvo=".comp-card" />
+              </div>
             </div>
             <div class="comps-grid" id="comps-grid">
               {comparativos.map((comp) => (
@@ -87,6 +101,17 @@ const comparativos = await Promise.all(
                   data-category={comp.data.categoria}
                   data-categoria={comp.data.categoria}
                   data-date={comp.data.atualizadoEm || ''}
+                  data-search={[
+                    comp.data.title,
+                    comp.data.produtoA?.nome,
+                    comp.data.produtoA?.marca,
+                    comp.data.produtoB?.nome,
+                    comp.data.produtoB?.marca,
+                    nomeCategoria(comp.data.categoria),
+                    comp.data.vereditoRapido,
+                  ]
+                    .filter(Boolean)
+                    .join(' ')}
                 >
                   <div class="comp-card-meta">
                     <span class="badge-categoria">{nomeCategoria(comp.data.categoria)}</span>
@@ -130,7 +155,7 @@ const comparativos = await Promise.all(
                 </article>
               ))}
             </div>
-            <p id="no-results" class="no-results" hidden>Nenhum comparativo encontrado nesta categoria.</p>
+            <p id="no-results" class="no-results" hidden>Nenhum comparativo encontrado para essa busca.</p>
           </>
         ) : (
           <div class="empty-state">
@@ -187,6 +212,52 @@ const comparativos = await Promise.all(
         lista.forEach((c) => frag.appendChild(c));
       });
       grid.appendChild(frag);
+
+      // Busca instantânea + filtro de categoria combinados
+      const searchInput = document.getElementById('search-comparativos');
+      const noResults = document.getElementById('no-results');
+      const countEl = document.getElementById('comps-count');
+      const normalizarBusca = (str) =>
+        (str || '')
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .toLowerCase();
+      const normalizarCat = (str) =>
+        normalizarBusca(str).replace(/&/g, '').replace(/\s+/g, '-');
+
+      const activeBtn = document.querySelector('.categoria-filter .filter-btn.active');
+      let currentCategory = activeBtn ? (activeBtn.dataset.filter || 'todas') : 'todas';
+
+      const filtrarComps = () => {
+        const termos = normalizarBusca(searchInput?.value || '')
+          .trim()
+          .split(/\s+/)
+          .filter(Boolean);
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const cardCat = normalizarCat(card.dataset.category || card.dataset.categoria || '');
+          const textoBusca = normalizarBusca(card.dataset.search || card.textContent || '');
+          const matchesCat = currentCategory === 'todas' || cardCat === currentCategory;
+          const matchesTerm = termos.every((t) => textoBusca.includes(t));
+          const show = matchesCat && matchesTerm;
+          card.style.display = show ? '' : 'none';
+          if (show) visibleCount++;
+        });
+
+        if (countEl) {
+          countEl.textContent =
+            visibleCount === 1 ? '1 comparativo' : `${visibleCount} comparativos`;
+        }
+        if (noResults) noResults.hidden = visibleCount > 0;
+      };
+
+      if (searchInput) searchInput.addEventListener('input', filtrarComps);
+      document.addEventListener('categoryChanged', (e) => {
+        currentCategory = e.detail?.categoria || 'todas';
+        filtrarComps();
+      });
+      filtrarComps();
     });
   </script>
 </BaseLayout>
@@ -216,8 +287,48 @@ const comparativos = await Promise.all(
     padding: var(--space-5) 0 var(--space-10);
   }
 
+  .comps-filters {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+  }
+
+  .search-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .search-input {
+    flex: 1 1 280px;
+    max-width: 560px;
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    background: var(--color-card);
+    color: var(--color-text);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .search-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+  }
+
+  .search-count {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+  }
+
   .comps-filter {
-    margin-bottom: var(--space-8);
+    margin-bottom: 0;
   }
 
   .comps-grid {

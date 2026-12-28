@@ -149,18 +149,40 @@ const ogImage = itensComImagem
         />
 
         <section class="lista-achados" aria-labelledby="achados-titulo">
-          <h2 id="achados-titulo">
-            {itens.length === 1
-              ? `Destaque em ${nomeCat}`
-              : `Top ${itens.length} em ${nomeCat}`}
-          </h2>
-          <div class="achados-stack">
+          <div class="achados-topo">
+            <h2 id="achados-titulo">
+              {itens.length === 1
+                ? `Destaque em ${nomeCat}`
+                : `Top ${itens.length} em ${nomeCat}`}
+            </h2>
+            {itens.length > 2 && (
+              <div class="guia-search-row" role="search" aria-label={`Buscar produtos em ${nomeCat}`}>
+                <label for="search-guia-itens" class="sr-only">Buscar neste guia</label>
+                <input
+                  type="search"
+                  id="search-guia-itens"
+                  placeholder={`Buscar produto ou marca em ${nomeCat}...`}
+                  class="search-input"
+                />
+                <span id="guia-itens-count" class="search-count" aria-live="polite">
+                  {itens.length} produtos
+                </span>
+              </div>
+            )}
+          </div>
+          <div class="achados-stack" id="achados-stack">
             {itensComImagem.map((item: any, index: number) => {
               const imgUrl = item.imagemWebp;
               const shopeeUrl = normalizarLinkShopee(item.linkShopee);
               const temLinks = linkAfiliadoValido(item.linkMl) || linkAfiliadoValido(shopeeUrl);
+              const searchBlob = [
+                item.titulo,
+                item.resumo,
+                ...(item.pros || []),
+                ...(item.contras || []),
+              ].join(' ');
               return (
-                <article class="achado-card" id={`item-${index + 1}`}>
+                <article class="achado-card" id={`item-${index + 1}`} data-search={searchBlob}>
                   <div class="achado-numero" aria-hidden="true">#{index + 1}</div>
                   <div class="achado-grid">
                     {imgUrl && (
@@ -224,6 +246,7 @@ const ogImage = itensComImagem
               );
             })}
           </div>
+          <p id="no-guia-itens" class="no-results" hidden>Nenhum produto encontrado neste guia para essa busca.</p>
         </section>
 
         {comparativosCategoria.length > 0 && (
@@ -254,6 +277,36 @@ const ogImage = itensComImagem
     />
   </main>
   <Footer />
+
+  <script is:inline>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('search-guia-itens');
+      const cards = Array.from(document.querySelectorAll('#achados-stack .achado-card'));
+      const countEl = document.getElementById('guia-itens-count');
+      const noResults = document.getElementById('no-guia-itens');
+      if (!searchInput || !cards.length) return;
+
+      const normalizar = (str) =>
+        (str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+      const filtrar = () => {
+        const termos = normalizar(searchInput.value).trim().split(/\s+/).filter(Boolean);
+        let visible = 0;
+        cards.forEach((card) => {
+          const texto = normalizar(card.dataset.search || card.textContent || '');
+          const show = termos.every((t) => texto.includes(t));
+          card.style.display = show ? '' : 'none';
+          if (show) visible++;
+        });
+        if (countEl) {
+          countEl.textContent = visible === 1 ? '1 produto' : `${visible} produtos`;
+        }
+        if (noResults) noResults.hidden = visible > 0;
+      };
+
+      searchInput.addEventListener('input', filtrar);
+    });
+  </script>
 </BaseLayout>
 
 <style>
@@ -357,6 +410,56 @@ const ogImage = itensComImagem
   .bloco-comparativos h2 {
     margin-bottom: var(--space-4);
     font-size: clamp(1.375rem, 2.5vw, 1.75rem);
+  }
+
+  .achados-topo {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    margin-bottom: var(--space-5);
+  }
+
+  .achados-topo h2 {
+    margin-bottom: 0;
+  }
+
+  .guia-search-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .search-input {
+    flex: 1 1 280px;
+    max-width: 520px;
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    background: var(--color-card);
+    color: var(--color-text);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .search-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+  }
+
+  .search-count {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+  }
+
+  .no-results {
+    text-align: center;
+    color: var(--color-text-muted);
+    padding: var(--space-8);
   }
 
   .achados-stack {
