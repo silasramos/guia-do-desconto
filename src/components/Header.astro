@@ -66,9 +66,59 @@ const { currentPage = 'home' } = Astro.props;
       </ul>
     </nav>
 
-    <button id="menu-toggle" type="button" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
-      <span class="hamburger" aria-hidden="true"></span>
-    </button>
+    <div class="header-actions">
+      <button
+        id="global-search-open"
+        type="button"
+        class="search-trigger-btn"
+        aria-label="Buscar no site"
+        title="Buscar no site (Ctrl+K)"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M21 21l-4.35-4.35"></path>
+        </svg>
+      </button>
+
+      <button id="menu-toggle" type="button" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Busca global flutuante (não ocupa altura no cabeçalho nem empurra conteúdo) -->
+  <div id="global-search-overlay" class="gs-overlay" hidden role="dialog" aria-modal="true" aria-label="Buscar no Guia dos Descontos">
+    <div class="gs-panel">
+      <div class="gs-input-wrap">
+        <svg class="gs-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M21 21l-4.35-4.35"></path>
+        </svg>
+        <label for="global-search-input" class="sr-only">Buscar produtos, reviews, comparativos ou guias</label>
+        <input
+          id="global-search-input"
+          type="search"
+          class="gs-input"
+          placeholder="Buscar produto, review, comparativo ou guia..."
+          autocomplete="off"
+        />
+        <button id="global-search-close" type="button" class="gs-close-btn" aria-label="Fechar busca">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="gs-tabs" role="tablist" aria-label="Filtrar tipo de resultado">
+        <button type="button" class="gs-tab active" data-gs-type="todos">Todos</button>
+        <button type="button" class="gs-tab" data-gs-type="p">Produtos</button>
+        <button type="button" class="gs-tab" data-gs-type="r">Reviews</button>
+        <button type="button" class="gs-tab" data-gs-type="c">Comparativos</button>
+        <button type="button" class="gs-tab" data-gs-type="g">Guias</button>
+      </div>
+      <div id="global-search-results" class="gs-results">
+        <p class="gs-hint">Digite o nome de um produto, marca ou categoria (ex.: <strong>air fryer</strong>, <strong>iphone</strong>, <strong>britânia</strong>).</p>
+      </div>
+    </div>
   </div>
 
   <nav id="mobile-menu" class="mobile-nav" aria-label="Menu mobile" hidden>
@@ -127,7 +177,7 @@ const { currentPage = 'home' } = Astro.props;
       });
     });
 
-    // Close on Escape
+      // Close on Escape
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
         setMenuState(false);
@@ -135,6 +185,107 @@ const { currentPage = 'home' } = Astro.props;
       }
     });
   }
+
+  // Busca global flutuante (carrega /busca.json sob demanda)
+  (() => {
+    const openBtn = document.getElementById('global-search-open');
+    const closeBtn = document.getElementById('global-search-close');
+    const overlay = document.getElementById('global-search-overlay');
+    const input = document.getElementById('global-search-input');
+    const resultsBox = document.getElementById('global-search-results');
+    const tabs = Array.from(document.querySelectorAll('[data-gs-type]'));
+    if (!openBtn || !overlay || !input || !resultsBox) return;
+
+    let cache = null;
+    let tipoAtivo = 'todos';
+    const labels = { p: 'Produto', r: 'Review', c: 'Comparativo', g: 'Guia' };
+    const norm = (s) => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const esc = (s) => (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+    const carregarIndice = async () => {
+      if (cache) return cache;
+      resultsBox.innerHTML = '<p class="gs-hint">Carregando catálogo...</p>';
+      try {
+        const res = await fetch('/busca.json');
+        cache = await res.json();
+      } catch {
+        cache = [];
+      }
+      return cache;
+    };
+
+    const render = async () => {
+      const data = await carregarIndice();
+      const q = norm(input.value).trim();
+      const termos = q ? q.split(/\s+/).filter(Boolean) : [];
+      if (!termos.length) {
+        resultsBox.innerHTML = '<p class="gs-hint">Digite o nome de um produto, marca ou categoria (ex.: <strong>air fryer</strong>, <strong>iphone</strong>, <strong>britânia</strong>).</p>';
+        return;
+      }
+
+      const achados = data.filter((it) => {
+        if (tipoAtivo !== 'todos' && it.t !== tipoAtivo) return false;
+        const blob = norm(`${it.n} ${it.c} ${it.k || ''}`);
+        return termos.every((t) => blob.includes(t));
+      });
+
+      if (!achados.length) {
+        resultsBox.innerHTML = '<p class="gs-hint">Nenhum resultado encontrado para essa busca.</p>';
+        return;
+      }
+
+      const maxShow = 24;
+      const html = achados.slice(0, maxShow).map((it) => (
+        `<a class="gs-item" href="${esc(it.u)}">` +
+          `<span class="gs-badge gs-badge-${it.t}">${labels[it.t] || 'Item'}</span>` +
+          `<span class="gs-item-body"><strong>${esc(it.n)}</strong><small>${esc(it.c)}</small></span>` +
+        `</a>`
+      )).join('');
+      const rodape = achados.length > maxShow
+        ? `<p class="gs-more">Mostrando ${maxShow} de ${achados.length} resultados. Refine a busca para ver menos.</p>`
+        : '';
+      resultsBox.innerHTML = html + rodape;
+    };
+
+    const abrir = async () => {
+      overlay.hidden = false;
+      document.body.style.overflow = 'hidden';
+      requestAnimationFrame(() => input.focus());
+      await carregarIndice();
+      if (input.value.trim()) render();
+    };
+
+    const fechar = () => {
+      overlay.hidden = true;
+      document.body.style.overflow = '';
+      openBtn.focus();
+    };
+
+    openBtn.addEventListener('click', abrir);
+    if (closeBtn) closeBtn.addEventListener('click', fechar);
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay) fechar();
+    });
+    input.addEventListener('input', render);
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tipoAtivo = tab.dataset.gsType || 'todos';
+        tabs.forEach((t) => t.classList.toggle('active', t === tab));
+        render();
+        input.focus();
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (overlay.hidden) abrir();
+        else fechar();
+      } else if (e.key === 'Escape' && !overlay.hidden) {
+        fechar();
+      }
+    });
+  })();
 </script>
 
 <style>
@@ -152,7 +303,7 @@ const { currentPage = 'home' } = Astro.props;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1.5rem;
+    gap: 1.15rem;
   }
 
   .logo {
@@ -181,7 +332,7 @@ const { currentPage = 'home' } = Astro.props;
 
   .nav-list {
     display: flex;
-    gap: 1.25rem;
+    gap: 1.05rem;
     list-style: none;
   }
 
@@ -220,6 +371,208 @@ const { currentPage = 'home' } = Astro.props;
   .nav-list a.active {
     color: var(--color-text);
   }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+
+  .search-trigger-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+  }
+
+  .search-trigger-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background: #fff7ed;
+  }
+
+  .search-trigger-btn:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  /* Modal flutuante de busca global */
+  .gs-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 4.5rem 1rem 1rem;
+  }
+
+  .gs-overlay[hidden] {
+    display: none;
+  }
+
+  .gs-panel {
+    width: 100%;
+    max-width: 640px;
+    max-height: min(78vh, 620px);
+    display: flex;
+    flex-direction: column;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+    overflow: hidden;
+  }
+
+  .gs-input-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.875rem 1rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .gs-icon {
+    color: var(--color-text-light);
+    flex-shrink: 0;
+  }
+
+  .gs-input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+  }
+
+  .gs-close-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    background: var(--color-bg);
+    color: var(--color-text);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .gs-close-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+
+  .gs-tabs {
+    display: flex;
+    gap: 0.375rem;
+    padding: 0.625rem 1rem;
+    overflow-x: auto;
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-bg);
+  }
+
+  .gs-tab {
+    padding: 0.3rem 0.75rem;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--color-border);
+    background: var(--color-card);
+    color: var(--color-text-muted);
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .gs-tab.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #fff;
+  }
+
+  .gs-results {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .gs-hint,
+  .gs-more {
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin: 0;
+  }
+
+  .gs-results :global(.gs-item) {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 0.75rem;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    color: var(--color-text);
+    transition: background 0.15s ease;
+  }
+
+  .gs-results :global(.gs-item:hover) {
+    background: var(--color-bg);
+  }
+
+  .gs-results :global(.gs-item-body) {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 0.1rem;
+  }
+
+  .gs-results :global(.gs-item-body strong) {
+    font-size: 0.9375rem;
+    line-height: 1.3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .gs-results :global(.gs-item-body small) {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+  }
+
+  .gs-results :global(.gs-badge) {
+    flex-shrink: 0;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    padding: 0.2rem 0.5rem;
+    border-radius: var(--radius-full);
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+
+  .gs-results :global(.gs-badge-p) { background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa; }
+  .gs-results :global(.gs-badge-r) { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+  .gs-results :global(.gs-badge-c) { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+  .gs-results :global(.gs-badge-g) { background: #fefce8; color: #a16207; border: 1px solid #fde047; }
 
   .mobile-menu-btn {
     display: none;
@@ -343,6 +696,10 @@ const { currentPage = 'home' } = Astro.props;
 
     .mobile-menu-btn {
       display: inline-flex;
+    }
+
+    .gs-overlay {
+      padding: 1.25rem 0.75rem 1rem;
     }
 
     .mobile-nav.open {

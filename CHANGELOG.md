@@ -78,3 +78,4 @@
 - 2026-12-26: Automação pós-lote — 1 guia(s) atualizado(s), 15 novo(s) comparativo(s) e sitemap validado.
 - 2026-12-28: Enriquecimento de todo o catálogo com especificações reais do `shopee_feed.csv` e anúncios equivalentes — 2 produtos limpos, 111 reviews com ficha técnica verificada, 158 comparativos com +510 linhas técnicas e 10 guias atualizados (sitemap 168/168).
 - 2026-12-28: Busca instantânea adicionada em `/comparativos/` (combinada com filtro de categoria), em `/guias/` e dentro de cada guia `/guias/[slug]/`.
+- 2026-12-28: Busca global flutuante adicionada no cabeçalho (botão lupa + modal sobreposto + índice estático `/busca.json` sob demanda com 504 itens, sem aumentar altura do menu).
