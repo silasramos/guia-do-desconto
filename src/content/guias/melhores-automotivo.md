@@ -3,24 +3,27 @@ title: "Melhores Automotivo — Shopee e Mercado Livre"
 description: "Top 10 achados de Automotivo, atualizados automaticamente."
 categoria: "automotivo"
 atualizadoEm: "2026-12-28"
-totalProdutos: 12
+totalProdutos: 15
 produtosSlugs:
   - "camera-veicular-ddpai-mini-2x-1440p"
+  - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
   - "camera-veicular-ddpai-z50-dual-gps"
   - "camera-veicular-3-canais-70mai-t800e-1"
+  - "capacete-articulado-ebf-xtroy-viseira-solar"
+  - "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
   - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "camera-veicular-ddpai-n1-dual-1296p"
   - "multimidia-essgoo-10-carplay-android-auto"
-  - "intercomunicador-capacete-moto-s1-camera-ip67"
-  - "camera-veicular-ddpai-n3-pro-gps"
-  - "capacete-pro-tork-stealth-hawk"
 catalogoSlugs:
   - "camera-veicular-3-canais-70mai-t800e-1"
+  - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
   - "camera-veicular-ddpai-mini-2x-1440p"
   - "camera-veicular-ddpai-n1-dual-1296p"
   - "camera-veicular-ddpai-n3-pro-gps"
   - "camera-veicular-ddpai-z50-dual-gps"
+  - "capacete-articulado-ebf-xtroy-viseira-solar"
+  - "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
   - "capacete-moto-pro-tork-new-liberty-4-viseira-fume"
   - "capacete-moto-pro-tork-stealth-solid-viseira-fume"
   - "capacete-pro-tork-stealth-hawk"
@@ -45,6 +48,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2M1xoNy"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1331140261.23098204599&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
+  - titulo: "Câmera Veicular 70mai A810S 4K"
+    produtoSlug: "camera-veicular-70mai-a810s-4k-sony-starvis-2"
+    resumo: "Análise editorial da dashcam 70mai A810S com gravação 4K Sony Starvis 2 IMX678, opção dupla A810S-2 com RC24 Full HD, HDR, GPS, ADAS e supercapacitor para altas temperaturas."
+    pros:
+      - "Sensor frontal Sony Starvis 2 IMX678 em 4K (3840x2160) com abertura F1.7, HDR e ângulo amplo de 146 graus."
+      - "Supercapacitor no lugar de bateria de lítio comum, suportando melhor calor intenso (-10 a 60 graus)."
+      - "GPS integrado e pacote completo de alertas ADAS (saída de faixa, colisão frontal, pedestres e partida do carro à frente)."
+    contras:
+      - "Cartão de memória microSD não vem incluso (precisa comprar à parte, de 32 GB a 512 GB, Classe U3/10)."
+      - "Alertas 4G e monitoramento remoto exigem o kit com fio 70mai UP04 vendido separadamente."
+    reviewSlug: "camera-veicular-70mai-a810s-4k-sony-starvis-2"
+    imagem: "@/assets/produtos/camera-veicular-70mai-a810s-4k-sony-starvis-2.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2pQ6uG5"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1645033694.58253108266&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
   - titulo: "Câmera Veicular DDPAI Z50 Dual 4K+1080P com Wi-Fi e GPS"
     produtoSlug: "camera-veicular-ddpai-z50-dual-gps"
     resumo: "A Câmera Veicular DDPAI Z50 Dual vale a pena para quem busca imagem frontal 4K com sensor Sony IMX415, tela IPS de 2,3\", GPS e memória interna de segurança D²Save."
@@ -77,6 +96,38 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1YbHziA"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1645033694.58259884287&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Capacete Articulado EBF XTROY"
+    produtoSlug: "capacete-articulado-ebf-xtroy-viseira-solar"
+    resumo: "Análise editorial do Capacete Articulado EBF XTROY com casco em ABS, viseira de policarbonato 2 mm, viseira solar fumê, narigueira, bavete e certificação do INMETRO."
+    pros:
+      - "Casco em ABS de alto impacto com certificação expressamente informada conforme portarias do INMETRO."
+      - "Conjunto completo para o dia a dia: viseira em policarbonato 2 mm, viseira solar interna fumê, narigueira e bavete."
+      - "Forração antialérgica, entradas de ar frontal e superior e cinta jugular com engate micrométrico."
+    contras:
+      - "O anúncio não informa o peso exato em gramas nem se a forração é totalmente removível e lavável."
+      - "É preciso conferir atentamente a tabela de tamanho da circunferência da cabeça antes de finalizar."
+    reviewSlug: "capacete-articulado-ebf-xtroy-viseira-solar"
+    imagem: "@/assets/produtos/capacete-articulado-ebf-xtroy-viseira-solar.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2htnMWn"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.869268288.22898909966&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Capacete Helt Hippo Glass Preto Fosco"
+    produtoSlug: "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
+    resumo: "Análise editorial do Capacete Articulado Helt Hippo Glass Black Matt com queixeira escamoteável, óculos interno fumê, sistema de ventilação e alerta sobre política de troca de tamanho."
+    pros:
+      - "Sistema articulado/escamoteável que facilita paradas urbanas, abastecimento e conversa sem tirar o capacete."
+      - "Óculos interno fumê integrado para reduzir o desconforto em horários de sol forte."
+      - "Acabamento Black Matt (preto fosco), sistema de ventilação, nota fiscal e nota máxima na Shopee (5,00/5)."
+    contras:
+      - "Alerta do vendedor: não realiza troca por erro na escolha do tamanho ('NÃO FAZEMOS TROCAS')."
+      - "A ficha do anúncio não informa peso em gramas, material do casco nem número do registro do INMETRO."
+    reviewSlug: "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
+    imagem: "@/assets/produtos/capacete-escamoteavel-helt-hippo-glass-preto-fosco.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2s5W3RD"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1877771109.58267175987&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
   - titulo: "Compressor de Ar Portátil Digital Sem Fio 150 PSI com LED"
     produtoSlug: "compressor-ar-portatil-digital-sem-fio-150psi"
     resumo: "O Compressor de Ar Portátil Sem Fio 150 PSI vale a pena para manter no porta-malas ou mochila e calibrar pneus de bike, moto, bolas e emergências em carros sem depender de fios."
@@ -139,63 +190,15 @@ itens:
     loja: "shopee"
     avaliacao: 4.9
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.753427758.29253133494&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
-  - titulo: "Intercomunicador Capacete Moto S1 com Câmera"
-    produtoSlug: "intercomunicador-capacete-moto-s1-camera-ip67"
-    resumo: "Análise editorial do Intercomunicador de Capacete Moto S1 com câmera giratória 360°, Bluetooth 5.3, alcance de 500 m, IP67 e cartão de 8GB incluso."
-    pros:
-      - "Dois em um prático: intercomunicador Bluetooth 5.3 para até 16 pilotos (500 m) + câmera integrada com lente rotativa 360°."
-      - "Cancelamento de ruído ENC, certificação IP67 contra chuva/poeira e botões grandes próprios para uso com luvas."
-      - "Kit completo pronto para instalar: acompanha cartão TF de 8GB, microfones flexível e rígido, alto-falantes com velcro e cabo Type-C."
-    contras:
-      - "Divergência na resolução: o título cita 1080P, enquanto a descrição informa gravação em 2K."
-      - "IP67 protege apenas contra chuva e respingos — o próprio anúncio alerta para NÃO submergir na água."
-    reviewSlug: "intercomunicador-capacete-moto-s1-camera-ip67"
-    imagem: "@/assets/produtos/intercomunicador-capacete-moto-s1-camera-ip67.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkMl: "https://meli.la/1sAZYB7"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1162585947.58272977345&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
-  - titulo: "Câmera Veicular DDPAI N3 Pro GPS — Dupla 3K + 1080P, Wi-Fi 5.8GHz e Visão Noturna"
-    produtoSlug: "camera-veicular-ddpai-n3-pro-gps"
-    resumo: "A Câmera Veicular DDPAI N3 Pro GPS vale a pena para quem pega estrada ou dirige diariamente e quer resolução 3K frontal + 1080P traseira, GPS integrado, Wi-Fi 5.8GHz rápido e supercapacitor."
-    pros:
-      - "Gravação dupla em 3K (2880 × 1620P) na frente com abertura F1.55 (143°) e 1080P (125°) na câmera traseira RC1."
-      - "GPS integrado registra velocidade e trajeto, e Wi-Fi 5.8GHz agiliza downloads de vídeo no app DDPAI."
-      - "Supercapacitor opera de -20 °C a 70 °C e sistema ADAS emite alertas de fadiga e saída do carro à frente."
-    contras:
-      - "Cartão microSD e Hardwire Kit DDPAI para monitoramento 24h não acompanham o kit padrão sem cartão."
-      - "Não possui tela física na unidade frontal, exigindo o celular para visualizar enquadramento e gravações."
-    reviewSlug: "camera-veicular-ddpai-n3-pro-gps"
-    imagem: "@/assets/produtos/camera-veicular-ddpai-n3-pro-gps.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkMl: "https://meli.la/2KjMTJX"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1331140261.20899358087&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
-  - titulo: "Capacete Pro Tork Stealth Hawk Moto Visor 2mm Fecho Micrométrico"
-    produtoSlug: "capacete-pro-tork-stealth-hawk"
-    resumo: "O Capacete Pro Tork Stealth Hawk vale a pena para motociclistas urbanos e de estrada leve que querem casco em ABS com aprovação INMETRO/DOT, forro lavável e fecho micrométrico por preço acessível."
-    pros:
-      - "Casco injetado em ABS de alto impacto com design aerodinâmico, estabilizador traseiro e certificação INMETRO e DOT."
-      - "Forro em cacharrel 100% poliéster antialérgico, totalmente removível e lavável para higiene diária."
-      - "Viseira em policarbonato de 2 mm, sistema de ventilação com narigueira e fecho micrométrico ágil."
-    contras:
-      - "Modelo fechado tradicional sem óculos/viseira solar interna retrátil nem queixeira articulada."
-      - "Exige medir corretamente a circunferência da cabeça (56, 58, 60 ou 62 cm) para evitar folga após o molde do forro."
-    reviewSlug: "capacete-pro-tork-stealth-hawk"
-    imagem: "@/assets/produtos/capacete-pro-tork-stealth-hawk.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkMl: "https://meli.la/1PRDihr"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.436682589.18297368342&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 resumoPros:
   - "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
+  - "Sensor frontal Sony Starvis 2 IMX678 em 4K (3840x2160) com abertura F1.7, HDR e ângulo amplo de 146 graus."
   - "Frontal 4K (3840x2160) com sensor Sony IMX415, 7 lentes ópticas (F1.75, 140°) e traseira 1080P rotativa 360°."
   - "Cobertura de 3 canais no kit T800E-1: frontal 4K UHD (3840x2160P), interior 1080P e traseira RC21 1080P."
-  - "Totalmente sem fio (bateria de 3.600 mAh), leve (536 g) e compacto no formato pistola com display digital."
 resumoContras:
   - "A versão base vem sem cartão de memória — é preciso escolher um kit com cartão SD ou comprar separado."
+  - "Cartão de memória microSD não vem incluso (precisa comprar à parte, de 32 GB a 512 GB, Classe U3/10)."
   - "Investimento elevado e pacote padrão não acompanha cartão SD nem Hardwire Kit."
-  - "Cartão microSD (32 GB a 512 GB, Classe U3/10) não acompanha o pacote padrão e precisa ser comprado à parte."
 tags:
   - "automotivo"
   - "melhores"
@@ -206,4 +209,4 @@ pinterestTitulo: "Top 10 Melhores de Automotivo — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Automotivo na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #automotivo #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Automotivo selecionados entre 12 produtos publicados.
+Top 10 de Automotivo selecionados entre 15 produtos publicados.

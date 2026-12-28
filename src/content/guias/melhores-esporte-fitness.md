@@ -3,18 +3,18 @@ title: "Melhores Esporte & Fitness — Shopee e Mercado Livre"
 description: "Top 10 achados de Esporte & Fitness, atualizados automaticamente."
 categoria: "esporte-fitness"
 atualizadoEm: "2026-12-28"
-totalProdutos: 13
+totalProdutos: 16
 produtosSlugs:
   - "kettlebell-macio-joyfox-10kg"
+  - "bicicleta-gti-roma-aro-29-21v-v-brake"
   - "sapatilha-ciclismo-masculina-estrada-sem-trava"
   - "mini-bike-ergometrica-odin-fit-monitor"
   - "mini-bicicleta-ergometrica-movit-pes-maos"
+  - "kit-pedivela-single-170mm-34d-gta-pedal-central"
   - "bicicleta-scooter-eletrica-yoo-y200-350w"
+  - "bicicleta-infantil-aro-12-track-rodinhas"
   - "barraca-camping-joyfox-12-16-pessoas-varanda"
   - "barraca-camping-joyfox-5-8-pessoas-upf50-155cm"
-  - "bicicleta-eletrica-honeywhale-k6s-1000w"
-  - "bicicleta-aro-29-ksw-xlt100-24v-disco"
-  - "bicicleta-aro-29-krw-s41-shimano-24v-hidraulico"
 catalogoSlugs:
   - "barra-fixa-espaldar-gallant-ges01fe11a-pt"
   - "barraca-camping-automatica-forestdog-3-pessoas-upf50"
@@ -24,8 +24,11 @@ catalogoSlugs:
   - "bicicleta-aro-29-ksw-xlt100-24v-disco"
   - "bicicleta-eletrica-honeywhale-k6s-1000w"
   - "bicicleta-ergometrica-spinning-allmind-10kg"
+  - "bicicleta-gti-roma-aro-29-21v-v-brake"
+  - "bicicleta-infantil-aro-12-track-rodinhas"
   - "bicicleta-scooter-eletrica-yoo-y200-350w"
   - "kettlebell-macio-joyfox-10kg"
+  - "kit-pedivela-single-170mm-34d-gta-pedal-central"
   - "mini-bicicleta-ergometrica-movit-pes-maos"
   - "mini-bike-ergometrica-odin-fit-monitor"
   - "sapatilha-ciclismo-masculina-estrada-sem-trava"
@@ -46,6 +49,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1T69TLC"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.44117220565&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Bicicleta GTI Roma Premium Aro 29 21V"
+    produtoSlug: "bicicleta-gti-roma-aro-29-21v-v-brake"
+    resumo: "Análise editorial da Bicicleta GTI Roma Premium aro 29 com 21 velocidades, cabeamento interno, trocadores grip-shift índex e alerta sobre divergência no material do quadro no anúncio."
+    pros:
+      - "Aro 29 para maior estabilidade e rolagem em deslocamentos urbanos e trilhas leves."
+      - "Transmissão de 21 velocidades com trocadores grip-shift índex e cabeamento interno mais limpo."
+      - "Nota máxima nas avaliações publicadas no anúncio da Shopee (5,00/5)."
+    contras:
+      - "Contradição importante no anúncio: o título informa quadro de aço, enquanto a descrição cita alumínio 6061."
+      - "Peso elevado de 17 kg para uma bicicleta descrita como alumínio — reforça a necessidade de confirmar o material."
+    reviewSlug: "bicicleta-gti-roma-aro-29-21v-v-brake"
+    imagem: "@/assets/produtos/bicicleta-gti-roma-aro-29-21v-v-brake.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2h714cu"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.539652154.58270152849&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
   - titulo: "Sapatilha de Ciclismo Masculina sem Trava"
     produtoSlug: "sapatilha-ciclismo-masculina-estrada-sem-trava"
     resumo: "Análise editorial da Sapatilha de Ciclismo Masculina sem trava para estrada com tabela completa de numeração em centímetros (36 ao 47) e alertas de compra."
@@ -93,6 +112,22 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1Ge6zFW"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1768728309.58259516785&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Kit Pedivela Single 34D + Pedal GTA + Central"
+    produtoSlug: "kit-pedivela-single-170mm-34d-gta-pedal-central"
+    resumo: "Análise editorial do kit completo para bicicletas ponta quadrada com pedivela single 170 mm 34D em aço, pedais plataforma GTA Full Send 9/16 em nylon e movimento central selado 34,7 mm."
+    pros:
+      - "Kit pronto para reposição ou conversão single com 3 peças compatíveis entre si (pedivela, par de pedais e central selado)."
+      - "Pedais GTA Full Send em nylon com fibra de vidro, eixo Cr-Mo 4130 e 16 cravos de aderência por lado."
+      - "Movimento central de rolamento selado (34,7 mm, caixa 68 mm, eixo 122 mm, rosca inglesa) dispensa manutenção frequente."
+    contras:
+      - "Pedivela em aço com coroa fixa de 34D pesa cerca de 600 g — mais pesado que versões em alumínio."
+      - "Compatível apenas com padrão ponta quadrada e rosca grossa 9/16 (não serve em bicicletas com central monobloco ou Hollowtech)."
+    reviewSlug: "kit-pedivela-single-170mm-34d-gta-pedal-central"
+    imagem: "@/assets/produtos/kit-pedivela-single-170mm-34d-gta-pedal-central.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2M4eMwN"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.289805978.58213188047&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
   - titulo: "Bicicleta Scooter Elétrica Yoo Y200 350W 48V Sem CNH"
     produtoSlug: "bicicleta-scooter-eletrica-yoo-y200-350w"
     resumo: "A Yoo Y200 350W aposta em mobilidade urbana econômica até 32 km/h, autonomia de até 35 km, dois assentos, cestinha frontal e dispensa de CNH ou IPVA."
@@ -109,6 +144,22 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2Knd1KC"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1640908297.51207119341&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Bicicleta Infantil Aro 12 Track"
+    produtoSlug: "bicicleta-infantil-aro-12-track-rodinhas"
+    resumo: "Análise editorial da Bicicleta Infantil Aro 12 Track para crianças de 3 a 5 anos (até 28 kg) com selo Inmetro, aço carbono, pneus em EVA antifuro, limitador de giro e rodinhas."
+    pros:
+      - "Segurança reforçada: certificada por órgão acreditado pelo Inmetro, limitador de giro no guidão e freio traseiro."
+      - "Pneus em EVA que não furam e quadro/guidão em aço carbono resistente para uso intenso no lazer."
+      - "Leve (4,31 kg) com rodinhas de apoio e garrafinha com suporte — ótimo para a faixa de 3 a 5 anos (até 28 kg)."
+    contras:
+      - "Atenção à versão escolhida: cestinha acompanha SOMENTE a versão feminina; plaquinha acompanha SOMENTE a masculina."
+      - "Pneus em EVA têm menor aderência em pisos lisos molhados do que pneus de borracha infláveis."
+    reviewSlug: "bicicleta-infantil-aro-12-track-rodinhas"
+    imagem: "@/assets/produtos/bicicleta-infantil-aro-12-track-rodinhas.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2eXgrwD"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.659727139.58207068405&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
   - titulo: "Barraca de Camping Joyfox 12 a 16 Pessoas com Varanda 200 cm"
     produtoSlug: "barraca-camping-joyfox-12-16-pessoas-varanda"
     resumo: "A barraca familiar Joyfox para 12 a 16 pessoas aposta em 200 cm de altura, divisão interna em duas salas e porta conversível em toldo."
@@ -140,63 +191,15 @@ itens:
     loja: "shopee"
     avaliacao: 4.9
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.23897147949&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Bicicleta Elétrica Honeywhale K6S 1000W 48V 15,6Ah Freio Hidráulico"
-    produtoSlug: "bicicleta-eletrica-honeywhale-k6s-1000w"
-    resumo: "A Honeywhale K6S entrega motor traseiro de até 1000W (500W nominal), bateria removível 48V/15,6Ah, pneus largos 20×4,0\" e freios hidráulicos com até 120 km assistidos."
-    pros:
-      - "Motor potente (500W nominal / até 1000W de pico e 65 N·m) com bateria removível de lítio 48V/15,6Ah."
-      - "Autonomia declarada de até 65 km no modo elétrico puro e até 120 km no modo assistido (recarga em ~7h)."
-      - "Freios a disco hidráulicos dianteiro e traseiro, pneus largos 20×4,0\" e suspensão dupla para pisos irregulares."
-    contras:
-      - "Velocidade declarada (até 55 km/h) e pico de 1000W excedem o limite de ciclomotores/autopropelidos comuns sem regulamentação."
-      - "Equipamento pesado em aço de alto carbono e valor elevado de aquisição — exige atenção ao local de guarda."
-    reviewSlug: "bicicleta-eletrica-honeywhale-k6s-1000w"
-    imagem: "@/assets/produtos/bicicleta-eletrica-honeywhale-k6s-1000w.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkMl: "https://meli.la/1v2BB1Y"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1461936230.58216338939&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Bicicleta Aro 29 KSW XLT100 Alumínio 24v Freio a Disco"
-    produtoSlug: "bicicleta-aro-29-ksw-xlt100-24v-disco"
-    resumo: "A KSW XLT100 aro 29 combina quadro em alumínio 6061, suspensão de 80 mm, 24 marchas indexadas (3×8) e freios a disco mecânicos de 160 mm."
-    pros:
-      - "Quadro em alumínio 6061 (mesa, canote e guidão também em alumínio) com aros Race de parede dupla."
-      - "Transmissão indexada 3×8 (24 velocidades), suspensão dianteira de 80 mm e freios a disco mecânicos de 160 mm."
-      - "Ampla disponibilidade de cores e quadros (15\", 17\", 19\" e 21\") para diferentes estaturas."
-    contras:
-      - "Câmbios e trocadores são importados genéricos (não Shimano) e os freios são mecânicos a cabo."
-      - "Suspensão de 80 mm sem trava — menos eficiente para subidas longas no asfalto liso."
-    reviewSlug: "bicicleta-aro-29-ksw-xlt100-24v-disco"
-    imagem: "@/assets/produtos/bicicleta-aro-29-ksw-xlt100-24v-disco.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkMl: "https://meli.la/2AoYL1Z"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1055795792.20899497018&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Bicicleta Aro 29 KRW S41 Alumínio 24v Shimano Freio Hidráulico"
-    produtoSlug: "bicicleta-aro-29-krw-s41-shimano-24v-hidraulico"
-    resumo: "A KRW S41 entrega quadro em alumínio 6061, câmbios Shimano TZ de 24 velocidades, freios a disco hidráulicos e aros aero de parede dupla."
-    pros:
-      - "Freios a disco hidráulicos dianteiro e traseiro — frenagem mais suave e progressiva que modelos mecânicos."
-      - "Quadro leve em alumínio 6061 (15 kg totais), aros aero 29\" de parede dupla e câmbios Shimano TZ (24 velocidades)."
-      - "Grande variedade de cores e 4 tamanhos de quadro (15,5, 17, 19 e 21) com tabela por altura do ciclista."
-    contras:
-      - "Peso máximo indicado de 100 kg — abaixo de algumas bikes urbanas reforçadas."
-      - "Suspensão dianteira mecânica básica atende trilhas leves e asfalto irregular, não downhill agressivo."
-    reviewSlug: "bicicleta-aro-29-krw-s41-shimano-24v-hidraulico"
-    imagem: "@/assets/produtos/bicicleta-aro-29-krw-s41-shimano-24v-hidraulico.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkMl: "https://meli.la/1sC3taU"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.530654006.21371709284&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
 resumoPros:
   - "Revestimento e base em PVC macio com preenchimento em areia de aço reduzem impactos e barulho no piso."
+  - "Aro 29 para maior estabilidade e rolagem em deslocamentos urbanos e trilhas leves."
   - "Formato sem trava (sem clip), prático para usar em pedais plataforma comuns e caminhar fora da bicicleta."
   - "Estrutura dobrável e leve (2 kg) cabe embaixo da cama ou dentro do armário após o treino."
-  - "Uso duplo para pernas e braços: permite pedalar sentado em uma cadeira ou sofá sem sair de casa."
 resumoContras:
   - "O preço varia conforme o peso selecionado (4kg até 10kg)."
+  - "Contradição importante no anúncio: o título informa quadro de aço, enquanto a descrição cita alumínio 6061."
   - "A descrição do anúncio é curta e traduzida automaticamente, sem detalhar material exato do cabedal ou rigidez do solado."
-  - "Não acompanha a bateria necessária para ligar o monitor digital em LCD."
 tags:
   - "esporte & fitness"
   - "melhores"
@@ -207,4 +210,4 @@ pinterestTitulo: "Top 10 Melhores de Esporte & Fitness — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Esporte & Fitness na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #esportefitness #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Esporte & Fitness selecionados entre 13 produtos publicados.
+Top 10 de Esporte & Fitness selecionados entre 16 produtos publicados.

@@ -3,8 +3,9 @@ title: "Melhores Celulares — Shopee e Mercado Livre"
 description: "Top 10 achados de Celulares, atualizados automaticamente."
 categoria: "celulares"
 atualizadoEm: "2026-12-28"
-totalProdutos: 21
+totalProdutos: 22
 produtosSlugs:
+  - "xiaomi-poco-m8-pro-5g-global-50mp"
   - "smartphone-samsung-galaxy-a17-5g-128gb"
   - "smartphone-motorola-moto-g37-5g-128gb"
   - "smartphone-samsung-galaxy-a57-5g-256gb"
@@ -14,7 +15,6 @@ produtosSlugs:
   - "smartphone-infinix-smart-10-4g-128gb"
   - "apple-iphone-17-512gb-preto-mobcom"
   - "apple-iphone-17-256gb-512gb-magalu"
-  - "samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy"
 catalogoSlugs:
   - "apple-iphone-15-256gb-preto-seminovo-trocafy"
   - "apple-iphone-16e-6-1-48mp-5g"
@@ -37,7 +37,24 @@ catalogoSlugs:
   - "smartphone-realme-c85-pro-4g-256gb-7000mah"
   - "smartphone-samsung-galaxy-a17-5g-128gb"
   - "smartphone-samsung-galaxy-a57-5g-256gb"
+  - "xiaomi-poco-m8-pro-5g-global-50mp"
 itens:
+  - titulo: "Xiaomi Poco M8 Pro 5G Versão Global"
+    produtoSlug: "xiaomi-poco-m8-pro-5g-global-50mp"
+    resumo: "Análise editorial do Xiaomi Poco M8 Pro 5G versão global com tela AMOLED 1,5K de 6,83 pol 120 Hz, bateria de 6500 mAh, HyperCharge 100W, câmera 50 MP e HyperOS 2."
+    pros:
+      - "Tela AMOLED CrystalRes de 6,83 polegadas (1,5K, 447 PPI, 120 Hz) protegida por Corning Gorilla Glass Victus 2."
+      - "Bateria robusta de 6500 mAh (típica) com carregamento ultrarrápido HyperCharge de 100W."
+      - "Processador Snapdragon 7s Gen 4 (4 nm), câmera principal de 50 MP Light Fusion 800 com vídeo 4K e frontal de 32 MP."
+    contras:
+      - "O vendedor avisa que o formato do pino do carregador varia conforme o lote recebido, sem troca."
+      - "Danos causados por submersão em água ou líquidos não são cobertos pela garantia, apesar das certificações IP."
+    reviewSlug: "xiaomi-poco-m8-pro-5g-global-50mp"
+    imagem: "@/assets/produtos/xiaomi-poco-m8-pro-5g-global-50mp.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2U2gBpw"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1078992312.58255123510&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
   - titulo: "Smartphone Samsung Galaxy A17 5G 128GB 4GB RAM"
     produtoSlug: "smartphone-samsung-galaxy-a17-5g-128gb"
     resumo: "O Samsung Galaxy A17 5G (128GB, 4GB RAM) vale a pena para quem busca um celular atualizado com tela Super AMOLED de 6,7\", câmera de 50MP com OIS e suporte prolongado da Samsung para uso diário."
@@ -182,30 +199,15 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2guQrEt"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1929663743.58269883550&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
-  - titulo: "Samsung Galaxy S25 Plus 512GB Prata (Seminovo Trocafy)"
-    produtoSlug: "samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy"
-    resumo: "O Samsung Galaxy S25 Plus 512GB Prata recondicionado pela Trocafy traz peças originais, IMEI verificado, nota fiscal e 90 dias de garantia técnica."
-    pros:
-      - "512 GB de armazenamento interno em um topo de linha recente revisado pela Trocafy com peças originais."
-      - "Aparelho desbloqueado para todas as operadoras, homologado pela Anatel, com IMEI verificado e nota fiscal."
-      - "7 dias corridos para devolução por arrependimento e 90 dias de garantia contra defeitos técnicos."
-    contras:
-      - "Por ser recondicionado/usado, não mantém certificação de resistência à água (IP68/IP67)."
-      - "Não acompanha carregador, cabo USB-C nem fones — vai apenas o aparelho na caixa personalizada."
-    reviewSlug: "samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy"
-    imagem: "@/assets/produtos/samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1608031728.22994513148&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 resumoPros:
+  - "Tela AMOLED CrystalRes de 6,83 polegadas (1,5K, 447 PPI, 120 Hz) protegida por Corning Gorilla Glass Victus 2."
   - "Tela Super AMOLED de 6,7\" Full HD+ a 90 Hz entrega ótimo contraste e fluidez na categoria."
   - "Tela de 6,7 polegadas com taxa de atualização de 120 Hz garante navegação bem fluida."
   - "Tela Super AMOLED de 6,7\" a 120 Hz, câmera tripla de até 50 MP com estabilização óptica (OIS) e vídeo HDR na frontal de 12 MP."
-  - "Combinação rara: tela AMOLED de 6,8\" (Full HD+, 120 Hz) com bateria gigante de 7.000 mAh em corpo fino de 8,1 mm."
 resumoContras:
+  - "O vendedor avisa que o formato do pino do carregador varia conforme o lote recebido, sem troca."
   - "4GB de RAM atendem redes sociais e uso diário, mas limitam jogos pesados e muitos apps abertos."
   - "4GB de RAM física (auxiliados por 8GB de RAM Boost) são voltados para uso diário, não jogos pesados."
-  - "O anúncio não detalha as resoluções exatas das câmeras auxiliares nem se o carregador de 45W vem na caixa."
 tags:
   - "celulares"
   - "melhores"
@@ -216,4 +218,4 @@ pinterestTitulo: "Top 10 Melhores de Celulares — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Celulares na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #celulares #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Celulares selecionados entre 21 produtos publicados.
+Top 10 de Celulares selecionados entre 22 produtos publicados.

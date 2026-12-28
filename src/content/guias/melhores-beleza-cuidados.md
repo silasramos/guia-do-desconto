@@ -3,27 +3,30 @@ title: "Melhores Beleza & Cuidados — Shopee e Mercado Livre"
 description: "Top 10 achados de Beleza & Cuidados, atualizados automaticamente."
 categoria: "beleza-cuidados"
 atualizadoEm: "2026-12-28"
-totalProdutos: 11
+totalProdutos: 14
 produtosSlugs:
   - "secador-cabelo-morina-1900w-difusor"
   - "maquina-corte-kemei-km-2608-sem-fio"
   - "kit-secador-mq-turbo-black-chapinha-pro-480"
+  - "massageador-eletrico-pes-shiatsu-aquecimento-110v"
   - "secador-taiff-style-pro-2000w"
+  - "massageador-pescoco-ombros-3d-calor-portatil"
   - "massageador-eletrico-pernas-panturrilha"
   - "escova-secadora-revlon-root-booster"
   - "chapinha-lizze-profissional-extreme-slim-cinza"
   - "barbeador-aparador-philips-all-in-one-serie-3000"
-  - "barbeador-eletrico-kemei-km-2026-usb"
-  - "chapinha-maimeite-nano-titanium-ceramica"
 catalogoSlugs:
   - "barbeador-aparador-philips-all-in-one-serie-3000"
   - "barbeador-eletrico-kemei-km-2026-usb"
   - "chapinha-lizze-profissional-extreme-slim-cinza"
   - "chapinha-maimeite-nano-titanium-ceramica"
   - "escova-secadora-revlon-root-booster"
+  - "kit-maquina-cortar-cabelo-lqt-4-em-1"
   - "kit-secador-mq-turbo-black-chapinha-pro-480"
   - "maquina-corte-kemei-km-2608-sem-fio"
   - "massageador-eletrico-pernas-panturrilha"
+  - "massageador-eletrico-pes-shiatsu-aquecimento-110v"
+  - "massageador-pescoco-ombros-3d-calor-portatil"
   - "secador-cabelo-gaabor-ion-negativo"
   - "secador-cabelo-morina-1900w-difusor"
   - "secador-taiff-style-pro-2000w"
@@ -76,6 +79,21 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1spoMK1"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1186779187.41804051209&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
+  - titulo: "Massageador de Pés Shiatsu 110V"
+    produtoSlug: "massageador-eletrico-pes-shiatsu-aquecimento-110v"
+    resumo: "Análise editorial do Massageador Elétrico de Pés Shiatsu 110V com 18 cabeças giratórias, 4 modos combinados de velocidade e aquecimento e desligamento automático em 15 minutos."
+    pros:
+      - "18 cabeças giratórias Shiatsu cobrindo a planta dos pés com 2 níveis de velocidade e aquecimento opcional."
+      - "4 modos combinados (baixo, alto, baixo com calor e alto com calor) e desligamento automático de segurança após 15 minutos."
+      - "Design ergonômico leve que também pode ser apoiado nas costas ou pernas, com compartimento para guardar o cabo e nota máxima na Shopee (5,00/5)."
+    contras:
+      - "ATENÇÃO À VOLTAGEM: o título indica exclusivamente 110V (não é bivolt) — ligar em 220V queima o aparelho."
+      - "O anúncio não informa potência em watts, peso exato, marca nem prazo de garantia."
+    reviewSlug: "massageador-eletrico-pes-shiatsu-aquecimento-110v"
+    imagem: "@/assets/produtos/massageador-eletrico-pes-shiatsu-aquecimento-110v.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1153008100.18999763427&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
   - titulo: "Secador de Cabelo Taiff Style Pro Profissional 2000W"
     produtoSlug: "secador-taiff-style-pro-2000w"
     resumo: "O Secador Taiff Style Pro 2000W vale a pena para uso doméstico exigente ou salão de beleza que busca secagem rápida, motor AC profissional e marca consagrada com ótimo custo-benefício."
@@ -92,6 +110,22 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/233QJBC"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1186779187.21199205245&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
+  - titulo: "Massageador de Pescoço e Ombros 3D Portátil"
+    produtoSlug: "massageador-pescoco-ombros-3d-calor-portatil"
+    resumo: "Análise editorial do massageador sem fio 3D para pescoço, ombros, lombar e pernas em silicone, com 2 níveis de calor (40 e 45 graus), 3 modos, 10W e bateria de 2000 mAh."
+    pros:
+      - "Portátil e sem fio com bateria de 2000 mAh (entrada 5V e 10W), fácil de usar em casa, escritório ou carro."
+      - "Termoterapia em 2 níveis (40 e 45 graus) combinada a 3 modos de massagem para relaxamento do trapézio e ombros."
+      - "Acabamento descrito em silicone macio de grau alimentício e uso versátil em pescoço, lombar e pernas."
+    contras:
+      - "O anúncio não informa autonomia da bateria em minutos nem tempo completo de carregamento."
+      - "Não especifica marca, prazo de garantia nem se possui desligamento automático por tempo."
+    reviewSlug: "massageador-pescoco-ombros-3d-calor-portatil"
+    imagem: "@/assets/produtos/massageador-pescoco-ombros-3d-calor-portatil.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/2tNru9C"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1499661843.58263023814&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
   - titulo: "Massageador Elétrico para Pernas e Panturrilhas com Aquecimento"
     produtoSlug: "massageador-eletrico-pernas-panturrilha"
     resumo: "O Massageador Elétrico para Pernas e Panturrilhas com vibração e aquecimento vale a pena para quem trabalha muito tempo em pé, caminha bastante e quer alívio prático no sofá ao fim do dia."
@@ -156,42 +190,11 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2axCJVw"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1937531063.58271565173&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
-  - titulo: "Barbeador Elétrico Shaver Kemei KM-2026 Recarregável USB"
-    produtoSlug: "barbeador-eletrico-kemei-km-2026-usb"
-    resumo: "O Barbeador Elétrico Shaver Kemei KM-2026 vale a pena para fazer acabamento rente na barba, pescoço e cabelo gastando pouco, com visor LCD e bateria para mais de 120 minutos."
-    pros:
-      - "Malha dupla em aço inoxidável com motor potente de baixo ruído e sistema anti-beliscão."
-      - "Visor LCD indica velocidade do motor e energia restante da bateria de 1400mAh (>120 min)."
-      - "Corpo lavável com recarga via USB em 2 horas e estojo de viagem incluso no kit completo."
-    contras:
-      - "Como todo shaver de tela, exige aparar pelos longos antes para conseguir rentear sem puxar."
-      - "Atenção à variação 'replacement blade' no anúncio, que vende apenas a lâmina avulsa."
-    reviewSlug: "barbeador-eletrico-kemei-km-2026-usb"
-    imagem: "@/assets/produtos/barbeador-eletrico-kemei-km-2026-usb.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkMl: "https://meli.la/1E192Ed"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.450997010.9659467178&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
-  - titulo: "Chapinha Prancha Maimeite 2 em 1 Cerâmica e Íons Negativos — Bivolt (140°C a 220°C)"
-    produtoSlug: "chapinha-maimeite-nano-titanium-ceramica"
-    resumo: "A Chapinha Prancha Maimeite 2 em 1 vale a pena para uso doméstico e viagens pela combinação de 5 temperaturas (140°C a 220°C), placas cerâmicas flutuantes e funcionamento bivolt gastando pouco."
-    pros:
-      - "5 níveis de temperatura (140°C a 220°C) ajustáveis para cabelos finos, normais ou grossos e resistentes."
-      - "Placas flutuantes 3D com revestimento cerâmico, íons negativos antifrizz e aquecimento em cerca de 30 segundos."
-      - "Bivolt (110V/220V) com trava de fechamento e cabo giratório 360°, prática para levar em malas."
-    contras:
-      - "Várias cores e códigos diferentes no mesmo anúncio (638, 665, T665 e 8600) exigem atenção ao selecionar."
-      - "Não substitui chapinhas de titânio de salão voltadas a progressivas químicas em alta demanda."
-    reviewSlug: "chapinha-maimeite-nano-titanium-ceramica"
-    imagem: "@/assets/produtos/chapinha-maimeite-nano-titanium-ceramica.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1720990350.58211876022&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 resumoPros:
   - "Potência de 1900W com motor CC leve, 2 velocidades, 3 níveis de temperatura e função jato de ar frio (cool shot)."
   - "Uso híbrido com ou sem fio, bivolt automático (100-240V) e recarga de 1,5 hora para até 60 minutos de uso."
   - "Secador com motor AC profissional de 2400W (127V) ou 2500W (220V), tecnologia de íons e peso leve de 580 g."
-  - "Potência real de 2000W com motor AC profissional acelera a secagem e facilita escovas modeladas."
+  - "18 cabeças giratórias Shiatsu cobrindo a planta dos pés com 2 níveis de velocidade e aquecimento opcional."
 resumoContras:
   - "Embora o título liste '127V-220V', a descrição técnica detalha '127V~60Hz' — exige confirmar a voltagem certa no carrinho (não é bivolt automático)."
   - "Amostra de popularidade ainda baixa no anúncio (52 curtidas) em comparação a outros modelos Kemei já consagrados."
@@ -206,4 +209,4 @@ pinterestTitulo: "Top 10 Melhores de Beleza & Cuidados — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Beleza & Cuidados na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #belezacuidados #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Beleza & Cuidados selecionados entre 11 produtos publicados.
+Top 10 de Beleza & Cuidados selecionados entre 14 produtos publicados.

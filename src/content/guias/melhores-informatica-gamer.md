@@ -3,7 +3,7 @@ title: "Melhores Informática & Gamer — Shopee e Mercado Livre"
 description: "Top 10 achados de Informática & Gamer, atualizados automaticamente."
 categoria: "informatica-gamer"
 atualizadoEm: "2026-12-28"
-totalProdutos: 11
+totalProdutos: 13
 produtosSlugs:
   - "teclado-mecanico-tgt-sherman-compacto-v2"
   - "pc-gamer-i7-gt730-16gb-monitor-21-5"
@@ -12,13 +12,15 @@ produtosSlugs:
   - "notebook-vaio-fe16-ryzen-7-16gb-512gb-linux"
   - "monitor-vst-22-full-hd-75hz-hdmi-vga"
   - "monitor-gamer-curvo-27-concordia-cz270f-100hz"
+  - "mesa-escrivaninha-duna-108cm-gaveta-nichos"
   - "kit-teclado-mouse-sem-fio-inova-kv800"
   - "cadeira-gamer-tgt-heron-tc2"
-  - "monitor-selfie-sem-fio-bettdow"
 catalogoSlugs:
   - "cadeira-gamer-orion-evolux"
   - "cadeira-gamer-tgt-heron-tc2"
   - "kit-teclado-mouse-sem-fio-inova-kv800"
+  - "luz-monitor-desktop-rgb-coibeu"
+  - "mesa-escrivaninha-duna-108cm-gaveta-nichos"
   - "monitor-gamer-arzopa-m1rc-180hz"
   - "monitor-gamer-curvo-27-concordia-cz270f-100hz"
   - "monitor-selfie-sem-fio-bettdow"
@@ -139,6 +141,22 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2JtGuxN"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1217917949.22292960344&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
+  - titulo: "Mesa Escrivaninha Duna 108 cm"
+    produtoSlug: "mesa-escrivaninha-duna-108cm-gaveta-nichos"
+    resumo: "Análise editorial da Mesa Escrivaninha Duna compacta de 108 x 45 x 75 cm em MDP 15 mm com gaveta telescópica, puxador de alumínio, 3 nichos e 2 prateleiras."
+    pros:
+      - "Produzida em MDP 15 mm, oferecendo mais firmeza estrutural do que opções finas de 12 mm."
+      - "Boa organização em pouco espaço: 1 gaveta com corrediça telescópica, puxador em alumínio, 3 nichos e 2 prateleiras."
+      - "Dimensões compactas (108 x 45 x 75 cm) fáceis de encaixar em quartos e apartamentos pequenos."
+    contras:
+      - "Profundidade de 45 cm é limitada para setups gamers com monitor grande, teclado mecânico e mouse pad estendido."
+      - "O anúncio não informa capacidade máxima de peso em quilos, marca do fabricante nem se inclui manual/parafusos."
+    reviewSlug: "mesa-escrivaninha-duna-108cm-gaveta-nichos"
+    imagem: "@/assets/produtos/mesa-escrivaninha-duna-108cm-gaveta-nichos.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/1bDNXPb"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1788730108.23899669704&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "Kit Teclado e Mouse Sem Fio Inova KV-800 ABNT2"
     produtoSlug: "kit-teclado-mouse-sem-fio-inova-kv800"
     resumo: "O Kit Teclado e Mouse Sem Fio Inova KV-800 vale a pena para home office, estudos e uso em notebook ou PC gastando pouco, oferecendo teclado completo ABNT2 silencioso e mouse ergonômico sem fios."
@@ -171,21 +189,6 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1SBKGvo"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.627750190.22393661739&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
-  - titulo: "Monitor de Selfie Sem Fio BETTDOW para Vlogs"
-    produtoSlug: "monitor-selfie-sem-fio-bettdow"
-    resumo: "O Monitor de Selfie Magnético BETTDOW vale a pena para criadores de conteúdo, vlogs e gravações solo que querem usar a câmera traseira do celular vendo o enquadramento em tempo real."
-    pros:
-      - "Tela IPS de 3,97 polegadas com encaixe magnético compatível com MagSafe permite gravar usando a câmera traseira."
-      - "Espelhamento sem fio Wi-Fi 2.4G/5G (alcance de 20 a 30 m) e suporte USB-C com fio para 4K 60fps."
-      - "Traz obturador Bluetooth integrado, brilho ajustável, inversão de imagem e alto-falante de 1,2W."
-    contras:
-      - "Variações Rosa e Branco são versão padrão (apenas o modelo Preto tem tela sensível ao toque)."
-      - "Conexão com fio USB-C não funciona em modelos de iPhone anteriores ao iPhone 15."
-    reviewSlug: "monitor-selfie-sem-fio-bettdow"
-    imagem: "@/assets/produtos/monitor-selfie-sem-fio-bettdow.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1114645438.57457312248&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 resumoPros:
   - "Layout brasileiro ABNT2 completo com tecla Ç, facilitando digitação em português."
   - "Setup completo pronto para ligar: CPU com gabinete aquário RGB, monitor Full HD (HDMI/VGA), cabo HDMI, teclado, mouse e Wi-Fi USB."
@@ -205,4 +208,4 @@ pinterestTitulo: "Top 10 Melhores de Informática & Gamer — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Informática & Gamer na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #informaticagamer #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Informática & Gamer selecionados entre 11 produtos publicados.
+Top 10 de Informática & Gamer selecionados entre 13 produtos publicados.

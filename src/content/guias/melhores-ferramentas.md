@@ -3,7 +3,7 @@ title: "Melhores Ferramentas — Shopee e Mercado Livre"
 description: "Top 10 achados de Ferramentas, atualizados automaticamente."
 categoria: "ferramentas"
 atualizadoEm: "2026-12-28"
-totalProdutos: 18
+totalProdutos: 20
 produtosSlugs:
   - "jogo-ferramentas-worker-110-pecas"
   - "furadeira-parafusadeira-oz-12v-pb3000k"
@@ -14,8 +14,9 @@ produtosSlugs:
   - "parafusadeira-furadeira-deko-20v-40nm"
   - "parafusadeira-furadeira-falasca-21v-pf21b2"
   - "martelete-rotativo-ecosen-800w-26mm"
-  - "kit-chave-catraca-deffer-soquetes"
+  - "kit-cinta-catraca-amarracao-ssk-9m-1500kg"
 catalogoSlugs:
+  - "alicate-corte-catraca-cabos-240mm"
   - "chave-impacto-ecosen-brushless-21v"
   - "chave-impacto-genai-brushless-700nm"
   - "chave-impacto-parafusadeira-nakasaki-48v"
@@ -27,6 +28,7 @@ catalogoSlugs:
   - "jogo-ferramentas-worker-110-pecas"
   - "kit-4-ferramentas-bateria-21v-brushless"
   - "kit-chave-catraca-deffer-soquetes"
+  - "kit-cinta-catraca-amarracao-ssk-9m-1500kg"
   - "kit-ferramentas-ampcom-13-pecas-titanium"
   - "martelete-rotativo-ecosen-800w-26mm"
   - "parafusadeira-furadeira-deko-20v-40nm"
@@ -177,22 +179,22 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1tYX8KQ"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1125005184.23293495255&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
-  - titulo: "Jogo de Soquetes Reversível 1/2\" com Chave Catraca Deffer"
-    produtoSlug: "kit-chave-catraca-deffer-soquetes"
-    resumo: "O Jogo de Soquetes Reversível 1/2\" com Catraca da Deffer vale a pena para quem busca um conjunto com encaixe robusto de meia polegada e duas extensões para reparos mecânicos, montagem de estruturas e..."
+  - titulo: "Kit Cinta e Catraca SSK 1,5 Ton 9 m"
+    produtoSlug: "kit-cinta-catraca-amarracao-ssk-9m-1500kg"
+    resumo: "Análise editorial da Cinta e Catraca de Amarração SSK de 9 metros e 50 mm integralmente em poliéster, gancho J e capacidade declarada de até 1.500 kg para frete e carretinha."
     pros:
-      - "Encaixe padrão de 1/2 polegada indicado para apertos que exigem mais torque."
-      - "Acompanha catraca reversível além de duas extensões (5\" e 10\") para alcançar locais fundos."
-      - "Estojo prático focado em organização e facilidade de transporte na oficina ou no carro."
+      - "Comprimento generoso de 9 metros e largura de 50 mm, adequado para cargas volumosas em caminhonetes e carretinhas."
+      - "Fita fabricada integralmente em poliéster reforçado com capacidade declarada de até 1.500 kg."
+      - "Gancho tipo J prático para engate rápido em pontos de ancoragem veiculares."
     contras:
-      - "Encaixe 1/2\" é voltado a porcas e parafusos médios/grandes, não substituindo kits de precisão de 1/4\"."
-      - "Não inclui ferramentas avulsas como martelo, alicate ou chaves de fenda comuns."
-    reviewSlug: "kit-chave-catraca-deffer-soquetes"
-    imagem: "@/assets/produtos/kit-chave-catraca-deffer-soquetes.jpg"
+      - "O anúncio não especifica se a capacidade de 1.500 kg se refere à carga de trabalho linear, amarração ou ruptura mínima."
+      - "Não informa norma técnica certificada (como ABNT NBR 15883-2) nem se o kit contém uma ou mais cintas."
+    reviewSlug: "kit-cinta-catraca-amarracao-ssk-9m-1500kg"
+    imagem: "@/assets/produtos/kit-cinta-catraca-amarracao-ssk-9m-1500kg.jpg"
     loja: "shopee"
     avaliacao: 4.9
-    linkMl: "https://meli.la/28uviJx"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.709990445.22094229391&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
+    linkMl: "https://meli.la/1PUrSxC"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.520623260.22499146366&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 resumoPros:
   - "110 peças fabricadas em aço cromo-vanádio (CRV) com tratamento anticorrosão."
   - "Funcionamento a bateria de íon de lítio 12V elimina a necessidade de extensões e tomadas próximas."
@@ -212,4 +214,4 @@ pinterestTitulo: "Top 10 Melhores de Ferramentas — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Ferramentas na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #ferramentas #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Ferramentas selecionados entre 18 produtos publicados.
+Top 10 de Ferramentas selecionados entre 20 produtos publicados.

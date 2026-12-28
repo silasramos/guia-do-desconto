@@ -3,7 +3,7 @@ title: "Melhores Eletrônicos — Shopee e Mercado Livre"
 description: "Top 10 achados de Eletrônicos, atualizados automaticamente."
 categoria: "eletronicos"
 atualizadoEm: "2026-12-28"
-totalProdutos: 24
+totalProdutos: 26
 produtosSlugs:
   - "caixa-som-sabala-dr-300-200w-bt54"
   - "smartwatch-microwear-ultra-5-49mm-series-11"
@@ -11,16 +11,17 @@ produtosSlugs:
   - "projetor-vevshao-a24-zero-1700-ansi"
   - "smartwatch-microwear-s11-46mm"
   - "power-bank-basike-20000mah-65w"
+  - "smartwatch-microwear-w11-pro-mini-42mm"
   - "smartwatch-bettdow-fb027-amoled-bluetooth"
   - "smart-tv-toshiba-qled-4k-55-55m450ss"
   - "smart-tv-philco-32-p32crb-roku"
-  - "smart-tv-aoc-43-roku-43s5155-78g"
 catalogoSlugs:
   - "caixa-som-amplificadora-mondial-cm-550-l"
   - "caixa-som-basike-80w-rad337"
   - "caixa-som-bluetooth-basike-rad439-300w"
   - "caixa-som-inova-go5-bluetooth-ip67"
   - "caixa-som-sabala-dr-300-200w-bt54"
+  - "kit-2-suporte-tripe-caixa-som-ibox-tr3"
   - "mini-projetor-betec-bt810-1200-lumens"
   - "mini-projetor-portatil-byintek-p70x-book-1"
   - "mini-projetor-portatil-durawell-n2-1080p"
@@ -39,6 +40,7 @@ catalogoSlugs:
   - "smartwatch-microwear-s11-46mm"
   - "smartwatch-microwear-ultra-5-49mm-series-11"
   - "smartwatch-microwear-w11-mini-41mm"
+  - "smartwatch-microwear-w11-pro-mini-42mm"
   - "smartwatch-wl66-46mm-feminino-ip68"
 itens:
   - titulo: "Caixa de Som Sabala DR-300 200W RMS"
@@ -137,6 +139,22 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1dAPA6N"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1371911195.47053339491&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Smartwatch Microwear W11 Pro Mini 42mm"
+    produtoSlug: "smartwatch-microwear-w11-pro-mini-42mm"
+    resumo: "Análise editorial do Smartwatch Microwear W11 Pro Mini 42mm AMOLED 1,85 pol com 1 GB interno, chamadas Bluetooth, WhatsApp por voz, 4 pulseiras inclusas e alertas de NFC/água."
+    pros:
+      - "Tela AMOLED de 1,85 polegadas em caixa compacta de 42 mm indicada para pulsos finos até 18 cm."
+      - "Kit generoso na caixa: 4 pulseiras (silicone, milanese, tecido e couro), película aplicada, capa e carregador por indução."
+      - "1 GB de memória interna para músicas/fotos/áudios, chamadas Bluetooth e resposta de WhatsApp por voz via app MActive Pro."
+    contras:
+      - "NFC funciona apenas para fechaduras eletrônicas (NÃO serve para pagamentos por aproximação)."
+      - "GPS é dinâmico pareado com o smartphone (não tem chip GPS autônomo independente)."
+    reviewSlug: "smartwatch-microwear-w11-pro-mini-42mm"
+    imagem: "@/assets/produtos/smartwatch-microwear-w11-pro-mini-42mm.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/32atUhT"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.242801819.18899900330&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
   - titulo: "Smartwatch Bettdow FB027 Tela AMOLED 1,43\" com Chamada Bluetooth"
     produtoSlug: "smartwatch-bettdow-fb027-amoled-bluetooth"
     resumo: "O Smartwatch Bettdow FB027 vale a pena para quem quer tela AMOLED de 1,43\" com visual clássico redondo, chamadas via Bluetooth, 52 modos esportivos e boa autonomia de bateria."
@@ -185,22 +203,6 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1TowW1y"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.359168917.47709943869&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
-  - titulo: "Smart TV AOC 43\" Full HD Roku TV Wi-Fi e HDMI (43S5155/78G)"
-    produtoSlug: "smart-tv-aoc-43-roku-43s5155-78g"
-    resumo: "A Smart TV AOC 43S5155/78G vale a pena para salas compactas e quartos que buscam tela Full HD sem bordas e o sistema Roku TV rápido para Netflix, YouTube e Prime Video."
-    pros:
-      - "Sistema Roku TV com processador Quad Core garante navegação simples e rápida nos streamings."
-      - "Tela de 43 polegadas Full HD DLED com design sem bordas e amplo ângulo de visão de 178°."
-      - "Compatível com Alexa, Google Assistant, Apple HomeKit e espelhamento via AirPlay 2."
-    contras:
-      - "Resolução Full HD (1080p) a 60 Hz; quem exige 4K nativo deve buscar modelos superiores."
-      - "Memória interna enxuta (512 MB DRAM e 512 MB Flash), adequada ao Roku, mas sem folga extra."
-    reviewSlug: "smart-tv-aoc-43-roku-43s5155-78g"
-    imagem: "@/assets/produtos/smart-tv-aoc-43-roku-43s5155-78g.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2YN9aQP"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.359168917.56611856308&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 resumoPros:
   - "Sistema de som de 3 vias com 200W RMS (subwoofer 100W, 2 midranges 30W e 2 tweeters 20W) e 3 amplificadores independentes."
   - "Kit generoso na caixa: 2 pulseiras, capa de proteção exclusiva, película já aplicada de fábrica e carregador por indução."
@@ -220,4 +222,4 @@ pinterestTitulo: "Top 10 Melhores de Eletrônicos — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Eletrônicos na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #eletronicos #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Eletrônicos selecionados entre 24 produtos publicados.
+Top 10 de Eletrônicos selecionados entre 26 produtos publicados.
