@@ -79,3 +79,4 @@
 - 2026-12-28: Enriquecimento de todo o catálogo com especificações reais do `shopee_feed.csv` e anúncios equivalentes — 2 produtos limpos, 111 reviews com ficha técnica verificada, 158 comparativos com +510 linhas técnicas e 10 guias atualizados (sitemap 168/168).
 - 2026-12-28: Busca instantânea adicionada em `/comparativos/` (combinada com filtro de categoria), em `/guias/` e dentro de cada guia `/guias/[slug]/`.
 - 2026-12-28: Busca global flutuante adicionada no cabeçalho (botão lupa + modal sobreposto + índice estático `/busca.json` sob demanda com 504 itens, sem aumentar altura do menu).
+- 2026-12-28: Correções no modal de busca global (`Header.astro`): barra de abas sem corte vertical (`flex-shrink: 0`), removido "X" nativo duplicado com botão "Limpar" separado do fechar, e títulos de comparativos em até 2 linhas sem o sufixo redundante.
