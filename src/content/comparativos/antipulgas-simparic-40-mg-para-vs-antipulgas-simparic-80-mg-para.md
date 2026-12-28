@@ -2,7 +2,7 @@
 title: "Antipulgas Simparic 40 mg para Cães de 10,1 vs Antipulgas Simparic 80 mg para Cães de 20,1: qual vale mais a pena?"
 description: "Comparativo direto de Pets: diferenças, pontos de atenção e qual escolher."
 categoria: "pets"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "Empate técnico entre Antipulgas Simparic 40 mg para Cães de 10,1 e Antipulgas Simparic 80 mg para Cães de 20,1! Os dois entregam boa proposta na categoria — a decisão ideal depende de qual recurso pesa mais na sua rotina e de qual loja está oferecendo melhor condição hoje."
 vencedorSugerido: "empate"
 produtoA:
@@ -50,6 +50,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "5,0/5"
     valorB: "5,0/5"
+  - criterio: "Indicação"
+    valorA: "cães a partir de 8 semanas de idade, com peso entre 10,1 kg a 20 kg"
+    valorB: "cães a partir de 8 semanas de idade, com peso entre 20,1 kg a 40 kg"
   - criterio: "Principal destaque"
     valorA: "Ação rápida (início em 3 horas) e duração prolongada de até 35 dias contra novas infestações."
     valorB: "Ação rápida (início em 3 horas) e proteção prolongada de até 35 dias em dose mensal."

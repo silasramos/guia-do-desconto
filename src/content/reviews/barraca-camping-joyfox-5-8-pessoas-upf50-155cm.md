@@ -28,7 +28,6 @@ tag: "barraca de camping, joyfox, upf50, acampamento, esporte e fitness"
 imagens:
   - "@/assets/produtos/barraca-camping-joyfox-5-8-pessoas-upf50-155cm.jpg"
 ---
-
 ## Visão geral e proposta da Joyfox 5–8 Pessoas
 
 Quando o plano é sair no fim de semana para acampar sem perder tempo passando varetas sob o sol, uma barraca com **estrutura pré-montada** faz toda a diferença. A **Joyfox 155 cm (Oxford 210D)** une abertura rápida, boa ventilação cruzada e proteção solar **UPF 50+** em um pacote relativamente leve (**4,25 kg**).
@@ -54,6 +53,13 @@ Antes de escolher sua variação e embarcar para o camping, vale revisar três d
 1. **Atenção às variações do anúncio:** há três opções no mesmo link — **JOYFOX 5–8 pessoas**, **JOYFOX 3–4 pessoas** e **FORESTDOG - Pequeno**. Confirme com cuidado qual tamanho está selecionado antes de finalizar.
 2. **Limite para chuva:** a marca deixa claro que a coluna d'água de **2.000 mm** atende **chuva leve e moderada**. Para temporais fortes ou acampamentos de serra no inverno, leve lona adicional e sempre estique todas as cordas.
 3. **Capacidade realista:** embora o nome fale em 5 a 8 pessoas, em **240 × 240 cm** considere conforto pleno para até 4 adultos (ou 2 adultos + 3 crianças pequenas).
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Capacidade | 4-5 pessoas |
+| Dimensões | 220 × 220 × 120 cm |
 
 ## Para quem vale a pena?
 

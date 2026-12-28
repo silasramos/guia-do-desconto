@@ -29,7 +29,6 @@ tag: "smart tv, aoc, roku tv"
 imagens:
   - "@/assets/produtos/smart-tv-aoc-43-roku-43s5155-78g.jpg"
 ---
-
 ## Visão geral e proposta da Smart TV AOC 43S5155/78G
 
 Quem procura uma TV de **43 polegadas** para o quarto ou para uma sala média geralmente quer ligar o aparelho e abrir os aplicativos sem travamentos. A **Smart TV AOC 43S5155/78G** aposta justamente na leveza do sistema **Roku TV** aliada ao acabamento moderno sem bordas.
@@ -55,6 +54,15 @@ Antes de concluir a compra, vale conferir três detalhes:
 1. **Full HD vs. 4K:** em 43 polegadas a resolução Full HD entrega ótima nitidez à distância normal de quarto ou sala pequena; porém, se você pretende usar como monitor próximo ou faz questão de 4K, precisará investir mais.
 2. **Tensão bivolt:** o modelo é **bivolt**, dispensando preocupação na escolha de 127V ou 220V.
 3. **Voz no smartphone:** o comando de voz funciona através do app Roku Mobile no celular, não diretamente por microfone embutido no controle padrão.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | AOC |
+| Modelo | 43S5155/78G |
+| Voltagem | Bivolt |
+| Dimensões | 56 x 95 x 9 cm |
 
 ## Para quem vale a pena?
 

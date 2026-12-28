@@ -29,7 +29,6 @@ tag: "apple, iphone 17, 256gb, 5g, celulares"
 imagens:
   - "@/assets/produtos/apple-iphone-17-256gb-512gb-magalu.jpg"
 ---
-
 ## Visão geral e proposta do iPhone 17 (256 GB)
 
 A geração **iPhone 17** traz uma das atualizações mais aguardadas por quem acompanha o modelo padrão da Apple: a chegada da **tela de 6,3 polegadas com ProMotion**, acompanhada pelo **Ceramic Shield 2**, **chip A19** e câmeras de **48 MP**.
@@ -55,6 +54,17 @@ Antes de concluir o pedido, confira três cuidados práticos importantes:
 1. **Verifique a memória (256 GB ou 512 GB) e a cor:** como o mesmo link combina várias opções, confira com cuidado a seleção no carrinho antes de pagar.
 2. **Carregador vendido à parte:** o anúncio cita compatibilidade com adaptadores USB-C de 30W/40W e carregadores MagSafe da Apple, mas não inclui a fonte de parede no pacote padrão.
 3. **eSIM e plano de dados:** caso você ainda use chip físico tradicional em viagens ou duas operadoras, confirme como sua operadora oferece ativação de **eSIM**.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Apple |
+| Potência | 40W |
+| Material | Estrutura em alumínio, Parte da frente em CeramicShield, Parte de trás em vidro* |
+| Conteúdo da embalagem | 1 iPhone com iOS 26, 1 Cabo para recarga com conector USB‑C (1m) e Documentação |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

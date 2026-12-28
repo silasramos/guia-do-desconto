@@ -29,7 +29,6 @@ tag: "infinix, smart 20, 128gb, android 16, celulares"
 imagens:
   - "@/assets/produtos/smartphone-infinix-smart-20-4g-128gb.jpg"
 ---
-
 ## Visão geral e proposta do Infinix Smart 20 4G
 
 Para quem quer evoluir de um celular antigo bem básico para algo mais moderno com **Android 16**, **tela fluida até 120 Hz** e **recursos práticos do dia a dia** (como entrada para fone P2, rádio FM e infravermelho para controlar TV), o **Infinix Smart 20 4G Versão Global** entrega uma ficha honesta na faixa de entrada.
@@ -55,6 +54,13 @@ Antes de finalizar a compra, observe três detalhes práticos:
 1. **Sem NFC e sem 5G:** a ficha confirma expressamente **“NFC - Não possui”** e rede **4G**.
 2. **Pino do carregador:** a loja avisa que o **formato do pino pode variar conforme o lote**, sem troca por esse motivo — pode ser necessário um adaptador simples de tomada.
 3. **Atenção ao comparar gerações:** verifique se o anúncio selecionado em outras lojas é realmente o **Smart 20** (Android 16) e não o **Smart 10** (geração anterior).
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 10W |
+| Alimentação | Bateria 5200 mAh |
 
 ## Para quem vale a pena?
 

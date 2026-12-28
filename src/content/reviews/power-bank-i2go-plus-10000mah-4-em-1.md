@@ -28,7 +28,6 @@ tag: "power bank, carregador portatil, i2go, 10000mah, cabos acoplados"
 imagens:
   - "@/assets/produtos/power-bank-i2go-plus-10000mah-4-em-1.jpg"
 ---
-
 ## Visão geral e proposta do i2GO Plus 10.000 mAh
 
 De que adianta levar um carregador portátil na mochila e descobrir que esqueceu o cabo em casa? O **Power Bank i2GO Plus 10.000 mAh 4 em 1** resolve exatamente esse problema ao embutir **quatro cabos acoplados** diretamente no corpo do aparelho, atendendo celulares antigos, atuais e acessórios em um único item leve.
@@ -54,6 +53,16 @@ Antes de finalizar a compra, considere três detalhes importantes da ficha técn
 1. **Não é turbo de alta potência:** a saída máxima é **5V / 2,1A (~10,5W)**. Se você precisa de recarga rápida Power Delivery (PD) de 20W+ ou pretende carregar notebooks, procure um power bank específico de alta potência (como 65W).
 2. **Planeje a recarga noturna:** o fabricante informa que o tempo para recarregar completamente os 10.000 mAh pode levar **até 6 horas**.
 3. **Cuidado com os cabos integrados:** evite dobrar ou tensionar com força os cabos acoplados ao guardar na mochila para preservar a vida útil dos conectores.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Capacidade | 10 000 mAh / 37 Wh |
+| Alimentação | Bateria 10000 mAh |
+| Dimensões | 142.8 x 67.6 x 15.2mm |
+| Peso | 235g |
+| Conteúdo da embalagem | 1 Carregador Portátil (Power Bank) i2GO 10000mAh 4 em 1 Preto - i2GO Plus |
 
 ## Para quem vale a pena?
 

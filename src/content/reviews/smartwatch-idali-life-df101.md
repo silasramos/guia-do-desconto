@@ -30,7 +30,6 @@ tag: "smartwatch, idali life, relógio bluetooth, barato, eletrônicos"
 imagens:
   - "@/assets/produtos/smartwatch-idali-life-df101.jpg"
 ---
-
 ## Visão geral e proposta do Idali Life DF101
 
 Quem procura um relógio inteligente econômico com visual mais próximo de um modelo clássico esportivo encontra no **Idali Life DF101 (DT101)** uma opção chamativa. Ele aposta em revestimento metálico em **liga de alumínio** com coroa giratória funcional e detalhes esportivos.
@@ -56,6 +55,16 @@ Antes de finalizar sua compra, vale considerar três cuidados práticos:
 1. **Expectativa de categoria:** por ser um modelo de entrada sem GPS próprio independente para corridas longe do celular.
 2. **Proteção IP68 na prática:** embora conte com resistência a água e poeira IP68, evite banho quente (por causa do vapor), sauna e água salgada para preservar as vedações.
 3. **Medições estimativas:** os sensores de saúde servem apenas como referência cotidiana e não substituem aparelhos médicos.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Capacidade | 320mAh |
+| Alimentação | Bateria 320 mAh |
+| Dimensões | 24,54x1cm |
+| Peso | 50g |
+| Material | ABS, metal e componentes eletrônicos |
 
 ## Para quem vale a pena?
 

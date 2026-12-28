@@ -2,7 +2,7 @@
 title: "Melhores Utilidades — Shopee e Mercado Livre"
 description: "Top 10 achados de Utilidades, atualizados automaticamente."
 categoria: "utilidades"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 totalProdutos: 15
 produtosSlugs:
   - "carrinho-organizador-gala-3-prateleiras"

@@ -30,7 +30,6 @@ tag: "notebook, vaio fe16, ryzen 7, 16gb ram, ssd 512gb"
 imagens:
   - "@/assets/produtos/notebook-vaio-fe16-ryzen-7-16gb-512gb-linux.jpg"
 ---
-
 ## Visão geral e proposta do VAIO FE16
 
 Encontrar um notebook com tela grande confortável, boa memória de fábrica e conjunto moderno de portas — sem virar um tijolo pesado na mochila — nem sempre é tarefa fácil. O **VAIO FE16** com **Ryzen 7 5825U** acerta em cheio no público de produtividade, programação, faculdade e escritórios que vivem com dezenas de abas abertas.
@@ -56,6 +55,19 @@ Antes de fechar o pedido, considere três pontos práticos:
 1. **Sistema operacional Linux:** o modelo sai de fábrica com Linux. Para desenvolvedores e usuários de navegador isso é excelente; se você precisa do Microsoft Office nativo ou programas exclusivos de Windows, precisará planejar a instalação e licença do Windows.
 2. **Sem placa de vídeo dedicada:** não é voltado a jogos 3D pesados em qualidade alta nem renderização pesada de projetos 3D profissionais.
 3. **Armazenamento em slot único:** o SSD de 512 GB ocupa o único slot M.2 disponível — para ir até 1 TB futuramente, será preciso substituir o pente existente em vez de somar um segundo SSD.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | Bivolt |
+| Potência | 65W |
+| Alimentação | 3 células, 55Wh, até 10 horas de autonomia* |
+| Dimensões | 35,9 x 25,5 x 1,98 cm* |
+| Peso | 1,85 kg* |
+| Garantia | 12 meses |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

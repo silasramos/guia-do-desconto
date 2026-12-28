@@ -30,7 +30,6 @@ tag: "chapinha, beleza, cuidados pessoais"
 imagens:
   - "@/assets/produtos/chapinha-maimeite-nano-titanium-ceramica.jpg"
 ---
-
 ## Visão geral e proposta da Prancha Maimeite 2 em 1
 
 Chapinhas muito baratas costumam trabalhar em uma única temperatura alta, o que pode ressecar fios finos ou falhar em cabelos mais grossos. A **Prancha Maimeite 2 em 1** busca resolver esse equilíbrio oferecendo cinco patamares de calor, placas cerâmicas e funcionamento bivolt em um modelo acessível.
@@ -56,6 +55,13 @@ Antes de concluir a compra, vale conferir três recomendações importantes:
 1. **Atenção às variações do anúncio:** a loja lista opções de cores e códigos distintos (**Cáqui, Branco Rosa, Rosa e Preto**; referências 638, 665, T665 e 8600); verifique exatamente a variação escolhida no carrinho.
 2. **Uso seguro nos fios:** utilize sempre em cabelos completamente secos, desembaraçados e com protetor térmico, deslizando sem parar no mesmo ponto.
 3. **Uso doméstico vs. salão:** é voltada à rotina pessoal diária; para procedimentos químicos pesados contínuos em salão, linhas profissionais dedicadas são mais indicadas.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | MAIMEITE |
+| Voltagem | 110V/220V – Bivolt |
 
 ## Para quem vale a pena?
 

@@ -2,7 +2,7 @@
 title: "Antipulgas Simparic 80 mg para Cães de 20,1 vs Antipulgas e Carrapatos NexGard 68 mg Cães: qual vale mais a pena?"
 description: "Comparativo direto de Pets: diferenças, pontos de atenção e qual escolher."
 categoria: "pets"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "Empate técnico entre Antipulgas Simparic 80 mg para Cães de 20,1 e Antipulgas e Carrapatos NexGard 68 mg Cães! Os dois entregam boa proposta na categoria — a decisão ideal depende de qual recurso pesa mais na sua rotina e de qual loja está oferecendo melhor condição hoje."
 vencedorSugerido: "empate"
 produtoA:
@@ -50,6 +50,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "5,0/5"
     valorB: "4,9/5"
+  - criterio: "Indicação"
+    valorA: "cães a partir de 8 semanas de idade, com peso entre 20,1 kg a 40 kg"
+    valorB: "cães de 4 a 10 kg a partir de 8 semanas de idade"
   - criterio: "Principal destaque"
     valorA: "Ação rápida (início em 3 horas) e proteção prolongada de até 35 dias em dose mensal."
     valorB: "Comprimido mastigável altamente palatável: pode ser dado com ou sem alimentos."

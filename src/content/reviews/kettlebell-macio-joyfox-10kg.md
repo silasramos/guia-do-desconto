@@ -27,7 +27,6 @@ tag: "kettlebell, treino funcional, joyfox, academia em casa, fitness"
 imagens:
   - "@/assets/produtos/kettlebell-macio-joyfox-10kg.jpg"
 ---
-
 ## Visão geral e proposta do Kettlebell Macio Joyfox
 
 Um dos maiores receios de montar treino funcional em casa é deixar um peso escorregar e rachar o porcelanato ou fazer barulho no apartamento de baixo. O **Kettlebell Macio Joyfox** resolve esse problema usando **PVC suave por fora** e **preenchimento com areia de aço por dentro**, ostentando nota **4,97 de 5,0** e mais de **6.600 curtidas** na loja **JOYFOX**.
@@ -41,6 +40,13 @@ Um dos maiores receios de montar treino funcional em casa é deixar um peso esco
 
 1. **Preços por variação de peso:** o anúncio traz opções **Rosa (4kg, 6kg, 8kg)**, **Azul (4kg, 6kg, 8kg)**, **Verde (6kg, 8kg)** e **Roxo (10kg)** — o valor pode mudar quando você escolhe os pesos maiores (como 10kg), então selecione sua carga exata antes de fechar o carrinho.
 2. **Alça rígida superior:** embora a base seja macia, apoie sempre com controle para preservar a costura e o revestimento ao longo dos meses.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | JOYFOX |
+| Indicação | Treino Funcional, Musculação e Fitness |
 
 ## Para quem vale a pena?
 

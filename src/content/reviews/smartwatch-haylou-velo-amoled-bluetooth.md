@@ -31,7 +31,6 @@ tag: "smartwatch, haylou, amoled"
 imagens:
   - "@/assets/produtos/smartwatch-haylou-velo-amoled-bluetooth.jpg"
 ---
-
 ## Visão geral e proposta do Haylou Velo
 
 Entre relógios genéricos sem suporte e modelos esportivos de alto custo, o **Smartwatch Haylou Velo** entrega tela AMOLED ampla, chamadas no pulso e boa bateria. Ele foi pensado para quem deseja um acessório elegante para o trabalho e versátil para os treinos diários.
@@ -57,6 +56,13 @@ Antes de concluir a compra, considere três pontos práticos:
 1. **Resistência de 1 ATM:** suporta respingos ao lavar as mãos e chuva leve, mas não foi projetado para natação, banho ou mergulho.
 2. **Tamanho e compatibilidade:** com 49 mm de altura, fica mais vistoso em pulsos finos; respostas rápidas de WhatsApp funcionam apenas no Android.
 3. **Dados de referência:** as medições de saúde auxiliam no bem-estar diário e não substituem equipamentos médicos.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Alimentação | Bateria 300 mAh |
+| Dimensões | 49 x 42,5 x 10,5 mm |
 
 ## Para quem vale a pena?
 

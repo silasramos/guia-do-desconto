@@ -30,7 +30,6 @@ tag: "lava-louças, brastemp, blf08bb, 8 serviços"
 imagens:
   - "@/assets/produtos/lava-loucas-brastemp-8-servicos-blf08bb-branca.jpg"
 ---
-
 ## Visão geral e proposta da Brastemp BLF08BB
 
 Lavar louça todos os dias é uma das tarefas que mais consomem tempo e água em uma casa. A **Lava-Louças Brastemp 8 Serviços BLF08BB** foi desenhada justamente para quem não tem espaço para um modelo de piso de 10 ou 14 serviços, mas quer tirar a pilha de pratos, copos e talheres da pia com instalação direta em **bancada ou nicho**.
@@ -57,6 +56,20 @@ Antes de fechar o pedido de um eletrodoméstico desse porte, confira estes quatr
 2. **Infraestrutura hidráulica e elétrica:** é obrigatório ter **tomada compatível**, **ponto de entrada de água fria** e **saída de drenagem** próximos. Se não houver ponto pronto, inclua o ajuste com encanador/eletricista no planejamento.
 3. **Escolha da voltagem:** o anúncio oferece **127V** e **220V** (enquanto a ficha textual exemplifica 127V). Confira a seleção no carrinho antes de concluir.
 4. **Insumos próprios:** lava-louças exigem sabão específico para máquina (em pó, gel ou tabletes) e líquido secante — nunca utilize detergente comum de pia, pois a espuma excessiva pode danificar o equipamento.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Brastemp |
+| Modelo | BLF08BB* |
+| Voltagem | 127V |
+| Alimentação | Disponível em 110V ou 220V* |
+| Dimensões | 63x51x65 cm |
+| Peso | 31,0 kg* |
+| Garantia | 1 Ano (Ofertada pelo fabricante)* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

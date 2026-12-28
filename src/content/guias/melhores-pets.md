@@ -2,7 +2,7 @@
 title: "Melhores Pets — Shopee e Mercado Livre"
 description: "Top 10 achados de Pets, atualizados automaticamente."
 categoria: "pets"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 totalProdutos: 24
 produtosSlugs:
   - "fonte-bebedouro-inox-newpet-3-2l-sensor"

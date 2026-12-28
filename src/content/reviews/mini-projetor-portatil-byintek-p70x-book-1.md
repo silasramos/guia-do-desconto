@@ -30,7 +30,6 @@ tag: "mini projetor, byintek, p70x book 1, portátil"
 imagens:
   - "@/assets/produtos/mini-projetor-portatil-byintek-p70x-book-1.jpg"
 ---
-
 ## Visão geral e proposta do BYINTEK P70X Book 1
 
 Projetores compactos costumam prometer portabilidade, mas muitos dependem o tempo todo da tomada ou exigem ajuste manual demorado a cada mudança de lugar. O **BYINTEK P70X Book 1** resolve boa parte desse incômodo ao reunir **bateria embutida**, **suporte de inclinação** e **foco automático** em um corpo vertical de apenas **82 × 82 × 142 mm** e **680 gramas**.
@@ -61,6 +60,14 @@ Antes de concluir a compra, leve em consideração três detalhes reais da ficha
 1. **Expectativa de iluminação:** com **300 ANSI lumens**, não espere imagem vibrante em sala iluminada pelo sol da tarde — o cenário ideal é sempre ambiente controlado ou noturno.
 2. **Conexões físicas enxutas:** há **1 porta HDMI 2.0**, **1 porta USB 2.0** (para SSD/pendrive, mouse ou teclado) e **1 entrada USB-C**. Caso use caixa de som externa com fio, confira se prefere usar via Bluetooth 5.0.
 3. **Compatibilidade de aplicativos de streaming:** como ocorre em muitos projetores Android 9.0, alguns apps podem exigir atualização manual ou uso de um dongle HDMI externo (como TV stick) para máxima resolução e fluidez.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 10W |
+| Alimentação | Bateria 10000 mAh |
+| Peso | 0,68kg/1,5LB |
 
 ## Para quem vale a pena?
 

@@ -2,7 +2,7 @@
 title: "Câmera Veicular DDPAI Mini 2X 1440P 2K QHD vs Câmera Veicular DDPAI N1 Dual 1296p + 1080p: qual vale mais a pena?"
 description: "Comparativo direto de Automotivo: diferenças, pontos de atenção e qual escolher."
 categoria: "automotivo"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "No geral, Câmera Veicular DDPAI Mini 2X 1440P 2K QHD leva uma leve vantagem nos critérios analisados (avaliação e pontos positivos documentados). Ainda assim, vale conferir Câmera Veicular DDPAI N1 Dual 1296p + 1080p se o foco do anúncio ou a oferta atual na loja estiver mais favorável para o seu perfil."
 vencedorSugerido: "A"
 produtoA:
@@ -49,6 +49,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "5,0/5"
     valorB: "4,9/5"
+  - criterio: "Modelo"
+    valorA: "MINI 2X"
+    valorB: "N1 Dual"
   - criterio: "Principal destaque"
     valorA: "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
     valorB: "Gravação dupla simultânea em 1296p (135°, F1.8) na frente e 1080p (125°, F2.0) na segunda lente, com áudio em ambas."

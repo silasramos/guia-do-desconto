@@ -28,7 +28,6 @@ tag: "teclado mecânico, gamer, abnt2, tgt sherman, pichau"
 imagens:
   - "@/assets/produtos/teclado-mecanico-tgt-sherman-compacto-v2.jpg"
 ---
-
 ## Visão geral e proposta do TGT Sherman Compacto V2
 
 Encontrar um teclado mecânico de entrada que já venha no **padrão brasileiro ABNT2** e com procedência confiável e preço acessível nem sempre é fácil. O **TGT Sherman Compacto V2** resolve isso apostando em um formato enxuto, iluminação **Rainbow** e switches mecânicos **Huano Azul**, vendido pela própria loja da **Pichau** na Shopee.
@@ -46,6 +45,14 @@ Com mais de **11.600 curtidas** e avaliação **4,96 de 5,0**, ele se destaca co
 1. **Barulho do Switch Azul:** se você divide o quarto, trabalha em call com microfone aberto ou joga de madrugada com outras pessoas dormindo perto, o clique sonoro do switch azul pode incomodar.
 2. **Iluminação Rainbow vs. RGB:** iluminação *Rainbow* significa cores distribuídas por zonas/fileiras, diferente de teclados RGB avançados onde você troca a cor individual de cada tecla.
 3. **Sem teclado numérico:** se você digita planilhas o dia inteiro usando o NumPad da direita, avalie se um modelo 100% faz falta.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | TGT |
+| Modelo | TGT-SHCPTW-RBW02 |
+| Material | ABS |
 
 ## Para quem vale a pena?
 

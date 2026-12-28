@@ -30,7 +30,6 @@ tag: "chave de impacto, brushless, genai"
 imagens:
   - "@/assets/produtos/chave-impacto-genai-brushless-700nm.jpg"
 ---
-
 ## Visão geral e proposta da Chave de Impacto GENAI 700 N.m
 
 Manter uma chave de impacto elétrica no porta-malas ou na bancada da garagem elimina o esforço físico na troca de pneus e reduz o tempo em manutenções mecânicas. A **Chave de Impacto Brushless GENAI 700 N.m** aposta em um kit organizado em **maleta rígida** para quem já quer tudo guardado e pronto para transporte.
@@ -56,6 +55,14 @@ Antes de concluir o pedido, confira três detalhes fundamentais do anúncio:
 1. **Escolha entre 21V e 68V:** o anúncio traz as duas opções (**21V 700N.M** e **68V 700N.M**). Confira a imagem e a descrição da variação selecionada antes do pagamento.
 2. **Apenas um soquete incluso:** diferente de kits multi-soquetes, este acompanha apenas a medida **22 mm**; confirme se a porca da roda do seu carro usa 17, 19 ou 21 mm para adquirir o soquete extra.
 3. **Uso direcionado:** indicada para rodas de veículos médios e apertos pesados, não para parafusamentos delicados em madeira.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Genai |
+| Voltagem | Bivolt |
+| Alimentação | 68V - 6.0Ah Lithium |
 
 ## Para quem vale a pena?
 

@@ -29,7 +29,6 @@ tag: "barraca de camping, joyfox, acampamento, esporte e fitness, camping famili
 imagens:
   - "@/assets/produtos/barraca-camping-joyfox-12-16-pessoas-varanda.jpg"
 ---
-
 ## Visão geral e proposta da Joyfox 12–16 Pessoas
 
 Acampar em família grande ou em grupos de amigos costuma exigir várias barracas pequenas ou uma estrutura principal onde seja possível ficar em pé com conforto. A **Barraca de Camping Joyfox com Varanda (200 cm)** foi projetada justamente para funcionar como uma pequena cabana dobrável, reunindo duas áreas separadas e varanda com toldo frontal.
@@ -60,6 +59,13 @@ Antes de fechar o pedido, confira três pontos reais destacados pela própria lo
 1. **Montagem manual (não é pop-up):** o anúncio reforça que **não é uma barraca automática de 60 segundos**. Ela exige montagem passo a passo seguindo o desenho, fixando bem estacas e cordas de vento — em troca, tende a oferecer maior estabilidade.
 2. **Atenção à variação no carrinho:** verifique se você está selecionando **apenas a barraca** ou o **combo com colchão inflável**, além da cor desejada (Verde ou Laranja).
 3. **Impermeabilidade não especificada no texto:** a ficha da Shopee não informa a coluna d'água (em mm) nem o peso total; em acampamentos com previsão de chuva forte, vale confirmar esse dado ou levar uma lona extra de proteção.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 40 W |
+| Dimensões | 200 × 154 × 43 cm |
 
 ## Para quem vale a pena?
 

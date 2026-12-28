@@ -30,7 +30,6 @@ tag: "câmera veicular, ddpai, automotivo"
 imagens:
   - "@/assets/produtos/camera-veicular-ddpai-n3-pro-gps.jpg"
 ---
-
 ## Visão geral e proposta da DDPAI N3 Pro GPS
 
 Para quem pega rodovias com frequência ou precisa documentar velocidade e localização junto com o vídeo, uma dashcam simples sem GPS deixa lacunas importantes. A **DDPAI N3 Pro GPS** posiciona-se justamente acima dos modelos de entrada ao entregar registro frontal 3K, câmera traseira 1080P e rastreamento por satélite.
@@ -56,6 +55,14 @@ Confira três pontos essenciais antes de escolher sua variação:
 1. **Cartão microSD à parte:** o pacote padrão não inclui cartão. O anúncio oferece variações de **32GB a 256GB**; se comprar por fora, use **Class 10 ou U3** (a loja recomenda evitar cartões genéricos e SanDisk Ultra de terceiros).
 2. **Estacionamento 24h exige kit DDPAI:** sem o **Hardwire Kit exclusivo DDPAI** (vendido separadamente), a câmera só grava com a ignição ligada.
 3. **Sem visor integrado:** ajustes e reprodução dependem da conexão Wi-Fi com o app no smartphone.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | DDPAI |
+| Modelo | Mola N3 Pro GPS |
+| Alimentação | 5V/2A |
 
 ## Para quem vale a pena?
 

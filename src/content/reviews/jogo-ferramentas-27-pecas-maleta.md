@@ -27,7 +27,6 @@ tag: "ferramentas, maleta, reparos domésticos, aço carbono"
 imagens:
   - "@/assets/produtos/jogo-ferramentas-27-pecas-maleta.jpg"
 ---
-
 ## Visão geral e proposta do Kit 27 Peças
 
 Ter um kit básico à mão evita depender de terceiros para tarefas simples, como pendurar um quadro, apertar uma dobradiça, trocar uma tomada ou montar um móvel pequeno. Esse **Jogo de Ferramentas 27 Peças** foi montado justamente como um conjunto de entrada completo para o lar.
@@ -50,6 +49,13 @@ As peças são fabricadas em **aço carbono** com cabos ergonômicos em plástic
 
 1. **Uso doméstico vs. uso profissional:** se você trabalha diariamente com manutenção ou precisa de alto torque (como apertar parafusos de carros e motos), vale investir em um kit em aço cromo-vanádio com catracas e soquetes.
 2. **Sem soquetes:** o foco aqui são chaves manuais, alicates e ferramentas gerais de casa.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Peso | 2 kg |
+| Material | Aço Carbono e Plástico Resistente |
 
 ## Para quem vale a pena?
 

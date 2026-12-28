@@ -28,7 +28,6 @@ tag: "tapete higienico, ultra pads, lavanda, 80x60, pets"
 imagens:
   - "@/assets/produtos/tapete-higienico-ultra-pads-lavanda-80x60-60-unidades.jpg"
 ---
-
 ## Visão geral e proposta do Ultra Pads Lavanda (Kit 60 un)
 
 Quem já chegou em casa e encontrou o tapete higiênico tradicional picado com algodão espalhado pela sala entende bem o valor dos modelos **ultrafinos com gel**. O **Kit Tapete Higiênico Ultra Pads Petlike (60 unidades)** oferece aroma **lavanda**, tamanho **80 × 60 cm** e estrutura em gel para conter líquidos e odores em apartamentos.
@@ -56,6 +55,17 @@ Antes de concluir o pedido, revise três detalhes úteis:
 1. **Quantidade ao comparar anúncios:** este anúncio da Shopee entrega **60 unidades (2×30)**, mas ofertas parecidas no mercado costumam vender **30 unidades** individuais — confira a quantidade exata no carrinho.
 2. **Distância da comida e cama:** para manter a higiene e não confundir o pet, posicione o tapete sempre longe da ração, água e caminha.
 3. **Armazenamento e segurança:** guarde em local seco e arejado, longe do sol; em caso de ingestão acidental de partes do tapete descartável, procure um médico-veterinário.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Petlike - Acessórios para pets |
+| Modelo | Ultra Pads - Tapete higiênico ultra fino |
+| Dimensões | 80x60cm |
+| Indicação | filhotes e adultos de pequeno porte* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

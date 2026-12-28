@@ -2,7 +2,7 @@
 title: "Antipulgas e Carrapatos NexGard 68 mg Cães vs Antipulgas Credeli 225 mg para Cães de 5,5 a: qual vale mais a pena?"
 description: "Comparativo direto de Pets: diferenças, pontos de atenção e qual escolher."
 categoria: "pets"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "Empate técnico entre Antipulgas e Carrapatos NexGard 68 mg Cães e Antipulgas Credeli 225 mg para Cães de 5,5 a! Os dois entregam boa proposta na categoria — a decisão ideal depende de qual recurso pesa mais na sua rotina e de qual loja está oferecendo melhor condição hoje."
 vencedorSugerido: "empate"
 produtoA:
@@ -50,6 +50,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "4,9/5"
     valorB: "4,9/5"
+  - criterio: "Indicação"
+    valorA: "cães de 4 a 10 kg a partir de 8 semanas de idade"
+    valorB: "Não especificado"
   - criterio: "Principal destaque"
     valorA: "Comprimido mastigável altamente palatável: pode ser dado com ou sem alimentos."
     valorB: "Caixa com 3 comprimidos garantindo proteção mensal contínua por até 3 meses."

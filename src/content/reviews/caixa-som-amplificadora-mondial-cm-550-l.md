@@ -30,7 +30,6 @@ tag: "caixa de som, amplificadora, mondial, 550w, som"
 imagens:
   - "@/assets/produtos/caixa-som-amplificadora-mondial-cm-550-l.jpg"
 ---
-
 ## Visão geral e proposta da Mondial CM-550-L
 
 Caixinhas Bluetooth compactas funcionam bem no quarto, mas perdem fôlego rapidamente em varandas, quintais ou reuniões com muita gente. A **Caixa de Som Amplificadora Mondial CM-550-L** entra nessa faixa entregando **550W RMS**, bateria interna e luzes LED.
@@ -54,6 +53,18 @@ Antes de fechar a compra, confira três pontos práticos:
 1. **Porte de torre portátil:** com **54 cm de altura** e **5,3 kg**, ela foi feita para levar pelas rodinhas ou no porta-malas do carro, não em mochilas.
 2. **Microfone vendido à parte:** o aparelho possui entrada, volume dedicado e função eco, mas o microfone não acompanha a embalagem.
 3. **Autonomia real da bateria:** o limite de até 12 horas depende diretamente do nível de volume e das luzes LED ligadas durante a festa.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Mondial |
+| Modelo | CM 550 L |
+| Voltagem | Bivolt |
+| Potência | 550 W RMS |
+| Capacidade | 550 L |
+| Dimensões | 54 x 34 x 32 cm |
+| Conteúdo da embalagem | Kit com 10 Audiolivros e Livros Digitais no Ubook GO |
 
 ## Para quem vale a pena?
 

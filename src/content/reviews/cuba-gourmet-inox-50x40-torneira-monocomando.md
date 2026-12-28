@@ -31,7 +31,6 @@ tag: "cuba gourmet, torneira monocomando, cozinha"
 imagens:
   - "@/assets/produtos/cuba-gourmet-inox-50x40-torneira-monocomando.jpg"
 ---
-
 ## Visão geral e proposta do Kit Cuba Gourmet 50x40
 
 Na hora de montar ou reformar a pia da cozinha, comprar a cuba inox, a torneira gourmet, a válvula e os acessórios separados costuma multiplicar o orçamento. Esse **Kit Cuba Gourmet 50x40 + Torneira Spray Monocomando** entrega o conjunto coordenado em uma só compra.
@@ -57,6 +56,14 @@ Antes de contratar o marmorista ou finalizar a compra, confira três requisitos 
 1. **Pressão de água mínima:** a torneira monocomando exige entre **3 mca e 40 mca**; em casas térreas com caixa d'água muito baixa, o jato ducha pode ficar fraco sem pressurizador.
 2. **Medidas de recorte:** confira se sua bancada comporta os **50 x 40 cm** da cuba e faça a furação de **35 mm** para a torneira (base de 8 cm de diâmetro, bitola 1/2").
 3. **Sem ladrão e uso de água quente:** a cuba não tem válvula escape/ladrão; se usar apenas água fria na parede, será preciso um adaptador T para ligar as duas mangueiras do monocomando.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Kparts Importadora |
+| Material | 100% Metal |
+| Indicação | Cozinha |
 
 ## Para quem vale a pena?
 

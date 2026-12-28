@@ -29,7 +29,6 @@ tag: "panela elétrica, panela de arroz, itatiaia, inox, cozinha"
 imagens:
   - "@/assets/produtos/panela-eletrica-arroz-itatiaia-pamid2001.jpg"
 ---
-
 ## Visão geral e proposta da Itatiaia El Mid PAMID2001
 
 A panela elétrica de arroz é um dos eletrodomésticos que mais economiza tempo na rotina: basta colocar o arroz, a água e o tempero, acionar a alavanca e deixar ela finalizar sozinha sem queimar. A **Itatiaia El Mid PAMID2001** oferece capacidade para **8 xícaras (1,5L)** com visual caprichado em **inox e preto**.
@@ -46,6 +45,16 @@ Na Shopee, o anúncio da loja **Bumper Magazine** soma mais de **1.800 curtidas*
 
 1. **Escolha entre 127V e 220V:** o produto **não é bivolt** — confirme duas vezes a voltagem selecionada no anúncio antes de pagar.
 2. **Capacidade para visitas:** se você costuma fazer grandes quantidades para almoços de domingo com muita gente, avalie um modelo de 10 xícaras.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Itatiaia |
+| Modelo | PAMID2001 El Mid |
+| Potência | 500W |
+| Capacidade | 1,5 litro (8 xícaras) |
+| Dimensões | 27 x 26 x 25 cm (C x L x A) |
 
 ## Para quem vale a pena?
 

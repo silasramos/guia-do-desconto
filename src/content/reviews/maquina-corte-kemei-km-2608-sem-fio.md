@@ -30,7 +30,6 @@ tag: "máquina de cortar cabelo, kemei, km-2608, sem fio"
 imagens:
   - "@/assets/produtos/maquina-corte-kemei-km-2608-sem-fio.jpg"
 ---
-
 ## Visão geral e proposta da Kemei KM-2608
 
 A Kemei já se consolidou entre quem busca máquinas de corte versáteis para manter o visual em casa ou auxiliar em barbearias de bairro. A **Kemei KM-2608** aposta em um corpo vermelho metálico com preto, alavanca lateral de regulagem e **lâmina de aço carbono de 45 mm**, funcionando tanto **ligada na tomada quanto sem fio**.
@@ -60,6 +59,15 @@ Como se trata de um anúncio com descrição traduzida automaticamente, preste a
 2. **Padrão de tomada (plugue UE):** o carregador vem no padrão europeu (redondo de dois pinos, parecido com o brasileiro antigo, mas às vezes mais grosso para tomadas novas de 10A). O vendedor diz enviar adaptador gratuitamente caso solicitado por mensagem no pedido.
 3. **Amostra pequena de avaliações:** diferente de modelos Kemei com milhares de compras, este anúncio específico tem **52 curtidas**; confira as fotos recentes de compradores na página antes de fechar.
 4. **Uso correto:** este é um **aparador/máquina de cortar cabelo humano** (não indicado para pelos densos de animais sem lâmina própria para tosa pet).
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | 100-240V |
+| Potência | 9W |
+| Dimensões | plugue da UE |
+| Material | ABS + aço carbono |
 
 ## Para quem vale a pena?
 

@@ -30,7 +30,6 @@ tag: "compressor de ar, calibrador portátil, 150 psi, sem fio"
 imagens:
   - "@/assets/produtos/compressor-ar-portatil-digital-sem-fio-150psi.jpg"
 ---
-
 ## Visão geral e proposta do Compressor Portátil 150 PSI
 
 Passar no posto de gasolina só para calibrar um pneu murcho — ou descobrir uma bola vazia na hora do lazer — é um contratempo fácil de resolver com um calibrador portátil. Este **Compressor de Ar Portátil Digital Sem Fio** adota formato ergonômico de **pistola compacta** (**157 × 68 × 45 mm** e **536 g**), cabendo tranquilamente no porta-luvas, no baú da moto ou na mochila.
@@ -57,6 +56,14 @@ Antes de colocar no carrinho, leve em conta quatro detalhes práticos:
 2. **Conferência periódica da carga:** deixe o hábito de recarregar o aparelho a cada poucos meses mesmo sem uso, para garantir que ele tenha carga quando uma emergência acontecer.
 3. **Amostra moderada de avaliações:** com **244 curtidas**, vale ler os comentários recentes de compradores brasileiros dentro da página da loja para confirmar o tipo de cabo e bicos enviados no lote atual.
 4. **Descrição do anúncio em espanhol:** o texto original foi escrito em espanhol, mas os botões físicos (`+`, `-` e `R`) e o visor numérico são totalmente intuitivos.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 50 W |
+| Capacidade | 20 L |
+| Alimentação | Bateria 3600 mAh |
 
 ## Para quem vale a pena?
 

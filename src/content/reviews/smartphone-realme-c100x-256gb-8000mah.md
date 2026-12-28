@@ -28,7 +28,6 @@ tag: "realme, realme c100x, 8000mah, 256gb, celulares"
 imagens:
   - "@/assets/produtos/smartphone-realme-c100x-256gb-8000mah.jpg"
 ---
-
 ## Visão geral e proposta do Realme C100x
 
 Para motoristas de aplicativo, entregadores, viajantes ou quem simplesmente quer esquecer o carregador por até dois dias de uso normal, bateria grande faz toda a diferença. O **Realme C100x Versão Global** vai além da média do mercado com **8.000 mAh de bateria típica**, combinados a **256 GB / 8 GB**, **NFC** e **Android 16**.
@@ -54,6 +53,13 @@ Antes de concluir a compra, observe três detalhes importantes da ficha técnica
 1. **Sem 5G e sem eSIM:** o aparelho opera em **Dual SIM físico 4G LTE** — confirme se isso atende às suas operadoras.
 2. **Padrão do carregador:** o próprio vendedor avisa que o **formato do pino do carregador pode variar** conforme o lote (sem troca por esse motivo), então você pode precisar de um adaptador simples de tomada.
 3. **Tela HD+ e proteção limitada contra água:** a resolução é **720 × 1570** em painel LCD, e a garantia não cobre submersão em líquidos nem quedas.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 45W |
+| Alimentação | Bateria 8000 mAh |
 
 ## Para quem vale a pena?
 

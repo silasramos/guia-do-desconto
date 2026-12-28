@@ -30,7 +30,6 @@ tag: "smartwatch, microwear, 41mm"
 imagens:
   - "@/assets/produtos/smartwatch-microwear-w11-mini-41mm.jpg"
 ---
-
 ## Visão geral e proposta do Microwear W11 Mini 41mm
 
 A maioria dos smartwatches baratos traz caixas grandes de 45 mm ou 46 mm, que sobram em braços menores. O **Microwear W11 Mini Série 11** resolve exatamente esse incômodo com sua **caixa compacta de 41 mm**, indicada pelo anúncio para pulsos com circunferência de até **16 cm**.
@@ -56,6 +55,13 @@ Atenção redobrada a três regras importantes informadas pelo vendedor:
 1. **Não molhar o relógio:** apesar de ser citado como resistente, a loja avisa que **não é à prova d'água** e danos por líquidos anulam a garantia.
 2. **Carregamento seguro (5V 1A):** carregue por cerca de 3 horas antes do primeiro uso apenas via USB de notebook/PC ou fonte **5V 1A** — **nunca use carregador turbo**, power bank ou USB de TV/videogame.
 3. **NFC e saúde:** o NFC serve apenas para fechaduras (não faz pagamentos) e as funções de saúde são recreativas. Não remova o selo traseiro da garantia.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | Bivolt |
+| Dimensões | 41MM (INDICADO PARA PULSOS COM CIRCUNFERÊNCIA DE ATÉ 16CM) |
 
 ## Para quem vale a pena?
 

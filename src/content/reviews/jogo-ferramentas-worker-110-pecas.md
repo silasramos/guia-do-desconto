@@ -27,7 +27,6 @@ tag: "ferramentas, worker, cromo-vanádio, soquetes, oficina"
 imagens:
   - "@/assets/produtos/jogo-ferramentas-worker-110-pecas.jpg"
 ---
-
 ## Visão geral e proposta da Maleta Worker 110 Peças
 
 Quando um kit básico de supermercado já não dá conta do recado, o **Jogo de Ferramentas Worker 110 Peças** entra como um salto claro de qualidade e variedade. Feito em **aço cromo-vanádio (CRV)** com proteção anticorrosão, ele tem nota média de **4,96/5** entre os compradores e mais de 10 mil curtidas.
@@ -48,6 +47,13 @@ Todas as 110 peças vêm acomodadas em uma **maleta plástica rígida com berço
 
 1. **Foco em chaves, catracas e soquetes:** diferentemente de kits domésticos gerais, esta maleta **não** traz martelo, serra ou trena — o foco é mecânica leve, montagem e manutenção de precisão.
 2. **Preço compatível com a linha CRV:** custa mais que jogos em aço carbono simples, mas compensa na durabilidade para quem usa com frequência.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Worker |
+| Dimensões | 1 x 75 mm |
 
 ## Para quem vale a pena?
 

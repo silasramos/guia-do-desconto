@@ -27,7 +27,6 @@ tag: "furadeira, parafusadeira, sem fio, oz, ferramentas"
 imagens:
   - "@/assets/produtos/furadeira-parafusadeira-oz-12v-pb3000k.jpg"
 ---
-
 ## Visão geral e proposta da Oz PB3000K
 
 Montar um guarda-roupa na chave de fenda manual cansa rápido — e puxar fio pela casa só para apertar meia dúzia de parafusos também não é prático. A **Furadeira e Parafusadeira Sem Fio 12V Oz PB3000K**, distribuída pela **Ismafer Ferramentas**, entrega mobilidade completa com maleta e acessórios.
@@ -46,6 +45,14 @@ Os números da ficha técnica mostram claramente onde ela brilha:
 
 1. **Uso doméstico vs. alvenaria pesada:** com **19 Nm** e **550 rpm**, ela dá conta de madeira, móveis, drywall e reparos do lar. Para furar vigas de concreto ou paredes muito duras com frequência, o ideal é uma furadeira com impacto com fio ou linha 20V mais forte.
 2. **Planejamento de carga:** confira o carregamento antes de começar montagens grandes de móveis.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Ozline |
+| Modelo | PB3000K |
+| Alimentação | Íon de Lítio 12V |
 
 ## Para quem vale a pena?
 

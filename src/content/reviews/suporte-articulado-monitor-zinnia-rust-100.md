@@ -30,7 +30,6 @@ tag: "suporte monitor, zinnia rust 100, pistão a gás, ergonomia"
 imagens:
   - "@/assets/produtos/suporte-articulado-monitor-zinnia-rust-100.jpg"
 ---
-
 ## Visão geral e proposta do Zinnia Rust 100
 
 A base original que acompanha a maioria dos monitores costuma ocupar um bom pedaço da mesa e raramente posiciona a tela na altura ideal dos olhos. O **Suporte Articulado Zinnia Rust 100 (ZNO-RUST100-BL01-V2)** resolve esse problema com um **braço de pistão a gás** robusto e um diferencial estético pouco comum nessa faixa: o **detalhe texturizado em efeito madeira** sobre a estrutura preta.
@@ -63,6 +62,17 @@ Antes de garantir o seu Zinnia Rust 100, revise quatro pontos práticos:
 2. **Atenção a mesas de vidro ou MDP muito fino:** suportes articulados aplicam alavanca constante na borda. Em mesas frágeis ou ocas, prefira usar chapa de reforço para distribuir a pressão.
 3. **Regulagem inicial do pistão:** após parafusar o monitor, ajuste a tensão do pistão (com a tela encaixada) para que ela não suba nem desça sozinha.
 4. **Orientação do monitor:** o anúncio informa inclinação e giro lateral, mas não especifica rotação completa de 360° para uso na vertical (modo retrato) — se esse recurso for indispensável, confirme diretamente com o vendedor.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Zinnia |
+| Modelo | ZNO-RUST100-BL01-V2 |
+| Dimensões | 400x400 mm* |
+| Material | Aço, alumínio |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

@@ -30,7 +30,6 @@ tag: "estante infantil, casatema, quarto infantil"
 imagens:
   - "@/assets/produtos/estante-infantil-casinha-casatema-4-prateleiras.jpg"
 ---
-
 ## Visão geral e proposta da Estante Casinha Casatema
 
 Na organização de quartos infantis, manter livros e brinquedos ao alcance dos pequenos incentiva a autonomia na hora de brincar e guardar. A **Estante Infantil Casinha da Casatema** une essa proposta funcional a um visual lúdico em branco e tom amadeirado natural.
@@ -56,6 +55,14 @@ Antes de finalizar a compra, vale conferir três detalhes práticos da ficha té
 1. **Montagem de complexidade média:** o móvel chega desmontado e a fabricante indica que a montagem pode exigir mais de uma pessoa ou maior familiaridade com ferramentas.
 2. **Limite de peso por prateleira:** respeite os **5 kg por prateleira**, evitando apoiar objetos muito pesados ou deixar a criança escalar a estrutura.
 3. **Estabilidade no quarto:** por ter **145 cm de altura**, posicione a estante em piso nivelado e encostada em uma parede firme.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Casatema |
+| Conteúdo da embalagem | 1 Estante, Manual de Montagem e Kit Ferragens |
+| Garantia | 06 Meses |
 
 ## Para quem vale a pena?
 

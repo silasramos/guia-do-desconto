@@ -28,7 +28,6 @@ tag: "parafusadeira, furadeira, ecosen, 21v, ferramentas"
 imagens:
   - "@/assets/produtos/parafusadeira-furadeira-ecosen-6500mah-45nm.jpg"
 ---
-
 ## Visão geral e proposta da Ecosen 21V
 
 Ter uma parafusadeira sem fio em casa economiza muito tempo na hora de montar móveis, apertar dobradiças ou instalar prateleiras leves. A **Parafusadeira e Furadeira Ecosen 21V** entra como uma opção de entrada completa, reunindo a ferramenta principal, carregador bivolt, baterias e um conjunto básico de pontas e soquetes.
@@ -54,6 +53,13 @@ Por se tratar de um anúncio importado com tradução automática, vale checar t
 1. **Conferir voltagem da bateria e itens do kit:** o título e a variação citam **21V**, mas o corpo do texto menciona “bateria extra de 2×12V” e “6500 mAh” (valor muitas vezes usado de forma agregada). Confirme com o vendedor exatamente quais baterias vão no pacote selecionado.
 2. **Foco em madeira, metal e plástico:** o anúncio não confirma função **martelete/impacto** para furar concreto ou alvenaria dura com facilidade. Se o objetivo for instalar suporte de TV em parede maciça, avalie uma furadeira com impacto.
 3. **Diferenças ao comparar lojas:** modelos similares de entrada mudam facilmente de marca, cor e quantidade de peças entre plataformas — confira sempre foto, variação e lista exata de acessórios no carrinho.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | Voltagem: volts duplos |
+| Alimentação | 6500 bateria miliampere |
 
 ## Para quem vale a pena?
 

@@ -30,7 +30,6 @@ tag: "monitor, 22 polegadas, pichau"
 imagens:
   - "@/assets/produtos/monitor-vst-22-full-hd-75hz-hdmi-vga.jpg"
 ---
-
 ## Visão geral e proposta do Monitor VST 22"
 
 Montar uma estação de trabalho confortável ou sair da tela pequena do notebook costuma pesar no orçamento. O **Monitor VST 22" (VST-VST22-BL01)** resolve isso de forma acessível com distribuição da **Pichau**. Em nossa curadoria — baseada na ficha técnica oficial e nas avaliações da loja na Shopee (nota **4,85/5** no produto, **4,92/5** na loja e **5.665 curtidas**) — ele se destaca como tela de entrada enxuta e confiável.
@@ -50,6 +49,17 @@ Antes de concluir o pedido, considere três características reais deste projeto
 1. **Painel TN (ângulo de 85°):** olhando de frente a leitura é nítida, mas as cores e o contraste alteram se você enxergar a tela muito de lado ou de baixo.
 2. **Sem som embutido:** não há alto-falantes internos, exigindo caixas de som ou fone conectados diretamente ao computador.
 3. **Cabo VGA não incluso:** a caixa traz cabo HDMI 1.4; caso seu desktop antigo use apenas saída VGA, providencie o cabo separado.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | VST |
+| Modelo | VST-VST22-BL01 |
+| Voltagem | DC 12V/AC 90V-260V |
+| Potência | 13.7W |
+| Dimensões | 75x75 mm |
+| Peso | Bruto: 3.1Kg |
 
 ## Para quem vale a pena?
 

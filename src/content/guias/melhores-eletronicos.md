@@ -2,7 +2,7 @@
 title: "Melhores Eletrônicos — Shopee e Mercado Livre"
 description: "Top 10 achados de Eletrônicos, atualizados automaticamente."
 categoria: "eletronicos"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 totalProdutos: 22
 produtosSlugs:
   - "smartwatch-huawei-watch-fit-5-amoled"

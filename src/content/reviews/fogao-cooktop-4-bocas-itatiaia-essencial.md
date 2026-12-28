@@ -29,7 +29,6 @@ tag: "cooktop, itatiaia, linha branca"
 imagens:
   - "@/assets/produtos/fogao-cooktop-4-bocas-itatiaia-essencial.jpg"
 ---
-
 ## Visão geral e proposta do Cooktop Itatiaia Essencial
 
 Para quem está montando ou reformando a cozinha e quer liberar o espaço abaixo da bancada sem gastar o valor de linhas premium, o **Fogão Cooktop 4 Bocas Itatiaia Essencial** é uma das opções de entrada mais procuradas da categoria. Disponível na loja **Maxi Ferramentas**, o modelo reúne mais de **24.620 curtidas** e excelente nota média **4,96/5**, base desta análise curada pela ficha técnica oficial.
@@ -53,6 +52,18 @@ Antes de fechar a compra, confira três pontos práticos:
 1. **Instalação e recorte não inclusos:** a loja não oferece serviço de montagem; providencie o recorte correto na pedra ou móvel seguindo o esquema da embalagem e conte com um profissional para a ligação do gás.
 2. **Sem tripla chama:** quem usa panelas muito grandes ou precisa de chama extra forte para selar carnes pode sentir falta de um modelo de 5 bocas com tripla chama.
 3. **Acessórios de gás:** mangueira e registro adequados devem ser adquiridos separadamente conforme o ponto da sua cozinha.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Itatiaia* |
+| Voltagem | Bivolt |
+| Alimentação | Tensão Bivolt* |
+| Conteúdo da embalagem | 01 COOKTOP FOGÃO ITATIAIA 4 BOCAS |
+| Garantia | 03 meses contra defeitos de fabricação |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

@@ -2,7 +2,7 @@
 title: "Melhores Beleza & Cuidados — Shopee e Mercado Livre"
 description: "Top 10 achados de Beleza & Cuidados, atualizados automaticamente."
 categoria: "beleza-cuidados"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 totalProdutos: 10
 produtosSlugs:
   - "maquina-corte-kemei-km-2608-sem-fio"

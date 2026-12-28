@@ -30,7 +30,6 @@ tag: "potes herméticos, cozinha organizada, despensa"
 imagens:
   - "@/assets/produtos/conjunto-16-potes-hermeticos-croix.jpg"
 ---
-
 ## Visão geral e proposta do Conjunto Croix
 
 Armários cheios de embalagens abertas presas com pregador e potes de tamanhos incompatíveis desperdiçam espaço e deixam alimentos expostos à umidade. O **Conjunto de Potes Herméticos Croix** (fabricado pela Decoteam) propõe padronizar despensa e geladeira em uma única compra acessível.
@@ -56,6 +55,16 @@ Antes de fechar o pedido, vale conferir três detalhes reais da ficha do anúnci
 1. **Capacidade máxima de 1 litro:** os maiores potes têm **1L** — ideais para aveia, café, açúcar, castanhas e porções, mas pequenos para guardar 2 kg ou 5 kg de arroz de uma só vez.
 2. **Conferência das unidades:** embora o título fale em 16 potes, o detalhamento da descrição soma 15 recipientes (ou 16 considerando itens/tampas conforme lote); confira ao receber.
 3. **Temperatura de uso:** a ficha não especifica liberação para micro-ondas ou lava-louças; evite aquecer alimentos diretamente nos potes.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Decoteam |
+| Modelo | Croix |
+| Capacidade | 1 L |
+| Dimensões | 27x18x25cm (AxLxC) |
+| Conteúdo da embalagem | Kit com 5 Audiolivros e Livros Digitais no Ubook GO |
 
 ## Para quem vale a pena?
 

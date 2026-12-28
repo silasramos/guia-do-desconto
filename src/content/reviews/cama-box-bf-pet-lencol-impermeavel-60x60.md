@@ -28,7 +28,6 @@ tag: "cama pet, cama box cachorro, bf colchoes, impermeavel, pets"
 imagens:
   - "@/assets/produtos/cama-box-bf-pet-lencol-impermeavel-60x60.jpg"
 ---
-
 ## Visão geral e proposta da Cama Box BF Pet
 
 Caminhas comuns de fibra costumam deformar rápido, acumular cheiro e destoar da sala ou do quarto. A **Cama Box BF Pet (BF Colchões)** segue uma linha totalmente diferente: reproduz o visual de um mini colchão box de verdade, com pés elevados, bordado da marca e **lençol impermeável incluso**.
@@ -54,6 +53,14 @@ Antes de escolher o cantinho do seu pet, revise três cuidados práticos:
 1. **Meça seu pet deitado:** em **60 × 60 cm**, cães pequenos e gatos dormem muito bem. Para cães médios mais compridos ou raças grandes, procure versões maiores (como 70 × 70 cm ou superiores).
 2. **Altura de 24 cm:** é bem confortável para adultos saudáveis, mas filhotes bem novinhos ou cães idosos com artrose podem preferir camas mais baixas ou com rampa de apoio.
 3. **Proteção extra:** mantenha sempre o **lençol impermeável** vestido e lave conforme a etiqueta, evitando deixar a espuma interna encharcar ou receber sol forte direto.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | BF Colchões* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

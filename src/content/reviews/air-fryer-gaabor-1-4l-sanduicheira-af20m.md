@@ -31,7 +31,6 @@ tag: "air fryer, sanduicheira, gaabor"
 imagens:
   - "@/assets/produtos/air-fryer-gaabor-1-4l-sanduicheira-af20m.jpg"
 ---
-
 ## Visão geral e proposta do Kit Gaabor 1,4L + Sanduicheira
 
 Para quem está montando a primeira cozinha ou quer preparar lanches rápidos sem ocupar metade da bancada, o **Kit Air Fryer Gaabor Pocket 1,4L (AF20M-YE01A) + Sanduicheira Dupla Face (EH-M02A)** reúne dois eletroportáteis essenciais.
@@ -55,6 +54,16 @@ Antes de fechar o pedido, vale conferir três pontos da ficha técnica:
 1. **Voltagem e tomada de 20A:** o conjunto não é bivolt (selecione **127V ou 220V** na variação) e a air fryer utiliza **plugue de 20A**, exigindo tomada compatível sem adaptadores improvisados.
 2. **Capacidade individual:** o cesto de **1,4 litro** atende bem solteiros ou casais em lanches rápidos, mas fica apertado para famílias de três ou mais pessoas.
 3. **Placas fixas na sanduicheira:** as chapas da EH-M02A não são removíveis, exigindo limpeza delicada com pano macio ou papel-toalha após esfriar.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | 127V/220V |
+| Potência | 500W |
+| Capacidade | 1,4 L |
+| Dimensões | 132 × 113 mm |
+| Peso | 0,67 kg |
 
 ## Para quem vale a pena?
 

@@ -2,7 +2,7 @@
 title: "Melhores Esporte & Fitness — Shopee e Mercado Livre"
 description: "Top 10 achados de Esporte & Fitness, atualizados automaticamente."
 categoria: "esporte-fitness"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 totalProdutos: 12
 produtosSlugs:
   - "kettlebell-macio-joyfox-10kg"

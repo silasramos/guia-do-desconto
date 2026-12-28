@@ -28,7 +28,6 @@ tag: "bicicleta eletrica, scooter eletrica, yoo y200, mobilidade urbana, esporte
 imagens:
   - "@/assets/produtos/bicicleta-scooter-eletrica-yoo-y200-350w.jpg"
 ---
-
 ## Visão geral e proposta da Yoo Y200 350W
 
 Para quem enfrenta trânsito curto até o trabalho, mercado, faculdade ou escola, uma scooter elétrica urbana pode cortar gastos mensais com combustível e estacionamento. A **Yoo Mobility Y-200** entrega motor **48V com picos de 350W**, visual compacto aro 14" e o atrativo de **não exigir CNH, IPVA ou emplacamento** segundo a legislação para autopropelidos de até 32 km/h.
@@ -55,6 +54,14 @@ Antes de escolher uma scooter elétrica sem pedal, considere quatro pontos prát
 2. **Baterias de chumbo vs lítio:** as 4 baterias de chumbo são mais simples de repor, porém mais pesadas que baterias removíveis de lítio e geralmente exigem tomada perto do local onde a scooter fica estacionada.
 3. **Diferença entre anúncios:** ao comparar outras lojas, confira a amperagem da bateria (alguns anúncios listam **12Ah** e outros **13Ah**) e a cor escolhida.
 4. **Equipamento de segurança:** mesmo sem exigência de CNH, é fundamental usar **capacete adequado** e respeitar regras locais de trânsito e ciclovias.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 350W |
+| Alimentação | 48v com 4 baterias de chumbo 12v – 13Ah |
+| Indicação | de uso |
 
 ## Para quem vale a pena?
 

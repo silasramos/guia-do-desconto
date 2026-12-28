@@ -30,7 +30,6 @@ tag: "caixa de joias, organizador, kodi, 3 camadas"
 imagens:
   - "@/assets/produtos/caixa-organizadora-joias-kodi-3-camadas.jpg"
 ---
-
 ## Visão geral e proposta da Caixa de Joias KODI 3 Camadas
 
 Nem todo mundo precisa de um móvel enorme na penteadeira — às vezes um estojo bem dividido, firme e bonito resolve toda a rotina de acessórios. A **Caixa Organizadora de Joias KODI de 3 camadas** aposta exatamente nesse formato compacto tipo maletinha, com **trava frontal dourada** e **alça superior** para facilitar o transporte entre quartos ou em viagens.
@@ -58,6 +57,14 @@ Antes de finalizar sua compra, verifique três detalhes práticos:
 1. **Divergência entre foto e texto nos ganchos:** a imagem promocional exibe **8 ganchos** na tampa interna, enquanto a descrição escrita informa **6 ganchos** — vale considerar a foto como referência visual e confirmar o lote atual nas avaliações de compradores.
 2. **Sem tampa transparente:** diferente de organizadores com visor de acrílico, este é totalmente fechado — excelente para proteger peças sensíveis da luz e poeira, mas exige abrir a caixa para ver o que está guardado.
 3. **Acessórios não inclusos e cuidados:** as joias nas fotos são meramente ilustrativas. Para manter o couro PU bonito, limpe apenas com pano seco ou levemente umedecido, sem álcool ou produtos abrasivos.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Dimensões | 17,5 x 14 x 23 cm |
+| Peso | 0,75 kg |
+| Material | Couro PU com revestimento interno em flanela macia |
 
 ## Para quem vale a pena?
 

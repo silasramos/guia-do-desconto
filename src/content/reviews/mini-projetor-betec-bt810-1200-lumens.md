@@ -30,7 +30,6 @@ tag: "projetor, mini projetor, betec"
 imagens:
   - "@/assets/produtos/mini-projetor-betec-bt810-1200-lumens.jpg"
 ---
-
 ## Visão geral e proposta do Betec BT810
 
 Transformar a parede do quarto em cinema costuma exigir investimento alto, mas o **Mini Projetor Betec BT810 (2ª geração)** aparece como alternativa de entrada. Em nossa curadoria — baseada na ficha técnica oficial e nas avaliações da loja **Betec Brasil** (nota **4,73/5** no produto e mais de **1.000 curtidas**) — o destaque é oferecer marca nacional com **garantia de 1 ano** e assistência técnica no país.
@@ -50,6 +49,16 @@ Antes de fechar o pedido, alinhe três expectativas importantes:
 1. **Ambiente escuro é obrigatório:** 1200 lúmens e resolução nativa 800x480px perdem contraste com luz solar ou lâmpadas acesas e não são ideais para planilhas com letras pequenas.
 2. **Sem sistema smart embutido:** não roda Netflix ou YouTube sozinho; conecte um Fire Stick, TV Box, notebook via HDMI ou use pendrive/cartão SD.
 3. **Som e Bluetooth:** como a própria Betec ressalva que alguns aparelhos Bluetooth podem não parear, prefira usar a saída P2 caso queira áudio mais potente.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | BT810 (2ª Geração) |
+| Voltagem | Bivolt (100-240V) |
+| Potência | 40W |
+| Dimensões | 20 x 15,5 x 8 cm |
+| Garantia | 1 ano |
 
 ## Para quem vale a pena?
 

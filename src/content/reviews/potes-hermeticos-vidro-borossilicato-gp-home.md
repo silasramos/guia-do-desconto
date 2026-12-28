@@ -29,7 +29,6 @@ tag: "potes herméticos, vidro borossilicato, marmita"
 imagens:
   - "@/assets/produtos/potes-hermeticos-vidro-borossilicato-gp-home.jpg"
 ---
-
 ## Visão geral e proposta dos Potes GP Home
 
 Quem prepara marmitas para a semana ou guarda sobras na geladeira conhece bem a frustração dos potes plásticos: com poucos usos, eles mancham com molhos, ficam engordurados e retêm cheiro forte. Os **Potes Herméticos GP Home em vidro borossilicato** surgem para resolver exatamente essa dor com maior durabilidade.
@@ -55,6 +54,13 @@ Antes de concluir o pedido, observe três cuidados práticos:
 1. **Variação de tamanho e quantidade:** o preço inicial varia conforme a opção selecionada; confira sempre no carrinho se você marcou a capacidade correta (370 ml para lanches, 640 ml para marmita padrão ou 1040 ml para porções maiores) e o número exato de peças.
 2. **Cuidados com a tampa:** apenas a base de vidro borossilicato vai ao forno; remova a tampa plástica e o anel de silicone antes do aquecimento intenso para não danificar a vedação.
 3. **Peso e transporte:** vidro oferece higiene superior, mas pesa mais que plástico e exige cuidado contra quedas bruscas.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Capacidade | 640 ml |
+| Material | Vidro borossilicato |
 
 ## Para quem vale a pena?
 

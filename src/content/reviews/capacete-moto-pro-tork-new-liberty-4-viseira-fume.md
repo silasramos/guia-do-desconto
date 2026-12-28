@@ -28,7 +28,6 @@ tag: "capacete, pro tork, new liberty 4, viseira fume, automotivo"
 imagens:
   - "@/assets/produtos/capacete-moto-pro-tork-new-liberty-4-viseira-fume.jpg"
 ---
-
 ## Visão geral e proposta do Pro Tork New Liberty 4
 
 No trânsito urbano brasileiro, um capacete leve, prático para colocar e tirar e com visual discreto faz toda a diferença no cotidiano. O **Pro Tork New Liberty 4 Preto Fosco** atualiza uma das linhas urbanas mais conhecidas do país, reunindo **certificação do Inmetro**, acabamento fosco e o diferencial de já acompanhar uma **viseira fumê extra**.
@@ -54,6 +53,13 @@ Antes de escolher sua numeração e fechar o pedido, observe três cuidados prá
 1. **Acerte o tamanho (56, 58 ou 60):** o capacete precisa ficar bem justo inicialmente, pois o forro tende a ceder com o uso. Conforme orientação da loja, se a medida da sua cabeça for 56 ou 57 cm, prefira o **tamanho 56**.
 2. **Viseira fumê apenas de dia:** pela legislação de trânsito, viseiras fumê não devem ser usadas à noite ou em baixa visibilidade — mantenha a **viseira transparente** para esses horários.
 3. **Compare o modelo exato:** a Pro Tork fabrica modelos abertos e fechados com nomes parecidos (como *New Liberty 4* e *Street*). Confira se o anúncio escolhido é aberto ou fechado conforme sua preferência de proteção.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Pro Tork |
+| Modelo | New Liberty 4 |
 
 ## Para quem vale a pena?
 

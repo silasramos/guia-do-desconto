@@ -28,7 +28,6 @@ tag: "chave catraca, soquetes, deffer, ferramentas, manutenção"
 imagens:
   - "@/assets/produtos/kit-chave-catraca-deffer-soquetes.jpg"
 ---
-
 ## Visão geral e proposta do Kit Catraca Deffer
 
 Enquanto kits domésticos simples trazem apenas chaves de fenda e alicates, serviços em bicicletas, motos, carros, portões e máquinas exigem **encaixe de 1/2 polegada** e uma boa **chave catraca reversível**. O **Jogo de Soquetes Reversível 1/2" da Deffer** entra exatamente nessa faixa intermediária, entregando praticidade e organização.
@@ -47,6 +46,13 @@ O conjunto tem foco direto em versatilidade e transporte organizado. Entre os co
 
 1. **Padrão de encaixe (1/2"):** é um encaixe mais robusto, ideal para parafusos médios e grandes. Para eletrônica fina ou parafusos muito pequenos, um kit de 1/4" ou chaves de precisão continua sendo mais adequado.
 2. **Foco em soquetes:** este kit não substitui ferramentas manuais gerais (como alicates e martelo); ele complementa muito bem quem já tem o básico em casa.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Peso | 3,495kg |
+| Material | Aço Cromo Vanádio |
 
 ## Para quem vale a pena?
 

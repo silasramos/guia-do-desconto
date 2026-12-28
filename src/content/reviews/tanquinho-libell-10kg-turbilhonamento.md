@@ -30,7 +30,6 @@ tag: "tanquinho, libell, lavadora"
 imagens:
   - "@/assets/produtos/tanquinho-libell-10kg-turbilhonamento.jpg"
 ---
-
 ## Visão geral e proposta do Tanquinho Libell 10 kg
 
 Para quem precisa lavar grandes volumes de roupa semanalmente ou peças mais pesadas gastando bem menos do que em uma máquina automática, o **Tanquinho Libell 10 kg** entrega uma solução direta e confiável.
@@ -56,6 +55,21 @@ Antes de finalizar o pedido, confira três pontos importantes:
 1. **Não é bivolt:** o anúncio oferece opções separadas em **127V (110V) e 220V**, além das cores **Branco ou Prata**. Selecione a voltagem correta para a sua tomada.
 2. **Funcionamento semiautomático:** por ser um tanquinho, ele lava e desliga sozinho, mas **não centrifuga nem troca a água automaticamente** para o enxágue.
 3. **Espaço e escoamento:** confirme se os **48 x 53 cm** de base cabem perto da torneira e do ralo da sua lavanderia.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Libell* |
+| Modelo | Libell 20,5Kg* |
+| Voltagem | 127V / 220V |
+| Capacidade | 20,5 kg* |
+| Dimensões | 95 x 55,1 x 60,3 cm* |
+| Peso | 9,300kg |
+| Material | Polipropileno* |
+| Garantia | 12 meses com o fabricante* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

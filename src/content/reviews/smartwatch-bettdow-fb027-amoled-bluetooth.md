@@ -30,7 +30,6 @@ tag: "smartwatch, bettdow, fb027, amoled, bluetooth"
 imagens:
   - "@/assets/produtos/smartwatch-bettdow-fb027-amoled-bluetooth.jpg"
 ---
-
 ## Visão geral e proposta do Bettdow FB027
 
 O **Bettdow FB027** chama atenção logo de cara pelo visual de relógio clássico com caixa redonda, coroa lateral e **tela AMOLED de 1,43 polegada** (com destaque na imagem para o modo *Always-On*). Para quem cansou de telas LCD lavadas ao sol, o painel AMOLED faz diferença no contraste e na leitura de horas e notificações.
@@ -57,6 +56,14 @@ Antes de fechar sua escolha, vale conferir quatro cuidados práticos:
 2. **GPS integrado vs. GPS assistido pelo celular:** a descrição solta apenas a palavra "GPS", sem confirmar chip GNSS próprio — em modelos dessa faixa, o comum é usar o GPS do smartphone pareado via aplicativo.
 3. **Idioma e configuração:** o texto menciona múltiplos idiomas; confirme no aplicativo e na primeira configuração a seleção do português.
 4. **Conforto e pulseira:** por usar pulseira de silicone de encaixe padrão, vale limpar e secar o pulso após treinos suados para evitar irritação na pele.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | BETTDOW |
+| Modelo | FB027 |
+| Dimensões | tela sensível ao toque de alta definição de 1,43 polegadas |
 
 ## Para quem vale a pena?
 

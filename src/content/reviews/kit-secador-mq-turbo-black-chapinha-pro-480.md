@@ -30,7 +30,6 @@ tag: "kit secador e chapinha, mq professional, turbo black, pro 480"
 imagens:
   - "@/assets/produtos/kit-secador-mq-turbo-black-chapinha-pro-480.jpg"
 ---
-
 ## Visão geral e proposta do Kit MQ Turbo Black + Pro 480
 
 A **MQ Professional Hair Styling** é uma marca bastante conhecida em salões brasileiros, especialmente entre profissionais que trabalham com progressivas, escovas e finalizações intensas. Este kit junta duas peças-chave: o **Secador Turbo Black Ion** e a **Chapinha Pro 480 Turbo LED**, formando um conjunto voltado a reduzir o tempo de atendimento sem perder acabamento.
@@ -55,6 +54,15 @@ Antes de garantir seu kit MQ, confira quatro cuidados importantes:
 2. **Cuidado com a temperatura máxima:** o modo Turbo acima de 450°F é voltado principalmente a fios muito resistentes ou procedimentos químicos executados por profissionais. Em cabelos finos, loiros ou sensibilizados, trabalhe sempre em níveis mais baixos e use **protetor térmico**.
 3. **Diferença de notação:** o texto técnico cita até **485°F (252°C)** enquanto o nome e a foto do produto destacam **480°F** — vale confirmar na página do anúncio a revisão atual enviada.
 4. **Uso para viagem:** por priorizarem força e cabo longo de 3 m, as duas peças são menos compactas do que mini secadores e chapinhas portáteis.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | Kit Secador + Prancha Pro Turbo |
+| Voltagem | 127V / 220V |
+| Potência | 2500W |
+| Dimensões | 30 x 7 x 4 cm |
 
 ## Para quem vale a pena?
 

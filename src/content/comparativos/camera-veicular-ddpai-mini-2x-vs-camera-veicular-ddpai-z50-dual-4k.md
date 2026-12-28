@@ -2,7 +2,7 @@
 title: "Câmera Veicular DDPAI Mini 2X 1440P 2K QHD vs Câmera Veicular DDPAI Z50 Dual 4K+1080P com: qual vale mais a pena?"
 description: "Comparativo direto de Automotivo: diferenças, pontos de atenção e qual escolher."
 categoria: "automotivo"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "Empate técnico entre Câmera Veicular DDPAI Mini 2X 1440P 2K QHD e Câmera Veicular DDPAI Z50 Dual 4K+1080P com! Os dois entregam boa proposta na categoria — a decisão ideal depende de qual recurso pesa mais na sua rotina e de qual loja está oferecendo melhor condição hoje."
 vencedorSugerido: "empate"
 produtoA:
@@ -49,6 +49,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "5,0/5"
     valorB: "5,0/5"
+  - criterio: "Modelo"
+    valorA: "MINI 2X"
+    valorB: "Z50"
   - criterio: "Principal destaque"
     valorA: "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
     valorB: "Frontal 4K (3840x2160) com sensor Sony IMX415, 7 lentes ópticas (F1.75, 140°) e traseira 1080P rotativa 360°."

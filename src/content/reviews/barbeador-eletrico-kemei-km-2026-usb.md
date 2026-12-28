@@ -30,7 +30,6 @@ tag: "barbeador elétrico, kemei, shaver"
 imagens:
   - "@/assets/produtos/barbeador-eletrico-kemei-km-2026-usb.jpg"
 ---
-
 ## Visão geral e proposta do Kemei KM-2026
 
 O **Kemei KM-2026** é um barbeador elétrico estilo *shaver* muito procurado tanto para uso doméstico quanto em barbearias para fazer acabamento rente no rosto, pescoço e contornos sem a irritação comum das lâminas descartáveis.
@@ -54,6 +53,15 @@ Antes de finalizar a compra, fique atento a três detalhes importantes:
 1. **Cuidado com a variação do anúncio:** existe uma opção chamada **"replacement blade"** que vende **apenas a lâmina de reposição**. Selecione a versão completa (como *black* ou *green and blade*).
 2. **Indicado para pelos curtos:** como todo *shaver* de tela, ele não corta barba longa diretamente; passe antes uma máquina aparadora para reduzir o volume.
 3. **Carregamento via USB:** acompanha cabo USB, mas não traz adaptador de tomada na caixa (pode ser ligado em carregador de celular 5V).
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | KEMEI |
+| Voltagem | 110-240V 50Hz/5w |
+| Alimentação | Bateria 1400 mAh |
+| Material | aço inoxidável absorvente |
 
 ## Para quem vale a pena?
 

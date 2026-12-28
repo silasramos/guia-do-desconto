@@ -2,7 +2,7 @@
 title: "Armário Aéreo Organizador 3 Portas Móveis vs Armário Multiuso de Chão com Gaveta e: qual vale mais a pena?"
 description: "Comparativo direto de Utilidades: diferenças, pontos de atenção e qual escolher."
 categoria: "utilidades"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "Empate técnico entre Armário Aéreo Organizador 3 Portas Móveis e Armário Multiuso de Chão com Gaveta e! Os dois entregam boa proposta na categoria — a decisão ideal depende de qual recurso pesa mais na sua rotina e de qual loja está oferecendo melhor condição hoje."
 vencedorSugerido: "empate"
 produtoA:
@@ -47,6 +47,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "4,8/5"
     valorB: "4,8/5"
+  - criterio: "Material"
+    valorA: "MDP 12mm"
+    valorB: "Não especificado"
   - criterio: "Principal destaque"
     valorA: "Vão interno único e amplo facilita guardar potes altos, garrafas de limpeza e embalagens grandes."
     valorB: "Formato baixo e compacto (39,3 × 57,5 × 33,5 cm) que encaixa em cantos, bancadas ou debaixo de pias/mesas."

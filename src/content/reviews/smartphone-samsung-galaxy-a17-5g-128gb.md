@@ -28,7 +28,6 @@ tag: "smartphone, samsung galaxy a17, celular 5g, celulares"
 imagens:
   - "@/assets/produtos/smartphone-samsung-galaxy-a17-5g-128gb.jpg"
 ---
-
 ## Visão geral e proposta do Samsung Galaxy A17 5G
 
 Para quem quer entrar na rede **5G** pagando pouco sem abrir mão da interface familiar da Samsung, o **Galaxy A17 5G (128GB / 4GB RAM)** aparece como uma opção muito consistente. Na loja **123 Comprou!** na Shopee, ele soma **2.231 curtidas** e excelente avaliação **4,95 de 5**.
@@ -54,6 +53,18 @@ Antes de finalizar a compra, considere três detalhes objetivos:
 1. **Limite dos 4 GB de RAM:** ideal para rotina cotidiana e jogos casuais; quem pretende rodar jogos 3D pesados ou editar vídeos frequentemente deve mirar aparelhos com 6 GB ou 8 GB de RAM.
 2. **Cores do anúncio:** o modelo é oferecido nas opções **Preto, Cinza e Azul** — confira a variação correta antes de pagar.
 3. **Expansão de memória:** o cartão microSD para ampliar os 128 GB não vem incluído na embalagem.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Samsung |
+| Modelo | Galaxy A17 5G |
+| Potência | 25W |
+| Alimentação | 5000mAh |
+| Peso | 0,19 kg* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

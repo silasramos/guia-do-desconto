@@ -29,7 +29,6 @@ tag: "mini projetor, projetor portatil, 1080p, tv som e imagem, eletronicos"
 imagens:
   - "@/assets/produtos/mini-projetor-portatil-durawell-n2-1080p.jpg"
 ---
-
 ## Visão geral e proposta do Durawell N2
 
 Transformar a parede lisa do quarto em tela de cinema sem ocupar espaço de uma TV grande é o principal apelo dos mini projetores portáteis. O **Durawell N2** aposta em dimensões bem reduzidas, cabo bivolt e suporte a vídeos **1920 × 1080** para levar filmes e séries para qualquer cômodo.
@@ -57,6 +56,13 @@ Por ter descrição curta, vale checar três pontos com o vendedor no chat antes
 1. **Brilho em lúmens ANSI não informado:** projetores portáteis de entrada dependem de **ambiente escuro** (cortinas fechadas ou uso noturno) para manter bom contraste e nitidez.
 2. **Entradas físicas e áudio:** o texto não detalha se há HDMI, USB ou saída de áudio P2, nem a potência do alto-falante interno. Se quiser ligar console, notebook ou caixa Bluetooth, confirme antes.
 3. **Resolução suportada vs nativa:** “resolução de apoio 1920 × 1080” costuma significar que o aparelho lê arquivos Full HD mesmo que o painel nativo seja HD (720p).
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | Bivolt |
+| Dimensões | 13,4 * 10,6 * 5,2 centímetros |
 
 ## Para quem vale a pena?
 

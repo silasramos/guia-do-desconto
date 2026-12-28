@@ -28,7 +28,6 @@ tag: "liquidificador, britânia, diamante, 1050w, cozinha"
 imagens:
   - "@/assets/produtos/liquidificador-britania-diamante-1050w.jpg"
 ---
-
 ## Visão geral e proposta do Britânia Diamante 1050W
 
 Para quem prepara vitaminas, sucos, molhos e sopas com frequência, modelos básicos abaixo de 500W costumam travar com ingredientes mais densos. O **Liquidificador Britânia Diamante 1050W** entrega alta potência e jarra ampla. Vendido pela loja **Britânia Oficial** na Shopee, ele soma mais de **36.680 curtidas** e nota **4,90/5**, base desta curadoria técnica.
@@ -52,6 +51,13 @@ Antes de concluir a compra, observe três detalhes práticos:
 1. **Voltagem fixa (não é bivolt):** o anúncio traz variações separadas de **127V e 220V**; confira sua tomada antes de selecionar.
 2. **Nível de ruído:** liquidificadores acima de 1000W tendem a ser mais barulhentos nas velocidades mais altas.
 3. **Altura no armário:** por causa da jarra de 2,6L, meça a altura da prateleira se pretende guardá-lo montado.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 1050W |
+| Capacidade | 2,6 L |
 
 ## Para quem vale a pena?
 

@@ -28,7 +28,6 @@ tag: "fonte para gatos, bebedouro pet, newpet, inox, pets"
 imagens:
   - "@/assets/produtos/fonte-bebedouro-inox-newpet-3-2l-sensor.jpg"
 ---
-
 ## Visão geral e proposta da Fonte Newpet Inox 3,2L
 
 Quem tem gato sabe como pode ser difícil incentivar o consumo diário de água em potes parados. Fontes que imitam o movimento de torneira costumam despertar interesse imediato — e a **Newpet Inox 3,2L com Sensor** soma essa atração natural a um corpo higiênico e econômico.
@@ -54,6 +53,13 @@ Antes de concluir o pedido, considere três cuidados práticos:
 1. **Custo dos refis de filtro:** verifique a disponibilidade e o preço dos filtros de reposição compatíveis para manter a qualidade da filtragem ao longo dos meses.
 2. **Limpeza das peças elétricas:** lave a cuba e os acessórios com cuidado, mas mantenha o motor/sensor longe de imersão ou vinagre direto.
 3. **Adaptação inicial do pet:** alguns gatos podem estranhar o som ou o sensor nos primeiros dias — deixar o pote antigo ao lado por uma semana costuma facilitar a transição.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Capacidade | 3.2 L |
+| Material | PC de grau alimentício |
 
 ## Para quem vale a pena?
 

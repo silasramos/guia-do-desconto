@@ -27,7 +27,6 @@ tag: "air fryer oven, gaabor, fritadeira elétrica, cozinha"
 imagens:
   - "@/assets/produtos/air-fryer-oven-gaabor.jpg"
 ---
-
 ## Visão geral e proposta da Air Fryer Oven Gaabor
 
 Diferente das fritadeiras tradicionais de gaveta, os modelos **Air Fryer Oven** funcionam como um pequeno forno de bancada com porta frontal e circulação de ar quente em alta velocidade. Essa proposta da **Gaabor** atende quem cozinha em quantidade maior, quer assar carnes, legumes ou pães de queijo em bandejas e prefere acompanhar o dourado sem abrir o aparelho toda hora.
@@ -44,6 +43,16 @@ Além disso, eletrodomésticos do tipo *Oven* ocupam mais altura e profundidade 
 
 1. **Escolha correta da voltagem:** confira se a opção marcada é **127V** ou **220V**, pois o aparelho não é bivolt.
 2. **Investimento maior:** ela custa bem mais que uma air fryer de entrada de 2,8L — só faz sentido se você realmente vai usar o formato estilo forno.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | 127V / 220V |
+| Potência | 1700W |
+| Capacidade | 12,0 L |
+| Dimensões | 300 × 332 × 343 mm |
+| Peso | 5,13 kg |
 
 ## Para quem vale a pena?
 

@@ -2,7 +2,7 @@
 title: "Smartwatch LIGE Bluetooth com Chamada vs Smartwatch Feminino WL66 46mm Redondo IP68: qual vale mais a pena?"
 description: "Comparativo direto de Eletrônicos: diferenças, pontos de atenção e qual escolher."
 categoria: "eletronicos"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "Empate técnico entre Smartwatch LIGE Bluetooth com Chamada e Smartwatch Feminino WL66 46mm Redondo IP68! Os dois entregam boa proposta na categoria — a decisão ideal depende de qual recurso pesa mais na sua rotina e de qual loja está oferecendo melhor condição hoje."
 vencedorSugerido: "empate"
 produtoA:
@@ -46,6 +46,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "4,8/5"
     valorB: "4,8/5"
+  - criterio: "Alimentação"
+    valorA: "Bateria 280 mAh"
+    valorB: "Bateria 350 mAh"
   - criterio: "Principal destaque"
     valorA: "Preço acessível diretamente na LIGE Official Store com nota média 4,80/5."
     valorB: "Caixa redonda de 46 mm com aro decorativo delicado nas cores Preto, Cinza e Rosa."

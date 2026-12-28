@@ -27,7 +27,6 @@ tag: "air fryer, gaabor, fritadeira 4.2l, cozinha"
 imagens:
   - "@/assets/produtos/air-fryer-gaabor-4-2l-af45t01a.jpg"
 ---
-
 ## Visão geral e proposta da Gaabor 4,2L AF-45T01A
 
 Enquanto os modelos de entrada de 2,8L ficam apertados para mais de duas pessoas, a **Gaabor AF-45T01A de 4,2 litros** entrega espaço suficiente para assar frango, batatas, carnes e legumes em quantidade familiar — mantendo um preço competitivo na categoria.
@@ -50,6 +49,15 @@ O cesto é **removível e possui revestimento antiaderente**, facilitando a lava
 
 1. **Atenção à voltagem (127V ou 220V):** o aparelho **não é bivolt**. Selecione a tensão correta das tomadas da sua casa antes de concluir o pedido.
 2. **Controle analógico vs. título do anúncio:** vale notar que o título do anúncio na loja menciona *touchscreen*, mas a própria ficha técnica do fabricante informa **controle analógico via dois botões**, que costuma ser mais durável e direto para quem não quer complicação.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | AF-45T01A |
+| Voltagem | 127V / 220V |
+| Potência | 1400W |
+| Capacidade | 4.2L |
 
 ## Para quem vale a pena?
 

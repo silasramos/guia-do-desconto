@@ -29,7 +29,6 @@ tag: "caixa de areia, gato, pets, 61 litros"
 imagens:
   - "@/assets/produtos/caixa-areia-grande-gato-61l.jpg"
 ---
-
 ## Visão geral e proposta da Caixa Grande 61L
 
 Quem tem gato adulto sabe que muitas caixas sanitárias vendidas em pet shops são estreitas e rasas, deixando o animal desconfortável na hora de girar e cavar. A **Caixa Plástica Grande de 61 Litros** oferece uma alternativa ampla e muito resistente.
@@ -55,6 +54,14 @@ Antes de finalizar a compra, observe três detalhes práticos:
 1. **Tampa não inclusa:** o anúncio informa expressamente que o produto vai sem tampa (e também não acompanha pá higiênica).
 2. **Respingos de areia pela frente:** como a abertura em V tem 18,5 cm na parte frontal, gatos que cavam com muita força podem jogar grãos para fora; usar um tapete coletor na saída ajuda bastante.
 3. **Confira o espaço disponível:** com **60,3 cm de comprimento**, meça o canto da lavanderia ou do banheiro antes do pedido.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Capacidade | 61 litros |
+| Dimensões | 31,5 x 39 x 60,3 cm |
+| Peso | 2,35 kg |
 
 ## Para quem vale a pena?
 

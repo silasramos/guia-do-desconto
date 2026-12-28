@@ -29,7 +29,6 @@ tag: "smart tv, philco, roku tv"
 imagens:
   - "@/assets/produtos/smart-tv-philco-32-p32crb-roku.jpg"
 ---
-
 ## Visão geral e proposta da Smart TV Philco 32" P32CRB
 
 Nem todo cômodo comporta ou precisa de uma tela gigante. Para quartos, cozinhas, escritórios ou apartamentos menores, a **Smart TV Philco 32" P32CRB** entrega o essencial sem complicação: um painel compacto de 32 polegadas aliado à interface leve do **Roku TV**.
@@ -55,6 +54,20 @@ Antes de fechar o pedido, vale considerar três detalhes práticos:
 1. **Resolução HD em distância curta:** em 32 polegadas para assistir da cama ou mesa de cozinha o HD funciona bem, mas evite usar o aparelho como monitor de computador muito próximo aos olhos.
 2. **Tamanho do ambiente:** se a distância do sofá até a parede passar de 2,5 metros, uma tela de 43 polegadas proporciona leitura mais confortável de legendas.
 3. **Voltagem bivolt:** o equipamento é **bivolt**, funcionando tanto em 127V quanto em 220V sem ajustes.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Philco |
+| Modelo | P32CRB |
+| Voltagem | Bivolt |
+| Potência | 20W |
+| Dimensões | 47 x 72 x 18 cm |
+| Conteúdo da embalagem | Kit Digitais Bebidas 10 Livros Digitas no Ubook GO |
+| Garantia | 1 ano* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

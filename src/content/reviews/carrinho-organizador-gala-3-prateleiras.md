@@ -27,7 +27,6 @@ tag: "carrinho organizador, organização, cozinha, lavanderia"
 imagens:
   - "@/assets/produtos/carrinho-organizador-gala-3-prateleiras.jpg"
 ---
-
 ## Visão geral e proposta do Carrinho Gala
 
 Falta espaço nos armários da cozinha, na lavanderia ou perto da mesa de trabalho? O **Carrinho Organizador Multiuso Gala** resolve esse problema usando a altura do ambiente em uma base estreita com rodinhas. Com avaliação média de **4,95/5** na loja Linha Evolux Oficial, ele virou um dos organizadores mais procurados da categoria.
@@ -52,6 +51,13 @@ Confira as medidas oficiais da ficha técnica para ter certeza de que cabe no se
 1. **Produto enviado desmontado:** vem em caixa reforçada com manual de montagem (a loja não realiza montagem).
 2. **Altura de garrafas altas:** observe os vãos de **17 cm e 20 cm** entre as prateleiras; garrafões muito altos cabem melhor na prateleira de cima, que fica livre.
 3. **Escolha da cor:** disponível nas variações **Preto e Branco**.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Material | Ferro |
+| Garantia | 03 Meses Contra Defeitos de Fabricação |
 
 ## Para quem vale a pena?
 

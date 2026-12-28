@@ -5,12 +5,9 @@ description: >-
   pulgas e carrapatos em cães, com início de ação em até 8 horas — pode ser
   oferecido com ou sem alimentos.
 
-
   🔹 Principais características:
 
   • Proteção mensal em tablete mastigável (consulte o veterinário e a faixa de peso)
-
-  • Produto original lacrado com nota fiscal na loja especializada Manada Animal
 
   • Nota 4,94/5 com mais de 15 mil curtidas (reputação da loja 4,92/5)
 categoria: pets

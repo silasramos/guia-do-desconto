@@ -28,7 +28,6 @@ tag: "realme, realme c85 pro, amoled, 7000mah, celulares"
 imagens:
   - "@/assets/produtos/smartphone-realme-c85-pro-4g-256gb-7000mah.jpg"
 ---
-
 ## Visão geral e proposta do Realme C85 Pro 4G
 
 Encontrar um smartphone intermediário que entregue **tela AMOLED vibrante de 120 Hz** e ao mesmo tempo **7.000 mAh de bateria** sem parecer um tijolo é raro. O **Realme C85 Pro 4G** faz exatamente essa aposta, mantendo apenas **8,1 mm de espessura** e **205 g**.
@@ -54,6 +53,15 @@ Antes de finalizar o pedido, revise três pontos muito importantes do anúncio:
 1. **Atenção à restrição de envio por estado:** o topo da descrição avisa que **não envia para RN, RS, BA, PE e PB** (e outro bloco cita **AL**), embora também traga a frase genérica “enviamos para todos os estados”. Se o seu endereço for em um desses estados, **confirme com o vendedor no chat** antes de pagar para evitar cancelamento.
 2. **Sem 5G e sem entrada P2:** a conexão é **4G LTE** e não há entrada de fone 3,5 mm com fio.
 3. **Diferença de cor ao comparar lojas:** este anúncio oferece Verde e Roxo; outras lojas podem listar opções como Violeta.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 45W |
+| Alimentação | Bateria 7000 mAh |
+| Dimensões | 164,4 x 78 x 8,1 mm |
+| Peso | 205g |
 
 ## Para quem vale a pena?
 

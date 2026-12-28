@@ -29,7 +29,6 @@ tag: "caixa de som, bluetooth, inova, go5, ip67"
 imagens:
   - "@/assets/produtos/caixa-som-inova-go5-bluetooth-ip67.jpg"
 ---
-
 ## Visão geral e proposta da Inova GO5
 
 Quem gosta de ouvir música perto da pia, no banho, na praia ou na beira da piscina sem arriscar um aparelho caro encontra na **Inova GO5** uma opção compacta e acessível.
@@ -53,6 +52,13 @@ Antes de finalizar o pedido, observe três detalhes práticos:
 1. **Potência de 5W para uso próximo:** excelente para ambiente pessoal ou pequenas reuniões, mas não substitui caixas amplificadas em festas abertas com muita gente.
 2. **Conferir a variação escolhida:** observe o código da cor selecionada (incluindo versões padrão e "A") na página da loja antes de confirmar.
 3. **Carregamento via cabo:** a embalagem traz o cabo de recarga, sendo necessário usar um carregador USB padrão ou porta de computador.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 10W |
+| Alimentação | Aprox. 5-8 horas de reprodução (pode variar conforme o volume) |
 
 ## Para quem vale a pena?
 

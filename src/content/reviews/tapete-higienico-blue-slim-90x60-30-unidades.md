@@ -28,7 +28,6 @@ tag: "tapete higienico, blue slim, 90x60, higiene pet, pets"
 imagens:
   - "@/assets/produtos/tapete-higienico-blue-slim-90x60-30-unidades.jpg"
 ---
-
 ## Visão geral e proposta do Blue Slim 90×60 cm
 
 Quem cria cães em apartamento ou ambientes internos sabe que o tapete higiênico é um item de reposição constante — e o tamanho da área absorvente faz toda a diferença para evitar vazamentos fora da borda. O **Tapete Higiênico Blue Slim Premium** entrega **30 unidades** no formato amplo de **90 × 60 cm**.
@@ -54,6 +53,14 @@ Antes de escolher o pacote do mês, revise três pontos práticos:
 1. **Adesivos e atrativo não detalhados:** a ficha técnica da Shopee não confirma presença de fitas adesivas nas pontas nem atrativo canino. Se o seu cachorro costuma arrastar ou brincar com o tapete, um porta-tapete de plástico (grade) ajuda bastante.
 2. **Troca regular em cães maiores:** modelos *slim* são ótimos em economia e espaço, mas em cães de grande porte vale planejar trocas mais frequentes para evitar saturação e vazamento.
 3. **Adaptação do filhote:** mantenha o tapete longe dos potes de comida e água e supervisione nos primeiros dias caso o pet tenha o hábito de rasgar.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Blue |
+| Dimensões | 90x60 cm |
+| Indicação | Cães de diferentes portes |
 
 ## Para quem vale a pena?
 

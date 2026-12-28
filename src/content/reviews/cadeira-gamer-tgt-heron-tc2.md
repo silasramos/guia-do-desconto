@@ -30,7 +30,6 @@ tag: "cadeira gamer, tgt heron, setup"
 imagens:
   - "@/assets/produtos/cadeira-gamer-tgt-heron-tc2.jpg"
 ---
-
 ## Visão geral e proposta da TGT Heron TC2
 
 A **TGT Heron TC2 (TGT-HRTC-BL03)** é uma das cadeiras mais procuradas na faixa de entrada por entregar acabamento todo preto — que combina tanto com setup gamer quanto com home office discreto — e venda direta pela loja oficial da **Pichau**.
@@ -54,6 +53,14 @@ Antes de finalizar a compra, observe três detalhes práticos:
 1. **Largura interna do assento:** embora a peça tenha 51 cm totais, a área útil interna é de **37 cm** por conta das abas laterais esportivas; considere isso conforme seu biotipo.
 2. **Revestimento em couro PVC:** facilita limpar poeira e líquidos, mas retém mais calor em ambientes quentes sem ventilação do que cadeiras em tela *mesh*.
 3. **Produto enviado desmontado:** reserve alguns minutos para a montagem seguindo o manual com a chave inclusa.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | TGT |
+| Modelo | TGT-HRTC-BL03 |
+| Dimensões | 132 x 60 cm |
 
 ## Para quem vale a pena?
 

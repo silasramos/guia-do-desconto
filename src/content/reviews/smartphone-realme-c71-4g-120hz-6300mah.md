@@ -28,7 +28,6 @@ tag: "realme, realme c71, 6300mah, nfc, celulares"
 imagens:
   - "@/assets/produtos/smartphone-realme-c71-4g-120hz-6300mah.jpg"
 ---
-
 ## Visão geral e proposta do Realme C71 4G
 
 Entre os smartphones de entrada mais completos para rotina intensa, o **Realme C71 4G** chama atenção por juntar três recursos que costumam faltar em modelos baratos: **NFC para pagamentos por aproximação**, **tela fluida de 120 Hz** e **recarga rápida de 45W** para uma bateria grande de **6.300 mAh**.
@@ -54,6 +53,13 @@ Antes de concluir o pedido, observe três detalhes práticos:
 1. **Atenção à versão de memória:** o anúncio traz **128/4**, **256/4** e **256/8** — para melhor longevidade e menos travamentos com vários apps abertos, priorize a variação **8 GB / 256 GB** sempre que a diferença compensar.
 2. **Sem 5G:** indicado para quem usa Wi-Fi e rede 4G no dia a dia.
 3. **Selfie modesta:** a lente frontal de 5 MP atende chamadas de vídeo e registros simples, mas não é o foco para criadores de conteúdo.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 45W |
+| Alimentação | 6300mAh com carregamento rápido 45W SUPERVOOC (0–50% em até 36 min) |
 
 ## Para quem vale a pena?
 

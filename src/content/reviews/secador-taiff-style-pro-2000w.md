@@ -28,7 +28,6 @@ tag: "secador de cabelo, taiff, style pro, 2000w, beleza"
 imagens:
   - "@/assets/produtos/secador-taiff-style-pro-2000w.jpg"
 ---
-
 ## Visão geral e proposta do Taiff Style Pro 2000W
 
 Quem já cansou de secadores básicos que demoram para dar conta de cabelos volumosos ou longos encontra no **Taiff Style Pro 2000W** uma escolha clássica de marca tradicional. Com ótimo custo-benefício, ele entrega robustez voltada tanto para casa quanto para atendimento em salão.
@@ -57,6 +56,19 @@ Antes de confirmar o pedido, fique atento a três detalhes técnicos:
 1. **Voltagem fixa (110V ou 220V):** o Taiff Style Pro **não é bivolt**. Selecione no anúncio exatamente a tensão compatível com as tomadas da sua casa ou salão.
 2. **Cabo fixo e plugue:** o cabo de 1,8 m **não é giratório**; além disso, secadores de 2000W em 110V costumam exigir tomada de 20A em algumas instalações — evite adaptadores fracos que superaquecem.
 3. **Porte tradicional:** por ter corpo profissional de 787 g e não ser dobrável, ocupa mais espaço em mochilas e malas pequenas de viagem.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Taiff |
+| Modelo | Style |
+| Voltagem | 110V ou 220V (não é bivolt) |
+| Potência | 2000W |
+| Material | Plástico* |
+| Conteúdo da embalagem | Secador e Manual* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

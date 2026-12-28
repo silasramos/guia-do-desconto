@@ -30,7 +30,6 @@ tag: "câmera veicular, dashcam, ddpai"
 imagens:
   - "@/assets/produtos/camera-veicular-ddpai-z50-dual-gps.jpg"
 ---
-
 ## Visão geral e proposta da DDPAI Z50 Dual
 
 Quando o objetivo é extrair máxima nitidez de placas e ter redundância caso o cartão de memória falhe em um acidente, modelos intermediários podem não bastar. A **DDPAI Z50 Dual** entrega gravação frontal 4K com sensor Sony, câmera traseira rotativa e tela integrada em um pacote voltado à proteção completa.
@@ -56,6 +55,13 @@ Antes de concluir a compra, fique atento a três pontos da ficha técnica:
 1. **Limite e ausência de cartão SD:** a versão padrão não inclui microSD; a especificação oficial informa suporte máximo a **128 GB Classe 10** (confira se escolheu variação só câmera ou kit com cartão no anúncio).
 2. **Hardwire Kit IPS à parte:** o monitoramento de estacionamento 24 horas só funciona com o **Hardwire Kit exclusivo DDPAI** vendido separadamente.
 3. **Transferência de arquivos 4K:** por usar Wi-Fi 2.4GHz, baixar vídeos longos em 4K pelo celular leva mais tempo do que retirá-los no leitor de cartão.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | DDPAI |
+| Modelo | Z50 |
 
 ## Para quem vale a pena?
 

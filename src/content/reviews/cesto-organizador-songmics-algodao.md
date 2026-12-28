@@ -29,7 +29,6 @@ tag: "cesto organizador, songmics, lavanderia, algodão, utilidades"
 imagens:
   - "@/assets/produtos/cesto-organizador-songmics-algodao.jpg"
 ---
-
 ## Visão geral e proposta do Cesto Songmics
 
 Cestos plásticos comuns resolvem a lavanderia, mas raramente ficam harmônicos quando precisam ficar à vista no quarto, no closet ou ao lado do sofá. O **Cesto Organizador Songmics** une função organizadora e estética aconchegante em **algodão trançado** com tons neutros.
@@ -55,6 +54,14 @@ Antes de finalizar seu pedido, vale conferir três cuidados reais informados na 
 1. **Proibido na máquina de lavar:** a marca orienta **não lavar o cesto na máquina**, evitando deformações ou desgaste da costura trançada.
 2. **Escolha correta de capacidade e cor:** o anúncio traz variações separadas (**Branco, marrom 60L**, **Branco, marrom 80L** e **Marrom 60L**) que alteram tamanho e preço final.
 3. **Ambiente seco:** como é feito de algodão sem revestimento impermeável nem tampa rígida, evite deixá-lo em contato direto com piso molhado no banheiro.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Dimensões | 35 x 35 x 50 cm (C x L x A) |
+| Peso | 1,4 kg |
+| Material | Algodão trançado |
 
 ## Para quem vale a pena?
 

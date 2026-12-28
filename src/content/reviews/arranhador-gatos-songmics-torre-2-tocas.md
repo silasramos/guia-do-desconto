@@ -28,7 +28,6 @@ tag: "arranhador, songmics, gatos"
 imagens:
   - "@/assets/produtos/arranhador-gatos-songmics-torre-2-tocas.jpg"
 ---
-
 ## Visão geral e proposta da Torre SONGMICS 2 Tocas
 
 Para evitar que os gatos escolham sofás, poltronas ou cortinas para afiar as unhas, oferecer um arranhador alto e firme faz diferença imediata. O **Arranhador Torre SONGMICS** combina múltiplos níveis para escalar, poleiro superior largo e **duas tocas** fechadas.
@@ -54,6 +53,14 @@ Antes de fechar o pedido, confira três pontos práticos:
 1. **Escolha correta entre P e G:** verifique as variações no anúncio para não comprar o tamanho menor (84 cm) achando que é a torre maior (101 cm).
 2. **Espaço fixo no cômodo:** especialmente na versão G, a base de **68 × 48 cm** exige um cantinho reservado na sala ou no quarto.
 3. **Fixação na parede:** a marca recomenda usar o **kit anti-tombamento** incluso para segurança total quando os gatos saltam em velocidade.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Dimensões | 60 x 40 x 84 cm/ 68 x 48 x 101 cm |
+| Peso | 8,3 kg/14,3 kg |
+| Material | Aglomerado, pelúcia, sisal |
 
 ## Para quem vale a pena?
 

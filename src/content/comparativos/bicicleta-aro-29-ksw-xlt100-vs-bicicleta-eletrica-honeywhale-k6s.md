@@ -2,7 +2,7 @@
 title: "Bicicleta Aro 29 KSW XLT100 Alumínio 24v vs Bicicleta Elétrica Honeywhale K6S 1000W 48V: qual vale mais a pena?"
 description: "Comparativo direto de Esporte & Fitness: diferenças, pontos de atenção e qual escolher."
 categoria: "esporte-fitness"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "Empate técnico entre Bicicleta Aro 29 KSW XLT100 Alumínio 24v e Bicicleta Elétrica Honeywhale K6S 1000W 48V! Os dois entregam boa proposta na categoria — a decisão ideal depende de qual recurso pesa mais na sua rotina e de qual loja está oferecendo melhor condição hoje."
 vencedorSugerido: "empate"
 produtoA:
@@ -50,6 +50,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "4,8/5"
     valorB: "4,8/5"
+  - criterio: "Potência"
+    valorA: "Não especificado"
+    valorB: "1000W"
   - criterio: "Principal destaque"
     valorA: "Quadro em alumínio 6061 (mesa, canote e guidão também em alumínio) com aros Race de parede dupla."
     valorB: "Motor potente (500W nominal / até 1000W de pico e 65 N·m) com bateria removível de lítio 48V/15,6Ah."

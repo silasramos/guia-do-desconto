@@ -30,7 +30,6 @@ tag: "geladeira, electrolux, re31, 240 litros, linha branca"
 imagens:
   - "@/assets/produtos/geladeira-electrolux-240l-re31-branca.jpg"
 ---
-
 ## Visão geral e proposta da Electrolux RE31
 
 Nem toda cozinha comporta uma geladeira duplex de 400 ou 500 litros — e nem todo mundo precisa pagar a mais na conta de luz por espaço vazio. A **Electrolux RE31** ocupa exatamente esse espaço como uma **geladeira de uma porta de 240 litros**, com visual branco limpo e foco em economia energética.
@@ -57,6 +56,16 @@ Antes de concluir a compra de um eletrodoméstico grande, revise quatro detalhes
 2. **Abertura da porta fixa:** a ficha informa que a **porta não é reversível** — verifique se a abertura padrão combina com a parede ou armário ao lado.
 3. **Conferência na entrega:** o próprio vendedor recomenda **inspecionar o produto no ato do recebimento** e recusar a entrega caso note amassados ou avarias de transporte.
 4. **Espaço de ventilação:** mantenha a folga traseira e lateral indicada no manual para que o compressor trabalhe sem superaquecer e mantenha o baixo consumo.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Electrolux |
+| Modelo | RE31 |
+| Voltagem | 127V / 220V |
+| Capacidade | 240 L |
+| Peso | 39 Kg |
 
 ## Para quem vale a pena?
 

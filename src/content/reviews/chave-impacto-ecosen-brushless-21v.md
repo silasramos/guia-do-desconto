@@ -30,7 +30,6 @@ tag: "chave de impacto, ecosen, brushless"
 imagens:
   - "@/assets/produtos/chave-impacto-ecosen-brushless-21v.jpg"
 ---
-
 ## Visão geral e proposta da Ecosen 21V Brushless
 
 Soltar parafusos de roda ou estruturas metálicas travadas na força do braço consome tempo e cansa rápido. A **Chave de Impacto Brushless Ecosen 21V** mira quem quer migrar para uma ferramenta a bateria sem investir valores altos de marcas industriais.
@@ -56,6 +55,13 @@ Antes de fechar sua compra, verifique três detalhes importantes:
 1. **Variações no anúncio:** há duas opções listadas (**21V** e **21V Atualização**); confira a foto e o conteúdo da variação escolhida antes de concluir o pedido.
 2. **Sem maleta rígida:** na versão padrão o kit não traz maleta plástica de transporte — vale providenciar uma caixa de ferramentas se você carregar no porta-malas.
 3. **Aplicação correta:** use sempre soquetes de impacto adequados e evite apertar parafusos delicados sem dosar o gatilho eletrônico.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | Bivolt |
+| Alimentação | 21V - 4.0Ah Lithium |
 
 ## Para quem vale a pena?
 

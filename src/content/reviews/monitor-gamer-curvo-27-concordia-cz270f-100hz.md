@@ -28,7 +28,6 @@ tag: "monitor gamer, monitor curvo, concordia, 27 polegadas, 100hz"
 imagens:
   - "@/assets/produtos/monitor-gamer-curvo-27-concordia-cz270f-100hz.jpg"
 ---
-
 ## Visão geral e proposta do Concórdia CZ270F
 
 Migrar de uma tela plana pequena para um **monitor curvo de 27 polegadas** muda bastante a sensação de espaço na mesa, tanto em jogos quanto para abrir planilhas e janelas lado a lado. O **Concórdia CZ270F** foca exatamente nessa experiência imersiva acessível, combinando **taxa de atualização de 100 Hz**, **painel VA** e visual superfino.
@@ -55,6 +54,15 @@ Antes de concluir o pedido, considere quatro detalhes reais da ficha técnica:
 2. **Atenção ao suporte articulado (VESA):** apesar de citar **furação VESA 100 × 100 mm**, o próprio anúncio registra **“não recomendável utilizar”**. Se usar braço articulado for prioridade para você, confirme diretamente com a Concórdia antes de instalar.
 3. **Densidade de pixels:** 27 polegadas em Full HD funciona muito bem para jogos e filmes, mas quem senta bem perto da tela para edição fina de texto pode notar pixels mais evidentes que em um monitor 24" Full HD ou 27" Quad HD.
 4. **Foco em 100 Hz:** atende ótimo uso híbrido e jogos casuais; para eSports competitivos em nível avançado, modelos de 144 Hz ou 180 Hz com 1 ms fazem mais diferença.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Concórdia |
+| Modelo | CZ270F 100hz |
+| Voltagem | Bivolt |
+| Dimensões | 100 x 100mm |
 
 ## Para quem vale a pena?
 

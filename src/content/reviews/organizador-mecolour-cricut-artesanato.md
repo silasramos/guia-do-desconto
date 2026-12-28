@@ -28,7 +28,6 @@ tag: "organizador, artesanato, mecolour, cricut, ateliê"
 imagens:
   - "@/assets/produtos/organizador-mecolour-cricut-artesanato.jpg"
 ---
-
 ## Visão geral e proposta da Estante Mecolour
 
 Quem produz personalizados, adesivos ou papelaria criativa sabe o quanto rolos de vinil, tesouras e máquinas de corte ocupam a bancada principal. A **Estante Organizadora Mecolour** foi criada exatamente para centralizar esses insumos na vertical. Em nossa curadoria — baseada na ficha técnica oficial e nos dados da **Mecolour loja oficial**, onde alcança nota máxima **5,00/5** e **1.040 curtidas** — ela se destaca pela praticidade no ateliê.
@@ -48,6 +47,13 @@ Antes de fechar o pedido, vale observar três pontos objetivos do anúncio:
 1. **Cor única:** o móvel é comercializado exclusivamente no acabamento **Marrom Rústico**.
 2. **Montagem necessária:** chega desmontado na caixa, exigindo reservar alguns minutos para seguir o manual de instruções.
 3. **Apenas a estante:** confira as dimensões da sua máquina e lembre que plotters, prensas e rolos das fotos não estão inclusos.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | MECOLOUR |
+| Garantia | 3 meses (Contra defeitos de fabricação) |
 
 ## Para quem vale a pena?
 

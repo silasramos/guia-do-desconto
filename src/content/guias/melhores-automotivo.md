@@ -2,7 +2,7 @@
 title: "Melhores Automotivo — Shopee e Mercado Livre"
 description: "Top 10 achados de Automotivo, atualizados automaticamente."
 categoria: "automotivo"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 totalProdutos: 11
 produtosSlugs:
   - "camera-veicular-ddpai-mini-2x-1440p"

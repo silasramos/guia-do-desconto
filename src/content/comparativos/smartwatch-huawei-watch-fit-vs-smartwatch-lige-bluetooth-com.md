@@ -2,7 +2,7 @@
 title: "Smartwatch HUAWEI WATCH FIT vs Smartwatch LIGE Bluetooth com Chamada: qual vale mais a pena?"
 description: "Comparativo direto de Eletrônicos: diferenças, pontos de atenção e qual escolher."
 categoria: "eletronicos"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "No geral, Smartwatch HUAWEI WATCH FIT leva uma leve vantagem nos critérios analisados (avaliação e pontos positivos documentados). Ainda assim, vale conferir Smartwatch LIGE Bluetooth com Chamada se o foco do anúncio ou a oferta atual na loja estiver mais favorável para o seu perfil."
 vencedorSugerido: "A"
 produtoA:
@@ -47,6 +47,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "5,0/5"
     valorB: "4,8/5"
+  - criterio: "Alimentação"
+    valorA: "Não especificado"
+    valorB: "Bateria 280 mAh"
   - criterio: "Principal destaque"
     valorA: "Tela AMOLED brilhante e nítida para leitura confortável mesmo ao ar livre."
     valorB: "Preço acessível diretamente na LIGE Official Store com nota média 4,80/5."

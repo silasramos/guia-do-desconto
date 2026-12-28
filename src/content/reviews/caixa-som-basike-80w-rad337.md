@@ -27,7 +27,6 @@ tag: "caixa de som, bluetooth, basike, boombox, ipx6"
 imagens:
   - "@/assets/produtos/caixa-som-basike-80w-rad337.jpg"
 ---
-
 ## Visão geral e proposta da Basike Ba-RAD337
 
 A **Basike Ba-RAD337** segue o estilo *boombox* portátil, voltada para quem quer som alto em ambientes abertos sem pagar o preço das marcas mais caras do mercado. Com **80W de potência** e acabamento pensado para uso externo, ela é destaque na categoria com nota **4,90/5** e mais de 38 mil curtidas na loja oficial Astgn X Basike.
@@ -49,6 +48,15 @@ Na parte sem fio, ela traz **Bluetooth 5.3** (alcance de até 10 metros em área
 1. **Tamanho de boombox:** com quase **34 cm de comprimento**, ela é portátil pela alça, mas não é uma caixinha compacta de bolso.
 2. **Duração real da bateria:** a marca informa até 10 horas em condições padrão; usar sempre no volume máximo e com luzes RGB acesas consome carga mais rápido.
 3. **Escolha da cor:** o anúncio possui variações **Preto, Azul e Vermelho** — verifique a selecionada antes de finalizar.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | Ba-RAD337 |
+| Potência | 80W |
+| Alimentação | Bateria 8000 mAh |
+| Dimensões | 338 × 145 × 175mm |
 
 ## Para quem vale a pena?
 

@@ -30,7 +30,6 @@ tag: "cafeteira elétrica, black+decker, cm15, jarra inox"
 imagens:
   - "@/assets/produtos/cafeteira-eletrica-black-decker-cm15-jarra-inox.jpg"
 ---
-
 ## Visão geral e proposta da BLACK+DECKER CM15
 
 Quem já quebrou uma jarra de vidro na pia ou na hora da pressa matinal sabe como uma jarra metálica muda a tranquilidade da cozinha. A **Cafeteira Elétrica BLACK+DECKER Coffee Time CM15** aposta justamente nesse equilíbrio entre simplicidade de uso e durabilidade, entregando um corpo compacto em plástico preto com jarra em aço inox de 750 ml.
@@ -61,6 +60,17 @@ Antes de confirmar o pedido, vale conferir três detalhes importantes para evita
 1. **Voltagem na hora de fechar o carrinho:** o anúncio oferece as variações **110V/127V** e **220V**, mas o texto descritivo traz apenas "220V" (referência ao sufixo CM15-B2). Confirme a opção correta para a tomada da sua casa antes do pagamento.
 2. **Jarra inox comum vs. térmica:** trata-se de uma jarra em aço inox que trabalha em conjunto com a base aquecedora — ela não é uma garrafa térmica selada com parede dupla a vácuo. Para manter o café quente por horas fora da tomada, vale transferir para uma térmica.
 3. **Sem funções avançadas:** não há painel digital, controle de intensidade nem programação de horário; é um modelo mecânico pensado para quem valoriza resistência e facilidade.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | BLACK DECKER |
+| Modelo | CM15-B2 |
+| Voltagem | 220v |
+| Potência | 600w |
+| Capacidade | 750 ml |
+| Garantia | 12 Meses Pela Fabricante |
 
 ## Para quem vale a pena?
 

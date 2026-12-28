@@ -2,7 +2,7 @@
 title: "Samsung Galaxy S24 Ultra 256GB Titânio Preto vs Samsung Galaxy S25 Plus 512GB Prata: qual vale mais a pena?"
 description: "Comparativo direto de Celulares: diferenças, pontos de atenção e qual escolher."
 categoria: "celulares"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "No geral, Samsung Galaxy S25 Plus 512GB Prata leva uma leve vantagem nos critérios analisados (avaliação e pontos positivos documentados). Ainda assim, Samsung Galaxy S24 Ultra 256GB Titânio Preto segue sendo uma boa alternativa caso esteja com melhor oferta no dia da compra."
 vencedorSugerido: "B"
 produtoA:

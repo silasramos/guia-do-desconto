@@ -30,7 +30,6 @@ tag: "panela elétrica, britânia, cozinha"
 imagens:
   - "@/assets/produtos/panela-eletrica-arroz-britania-pa5-prime.jpg"
 ---
-
 ## Visão geral e proposta da Britânia PA5 Prime
 
 Fazer arroz no fogão exige ficar de olho no tempo e na água para não queimar o fundo. A **Panela Elétrica de Arroz Britânia PA5 Prime Preta** automatiza esse preparo com bom custo-benefício, liberando o usuário para cuidar dos outros pratos. Em nossa curadoria — baseada na ficha técnica oficial e nos dados da loja **Britânia Oficial** na Shopee, com nota **4,90/5** e **31.555 curtidas** — ela se firma como uma das opções compactas mais confiáveis.
@@ -50,6 +49,20 @@ Antes de finalizar o pedido, observe três detalhes práticos:
 1. **Voltagem (127V ou 220V):** o modelo não é bivolt; selecione a variação correta no anúncio para evitar danos ao ligar.
 2. **Tamanho da família:** se você costuma cozinhar para 5 ou mais pessoas diariamente, versões maiores de 10 xícaras atendem com mais folga.
 3. **Cuidado com o cesto:** lave sempre com esponja macia e nunca use talheres metálicos dentro da tigela antiaderente.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | PA5 Prime* |
+| Voltagem | 127V (conferir variação no anúncio)* |
+| Potência | 300W* |
+| Capacidade | 5 xícaras* |
+| Material | Metal e Plástico* |
+| Conteúdo da embalagem | Espátula e copo dosador* |
+| Garantia | 12 meses (pelo fabricante)* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

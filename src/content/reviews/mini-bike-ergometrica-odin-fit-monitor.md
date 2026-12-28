@@ -30,7 +30,6 @@ tag: "mini bike, odin fit, fitness"
 imagens:
   - "@/assets/produtos/mini-bike-ergometrica-odin-fit-monitor.jpg"
 ---
-
 ## Visão geral e proposta da Mini Bike Odin Fit
 
 Nem todo apartamento tem espaço ou orçamento para acomodar uma bicicleta ergométrica tradicional na sala. A **Mini Bike Ergométrica Dobrável Odin Fit** resolve essa barreira com praticidade, permitindo pedalar sentado na cadeira ou no sofá. Em nossa curadoria — baseada na ficha técnica e nos dados da loja oficial **Odin Fit** na Shopee, com nota **4,92/5** e mais de **36.470 curtidas** — o modelo se destaca pela portabilidade.
@@ -50,6 +49,13 @@ Antes de fechar a compra, observe três detalhes práticos da ficha técnica:
 1. **Bateria não inclusa:** a loja informa explicitamente que o equipamento **não acompanha a bateria do monitor LCD**, então vale adquirir uma compatível para usar o contador desde o primeiro dia.
 2. **Estabilidade no piso:** por ser leve (2 kg), em pisos muito lisos convém apoiar sobre um tapete de borracha ou encostada em uma parede/móvel firme.
 3. **Limite de intensidade:** o foco é resistência leve a moderada sentado; não serve para pedalar em pé nem para treinos de spinning pesado.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Dimensões | 50 x 41 x 38cm |
+| Peso | 2kg |
 
 ## Para quem vale a pena?
 

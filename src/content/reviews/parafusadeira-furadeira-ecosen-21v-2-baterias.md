@@ -31,7 +31,6 @@ tag: "parafusadeira, furadeira sem fio, ecosen, 21v"
 imagens:
   - "@/assets/produtos/parafusadeira-furadeira-ecosen-21v-2-baterias.jpg"
 ---
-
 ## Visão geral e proposta da Ecosen 21V
 
 Ter uma parafusadeira sem fio em casa economiza esforço na hora de montar guarda-roupas, instalar prateleiras ou apertar dobradiças frouxas. A **Parafusadeira e Furadeira Ecosen 21V** segue a receita de kit "pronto para usar", combinando a máquina a bateria com **duas baterias de íon-lítio** e um conjunto variado de brocas, soquetes e adaptadores.
@@ -64,6 +63,13 @@ Por transparência com quem pesquisa ferramentas importadas/custo-benefício na 
 2. **Alvenaria dura e concreto:** a ficha não lista função de impacto (martelete), portanto evite forçá-la em lajes ou concreto maciço. Para tijolo baiano macio ou madeira/MDF, com broca adequada, tende a ir bem.
 3. **Variação no estoque:** no momento da coleta constava uma variação esgotada e apenas a opção **21V** disponível — confira as fotos da variação ativa antes de pagar.
 4. **Maleta vs. caixa de papelão:** o anúncio lista "Caixa - 1" (e a foto mostra caixa impressa de papelão, não maleta plástica rígida).
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | Bivolt |
+| Alimentação | 16v/21V |
 
 ## Para quem vale a pena?
 

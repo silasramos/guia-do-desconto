@@ -33,7 +33,6 @@ tag: "ferramentas, wap, 110 peças, cromo-vanádio, maleta"
 imagens:
   - "@/assets/produtos/jogo-ferramentas-110-pecas-wap-m110.jpg"
 ---
-
 ## Visão geral e proposta do Jogo WAP WF M110
 
 Contar com um conjunto organizado de chaves, catracas e alicates evita improvisos na hora de apertar parafusos no carro, na moto ou nos móveis de casa. O **Jogo de Ferramentas 110 Peças WAP WF M110** entrega peças em **aço cromo-vanádio**. Na loja **Bwinx** na Shopee, o anúncio mantém **nota 5,00/5**, embora ainda tenha volume inicial de curtidas (30).
@@ -57,6 +56,15 @@ Antes de fechar a compra, observe três detalhes práticos:
 1. **Anúncio recente:** apesar da nota máxima **5,00/5**, o item possui poucas avaliações publicadas até agora (30 curtidas); confira os detalhes do vendedor antes de concluir.
 2. **Foco mecânico e montagem:** não inclui martelo, trena ou ferramentas pesadas de alvenaria.
 3. **Conservação das peças:** nunca force catracas além de sua finalidade e guarde as ferramentas limpas e secas para preservar o cromo-vanádio.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | WAP |
+| Modelo | WF M110 |
+| Dimensões | 5 x 75 mm |
+| Indicação | marcenaria, bricolagem e instalações |
 
 ## Para quem vale a pena?
 

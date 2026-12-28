@@ -29,7 +29,6 @@ tag: "apple, iphone 16e, 5g, ios, celulares"
 imagens:
   - "@/assets/produtos/apple-iphone-16e-6-1-48mp-5g.jpg"
 ---
-
 ## Visão geral e proposta do Apple iPhone 16e
 
 Muita gente quer entrar ou se manter no ecossistema Apple com **chip atual, boa câmera e tamanho fácil de segurar com uma mão**, mas sem pagar o valor cheio da linha Pro. O **Apple iPhone 16e** ocupa exatamente esse espaço, trazendo **chip A18**, **câmera Fusion de 48 MP** e **tela Super Retina XDR de 6,1 polegadas**.
@@ -55,6 +54,15 @@ Antes de concluir o pedido, observe três pontos práticos:
 1. **Confira memória e cor no carrinho:** como o anúncio da Magalu agrupa **128 GB, 256 GB e 512 GB**, revise bem a opção escolhida antes de pagar.
 2. **Sem carregador na caixa:** apenas o cabo USB-C acompanha o aparelho; providencie um adaptador USB-C de qualidade caso ainda não tenha.
 3. **Sem lente ultra-angular dedicada:** se fotos bem abertas de paisagens e grupos em locais apertados forem prioridade, considere o **iPhone 17**.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Apple |
+| Potência | 20W |
+| Material | Estrutura em alumínio, Parte da frente em CeramicShield, Parte de trás em vidro |
+| Conteúdo da embalagem | 1 iPhone com iOS18, 1 Cabo para recarga com conector USB‑C (1m) e Documentação |
 
 ## Para quem vale a pena?
 

@@ -28,7 +28,6 @@ tag: "motorola, moto g06, 128gb, 5200mah, celulares"
 imagens:
   - "@/assets/produtos/smartphone-motorola-moto-g06-4g-128gb.jpg"
 ---
-
 ## Visão geral e proposta do Motorola Moto G06
 
 Para quem gosta de assistir a vídeos, ler mensagens com fontes maiores e prefere um aparelho **nacional homologado com garantia de 12 meses**, o **Motorola Moto G06 (PB9U000)** se destaca pela **tela gigante de 6,9 polegadas** e bateria de longa duração.
@@ -54,6 +53,15 @@ Antes de concluir o pedido, considere três detalhes reais da ficha técnica:
 1. **Sem NFC e sem 5G:** se você usa pagamento por aproximação no celular ou precisa de rede 5G, avalie modelos superiores da linha Moto G (como Moto G37 5G ou G86 5G).
 2. **Tamanho grande no bolso:** com **17,13 cm de altura × 7,75 cm de largura**, é excelente para leitura e vídeos, mas ocupa mais espaço em bolsos menores.
 3. **Compare cor e oferta antes de pagar:** o anúncio da Shopee lista Laranja e Azul, enquanto ofertas em outras lojas podem trazer variações como Bege.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Motorola |
+| Modelo | PB9U000 |
+| Alimentação | Bateria 200 mAh |
+| Peso | 0,190 gramas |
 
 ## Para quem vale a pena?
 

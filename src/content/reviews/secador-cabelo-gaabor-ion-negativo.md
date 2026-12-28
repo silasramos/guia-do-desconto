@@ -29,7 +29,6 @@ tag: "secador de cabelo, gaabor, beleza"
 imagens:
   - "@/assets/produtos/secador-cabelo-gaabor-ion-negativo.jpg"
 ---
-
 ## Visão geral e proposta do Secador Gaabor Íon Negativo
 
 O **Secador de Cabelo Gaabor (modelos HD-M02B / HD-M02C)** segue a linha moderna de secadores compactos de alta velocidade. Em vez de apostar só em resistência muito quente e carcaça pesada, ele usa um motor de **110.000 RPM** para empurrar o ar com rapidez e diminuir o tempo de exposição dos fios ao calor.
@@ -56,6 +55,13 @@ Antes de finalizar o pedido, confira três detalhes importantes:
 1. **Voltagem fixa (127V ou 220V):** o modelo **não é bivolt**; no anúncio da loja, as variações combinam cor e tensão (Rosa 127V, Rosa 220V, Branco 127V ou Branco 220V). Confira a tomada do seu banheiro antes de clicar em comprar.
 2. **Garantia e mau uso:** a cobertura de 12 meses do fabricante vale apenas para defeitos de fábrica, não cobrindo quedas ou ligação em voltagem errada.
 3. **Acessórios na caixa:** confirme nas imagens do anúncio se o bico direcionador magnético acompanha a variação escolhida.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Gaabor |
+| Modelo | HD-M02B/HD-M02C |
 
 ## Para quem vale a pena?
 

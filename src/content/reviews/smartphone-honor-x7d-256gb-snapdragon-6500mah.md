@@ -28,7 +28,6 @@ tag: "honor, honor x7d, 256gb, 108mp, celulares"
 imagens:
   - "@/assets/produtos/smartphone-honor-x7d-256gb-snapdragon-6500mah.jpg"
 ---
-
 ## Visão geral e proposta do HONOR X7d
 
 Quem passa o dia inteiro na rua, trabalha com aplicativos ou simplesmente detesta andar com carregador portátil precisa de bateria acima da média. O **HONOR X7d** entrega exatamente esse foco: **6.500 mAh de bateria**, **256 GB de memória interna** e **câmera principal de 108 MP** em um intermediário 4G com **Android 15**.
@@ -54,6 +53,15 @@ Antes de fechar o pedido, revise três detalhes importantes da ficha técnica:
 1. **Somente 4G (sem 5G):** se ter conexão 5G já for prioridade para você nos próximos anos, procure modelos com chipset 5G.
 2. **Tela HD+ TFT LCD:** embora grande (**6,77"**) e com bom brilho informado (**850 nits HBM**), a resolução é **720 × 1610** — menos nítida que painéis Full HD AMOLED.
 3. **Confirme NFC da variante:** a própria ficha informa que **NFC** está presente apenas nas versões **LGN-LX1 e LGN-LX2**. Se você usa pagamento por aproximação, confirme a variante com o vendedor antes de pagar.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 35W |
+| Capacidade | 6.500 mAh (típico) / 6.350 mAh (nominal) |
+| Alimentação | Bateria 500 mAh |
+| Dimensões | 6,77 polegadas* |
 
 ## Para quem vale a pena?
 

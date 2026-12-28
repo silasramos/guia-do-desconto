@@ -30,7 +30,6 @@ tag: "smart tv, toshiba, qled 4k, 55 polegadas"
 imagens:
   - "@/assets/produtos/smart-tv-toshiba-qled-4k-55-55m450ss.jpg"
 ---
-
 ## Visão geral e proposta da Toshiba 55M450SS
 
 Assistir a filmes à tarde em uma sala com janela aberta costuma transformar telas brilhantes comuns em um espelho. A **Smart TV Toshiba QLED 4K 55" 55M450SS** ataca exatamente esse ponto ao combinar a paleta de cores **QLED** com uma **camada antirreflexo (Anti-Glare)** sobre painel **IPS**, mantendo bons ângulos de visão para quem assiste sentado nas pontas do sofá.
@@ -56,6 +55,17 @@ Antes de garantir sua Toshiba 55", confira três pontos importantes:
 1. **Aplicativos no sistema VIDAA:** os principais serviços globais de streaming costumam marcar presença, mas se você depende de algum aplicativo muito específico de IPTV ou app regional brasileiro, confirme a disponibilidade na **VIDAA Store** antes da compra.
 2. **Contraste IPS no escuro total:** painéis IPS brilham no ângulo de visão aberto e no conforto contra reflexos diurnos, mas em sala totalmente escura exibem pretos menos profundos do que painéis VA ou OLED.
 3. **Espaço no rack e conferência na entrega:** confirme a distância entre os dois pés laterais no móvel e sempre inspecione a tela no momento do recebimento junto à transportadora.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Toshiba |
+| Modelo | 55M450SS |
+| Voltagem | Bivolt |
+| Potência | 130W |
+| Dimensões | 200×400 mm |
+| Peso | 9.3 kg |
 
 ## Para quem vale a pena?
 

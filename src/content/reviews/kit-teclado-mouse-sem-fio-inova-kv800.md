@@ -29,7 +29,6 @@ tag: "teclado e mouse, sem fio, inova, abnt2, home office"
 imagens:
   - "@/assets/produtos/kit-teclado-mouse-sem-fio-inova-kv800.jpg"
 ---
-
 ## Visão geral e proposta do Inova KV-800
 
 Organizar a mesa de home office ou melhorar a ergonomia ao usar um notebook fica bem mais simples ao eliminar cabos. O **Kit Teclado e Mouse Sem Fio Inova KV-800** entrega teclado completo no padrão brasileiro **ABNT2** e mouse ergonômico. Na **Inova Loja Oficial**, o kit soma mais de **3.470 curtidas** e nota **4,87/5**, dados que sustentam esta análise.
@@ -53,6 +52,14 @@ Antes de fechar o pedido, confira três detalhes práticos:
 1. **Pilhas não inclusas:** tanto o teclado quanto o mouse funcionam a pilhas e você precisará comprá-las separadamente (não há bateria interna recarregável via USB).
 2. **Porta USB livre:** verifique se seu notebook possui entrada USB-A disponível ou se será necessário um adaptador USB-C.
 3. **Perfil de escritório:** indicado para digitação e navegação, não para jogos competitivos de alta taxa de resposta.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | KV-800 |
+| Dimensões | 431 x 137 x 26 mm |
+| Material | HIPS (resistente e leve) |
 
 ## Para quem vale a pena?
 

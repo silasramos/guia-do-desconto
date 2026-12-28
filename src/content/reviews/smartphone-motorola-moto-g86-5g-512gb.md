@@ -29,7 +29,6 @@ tag: "motorola, moto g86, 512gb, 5g, celulares"
 imagens:
   - "@/assets/produtos/smartphone-motorola-moto-g86-5g-512gb.jpg"
 ---
-
 ## Visão geral e proposta do Moto g86 5G (512 GB)
 
 Quem grava vídeos em alta resolução, baixa séries offline ou trabalha com dezenas de aplicativos pesados sabe como 128 GB ou 256 GB acabam rápido. A versão de **512 GB do Motorola Moto g86 5G** une **grande capacidade**, **12 GB de RAM dedicada** e um dos pacotes de durabilidade mais completos da categoria (**IP68, IP69 e padrão militar MIL-STD-810H**).
@@ -55,6 +54,14 @@ Antes de concluir o pedido, observe três detalhes práticos:
 1. **512 GB vs 256 GB:** se você não usa tanto espaço, confira também a versão de **256 GB** já listada aqui no site para economizar.
 2. **Sem fone na caixa:** o anúncio reforça que o aparelho não acompanha fone de ouvido.
 3. **Uso responsável da proteção IP68/IP69:** certificações de laboratório não cobrem danos intencionais ou água salgada/clorada sem cuidados — lave em água doce apenas se necessário e seque bem antes de carregar.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 33W |
+| Alimentação | Bateria 5200 mAh |
+| Conteúdo da embalagem | 1 Smartphone, Kit de manuais, 1 Cabo USB-A/USB-C, 1 Carregador TurboPower 33W e 1 Ferramenta de remoção do chip |
 
 ## Para quem vale a pena?
 

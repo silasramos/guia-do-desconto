@@ -29,7 +29,6 @@ tag: "air fryer, fritadeira eletrica, 8 litros, extream, casa e cozinha"
 imagens:
   - "@/assets/produtos/air-fryer-extream-big-family-8l-digital.jpg"
 ---
-
 ## Visão geral e proposta da Extream Big Family 8L
 
 Fritadeiras elétricas compactas costumam ficar pequenas rapidamente em casas com três ou mais pessoas, obrigando a dividir batatas, carnes ou legumes em duas etapas. A **Air Fryer Digital Extream Big Family 8L** foi pensada exatamente para eliminar esse gargalo, entregando um cesto espaçoso combinado a painel digital e proposta de preparo mais prático no dia a dia.
@@ -55,6 +54,13 @@ Antes de fechar o pedido, vale revisar três cuidados objetivos com base na fich
 1. **Escolha a voltagem certa:** o equipamento **não é bivolt**. Selecione **127V ou 220V** conforme a tomada da sua cozinha, junto com a cor desejada (**Prata ou Cobre**).
 2. **Potência e medidas não informadas:** o anúncio não detalha os watts nem as dimensões externas exatas em centímetros. Se a sua bancada ou nicho for apertado, confirme o espaço livre para ventilação com o vendedor antes da compra.
 3. **Tomada compatível:** modelos de grande capacidade costumam exigir tomada adequada e sem adaptadores improvisados; evite extensões finas ou benjamins.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | 110V / 220V |
+| Capacidade | 8 L |
 
 ## Para quem vale a pena?
 

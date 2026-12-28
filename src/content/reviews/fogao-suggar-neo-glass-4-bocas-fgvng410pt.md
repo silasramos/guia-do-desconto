@@ -28,7 +28,6 @@ tag: "fogão, suggar, mesa de vidro"
 imagens:
   - "@/assets/produtos/fogao-suggar-neo-glass-4-bocas-fgvng410pt.jpg"
 ---
-
 ## Visão geral e proposta do Suggar Neo Glass 4 Bocas
 
 Fogões de piso com mesa de vidro costumam encarecer o orçamento da cozinha, mas o **Suggar Neo Glass 4 Bocas (FGVNG410PT)** entrega esse acabamento em uma faixa competitiva. Em nossa curadoria — construída com base na ficha técnica oficial e nos dados reais da loja **Engage Eletro**, onde o modelo soma mais de **15.420 curtidas** e nota **4,88/5** — ele se destaca pelo equilíbrio entre visual moderno e praticidade.
@@ -52,6 +51,13 @@ Antes de concluir o pedido, considere três pontos importantes:
 1. **Capacidade do forno:** os **56 litros** atendem muito bem o uso cotidiano de casais e famílias pequenas, mas podem ficar justos para assadeiras muito grandes.
 2. **Largura compacta (49,5 cm):** verifique o espaço disponível entre armários e se o formato acomoda bem suas panelas simultaneamente.
 3. **Tipo de gás:** confira a compatibilidade com botijão (GLP) ou eventual conversão para gás encanado com a assistência técnica.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Voltagem | Bivolt |
+| Capacidade | 56 L |
 
 ## Para quem vale a pena?
 

@@ -29,7 +29,6 @@ tag: "furadeira impacto, parafusadeira, deko 20v, ferramentas"
 imagens:
   - "@/assets/produtos/parafusadeira-furadeira-deko-20v-40nm.jpg"
 ---
-
 ## Visão geral e proposta da Deko 20V 40Nm
 
 Quem já trabalhou com parafusadeira simples de 12V sabe que ela monta móveis bem, mas trava na hora de apertar parafusos longos em madeira dura ou furar paredes. A **Parafusadeira e Furadeira de Impacto Deko 20V (40 Nm)** sobe esse degrau. Em nossa curadoria — baseada na ficha técnica oficial e na avaliação da **Loja do Mecânico** (nota **4,90/5** e **2.030 curtidas**) — o destaque vai para o conjunto completo pronto para uso.
@@ -49,6 +48,16 @@ Antes de fechar o pedido, confira três pontos práticos sobre a ferramenta:
 1. **Limite em concreto:** furos ocasionais de até 10 mm em parede de tijolo funcionam bem, mas concreto estrutural denso pede furadeira com fio ou martelete SDS.
 2. **Baterias de 1.5Ah:** são ótimas para manter o peso leve; em montagens longas, alterne o carregamento no carregador bivolt.
 3. **Conferência do kit:** confirme na seleção do anúncio da loja o pacote com as 2 baterias, acessórios e maleta antes de pagar.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Deko |
+| Modelo | Parafusadeira/Furadeira |
+| Voltagem | 20V |
+| Alimentação | Lítio íon |
+| Peso | 1,9kg |
 
 ## Para quem vale a pena?
 

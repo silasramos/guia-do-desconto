@@ -28,7 +28,6 @@ tag: "barbeador, aparador de pelos, philips, serie 3000, beleza e cuidados"
 imagens:
   - "@/assets/produtos/barbeador-aparador-philips-all-in-one-serie-3000.jpg"
 ---
-
 ## Visão geral e proposta do Philips Série 3000 MG3911/15
 
 Em vez de acumular um barbeador, uma maquininha de corpo e um aparador de nariz separados na gaveta do banheiro, a linha **All-in-One Série 3000 da Philips** propõe concentrar o cuidado pessoal em um único corpo compacto. O modelo **MG3911/15 (7 em 1)** traz acessórios voltados para barba, acabamento de cabelo, corpo e áreas sensíveis.
@@ -59,6 +58,14 @@ Antes de concluir a compra, fique atento a três detalhes reais da ficha técnic
 1. **Recarga de aproximadamente 8 horas:** por usar bateria Ni-MH, o aparelho leva cerca de **8 horas** para carregar totalmente. É ideal deixar conectado durante a noite após alguns usos, e conferir se você já tem um carregador USB-A 5V disponível.
 2. **Não confundir com uso no chuveiro:** o texto destaca **acessórios laváveis** (enxágue da parte superior removível), e não uso submerso do corpo eletrônico inteiro no banho.
 3. **Versão exata (7 em 1 vs 8 em 1):** a Philips vende várias variações da **Série 3000** com códigos parecidos (como **MG3911/15** de 7 ferramentas e **MG3917/15** de 8). Compare os acessórios inclusos caso avalie ofertas em outras lojas.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Philips |
+| Modelo | MG3911/15 |
+| Alimentação | Até 60 minutos |
 
 ## Para quem vale a pena?
 

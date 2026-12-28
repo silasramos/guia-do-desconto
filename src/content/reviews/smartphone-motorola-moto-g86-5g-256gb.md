@@ -28,7 +28,6 @@ tag: "smartphone, motorola, moto g86, celular 5g, celulares"
 imagens:
   - "@/assets/produtos/smartphone-motorola-moto-g86-5g-256gb.jpg"
 ---
-
 ## Visão geral e proposta do Motorola Moto G86 5G
 
 Subindo um degrau importante frente aos celulares básicos de 128 GB, o **Motorola Moto G86 5G** mira quem quer longevidade, tela de alto nível e resistência acima da média. Vendido na Shopee pela **Casas Bahia Oficial** (**nota 4,88 de 5** no aparelho e **7.508 curtidas**), ele reúne ficha técnica robusta com homologação Anatel (00489-25-00330).
@@ -54,6 +53,16 @@ Antes de fechar o pedido, considere três pontos práticos:
 1. **Faixa de investimento:** vale confirmar se você aproveitará a tela pOLED e a proteção IP69; quem busca apenas o básico economiza bastante em linhas abaixo.
 2. **Cores no anúncio:** o vendedor disponibiliza variações em **Vermelho** e **Grafite**; confira a cor selecionada antes de pagar.
 3. **Sem Rádio FM:** o aparelho não traz sintonizador FM integrado, dependendo de internet para ouvir rádios.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Motorola |
+| Modelo | Moto G86 |
+| Potência | 33W |
+| Alimentação | 5200 mAh |
+| Peso | 0,316 kg |
 
 ## Para quem vale a pena?
 

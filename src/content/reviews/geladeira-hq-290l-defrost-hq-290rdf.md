@@ -29,7 +29,6 @@ tag: "geladeira, refrigerador, hq-290rdf, 290 litros, linha branca"
 imagens:
   - "@/assets/produtos/geladeira-hq-290l-defrost-hq-290rdf.jpg"
 ---
-
 ## Visão geral e proposta da HQ-290RDF
 
 Quem mora em apartamento compacto, studio ou busca renovar a cozinha sem quebrar armários geralmente enfrenta o mesmo dilema: achar uma geladeira que caiba no vão existente, mas ofereça um freezer digno para as compras da semana. A **Geladeira HQ Defrost 290L (HQ-290RDF)** entra exatamente nessa faixa com **55 cm de largura** e acabamento em preto e cinza.
@@ -56,6 +55,15 @@ Antes de confirmar a entrega de um item de linha branca, revise estes quatro pon
 2. **Degelo manual:** se você não quer ter o trabalho de descongelar o freezer de tempos em tempos, avalie modelos **Frost Free**, sabendo que eles costumam custar mais e consumir mais energia.
 3. **Instalação e repouso:** respeite o **repouso pós-transporte** antes de ligar na tomada, ajuste os pés niveladores para garantir boa vedação da porta e deixe **folgas laterais e traseiras** para ventilação.
 4. **Tomada exclusiva:** o fabricante orienta usar tomada **exclusiva e aterrada**, evitando adaptadores e benjamins.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | HQ-290RDF |
+| Voltagem | 127 V ou 220 V (Não é Bivolt) |
+| Capacidade | 290 L |
+| Peso | 45 kg |
 
 ## Para quem vale a pena?
 

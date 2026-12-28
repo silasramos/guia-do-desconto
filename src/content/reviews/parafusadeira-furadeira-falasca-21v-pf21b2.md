@@ -29,7 +29,6 @@ tag: "parafusadeira, furadeira, ferramentas"
 imagens:
   - "@/assets/produtos/parafusadeira-furadeira-falasca-21v-pf21b2.jpg"
 ---
-
 ## Visão geral e proposta da Falasca PF21B2 21V
 
 A **Parafusadeira e Furadeira Falasca PF21B2 (21V)** foi pensada para quem precisa montar móveis, instalar prateleiras e resolver manutenções em casa sem ficar preso a fios e extensões. Na faixa de entrada, ela entrega um pacote funcional que atende bem a rotina doméstica e pequenos serviços.
@@ -58,6 +57,15 @@ Antes de finalizar o pedido, vale observar três cuidados importantes:
 1. **Itens da variação escolhida:** como o título do anúncio cita maleta e a ficha técnica lista a ferramenta com duas baterias, confirme nas fotos e opções do vendedor se carregador, maleta e kit de brocas acompanham a versão selecionada.
 2. **Limite de aplicação:** o modelo é indicado para marcenaria leve, madeira, drywall e materiais similares, não sendo voltado para perfuração pesada e contínua em concreto rígido.
 3. **Voltagem da tomada:** caso o kit selecionado inclua carregador externo, verifique se ele é bivolt ou compatível com 127V/220V da sua região.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Falasca |
+| Modelo | PF21B2 |
+| Voltagem | 21V |
+| Alimentação | Bateria recarregável |
 
 ## Para quem vale a pena?
 

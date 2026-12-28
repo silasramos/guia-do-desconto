@@ -31,7 +31,6 @@ tag: "capacete moto, pro tork, stealth solid, viseira fumê"
 imagens:
   - "@/assets/produtos/capacete-moto-pro-tork-stealth-solid-viseira-fume.jpg"
 ---
-
 ## Visão geral e proposta do Pro Tork Stealth Solid
 
 O **Pro Tork Stealth Solid Brilhante com viseira fumê** mira motociclistas urbanos que querem fugir dos capacetes básicos arredondados sem abrir mão de uma marca amplamente vendida no Brasil. O design anguloso com **estabilizador aerodinâmico traseiro** acompanha o visual das motos street e esportivas atuais.
@@ -58,6 +57,13 @@ Antes de concluir o pedido, fique atento a quatro detalhes de segurança e legis
 2. **Sem óculos solar interno embutido:** por contar apenas com a viseira externa, você depende da troca manual entre viseira fumê e cristal quando a iluminação muda.
 3. **Ajuste firme nas bochechas:** um capacete novo que fica folgado demais perde eficiência na proteção e pode vibrar em velocidades de rodovia.
 4. **Higienização sem agressão:** lave o forro manualmente com sabão neutro e seque à sombra; limpe a viseira apenas com pano de microfibra e água para não riscar o acabamento fumê.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Pro Tork |
+| Modelo | Stealth |
 
 ## Para quem vale a pena?
 

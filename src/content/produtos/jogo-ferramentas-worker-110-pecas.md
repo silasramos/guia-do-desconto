@@ -6,7 +6,6 @@ description: >-
   manutenção de motos, carros, bicicletas e oficina leve. Traz catracas
   reversíveis de 72 dentes e soquetes de 1/4" e 1/2" em maleta organizada.
 
-
   🔹 Principais características:
 
   • 110 peças em aço cromo-vanádio (CRV) com acabamento anticorrosão
@@ -16,8 +15,6 @@ description: >-
   • Soquetes variados, chaves combinadas de 8mm a 19mm e pontas Torx, Phillips, Fenda, Pozi e Allen
 
   • Acompanha maleta plástica rígida com berços organizadores e travas
-
-  • Produto original com nota fiscal
 categoria: ferramentas
 precoMedio: 391.8
 unidade: kit

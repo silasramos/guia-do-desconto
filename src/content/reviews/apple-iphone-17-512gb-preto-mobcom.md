@@ -28,7 +28,6 @@ tag: "apple, iphone 17, 512gb, 5g, celulares"
 imagens:
   - "@/assets/produtos/apple-iphone-17-512gb-preto-mobcom.jpg"
 ---
-
 ## Visão geral e proposta do iPhone 17 (512 GB Preto)
 
 Quem fotografa em alta resolução, grava vídeos frequentemente ou trabalha direto pelo celular sabe como a memória interna enche rápido. A versão **iPhone 17 de 512 GB na cor Preto** combina todas as novidades da geração com o dobro do espaço do modelo base, anunciada como **original de fábrica, nova, lacrada e com nota fiscal**.
@@ -54,6 +53,15 @@ Antes de confirmar a compra de um smartphone de alto valor, revise três pontos 
 1. **Avalie se precisa de 512 GB:** se você já usa pouco espaço ou paga nuvem, a versão de **256 GB** entrega exatamente a mesma tela, câmeras e chip por menos.
 2. **Conferência na entrega:** por se tratar de aparelho de alto valor, filme a abertura da embalagem lacrada e confira o **IMEI e a nota fiscal** logo ao receber.
 3. **Sem fonte de tomada inclusa:** confirme se já possui carregador USB-C de boa potência ou base MagSafe para aproveitar a carga rápida.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | APPLE |
+| Modelo | A3520 |
+| Voltagem | Bivolt |
+| Peso | 0.18 |
 
 ## Para quem vale a pena?
 

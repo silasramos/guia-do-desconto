@@ -2,7 +2,7 @@
 title: "Melhores Celulares — Shopee e Mercado Livre"
 description: "Top 10 achados de Celulares, atualizados automaticamente."
 categoria: "celulares"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 totalProdutos: 21
 produtosSlugs:
   - "smartphone-samsung-galaxy-a17-5g-128gb"

@@ -28,7 +28,6 @@ tag: "alimentador automatico, comedouro wifi, newpet, tuya, pets"
 imagens:
   - "@/assets/produtos/alimentador-automatico-wifi-newpet-tuya-tigela-inox.jpg"
 ---
-
 ## Visão geral e proposta do Alimentador Newpet Wi-Fi
 
 Passar o dia fora no trabalho ou sair em uma viagem curta fica muito mais tranquilo quando a alimentação do seu pet segue no horário exato e na medida certa. O **Alimentador Automático Inteligente Newpet (app Tuya)** automatiza a rotina diária de cães e gatos combinando controle pelo celular, **tigela de aço inox** e gravador de voz.
@@ -54,6 +53,13 @@ Antes de deixar o alimentador cuidando sozinho da rotina, revise três detalhes 
 1. **Compre as pilhas de backup:** em caso de queda de energia, as pilhas (não inclusas) garantem que os horários continuem funcionando.
 2. **Atenção ao tamanho do grão e litragem:** o anúncio da Shopee não informa a litragem exata nem o diâmetro máximo da ração (ao comparar ofertas, alguns anúncios similares da marca listam 5L). Use sempre **ração seca** e faça um teste assistido antes de viajar.
 3. **Wi-Fi e estabilidade:** como a maioria dos aparelhos do ecossistema Tuya, configure na rede **2,4 GHz** do roteador para conexão estável.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Dimensões | 19×19×30cm |
+| Material | ABS + aço inoxidável |
 
 ## Para quem vale a pena?
 

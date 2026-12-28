@@ -28,7 +28,6 @@ tag: "caixa de som, bluetooth, basike, boombox, 300w"
 imagens:
   - "@/assets/produtos/caixa-som-bluetooth-basike-rad439-300w.jpg"
 ---
-
 ## Visão geral e proposta da Basike BA-RAD439
 
 Para quem procura uma caixa portátil que realmente preencha uma sala ampla, quintal ou área de churrasco, modelos mini acabam distorcendo rápido quando o volume sobe. A **Basike BA-RAD439** entra no segmento **boombox de alta potência**, reunindo **300W declarados** e uma bateria interna robusta para tocar longe da tomada.
@@ -54,6 +53,17 @@ Vale conferir três pontos práticos antes de finalizar a compra:
 1. **Porte e mobilidade:** com quase **50 cm de largura e 5,68 kg**, ela é portátil para levar no carro ou carregar pela alça até o quintal, mas não é uma caixa leve para colocar dentro de mochilas pequenas.
 2. **Proteção contra água não detalhada:** a descrição do anúncio **não informa grau IPX** de resistência a respingos ou poeira. Em uso perto de piscina ou chuva, mantenha o aparelho protegido.
 3. **Diferenças entre modelos da marca:** a Basike possui outras boomboxes parecidas com especificações diferentes de bateria (como versões de 30.000 mAh ou código diferente). Confira sempre o código **BA-RAD439** e os itens inclusos ao comparar lojas.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | BASIKE |
+| Modelo | BA-RAD439 |
+| Potência | 300W |
+| Alimentação | 26.000 mAh (recarregável) |
+| Dimensões | 490 x 163 x 234mm |
+| Peso | 5680g |
 
 ## Para quem vale a pena?
 

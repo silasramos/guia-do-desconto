@@ -30,7 +30,6 @@ tag: "power bank, h'maston, yd-25, 10000mah, indução"
 imagens:
   - "@/assets/produtos/power-bank-hmaston-yd25-10000mah-inducao.jpg"
 ---
-
 ## Visão geral e proposta do H'maston YD-25
 
 Sair de casa com bateria portátil na mochila e descobrir que esqueceu o cabo é um clássico. O **H'maston YD-25** resolve exatamente esse problema ao unir **10.000 mAh**, **4 cabos embutidos na traseira** e **superfície de carregamento sem fio por indução** em um corpo fino de **14 × 7 × 2 cm** e **247 g**.
@@ -54,6 +53,16 @@ Antes de fechar o pedido, vale manter três pontos técnicos claros em mente:
 1. **Capacidade real útil (efeito normal de conversão):** todo power bank de **10.000 mAh** entrega na prática menos energia útil ao celular por conta da perda térmica e conversão de voltagem — especialmente ao usar **carregamento por indução**, que desperdiça mais energia do que o cabo. Conte com cerca de **1 a 2 cargas completas** em smartphones atuais.
 2. **Potência exata não detalhada:** embora o título mencione "Turbo 3.1A", a ficha não lista a saída em Watts individual de cada porta nem protocolos como Power Delivery (PD) de 20W/65W. Para recarregar notebooks, você precisará de um power bank dedicado de maior potência.
 3. **Cuidados com o corpo em vidro:** o visual espelhado chama atenção, mas risca ou trinca com mais facilidade em quedas em concreto ou junto a chaves soltas na bolsa.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Capacidade | 10000mAh |
+| Alimentação | Bateria 10000 mAh |
+| Dimensões | 14x7x2cm |
+| Peso | 247g |
+| Material | Vidro temperado e plástico de alta resistência |
 
 ## Para quem vale a pena?
 

@@ -2,7 +2,7 @@
 title: "Smartwatch LIGE Bluetooth com Chamada vs Smartwatch Microwear S11 46mm Series 11: qual vale mais a pena?"
 description: "Comparativo direto de Eletrônicos: diferenças, pontos de atenção e qual escolher."
 categoria: "eletronicos"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "No geral, Smartwatch Microwear S11 46mm Series 11 leva uma leve vantagem nos critérios analisados (avaliação e pontos positivos documentados). Ainda assim, Smartwatch LIGE Bluetooth com Chamada segue sendo uma boa alternativa caso esteja com melhor oferta no dia da compra."
 vencedorSugerido: "B"
 produtoA:
@@ -47,6 +47,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "4,8/5"
     valorB: "4,9/5"
+  - criterio: "Alimentação"
+    valorA: "Bateria 280 mAh"
+    valorB: "Não especificado"
   - criterio: "Principal destaque"
     valorA: "Preço acessível diretamente na LIGE Official Store com nota média 4,80/5."
     valorB: "Microfone e alto-falante integrados permitem atender e fazer ligações direto pelo relógio."

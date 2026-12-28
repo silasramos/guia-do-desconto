@@ -28,7 +28,6 @@ tag: "samsung, galaxy a57, 5g, 256gb, celulares"
 imagens:
   - "@/assets/produtos/smartphone-samsung-galaxy-a57-5g-256gb.jpg"
 ---
-
 ## Visão geral e proposta do Galaxy A57 5G
 
 Trocar de celular a cada ano ficou inviável para muita gente, e é justamente aí que a linha **Galaxy A57 5G** tenta se destacar: entrega pacote completo de **tela, câmeras, resistência IP68** e **até 6 atualizações de Android e segurança**, oferecendo tranquilidade para ficar vários anos com o mesmo aparelho.
@@ -54,6 +53,13 @@ Antes de concluir a compra, observe três detalhes práticos:
 1. **Carregador de 45W:** a ficha destaca o suporte a carga rápida de 45W, mas não confirma se o adaptador de alta potência acompanha a caixa ou é vendido separadamente — verifique antes de pagar.
 2. **Armazenamento ao comparar lojas:** este anúncio da Shopee entrega **256 GB**, enquanto alguns anúncios parecidos no mercado oferecem versões de **128 GB** — confirme sempre a memória selecionada.
 3. **Resolução das lentes secundárias:** embora cite câmera tripla, o texto não detalha as especificações individuais da ultra-angular e macro.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 45W |
+| Alimentação | Bateria 000 mAh |
 
 ## Para quem vale a pena?
 

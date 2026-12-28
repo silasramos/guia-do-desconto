@@ -30,7 +30,6 @@ tag: "câmera veicular, 70mai, automotivo"
 imagens:
   - "@/assets/produtos/camera-veicular-3-canais-70mai-t800e-1.jpg"
 ---
-
 ## Visão geral e proposta da 70mai T800E-1
 
 Para motoristas de aplicativo, executivos e viajantes que passam horas no trânsito, registrar apenas a frente do carro já não basta em muitas ocorrências. A **Câmera Veicular 70mai T800E-1** resolve essa lacuna reunindo gravação frontal 4K, câmera interna de cabine e câmera traseira RC21 no mesmo conjunto.
@@ -56,6 +55,13 @@ Antes de finalizar o pedido, confira três detalhes importantes:
 1. **Cartão de memória não incluso:** o pacote padrão exige adquirir à parte um cartão microSD de **32 GB a 512 GB (Classe U3 / Classe 10)** — cartões menores que 32 GB não são recomendados.
 2. **Modo estacionamento 24h:** o monitoramento contínuo com o carro desligado exige o cabo redutor de tensão (**kit UP03**), vendido separadamente.
 3. **Idioma e HDR traseiro:** os comandos de voz funcionam apenas em inglês e chinês, e a câmera traseira RC21 não possui HDR (recurso exclusivo da frontal).
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | Pacote Dashcam 4K T800E (T800E-1: T800E + RC21) |
+| Alimentação | supercapacitor |
 
 ## Para quem vale a pena?
 

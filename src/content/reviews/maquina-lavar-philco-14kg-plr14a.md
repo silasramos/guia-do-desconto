@@ -29,7 +29,6 @@ tag: "máquina de lavar, lavadora, philco, 14kg, linha branca"
 imagens:
   - "@/assets/produtos/maquina-lavar-philco-14kg-plr14a.jpg"
 ---
-
 ## Visão geral e proposta da Philco 14kg PLR14A
 
 Sair de uma lavadora pequena de 8 kg ou 10 kg reduz drasticamente o número de ciclos na semana. A **Máquina de Lavar Philco 14kg PLR14A** foi projetada para rotinas familiares intensas, combinando alta capacidade com **cesto em aço inox** e classificação energética **A**. Em nossa curadoria — baseada na ficha técnica oficial e nos dados da loja **fid.com.br** (nota **4,94/5** e mais de **71.640 curtidas**) — ela se destaca pela robustez e aprovação popular.
@@ -49,6 +48,16 @@ Antes de fechar o pedido de linha branca, verifique três detalhes fundamentais:
 1. **Voltagem (127V ou 220V):** o anúncio oferece variações separadas (`BRANCO,127V` e `BRANCO,220V`), pois a máquina não é bivolt.
 2. **Medidas e entrega:** ela mede **105,5 cm de altura, 60 cm de largura e 60 cm de profundidade**, pesando **45,6 kg**; confira portas e corredores e inspecione o produto no ato do recebimento.
 3. **Apenas lavagem:** este modelo é lavadora automática tradicional e não possui função de secagem integrada.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Philco |
+| Modelo | PRL14A |
+| Capacidade | 14Kg |
+| Peso | 45,6Kg |
+| Material | Plastico, Metal e Vidro |
 
 ## Para quem vale a pena?
 

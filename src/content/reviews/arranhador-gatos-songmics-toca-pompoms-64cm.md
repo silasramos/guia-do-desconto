@@ -29,7 +29,6 @@ tag: "arranhador, songmics, gatos"
 imagens:
   - "@/assets/produtos/arranhador-gatos-songmics-toca-pompoms-64cm.jpg"
 ---
-
 ## Visão geral e proposta do Arranhador SONGMICS 64 cm
 
 Nem todo apartamento comporta uma torre gigante para gatos, mas deixar o felino sem um ponto próprio para arranhar costuma custar caro ao sofá. O **Arranhador SONGMICS de 64 cm** entrega toca, cama superior, postes em sisal e brinquedos em um conjunto compacto.
@@ -55,6 +54,14 @@ Antes de finalizar a compra, considere três detalhes importantes:
 1. **Porte do gato:** com **64 cm de altura** e **5,4 kg**, atende melhor filhotes e gatos de porte pequeno a médio; felinos grandes ou múltiplos gatos podem preferir torres maiores.
 2. **Uso do kit antitombamento:** utilize o kit de fixação incluso para evitar balanços em saltos mais intensos e repare ou substitua a toca caso sofra danos.
 3. **Supervisão dos pompons:** conforme alerta do fabricante, remova as bolas felpudas ou o elástico se o seu gato tentar mastigar ou engolir essas partes.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Dimensões | 52 x 33 x 64 cm (C x L x A) |
+| Peso | 5,4 kg |
+| Material | Aglomerado, pelúcia, sisal |
 
 ## Para quem vale a pena?
 

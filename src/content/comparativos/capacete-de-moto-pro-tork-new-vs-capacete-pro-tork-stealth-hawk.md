@@ -2,7 +2,7 @@
 title: "Capacete de Moto Pro Tork New Liberty 4 vs Capacete Pro Tork Stealth Hawk Moto Visor: qual vale mais a pena?"
 description: "Comparativo direto de Automotivo: diferenças, pontos de atenção e qual escolher."
 categoria: "automotivo"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "Empate técnico entre Capacete de Moto Pro Tork New Liberty 4 e Capacete Pro Tork Stealth Hawk Moto Visor! Os dois entregam boa proposta na categoria — a decisão ideal depende de qual recurso pesa mais na sua rotina e de qual loja está oferecendo melhor condição hoje."
 vencedorSugerido: "empate"
 produtoA:
@@ -50,6 +50,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "4,7/5"
     valorB: "4,8/5"
+  - criterio: "Modelo"
+    valorA: "New Liberty 4"
+    valorB: "Não especificado"
   - criterio: "Principal destaque"
     valorA: "Acompanha duas viseiras: transparente (cristal) e uma viseira fumê extra para uso diurno."
     valorB: "Casco injetado em ABS de alto impacto com design aerodinâmico, estabilizador traseiro e certificação INMETRO e DOT."

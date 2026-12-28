@@ -2,7 +2,7 @@
 title: "Smartwatch Microwear S11 46mm Series 11 vs Smartwatch Feminino WL66 46mm Redondo IP68: qual vale mais a pena?"
 description: "Comparativo direto de Eletrônicos: diferenças, pontos de atenção e qual escolher."
 categoria: "eletronicos"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 vereditoRapido: "No geral, Smartwatch Microwear S11 46mm Series 11 leva uma leve vantagem nos critérios analisados (avaliação e pontos positivos documentados). Ainda assim, vale conferir Smartwatch Feminino WL66 46mm Redondo IP68 se o foco do anúncio ou a oferta atual na loja estiver mais favorável para o seu perfil."
 vencedorSugerido: "A"
 produtoA:
@@ -47,6 +47,9 @@ tabelaComparativa:
   - criterio: "Avaliação no review"
     valorA: "4,9/5"
     valorB: "4,8/5"
+  - criterio: "Alimentação"
+    valorA: "Não especificado"
+    valorB: "Bateria 350 mAh"
   - criterio: "Principal destaque"
     valorA: "Microfone e alto-falante integrados permitem atender e fazer ligações direto pelo relógio."
     valorB: "Caixa redonda de 46 mm com aro decorativo delicado nas cores Preto, Cinza e Rosa."

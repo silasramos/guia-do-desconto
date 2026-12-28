@@ -30,7 +30,6 @@ tag: "liquidificador, mondial, easy power, 550w"
 imagens:
   - "@/assets/produtos/liquidificador-mondial-easy-power-550w-l550.jpg"
 ---
-
 ## Visão geral e proposta do Mondial Easy Power L-550
 
 Quem procura um liquidificador simples para bater sucos, vitaminas, panquecas e bolos caseiros sem ocupar muito espaço no armário encontra no **Mondial Easy Power L-550** um dos modelos mais populares do país. Com corpo compacto (**38 × 20 × 18 cm**) e apenas **1 kg**, ele foca em usabilidade direta.
@@ -56,6 +55,19 @@ Antes de finalizar o seu pedido, confira três detalhes essenciais:
 1. **Escolha correta de cor e voltagem:** o anúncio oferece quatro combinações (**Preto 127V**, **Preto 220V**, **Branco 127V** e **Branco 220V**). Confirme no carrinho antes do pagamento.
 2. **Sem filtro interno:** o modelo não traz filtro acoplado para sementes — se você costuma fazer suco de maracujá ou goiaba coado, vai precisar usar uma peneira à parte.
 3. **Uso com receitas muito pesadas:** com 550W, o L-550 é excelente para bolos, sucos, patês e cremes leves; para pastas densas de amendoim ou grandes volumes de gelo seco diário, modelos acima de 900W/1200W trabalham com mais folga.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Mondial* |
+| Modelo | L-550-B* |
+| Voltagem | 127V ou 220V (conferir variação no anúncio)* |
+| Potência | 550W |
+| Capacidade | 1,9 L |
+| Peso | 1 kg |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

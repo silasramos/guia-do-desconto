@@ -30,7 +30,6 @@ tag: "geladeira, frost free, side by side"
 imagens:
   - "@/assets/produtos/geladeira-hq-side-by-side-460l-hq-460sbsff.jpg"
 ---
-
 ## Visão geral e proposta da HQ Side by Side 460L
 
 Geladeiras no formato **Side by Side** costumam custar bem acima da média do mercado, mas a **HQ-460SBSFF** chama atenção por reunir duas portas verticais, **460 litros** e **Frost Free** em uma faixa bem mais acessível. Na loja **Belmicro Oficial**, o anúncio ultrapassa **91.700 curtidas** com nota média **4,91/5**, dados que embasam esta análise ao lado da ficha técnica oficial.
@@ -54,6 +53,16 @@ Antes de fechar o pedido de um eletrodoméstico desse porte, confira três detal
 1. **Voltagem não é bivolt:** selecione corretamente entre **127V/60Hz** ou **220V/60Hz** no anúncio conforme a tomada da sua cozinha.
 2. **Medidas de passagem e nicho:** ela mede **70 cm de largura**, **68 cm de profundidade**, **178,5 cm de altura** e pesa **70 kg** — meça portas, corredores e elevador antes da compra.
 3. **Sem dispenser na porta:** o modelo não possui dispensador externo de água ou gelo.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | HQ |
+| Voltagem | 127V / 220V |
+| Potência | 220W |
+| Capacidade | 460 L |
+| Peso | 70kg |
 
 ## Para quem vale a pena?
 

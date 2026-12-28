@@ -27,7 +27,6 @@ tag: "power bank, basike, carregador portátil, 65w, usb-c"
 imagens:
   - "@/assets/produtos/power-bank-basike-20000mah-65w.jpg"
 ---
-
 ## Visão geral e proposta do Basike b203b 65W
 
 A maioria dos carregadores portáteis baratos entrega apenas 10W a 20W e demora horas para encher um celular moderno. O **Power Bank Basike b203b** sobe o nível ao combinar **20000mAh de capacidade** com **saída turbo de até 65W** — potência suficiente até para segurar notebooks compatíveis fora da tomada.
@@ -50,6 +49,13 @@ Em vez de 4 luzinhas genéricas que nunca mostram quanto resta de verdade, o **d
 
 1. **Compatibilidade com notebooks:** conforme a própria fabricante alerta, o notebook precisa possuir porta USB-C com suporte ao protocolo **Power Delivery (PD 3.0 ou superior)**. Notebooks antigos com pino redondo não carregam direto via USB-C.
 2. **Peso de 20000mAh:** por ter o dobro de capacidade de modelos básicos, é ideal para mochila ou bolsa, não para carregar no bolso da calça.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 65W |
+| Alimentação | Bateria 20000 mAh |
 
 ## Para quem vale a pena?
 

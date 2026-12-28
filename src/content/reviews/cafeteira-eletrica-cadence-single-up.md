@@ -29,7 +29,6 @@ tag: "cafeteira, cadence, single up, café, cozinha"
 imagens:
   - "@/assets/produtos/cafeteira-eletrica-cadence-single-up.jpg"
 ---
-
 ## Visão geral e proposta da Cadence Single Up
 
 Quando só uma ou duas pessoas tomam café em casa — ou quando você quer apenas uma dose quentinha durante o expediente — ligar uma cafeteira tradicional de jarra grande gera desperdício e mais louça. A **Cafeteira Elétrica Cadence Single Up** resolve isso com praticidade.
@@ -55,6 +54,13 @@ Antes de fechar o pedido, confira três pontos importantes:
 1. **Não é bivolt:** selecione corretamente entre **127V ou 220V** nas variações do anúncio conforme a tomada da sua casa ou escritório.
 2. **Capacidade de 300 ml:** não atende famílias grandes nem quem recebe visitas com frequência e precisa passar 10 a 15 xícaras simultâneas.
 3. **Sem jarra térmica ou placa aquecedora:** a proposta é passar o café direto na xícara ou caneca para consumo imediato.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 600W |
+| Capacidade | 300 ml |
 
 ## Para quem vale a pena?
 

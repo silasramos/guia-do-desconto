@@ -28,7 +28,6 @@ tag: "racao cachorro, magnus, pequeno porte, alimentacao pet, pets"
 imagens:
   - "@/assets/produtos/racao-magnus-todo-dia-10-1kg-caes-pequeno-porte.jpg"
 ---
-
 ## Visão geral e proposta da Magnus Todo Dia 10,1 kg
 
 Para quem cria cães adultos de pequeno porte, encontrar uma ração de marca tradicional em pacote econômico (**10,1 kg**) ajuda a manter o orçamento mensal organizado sem abrir mão de controle de qualidade. A linha **Magnus Todo Dia** (fabricada pela **Adimax**) aposta em sabor carne, grãos adequados ao tamanho da boca do pet e cuidado intestinal.
@@ -54,6 +53,14 @@ Antes de fechar o pedido, observe três pontos práticos:
 1. **Confira a versão exata no anúncio:** a Magnus vende linhas parecidas (*Todo Dia*, *Supreme*, *Pequeno Porte* e *Porte Médio/Grande*). Confirme se a variação é realmente **cães adultos pequeno porte** conforme o seu cachorro.
 2. **Transição alimentar gradual:** se o seu cão come outra marca atualmente, misture a ração nova aos poucos ao longo de 5 a 7 dias para evitar desconfortos intestinais.
 3. **Tabela nutricional não exibida no texto:** caso seu pet tenha alergias, restrição renal ou dieta prescrita, confirme a composição e níveis de garantia no rótulo oficial ou com o veterinário.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Indicação | cães adultos* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

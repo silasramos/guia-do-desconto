@@ -28,7 +28,6 @@ tag: "barra fixa, espaldar, gallant, calistenia, esporte e fitness"
 imagens:
   - "@/assets/produtos/barra-fixa-espaldar-gallant-ges01fe11a-pt.jpg"
 ---
-
 ## Visão geral e proposta do Espaldar Gallant
 
 Para quem treina calistenia, busca melhorar mobilidade da coluna ou quer fazer exercícios funcionais em casa sem entupir o quarto de máquinas volumosas, o **espaldar com barra fixa** é um dos aparelhos mais versáteis que existem. O **Gallant GES01FE11A-PT** entrega essa combinação **2 em 1** em estrutura de aço preta discreta.
@@ -59,6 +58,17 @@ Antes de comprar e furar a parede, revise quatro cuidados fundamentais:
 2. **Altura e espaço livre:** confira se a parede tem pelo menos **2,35 a 2,40 m de pé-direito** (para a cabeça não bater no teto durante a barra fixa) e espaço lateral acima de 90 cm.
 3. **Aluguel / condomínio:** como exige 8 furos na parede e 4 no piso, confirme antes se é permitido furar o piso do apartamento ou casa alugada.
 4. **Postura nos exercícios:** o próprio fabricante recomenda respeitar os limites do corpo e, se necessário, contar com orientação de profissional de educação física ou fisioterapeuta.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Gallant |
+| Dimensões | 90 x 220 x 20 cm |
+| Peso | 20 kg |
+| Material | Aço (Tubo de 2550mm, espessura de 1.2mm) |
+| Conteúdo da embalagem | 1 Manual do Montador + Parafusos e Buchas para Montagem |
+| Garantia | 6 meses |
 
 ## Para quem vale a pena?
 

@@ -28,7 +28,6 @@ tag: "motorola, moto g47, 256gb, 5g, celulares"
 imagens:
   - "@/assets/produtos/smartphone-moto-g47-5g-256gb.jpg"
 ---
-
 ## Visão geral e proposta do Motorola Moto G47 5G
 
 Nem sempre um intermediário acessível oferece **5G, NFC, eSIM, Android 16, tela Full HD+ 120 Hz e 256 GB internos** no mesmo pacote. O **Motorola Moto G47 5G** entrega exatamente essa ficha recheada, somando ainda o sensor **Sony LYTIA 600 de 50 MP** e lente ultra-wide.
@@ -54,6 +53,14 @@ Antes de concluir a compra, observe três detalhes práticos:
 1. **4 GB de RAM física:** atende bem uso cotidiano e aplicativos de banco/mensagens, mas se você mantém muitos jogos e abas pesadas abertos simultaneamente, avalie modelos com 8 GB de RAM física.
 2. **Apenas cor Rosa neste anúncio:** confirme a variação de cor antes de fechar o pedido.
 3. **Carregamento de 20W:** suficiente para recarga noturna ou em pouco mais de uma hora e meia, porém mais lento que modelos de 33W ou 45W.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 20W |
+| Alimentação | 5200mAh com carregamento TurboPower 20W |
+| Garantia | 12 Meses |
 
 ## Para quem vale a pena?
 

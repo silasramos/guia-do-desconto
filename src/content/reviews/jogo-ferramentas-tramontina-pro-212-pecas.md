@@ -31,7 +31,6 @@ tag: "ferramentas, tramontina pro, 212 peças, maleta, oficina"
 imagens:
   - "@/assets/produtos/jogo-ferramentas-tramontina-pro-212-pecas.jpg"
 ---
-
 ## Visão geral e proposta da Tramontina PRO 212 Peças
 
 Para quem trabalha com manutenção ou quer montar uma garagem completa sem depender de ferramentas avulsas, o **Jogo de Ferramentas Tramontina PRO 212 Peças (código 46000408)** é uma referência robusta. Na loja **Palácio das Ferramentas 01**, o kit soma **596 curtidas** e avaliação máxima **5,00/5**, base desta análise curada a partir da ficha técnica.
@@ -55,6 +54,14 @@ Antes de investir nesse conjunto, considere três pontos práticos:
 1. **Perfil de uso e orçamento:** para montar móveis ou fazer reparos esporádicos em apartamento, um kit menor custa menos da metade e já resolve.
 2. **Foco em mecânica e fixação:** são 212 peças de aperto, catracas e pontas (não acompanha alicates, martelo ou trena).
 3. **Portabilidade:** o volume da maleta é voltado para bancada, oficina ou porta-malas de serviço.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | TRAMONTINA |
+| Indicação | uso profissional e também para usuários domésticos exigentes |
+| Garantia | 3 Meses |
 
 ## Para quem vale a pena?
 

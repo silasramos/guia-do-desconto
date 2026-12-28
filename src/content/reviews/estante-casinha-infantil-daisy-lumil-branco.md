@@ -30,7 +30,6 @@ tag: "estante infantil, casinha daisy, lumil móveis, organizador"
 imagens:
   - "@/assets/produtos/estante-casinha-infantil-daisy-lumil-branco.jpg"
 ---
-
 ## Visão geral e proposta da Estante Casinha Daisy
 
 Manter livros, gibis, bichinhos de pelúcia e caixas de blocos organizados no quarto infantil é um desafio diário — e móveis com visual lúdico ajudam a envolver as crianças na rotina de guardar tudo depois da brincadeira. A **Estante Casinha Daisy da Lumil Móveis** entrega exatamente esse equilíbrio entre decoração clean e praticidade vertical.
@@ -55,6 +54,14 @@ Por se tratar de um móvel alto destinado ao ambiente infantil, fique atento a q
 2. **Atenção à umidade:** por usar MDP/MDF com fita de borda em papel, evite panos encharcados — a recomendação do fabricante é apenas **pano levemente úmido**.
 3. **Alinhamento das gavetas e rodízios:** o gavetão inferior desliza sobre rodízios diretamente no chão; confirme se o piso é plano e sem tapetes grossos bem na frente do móvel.
 4. **Conferência de volumes e garantia:** confira as duas caixas no recebimento; a garantia informada pelo fabricante é de **90 dias contra defeitos de fabricação**.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Dimensões | 31,2 x 31,2 x 24,5 cm |
+| Peso | 38 Kg |
+| Conteúdo da embalagem | 1 Estante casinha, 2 Gavetas |
 
 ## Para quem vale a pena?
 

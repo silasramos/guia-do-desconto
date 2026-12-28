@@ -28,7 +28,6 @@ tag: "realme, realme c85 5g, 7000mah, 5g, celulares"
 imagens:
   - "@/assets/produtos/smartphone-realme-c85-5g-256gb-7000mah.jpg"
 ---
-
 ## Visão geral e proposta do Realme C85 5G
 
 Nem sempre é fácil encontrar um smartphone **5G** que também entregue **7.000 mAh de bateria**, **256 GB / 8 GB**, **NFC** e **carregador de 45W na caixa**. O **Realme C85 5G** entrega exatamente esse conjunto voltado a autonomia e velocidade de rede, com tela ampla de **6,8" a 144 Hz**.
@@ -54,6 +53,13 @@ Antes de escolher entre as versões da linha, revise três pontos reais:
 1. **C85 5G vs C85 Pro 4G:** são aparelhos bem diferentes! O **C85 5G** ganha em **5G, chip Dimensity 6300 e 144 Hz**, mas usa tela **LCD HD (1570 × 720)**. Já o **C85 Pro 4G** perde o 5G, porém ganha tela **AMOLED Full HD+**.
 2. **Confira o chipset ao comparar lojas:** este anúncio da Shopee especifica **Dimensity 6300** (5G), enquanto algumas ofertas parecidas no mercado podem misturar descrições de Snapdragon 685 — confira bem a ficha do vendedor.
 3. **Sem detalhes de proteção IP:** a descrição não informa classificação de resistência à água; proteja contra imersão e chuva forte.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 45W |
+| Alimentação | Bateria 7000 mAh |
 
 ## Para quem vale a pena?
 

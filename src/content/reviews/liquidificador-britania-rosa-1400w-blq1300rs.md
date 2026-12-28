@@ -29,7 +29,6 @@ tag: "liquidificador, britânia, 1400w, cozinha"
 imagens:
   - "@/assets/produtos/liquidificador-britania-rosa-1400w-blq1300rs.jpg"
 ---
-
 ## Visão geral e proposta do Britânia BLQ1300RS
 
 Quem já tentou bater polpas congeladas ou massa pesada em um liquidificador básico de entrada sabe como o motor perde força rápido. O **Britânia Rosa BLQ1300RS** resolve esse gargalo oferecendo **1400W** e copo de **3 litros**. Em nossa curadoria — feita a partir da ficha técnica e dos dados da loja **Britânia Oficial** na Shopee, onde soma nota **4,93/5** e mais de **61.600 curtidas** — o modelo se destaca pelo equilíbrio entre potência e preço.
@@ -49,6 +48,19 @@ Antes de concluir a compra, confira três pontos importantes da ficha técnica:
 1. **Não é bivolt:** selecione exatamente **127V ou 220V** no anúncio conforme as tomadas da sua cozinha.
 2. **Ruído em operação:** motores de 1400W geram mais barulho que liquidificadores simples de 500W, principalmente nas velocidades máximas.
 3. **Armazenamento e material:** o copo plástico de 3L exige boa altura livre no armário e cuidado ao bater preparos muito quentes.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | BLQ1300RS* |
+| Voltagem | 220V (conferir variação no anúncio)* |
+| Potência | 1400W |
+| Capacidade | 3 L |
+| Conteúdo da embalagem | Liquidificador, filtro para sucos e manual de instruções* |
+| Garantia | 360 dias* |
+
+_\* Dado complementar obtido de anúncio equivalente do mesmo produto no catálogo Shopee — confirme a variação exata ao abrir a loja._
 
 ## Para quem vale a pena?
 

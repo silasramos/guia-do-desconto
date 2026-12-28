@@ -29,7 +29,6 @@ tag: "alimentador automatico, tigela dupla, newpet np5109, comedouro elevado, pe
 imagens:
   - "@/assets/produtos/alimentador-automatico-elevado-newpet-np5109-6l.jpg"
 ---
-
 ## Visão geral e proposta do Newpet NP5109 6L
 
 Quem tem **dois gatos ou dois cães pequenos** sabe que comedouro único quase sempre gera disputa na hora da comida — além do incômodo de reabastecer um reservatório pequeno o tempo todo. O **Alimentador Automático Elevado Newpet NP5109** resolve os dois pontos de uma vez, combinando **6 litros de capacidade**, **duas tigelas separadas** e **altura ergonômica**.
@@ -55,6 +54,14 @@ Antes de concluir a compra, verifique três pontos importantes da ficha técnica
 1. **Diâmetro da ração:** o fabricante indica uso exclusivo de **ração seca** com grãos entre **3 e 12 mm**. Grãos muito grandes ou irregulares podem travar o mecanismo dispensador.
 2. **Confira a litragem ao comparar lojas:** este anúncio da Shopee informa **6 L (modelo NP5109)**, enquanto outras ofertas parecidas da marca podem listar **5 L** — confira a capacidade exata no carrinho.
 3. **Sem confirmação de backup a pilha:** a descrição não detalha compartimento de pilhas para queda de luz; se a sua região sofre quedas frequentes, confirme esse detalhe com a loja antes de viajar.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Modelo | NP5109 |
+| Capacidade | 6 L |
+| Peso | 3,12 kg |
 
 ## Para quem vale a pena?
 

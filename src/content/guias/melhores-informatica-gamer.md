@@ -2,7 +2,7 @@
 title: "Melhores Informática & Gamer — Shopee e Mercado Livre"
 description: "Top 10 achados de Informática & Gamer, atualizados automaticamente."
 categoria: "informatica-gamer"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 totalProdutos: 10
 produtosSlugs:
   - "teclado-mecanico-tgt-sherman-compacto-v2"

@@ -28,7 +28,6 @@ tag: "liquidificador, batedeira, mondial, cozinha, kit"
 imagens:
   - "@/assets/produtos/kit-liquidificador-batedeira-mondial-l99-b44.jpg"
 ---
-
 ## Visão geral e proposta do Kit Mondial L-99-FR + B-44-R
 
 Equipar uma cozinha nova ou substituir eletroportáteis gastos costuma pesar no orçamento quando cada item é comprado separado. O **Kit Mondial L-99-FR + B-44-R** reúne liquidificador e batedeira na cor vermelha. Na loja **Dutra Máquinas**, o conjunto ultrapassa **24.470 curtidas** com nota média **4,94/5**, dados que orientam esta curadoria junto às especificações oficiais.
@@ -52,6 +51,16 @@ Antes de finalizar o pedido, verifique três pontos importantes:
 1. **Não é bivolt:** selecione a opção **110V ou 220V** correta no anúncio antes de ir ao carrinho.
 2. **Limites para receitas pesadas:** com 550W e 400W, os aparelhos são focados em preparos domésticos leves e médios; massas pesadas de pão exigem batedeira planetária.
 3. **Tomada padrão 10A:** confira o encaixe da tomada na sua bancada.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Mondial |
+| Potência | 550W |
+| Capacidade | 2,2 L |
+| Alimentação | Energia Elétrica |
+| Peso | 3.80 Kg |
 
 ## Para quem vale a pena?
 

@@ -2,7 +2,7 @@
 title: "Melhores Casa & Cozinha — Shopee e Mercado Livre"
 description: "Top 10 achados de Casa & Cozinha, atualizados automaticamente."
 categoria: "casa-cozinha"
-atualizadoEm: "2026-12-26"
+atualizadoEm: "2026-12-28"
 totalProdutos: 26
 produtosSlugs:
   - "cafeteira-oster-ocaf300"

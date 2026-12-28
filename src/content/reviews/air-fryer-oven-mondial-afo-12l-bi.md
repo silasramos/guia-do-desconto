@@ -30,7 +30,6 @@ tag: "air fryer, forno oven, mondial"
 imagens:
   - "@/assets/produtos/air-fryer-oven-mondial-afo-12l-bi.jpg"
 ---
-
 ## Visão geral e proposta da Mondial AFO-12L-BI
 
 Para quem acha o cesto de uma air fryer comum apertado na hora de cozinhar para a família, a **Mondial AFO-12L-BI** une o preparo rápido sem óleo à versatilidade de um forno elétrico de bancada.
@@ -54,6 +53,13 @@ Antes de finalizar a compra, observe três detalhes práticos:
 1. **Voltagem fixa (110V/127V):** o anúncio refere-se à versão **110V** (não é bivolt). Confirme se a tomada da sua cozinha corresponde à tensão correta.
 2. **Consumo e rede elétrica:** com **2000W**, o aparelho deve ser ligado diretamente em tomada compatível e dimensionada, evitando extensões ou benjamins.
 3. **Espaço na bancada:** por ter formato de forno de 12L, ocupa mais área útil e altura do que air fryers tradicionais de cesto; meça o local antes da entrega.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Potência | 2000W |
+| Capacidade | 12 L |
 
 ## Para quem vale a pena?
 

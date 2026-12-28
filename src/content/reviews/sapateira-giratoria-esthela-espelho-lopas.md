@@ -30,7 +30,6 @@ tag: "sapateira, espelho, lopas"
 imagens:
   - "@/assets/produtos/sapateira-giratoria-esthela-espelho-lopas.jpg"
 ---
-
 ## Visão geral e proposta da Sapateira Esthela Lopas
 
 Em apartamentos e quartos compactos, raramente sobra parede livre para instalar um espelho grande e ainda encaixar uma sapateira convencional. A **Sapateira Giratória Esthela da Móveis Lopas** (na cor branca) resolve os dois problemas no mesmo canto do cômodo, combinando organização vertical e espelho frontal.
@@ -56,6 +55,16 @@ Antes de fechar o pedido, confira três detalhes práticos essenciais:
 1. **Espaço para o giro:** além dos 65 x 65 cm da base, deixe uma pequena folga em volta das quinas da torre para que ela consiga rotacionar livremente sem raspar na cama, cortina ou guarda-roupa.
 2. **Peso e montagem:** o móvel pesa **46 kg**; verifique se você tem ferramentas e ajuda para montar corretamente o sistema giratório ou contrate um montador de móveis.
 3. **Limite por prateleira:** respeite o limite de 10 kg por nicho para evitar empenamento ao longo do tempo.
+
+## Ficha técnica verificada
+
+| Especificação | Informação |
+| --- | --- |
+| Marca | Móveis Lopas |
+| Capacidade | Armazena até 20 pares de calçados |
+| Peso | 46 kg |
+| Conteúdo da embalagem | 1 Sapateira Esthela, manual de montagem e kit de ferragens |
+| Garantia | 3 meses |
 
 ## Para quem vale a pena?
 
