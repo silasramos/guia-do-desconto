@@ -3,18 +3,18 @@ title: "Melhores Casa & Cozinha — Shopee e Mercado Livre"
 description: "Top 10 achados de Casa & Cozinha, atualizados automaticamente."
 categoria: "casa-cozinha"
 atualizadoEm: "2026-12-28"
-totalProdutos: 26
+totalProdutos: 28
 produtosSlugs:
   - "cafeteira-oster-ocaf300"
   - "panela-eletrica-arroz-itatiaia-pamid2001"
   - "geladeira-electrolux-240l-re31-branca"
+  - "fritadeira-eletrica-tacho-19l-itajobi-fogoes"
   - "maquina-lavar-philco-14kg-plr14a"
   - "kit-liquidificador-batedeira-mondial-l99-b44"
   - "air-fryer-gaabor-4-2l-af45t01a"
   - "tanquinho-libell-10kg-turbilhonamento"
   - "panela-eletrica-arroz-britania-pa5-prime"
   - "liquidificador-mondial-easy-power-550w-l550"
-  - "liquidificador-britania-rosa-1400w-blq1300rs"
 catalogoSlugs:
   - "air-fryer-extream-big-family-8l-digital"
   - "air-fryer-gaabor-1-4l-sanduicheira-af20m"
@@ -29,9 +29,11 @@ catalogoSlugs:
   - "cuba-gourmet-inox-50x40-torneira-monocomando"
   - "fogao-cooktop-4-bocas-itatiaia-essencial"
   - "fogao-suggar-neo-glass-4-bocas-fgvng410pt"
+  - "fritadeira-eletrica-tacho-19l-itajobi-fogoes"
   - "geladeira-electrolux-240l-re31-branca"
   - "geladeira-hq-290l-defrost-hq-290rdf"
   - "geladeira-hq-side-by-side-460l-hq-460sbsff"
+  - "kit-18-imas-turisticos-brasil-geladeira"
   - "kit-liquidificador-batedeira-mondial-l99-b44"
   - "lava-loucas-brastemp-8-servicos-blf08bb-branca"
   - "liquidificador-britania-diamante-1050w"
@@ -91,6 +93,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1ZM4AL9"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1009975506.58167234251&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
+  - titulo: "Fritadeira Elétrica Tacho 19 Litros Itajobi Fogões"
+    produtoSlug: "fritadeira-eletrica-tacho-19l-itajobi-fogoes"
+    resumo: "Análise editorial da Fritadeira Elétrica Tacho 19L da Itajobi Fogões com potência de 2500W, dimensões reais, cuidados de voltagem e para quem compensa."
+    pros:
+      - "Capacidade de 19 litros em tacho de alumínio reforçado para grandes volumes de pastéis e salgados."
+      - "Potência de 2500W com resistência elétrica em tubo inoxidável e lâmpada piloto indicadora."
+      - "Estrutura em chapa de aço carbono com pintura epóxi e cesto estanhado incluso."
+    contras:
+      - "Não é bivolt: exige escolha exata entre 127V ou 220V no momento da compra."
+      - "Porte grande (85 cm de altura e 55 cm de diâmetro) demanda espaço firme e ponto elétrico dedicado."
+    reviewSlug: "fritadeira-eletrica-tacho-19l-itajobi-fogoes"
+    imagem: "@/assets/produtos/fritadeira-eletrica-tacho-19l-itajobi-fogoes.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2xSkEzz"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1765207659.58206808642&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
   - titulo: "Máquina de Lavar Philco 14kg PLR14A Cesto Inox"
     produtoSlug: "maquina-lavar-philco-14kg-plr14a"
     resumo: "A Máquina de Lavar Philco 14kg PLR14A vale a pena para famílias maiores que lavam edredons e grandes lotes de roupas e buscam cesto em aço inox sem agitador central."
@@ -187,27 +205,11 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2FMiwKz"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1243712796.20897748534&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
-  - titulo: "Liquidificador Britânia Rosa 3L 1400W BLQ1300RS"
-    produtoSlug: "liquidificador-britania-rosa-1400w-blq1300rs"
-    resumo: "O Liquidificador Britânia BLQ1300RS vale a pena para famílias e quem precisa de 1400W com copo grande de 3 litros para vitaminas, gelo e massas sem gastar muito."
-    pros:
-      - "Motor de 1400W aliado às 6 lâminas Pro Maxx tritura frutas congeladas, gelo e massas densas com agilidade."
-      - "Copo de 3,0 litros (2,0L úteis) com filtro separador de sementes e bagaço atende bem receitas familiares."
-      - "12 velocidades, Função Ice, Pulsar, Autolimpeza e sobretampa dosadora graduada ampliam a praticidade."
-    contras:
-      - "Não é bivolt: exige selecionar corretamente entre 127V ou 220V antes da compra."
-      - "Motores de 1400W produzem mais ruído do que modelos básicos de baixa potência."
-    reviewSlug: "liquidificador-britania-rosa-1400w-blq1300rs"
-    imagem: "@/assets/produtos/liquidificador-britania-rosa-1400w-blq1300rs.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2CXNRDm"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.811879342.23097346417&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 resumoPros:
   - "A placa aquecedora cumpre bem o papel, sendo destacada nas avaliações de quem quer o café sempre quentinho."
   - "Capacidade de 1,5 litro (8 xícaras) atende muito bem casais e famílias pequenas/médias."
   - "Baixíssimo consumo informado: classificação A com Selo Procel e apenas 13,1 kWh/mês."
-  - "Capacidade de 14 kg e cesto sem agitador central acomodam edredons e peças volumosas preservando os tecidos."
+  - "Capacidade de 19 litros em tacho de alumínio reforçado para grandes volumes de pastéis e salgados."
 resumoContras:
   - "Este modelo não é bivolt: escolha corretamente entre 127V ou 220V na hora da compra."
   - "Não é bivolt: exige atenção ao escolher entre 127V e 220V antes da compra."
@@ -222,4 +224,4 @@ pinterestTitulo: "Top 10 Melhores de Casa & Cozinha — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Casa & Cozinha na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #casacozinha #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Casa & Cozinha selecionados entre 26 produtos publicados.
+Top 10 de Casa & Cozinha selecionados entre 28 produtos publicados.

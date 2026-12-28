@@ -3,9 +3,10 @@ title: "Melhores Esporte & Fitness — Shopee e Mercado Livre"
 description: "Top 10 achados de Esporte & Fitness, atualizados automaticamente."
 categoria: "esporte-fitness"
 atualizadoEm: "2026-12-28"
-totalProdutos: 12
+totalProdutos: 13
 produtosSlugs:
   - "kettlebell-macio-joyfox-10kg"
+  - "sapatilha-ciclismo-masculina-estrada-sem-trava"
   - "mini-bike-ergometrica-odin-fit-monitor"
   - "mini-bicicleta-ergometrica-movit-pes-maos"
   - "bicicleta-scooter-eletrica-yoo-y200-350w"
@@ -14,7 +15,6 @@ produtosSlugs:
   - "bicicleta-eletrica-honeywhale-k6s-1000w"
   - "bicicleta-aro-29-ksw-xlt100-24v-disco"
   - "bicicleta-aro-29-krw-s41-shimano-24v-hidraulico"
-  - "barraca-camping-automatica-forestdog-3-pessoas-upf50"
 catalogoSlugs:
   - "barra-fixa-espaldar-gallant-ges01fe11a-pt"
   - "barraca-camping-automatica-forestdog-3-pessoas-upf50"
@@ -28,6 +28,7 @@ catalogoSlugs:
   - "kettlebell-macio-joyfox-10kg"
   - "mini-bicicleta-ergometrica-movit-pes-maos"
   - "mini-bike-ergometrica-odin-fit-monitor"
+  - "sapatilha-ciclismo-masculina-estrada-sem-trava"
 itens:
   - titulo: "Kettlebell Macio Joyfox Treino Funcional (4kg a 10kg) + Luvas"
     produtoSlug: "kettlebell-macio-joyfox-10kg"
@@ -45,6 +46,21 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1T69TLC"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.44117220565&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Sapatilha de Ciclismo Masculina sem Trava"
+    produtoSlug: "sapatilha-ciclismo-masculina-estrada-sem-trava"
+    resumo: "Análise editorial da Sapatilha de Ciclismo Masculina sem trava para estrada com tabela completa de numeração em centímetros (36 ao 47) e alertas de compra."
+    pros:
+      - "Formato sem trava (sem clip), prático para usar em pedais plataforma comuns e caminhar fora da bicicleta."
+      - "Tabela clara de tamanhos por comprimento do pé em centímetros (23 cm = 36 até 28,5 cm = 47)."
+      - "Ampla grade de numerações masculinas para diferentes perfis de pés."
+    contras:
+      - "A descrição do anúncio é curta e traduzida automaticamente, sem detalhar material exato do cabedal ou rigidez do solado."
+      - "Não informa marca fabricante nem peso em gramas do par."
+    reviewSlug: "sapatilha-ciclismo-masculina-estrada-sem-trava"
+    imagem: "@/assets/produtos/sapatilha-ciclismo-masculina-estrada-sem-trava.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1911167341.54415609228&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
   - titulo: "Mini Bike Ergométrica Dobrável Odin Fit com Monitor"
     produtoSlug: "mini-bike-ergometrica-odin-fit-monitor"
     resumo: "A Mini Bike Ergométrica Dobrável Odin Fit vale a pena para exercícios leves e de baixo impacto em casa, no home office ou em reabilitação de pernas e braços."
@@ -172,31 +188,15 @@ itens:
     avaliacao: 4.8
     linkMl: "https://meli.la/1sC3taU"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.530654006.21371709284&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Barraca Automática Forestdog 3 Pessoas UPF 50+ 145 cm"
-    produtoSlug: "barraca-camping-automatica-forestdog-3-pessoas-upf50"
-    resumo: "A barraca automática Forestdog promete montagem em 60 segundos para até 3 pessoas (215 × 215 × 145 cm), tecido poliéster 210T com proteção UPF 50+, duas portas e duas janelas."
-    pros:
-      - "Estrutura automática tipo pop-up que monta em cerca de 60 segundos, mesmo sem experiência."
-      - "Excelente ventilação: 2 portas grandes, 2 janelas e abertura de tela na parte superior."
-      - "Poliéster 210T com proteção solar UPF 50+, costuras seladas e bolsa de transporte inclusa."
-    contras:
-      - "Há divergência de número impermeável entre o título (1.500 mm) e a descrição (PU 1.000 mm) — indicada para chuva leve."
-      - "Espaço interno (215 × 215 cm) comporta 3 pessoas sentadas ou 2 adultos confortáveis com mochilas."
-    reviewSlug: "barraca-camping-automatica-forestdog-3-pessoas-upf50"
-    imagem: "@/assets/produtos/barraca-camping-automatica-forestdog-3-pessoas-upf50.jpg"
-    loja: "shopee"
-    avaliacao: 4.8
-    linkMl: "https://meli.la/2ptbvMN"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.27631452521&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
 resumoPros:
   - "Revestimento e base em PVC macio com preenchimento em areia de aço reduzem impactos e barulho no piso."
+  - "Formato sem trava (sem clip), prático para usar em pedais plataforma comuns e caminhar fora da bicicleta."
   - "Estrutura dobrável e leve (2 kg) cabe embaixo da cama ou dentro do armário após o treino."
   - "Uso duplo para pernas e braços: permite pedalar sentado em uma cadeira ou sofá sem sair de casa."
-  - "Dispensa CNH, IPVA, licenciamento e emplacamento, podendo circular em ciclovias (limite de 32 km/h)."
 resumoContras:
   - "O preço varia conforme o peso selecionado (4kg até 10kg)."
+  - "A descrição do anúncio é curta e traduzida automaticamente, sem detalhar material exato do cabedal ou rigidez do solado."
   - "Não acompanha a bateria necessária para ligar o monitor digital em LCD."
-  - "O anúncio não menciona monitor digital de tempo, distância ou calorias."
 tags:
   - "esporte & fitness"
   - "melhores"
@@ -207,4 +207,4 @@ pinterestTitulo: "Top 10 Melhores de Esporte & Fitness — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Esporte & Fitness na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #esportefitness #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Esporte & Fitness selecionados entre 12 produtos publicados.
+Top 10 de Esporte & Fitness selecionados entre 13 produtos publicados.

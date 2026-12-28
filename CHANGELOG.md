@@ -80,3 +80,5 @@
 - 2026-12-28: Busca instantânea adicionada em `/comparativos/` (combinada com filtro de categoria), em `/guias/` e dentro de cada guia `/guias/[slug]/`.
 - 2026-12-28: Busca global flutuante adicionada no cabeçalho (botão lupa + modal sobreposto + índice estático `/busca.json` sob demanda com 504 itens, sem aumentar altura do menu).
 - 2026-12-28: Correções no modal de busca global (`Header.astro`): barra de abas sem corte vertical (`flex-shrink: 0`), removido "X" nativo duplicado com botão "Limpar" separado do fechar, e títulos de comparativos em até 2 linhas sem o sufixo redundante.
+- 2026-12-28: Publicação dos 10 novos produtos inéditos e 10 reviews completos do lote `2026-12-28_11-29-16` (9 com link ML + Shopee, 1 apenas Shopee, imagens e `datas-publicacao.json` atualizados).
+- 2026-12-28: Automação pós-lote — 8 guia(s) atualizado(s), 16 novo(s) comparativo(s) e sitemap validado.

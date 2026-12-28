@@ -3,9 +3,10 @@ title: "Melhores Informática & Gamer — Shopee e Mercado Livre"
 description: "Top 10 achados de Informática & Gamer, atualizados automaticamente."
 categoria: "informatica-gamer"
 atualizadoEm: "2026-12-28"
-totalProdutos: 10
+totalProdutos: 11
 produtosSlugs:
   - "teclado-mecanico-tgt-sherman-compacto-v2"
+  - "pc-gamer-i7-gt730-16gb-monitor-21-5"
   - "monitor-gamer-arzopa-m1rc-180hz"
   - "suporte-articulado-monitor-zinnia-rust-100"
   - "notebook-vaio-fe16-ryzen-7-16gb-512gb-linux"
@@ -14,7 +15,6 @@ produtosSlugs:
   - "kit-teclado-mouse-sem-fio-inova-kv800"
   - "cadeira-gamer-tgt-heron-tc2"
   - "monitor-selfie-sem-fio-bettdow"
-  - "cadeira-gamer-orion-evolux"
 catalogoSlugs:
   - "cadeira-gamer-orion-evolux"
   - "cadeira-gamer-tgt-heron-tc2"
@@ -24,6 +24,7 @@ catalogoSlugs:
   - "monitor-selfie-sem-fio-bettdow"
   - "monitor-vst-22-full-hd-75hz-hdmi-vga"
   - "notebook-vaio-fe16-ryzen-7-16gb-512gb-linux"
+  - "pc-gamer-i7-gt730-16gb-monitor-21-5"
   - "suporte-articulado-monitor-zinnia-rust-100"
   - "teclado-mecanico-tgt-sherman-compacto-v2"
 itens:
@@ -43,6 +44,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1LU5M9Q"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.627750190.58200362396&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "PC Completo Gamer i7 3ª Geração GT 730 4GB"
+    produtoSlug: "pc-gamer-i7-gt730-16gb-monitor-21-5"
+    resumo: "Análise editorial do PC Completo Gamer ZTX com Core i7 3ª geração, GT 730 4GB GDDR5, opções até 16GB RAM e SSD 960GB, monitor Full HD e pontos de atenção."
+    pros:
+      - "Setup completo pronto para ligar: CPU com gabinete aquário RGB, monitor Full HD (HDMI/VGA), cabo HDMI, teclado, mouse e Wi-Fi USB."
+      - "Placa de vídeo dedicada GT 730 4GB GDDR5 e opções de configuração com SSD até 960GB e RAM até 16GB DDR3."
+      - "Fonte de 500W, montagem e testes feitos antes do envio e garantia do vendedor de 6 meses."
+    contras:
+      - "Plataforma Intel Core i7 de 3ª geração e memória DDR3 são gerações antigas, limitando jogos pesados modernos e upgrades futuros."
+      - "Vem com Windows 10 Trial (versão de avaliação não ativada), exigindo ativação ou troca de sistema pelo usuário."
+    reviewSlug: "pc-gamer-i7-gt730-16gb-monitor-21-5"
+    imagem: "@/assets/produtos/pc-gamer-i7-gt730-16gb-monitor-21-5.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2ByCAaW"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1935457207.58219933725&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "Monitor Gamer Arzopa M1RC 180Hz 1440p sRGB USB-C HDMI DisplayPort"
     produtoSlug: "monitor-gamer-arzopa-m1rc-180hz"
     resumo: "O Monitor Gamer Arzopa M1RC 27\" vale a pena para jogadores e criadores que buscam painel Fast-IPS QHD (2560x1440p), 180Hz, brilho de 350 cd/m² e entrada USB-C com ótimo custo-benefício."
@@ -169,31 +186,15 @@ itens:
     loja: "shopee"
     avaliacao: 4.8
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1114645438.57457312248&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
-  - titulo: "Cadeira Gamer Orion Ergonômica com Base de Nylon — Linha Evolux"
-    produtoSlug: "cadeira-gamer-orion-evolux"
-    resumo: "A Cadeira Gamer Orion da Linha Evolux vale a pena como opção de entrada para estudos, home office moderado e jogos casuais gastando pouco, suportando até 120 kg."
-    pros:
-      - "Preço econômico na faixa de entrada com suporte para até 120 kg."
-      - "Traz almofada de apoio cervical, espuma de alta densidade e base estrela de nylon com 5 rodízios."
-      - "Revestimento sintético de limpeza simples em três cores (Preto, Azul ou Vermelho)."
-    contras:
-      - "Dimensões compactas (encosto de 55 cm e assento de 35 a 42 cm do chão) podem limitar usuários altos."
-      - "Modelo básico com braços fixos e sem reclinação avançada presente em cadeiras mais caras."
-    reviewSlug: "cadeira-gamer-orion-evolux"
-    imagem: "@/assets/produtos/cadeira-gamer-orion-evolux.jpg"
-    loja: "shopee"
-    avaliacao: 4.7
-    linkMl: "https://meli.la/1r2HnkY"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.582386382.19298019450&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 resumoPros:
   - "Layout brasileiro ABNT2 completo com tecla Ç, facilitando digitação em português."
+  - "Setup completo pronto para ligar: CPU com gabinete aquário RGB, monitor Full HD (HDMI/VGA), cabo HDMI, teclado, mouse e Wi-Fi USB."
   - "Painel Fast-IPS de 27 polegadas com resolução QHD (2560x1440p) e 1ms (OD GTG) entrega alta nitidez."
   - "Pistão a gás em estrutura de aço e alumínio com suporte a monitores de 17\" a 32\" e até 10 kg."
-  - "Conjunto forte para produtividade: AMD Ryzen 7 5825U (8 núcleos / 16 threads), 16 GB DDR4 (expansível até 64 GB) e SSD NVMe de 512 GB."
 resumoContras:
   - "Switch Azul é naturalmente barulhento (clique audível), o que pode incomodar em ambientes silenciosos."
+  - "Plataforma Intel Core i7 de 3ª geração e memória DDR3 são gerações antigas, limitando jogos pesados modernos e upgrades futuros."
   - "A entrada HDMI limita a taxa de atualização a 144Hz (os 180Hz exigem DisplayPort ou USB-C)."
-  - "Suporta apenas um monitor por braço — setups duplos exigem duas unidades."
 tags:
   - "informática & gamer"
   - "melhores"
@@ -204,4 +205,4 @@ pinterestTitulo: "Top 10 Melhores de Informática & Gamer — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Informática & Gamer na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #informaticagamer #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Informática & Gamer selecionados entre 10 produtos publicados.
+Top 10 de Informática & Gamer selecionados entre 11 produtos publicados.

@@ -3,7 +3,7 @@ title: "Melhores Ferramentas — Shopee e Mercado Livre"
 description: "Top 10 achados de Ferramentas, atualizados automaticamente."
 categoria: "ferramentas"
 atualizadoEm: "2026-12-28"
-totalProdutos: 17
+totalProdutos: 18
 produtosSlugs:
   - "jogo-ferramentas-worker-110-pecas"
   - "furadeira-parafusadeira-oz-12v-pb3000k"
@@ -25,6 +25,7 @@ catalogoSlugs:
   - "jogo-ferramentas-27-pecas-maleta"
   - "jogo-ferramentas-tramontina-pro-212-pecas"
   - "jogo-ferramentas-worker-110-pecas"
+  - "kit-4-ferramentas-bateria-21v-brushless"
   - "kit-chave-catraca-deffer-soquetes"
   - "kit-ferramentas-ampcom-13-pecas-titanium"
   - "martelete-rotativo-ecosen-800w-26mm"
@@ -211,4 +212,4 @@ pinterestTitulo: "Top 10 Melhores de Ferramentas — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Ferramentas na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #ferramentas #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Ferramentas selecionados entre 17 produtos publicados.
+Top 10 de Ferramentas selecionados entre 18 produtos publicados.

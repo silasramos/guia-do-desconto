@@ -3,8 +3,10 @@ title: "Melhores Eletrônicos — Shopee e Mercado Livre"
 description: "Top 10 achados de Eletrônicos, atualizados automaticamente."
 categoria: "eletronicos"
 atualizadoEm: "2026-12-28"
-totalProdutos: 22
+totalProdutos: 24
 produtosSlugs:
+  - "caixa-som-sabala-dr-300-200w-bt54"
+  - "smartwatch-microwear-ultra-5-49mm-series-11"
   - "smartwatch-huawei-watch-fit-5-amoled"
   - "projetor-vevshao-a24-zero-1700-ansi"
   - "smartwatch-microwear-s11-46mm"
@@ -13,13 +15,12 @@ produtosSlugs:
   - "smart-tv-toshiba-qled-4k-55-55m450ss"
   - "smart-tv-philco-32-p32crb-roku"
   - "smart-tv-aoc-43-roku-43s5155-78g"
-  - "power-bank-i2go-plus-10000mah-4-em-1"
-  - "power-bank-hmaston-yd25-10000mah-inducao"
 catalogoSlugs:
   - "caixa-som-amplificadora-mondial-cm-550-l"
   - "caixa-som-basike-80w-rad337"
   - "caixa-som-bluetooth-basike-rad439-300w"
   - "caixa-som-inova-go5-bluetooth-ip67"
+  - "caixa-som-sabala-dr-300-200w-bt54"
   - "mini-projetor-betec-bt810-1200-lumens"
   - "mini-projetor-portatil-byintek-p70x-book-1"
   - "mini-projetor-portatil-durawell-n2-1080p"
@@ -36,9 +37,42 @@ catalogoSlugs:
   - "smartwatch-idali-life-df101"
   - "smartwatch-lige-chamada-bluetooth"
   - "smartwatch-microwear-s11-46mm"
+  - "smartwatch-microwear-ultra-5-49mm-series-11"
   - "smartwatch-microwear-w11-mini-41mm"
   - "smartwatch-wl66-46mm-feminino-ip68"
 itens:
+  - titulo: "Caixa de Som Sabala DR-300 200W RMS"
+    produtoSlug: "caixa-som-sabala-dr-300-200w-bt54"
+    resumo: "Análise editorial da Boombox Sabala DR-300 com 200W RMS em sistema de 3 vias, bateria de 39.000 mAh para até 36 horas, TWS, RGB e controle via aplicativo."
+    pros:
+      - "Sistema de som de 3 vias com 200W RMS (subwoofer 100W, 2 midranges 30W e 2 tweeters 20W) e 3 amplificadores independentes."
+      - "Bateria de 39.000 mAh com autonomia declarada de até 36 horas e recarga rápida de 24V/2,5A (~4,5h)."
+      - "Bluetooth 5.4, função TWS para emparelhar duas unidades, equalização via app e 9 modos RGB."
+    contras:
+      - "Peso elevado (6,5 kg na embalagem) e porte grande (50 × 15 × 30 cm) reduzem a portabilidade leve."
+      - "O anúncio não especifica certificação IP contra água ou respingos — exige cuidado perto de piscina e chuva."
+    reviewSlug: "caixa-som-sabala-dr-300-200w-bt54"
+    imagem: "@/assets/produtos/caixa-som-sabala-dr-300-200w-bt54.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2fBBxD7"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1397110846.58211057742&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Smartwatch Microwear Ultra 5 49mm Series 11"
+    produtoSlug: "smartwatch-microwear-ultra-5-49mm-series-11"
+    resumo: "Análise editorial do Smartwatch Microwear Ultra 5 49mm com 2 pulseiras, capa, película aplicada, carregamento por indução e alertas importantes antes de comprar."
+    pros:
+      - "Kit generoso na caixa: 2 pulseiras, capa de proteção exclusiva, película já aplicada de fábrica e carregador por indução."
+      - "Recursos completos de dia a dia: notificações de redes sociais e WhatsApp, assistente de voz, senha de bloqueio, clima e calculadora."
+      - "Acompanhamento de atividades físicas, sono, passos, calorias, saúde da mulher e chamada SOS."
+    contras:
+      - "O GPS informado é integrado no App (usa o sinal do celular), não sendo GPS autônomo embutido no relógio."
+      - "Leituras como pressão arterial, oxigenação e temperatura não têm validade médica nem substituem aparelhos clínicos."
+    reviewSlug: "smartwatch-microwear-ultra-5-49mm-series-11"
+    imagem: "@/assets/produtos/smartwatch-microwear-ultra-5-49mm-series-11.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2iLdGNc"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1610281313.58207299595&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
   - titulo: "Smartwatch HUAWEI WATCH FIT — Tela AMOLED Leve e Modos de Treino"
     produtoSlug: "smartwatch-huawei-watch-fit-5-amoled"
     resumo: "O Smartwatch HUAWEI WATCH FIT vale a pena para quem busca conforto prolongado no pulso, tela AMOLED de alta nitidez e compra garantida na HUAWEI Loja Oficial."
@@ -167,47 +201,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2YN9aQP"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.359168917.56611856308&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
-  - titulo: "Power Bank i2GO Plus 10.000 mAh 4 em 1 com Cabos Acoplados"
-    produtoSlug: "power-bank-i2go-plus-10000mah-4-em-1"
-    resumo: "O Power Bank i2GO Plus de 10.000 mAh elimina a necessidade de carregar fios extras ao integrar 4 cabos acoplados (USB-C, Lightning, Micro-USB e USB-A) em um corpo compacto de 235 g."
-    pros:
-      - "4 cabos integrados (Lightning, USB-C, USB-A e Micro-USB): dispensa levar fios soltos na mochila ou bolsa."
-      - "Corpo leve e compacto (235 g e 15,2 mm de espessura) com bateria Premium tipo A de 10.000 mAh (37 Wh)."
-      - "Garantia de 1 ano pela marca, extensível para 3 anos totais mediante registro no site oficial da i2GO."
-    contras:
-      - "Potência de carregamento limitada a 5V / 2,1A (máximo combinado): não oferece carga ultrarrápida PD de 20W ou 65W."
-      - "Tempo de recarga total do próprio power bank pode levar até 6 horas."
-    reviewSlug: "power-bank-i2go-plus-10000mah-4-em-1"
-    imagem: "@/assets/produtos/power-bank-i2go-plus-10000mah-4-em-1.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2Uaon4Q"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1182069552.22692968286&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
-  - titulo: "Power Bank H'maston YD-25 10.000 mAh com Indução e Cabos"
-    produtoSlug: "power-bank-hmaston-yd25-10000mah-inducao"
-    resumo: "O Power Bank H'maston YD-25 de 10.000 mAh vale a pena para quem quer sair sem cabos extras na bolsa, oferecendo cabos embutidos, carregamento sem fio por indução e visor digital."
-    pros:
-      - "Cabos embutidos e carregamento sem fio por indução eliminam a necessidade de carregar vários fios soltos na bolsa."
-      - "Corpo compacto (14 × 7 × 2 cm e 247 g) com visor digital de porcentagem e acabamento em vidro temperado/plástico resistente."
-      - "Opções em Preto, Vermelho e Verde com imagem destacando homologação Anatel."
-    contras:
-      - "Ficha técnica enxuta: não detalha a potência exata em Watts da indução nem protocolos de carregamento rápido (PD/QC) além da referência '3.1A'."
-      - "Acabamento brilhante em vidro temperado tende a marcar impressões digitais e pede cuidado contra quedas no chão."
-    reviewSlug: "power-bank-hmaston-yd25-10000mah-inducao"
-    imagem: "@/assets/produtos/power-bank-hmaston-yd25-10000mah-inducao.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2daUmob"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1155571749.23093535595&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 resumoPros:
+  - "Sistema de som de 3 vias com 200W RMS (subwoofer 100W, 2 midranges 30W e 2 tweeters 20W) e 3 amplificadores independentes."
+  - "Kit generoso na caixa: 2 pulseiras, capa de proteção exclusiva, película já aplicada de fábrica e carregador por indução."
   - "Tela AMOLED brilhante e nítida para leitura confortável mesmo ao ar livre."
   - "Brilho real de 1700 ANSI lúmens e resolução Full HD 1080p com contraste de 20.000:1."
-  - "Microfone e alto-falante integrados permitem atender e fazer ligações direto pelo relógio."
-  - "Potência de saída de até 65W via USB-C e cabo integrado, capaz de carregar celulares em alta velocidade e notebooks compatíveis."
 resumoContras:
+  - "Peso elevado (6,5 kg na embalagem) e porte grande (50 × 15 × 30 cm) reduzem a portabilidade leve."
+  - "O GPS informado é integrado no App (usa o sinal do celular), não sendo GPS autônomo embutido no relógio."
   - "Preço fica bem acima dos smartwatches simples de entrada."
-  - "Investimento mais alto fica bem acima de projetores básicos portáteis."
-  - "Caixa de 46mm é grande — pode ficar chamativa em pulsos muito finos."
 tags:
   - "eletrônicos"
   - "melhores"
@@ -218,4 +220,4 @@ pinterestTitulo: "Top 10 Melhores de Eletrônicos — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Eletrônicos na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #eletronicos #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Eletrônicos selecionados entre 22 produtos publicados.
+Top 10 de Eletrônicos selecionados entre 24 produtos publicados.

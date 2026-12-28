@@ -3,8 +3,9 @@ title: "Melhores Beleza & Cuidados — Shopee e Mercado Livre"
 description: "Top 10 achados de Beleza & Cuidados, atualizados automaticamente."
 categoria: "beleza-cuidados"
 atualizadoEm: "2026-12-28"
-totalProdutos: 10
+totalProdutos: 11
 produtosSlugs:
+  - "secador-cabelo-morina-1900w-difusor"
   - "maquina-corte-kemei-km-2608-sem-fio"
   - "kit-secador-mq-turbo-black-chapinha-pro-480"
   - "secador-taiff-style-pro-2000w"
@@ -14,7 +15,6 @@ produtosSlugs:
   - "barbeador-aparador-philips-all-in-one-serie-3000"
   - "barbeador-eletrico-kemei-km-2026-usb"
   - "chapinha-maimeite-nano-titanium-ceramica"
-  - "secador-cabelo-gaabor-ion-negativo"
 catalogoSlugs:
   - "barbeador-aparador-philips-all-in-one-serie-3000"
   - "barbeador-eletrico-kemei-km-2026-usb"
@@ -25,8 +25,25 @@ catalogoSlugs:
   - "maquina-corte-kemei-km-2608-sem-fio"
   - "massageador-eletrico-pernas-panturrilha"
   - "secador-cabelo-gaabor-ion-negativo"
+  - "secador-cabelo-morina-1900w-difusor"
   - "secador-taiff-style-pro-2000w"
 itens:
+  - titulo: "Secador de Cabelos Morina 1900W"
+    produtoSlug: "secador-cabelo-morina-1900w-difusor"
+    resumo: "Análise editorial do Secador de Cabelos Morina 1900W com motor CC, 2 velocidades, 3 temperaturas, jato frio, coletor de vento, difusor e filtro removível."
+    pros:
+      - "Potência de 1900W com motor CC leve, 2 velocidades, 3 níveis de temperatura e função jato de ar frio (cool shot)."
+      - "Já acompanha bico coletor/concentrador e difusor (útil para cabelos cacheados e ondulados)."
+      - "Filtro removível que facilita a limpeza periódica e alça para pendurar com cabo longo."
+    contras:
+      - "Embora o título liste '127V-220V', a descrição técnica detalha '127V~60Hz' — exige confirmar a voltagem certa no carrinho (não é bivolt automático)."
+      - "Não informa peso exato em gramas nem comprimento exato do cabo em metros."
+    reviewSlug: "secador-cabelo-morina-1900w-difusor"
+    imagem: "@/assets/produtos/secador-cabelo-morina-1900w-difusor.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1DHxAXu"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.816064486.23897634216&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
   - titulo: "Máquina de Corte Kemei KM-2608 Sem Fio Lâmina 45 mm"
     produtoSlug: "maquina-corte-kemei-km-2608-sem-fio"
     resumo: "A Máquina de Corte Kemei KM-2608 vale a pena como opção prática e versátil para cortes domésticos e manutenção de barba/cabelo com ou sem fio, trazendo lâmina de 45 mm e 4 pentes guia."
@@ -170,31 +187,15 @@ itens:
     loja: "shopee"
     avaliacao: 4.8
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1720990350.58211876022&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
-  - titulo: "Secador de Cabelo Gaabor Íon Negativo — Alta Rotação 110.000 RPM"
-    produtoSlug: "secador-cabelo-gaabor-ion-negativo"
-    resumo: "O Secador de Cabelo Gaabor Íon Negativo (HD-M02B/HD-M02C) vale a pena para quem busca secagem ágil com motor de alta rotação (110.000 RPM), leveza de 525 g e redução de frizz no dia a dia."
-    pros:
-      - "Motor de 110.000 RPM gera fluxo de ar concentrado e forte para secar mais rápido."
-      - "Emissão de 500 milhões de íons negativos e controle térmico NTC ajudam a reduzir frizz e danos."
-      - "Corpo leve de 525 g e nível de ruído informado de 66,2 dB tornam o manuseio confortável."
-    contras:
-      - "Não é bivolt: exige atenção redobrada para escolher 127V ou 220V na variação correta."
-      - "Possui nota média 4,57/5 no produto, boa mas inferior a modelos tradicionais como Taiff."
-    reviewSlug: "secador-cabelo-gaabor-ion-negativo"
-    imagem: "@/assets/produtos/secador-cabelo-gaabor-ion-negativo.jpg"
-    loja: "shopee"
-    avaliacao: 4.6
-    linkMl: "https://meli.la/1Kiq2YB"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1541348350.22094064220&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 resumoPros:
+  - "Potência de 1900W com motor CC leve, 2 velocidades, 3 níveis de temperatura e função jato de ar frio (cool shot)."
   - "Uso híbrido com ou sem fio, bivolt automático (100-240V) e recarga de 1,5 hora para até 60 minutos de uso."
   - "Secador com motor AC profissional de 2400W (127V) ou 2500W (220V), tecnologia de íons e peso leve de 580 g."
   - "Potência real de 2000W com motor AC profissional acelera a secagem e facilita escovas modeladas."
-  - "Combina vibração com função de aquecimento para auxiliar no relaxamento muscular das panturrilhas."
 resumoContras:
+  - "Embora o título liste '127V-220V', a descrição técnica detalha '127V~60Hz' — exige confirmar a voltagem certa no carrinho (não é bivolt automático)."
   - "Amostra de popularidade ainda baixa no anúncio (52 curtidas) em comparação a outros modelos Kemei já consagrados."
   - "Produto não é bivolt: é obrigatório escolher entre 110V/127V ou 220V no momento da compra."
-  - "Não é bivolt: exige escolher corretamente entre 110V ou 220V antes da compra."
 tags:
   - "beleza & cuidados"
   - "melhores"
@@ -205,4 +206,4 @@ pinterestTitulo: "Top 10 Melhores de Beleza & Cuidados — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Beleza & Cuidados na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #belezacuidados #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Beleza & Cuidados selecionados entre 10 produtos publicados.
+Top 10 de Beleza & Cuidados selecionados entre 11 produtos publicados.

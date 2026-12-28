@@ -3,7 +3,7 @@ title: "Melhores Automotivo — Shopee e Mercado Livre"
 description: "Top 10 achados de Automotivo, atualizados automaticamente."
 categoria: "automotivo"
 atualizadoEm: "2026-12-28"
-totalProdutos: 11
+totalProdutos: 12
 produtosSlugs:
   - "camera-veicular-ddpai-mini-2x-1440p"
   - "camera-veicular-ddpai-z50-dual-gps"
@@ -12,9 +12,9 @@ produtosSlugs:
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "camera-veicular-ddpai-n1-dual-1296p"
   - "multimidia-essgoo-10-carplay-android-auto"
+  - "intercomunicador-capacete-moto-s1-camera-ip67"
   - "camera-veicular-ddpai-n3-pro-gps"
   - "capacete-pro-tork-stealth-hawk"
-  - "capacete-moto-pro-tork-stealth-solid-viseira-fume"
 catalogoSlugs:
   - "camera-veicular-3-canais-70mai-t800e-1"
   - "camera-veicular-ddpai-mini-2x-1440p"
@@ -25,6 +25,7 @@ catalogoSlugs:
   - "capacete-moto-pro-tork-stealth-solid-viseira-fume"
   - "capacete-pro-tork-stealth-hawk"
   - "compressor-ar-portatil-digital-sem-fio-150psi"
+  - "intercomunicador-capacete-moto-s1-camera-ip67"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "multimidia-essgoo-10-carplay-android-auto"
 itens:
@@ -138,6 +139,22 @@ itens:
     loja: "shopee"
     avaliacao: 4.9
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.753427758.29253133494&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Intercomunicador Capacete Moto S1 com Câmera"
+    produtoSlug: "intercomunicador-capacete-moto-s1-camera-ip67"
+    resumo: "Análise editorial do Intercomunicador de Capacete Moto S1 com câmera giratória 360°, Bluetooth 5.3, alcance de 500 m, IP67 e cartão de 8GB incluso."
+    pros:
+      - "Dois em um prático: intercomunicador Bluetooth 5.3 para até 16 pilotos (500 m) + câmera integrada com lente rotativa 360°."
+      - "Cancelamento de ruído ENC, certificação IP67 contra chuva/poeira e botões grandes próprios para uso com luvas."
+      - "Kit completo pronto para instalar: acompanha cartão TF de 8GB, microfones flexível e rígido, alto-falantes com velcro e cabo Type-C."
+    contras:
+      - "Divergência na resolução: o título cita 1080P, enquanto a descrição informa gravação em 2K."
+      - "IP67 protege apenas contra chuva e respingos — o próprio anúncio alerta para NÃO submergir na água."
+    reviewSlug: "intercomunicador-capacete-moto-s1-camera-ip67"
+    imagem: "@/assets/produtos/intercomunicador-capacete-moto-s1-camera-ip67.jpg"
+    loja: "shopee"
+    avaliacao: 4.8
+    linkMl: "https://meli.la/1sAZYB7"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1162585947.58272977345&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
   - titulo: "Câmera Veicular DDPAI N3 Pro GPS — Dupla 3K + 1080P, Wi-Fi 5.8GHz e Visão Noturna"
     produtoSlug: "camera-veicular-ddpai-n3-pro-gps"
     resumo: "A Câmera Veicular DDPAI N3 Pro GPS vale a pena para quem pega estrada ou dirige diariamente e quer resolução 3K frontal + 1080P traseira, GPS integrado, Wi-Fi 5.8GHz rápido e supercapacitor."
@@ -170,22 +187,6 @@ itens:
     avaliacao: 4.8
     linkMl: "https://meli.la/1PRDihr"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.436682589.18297368342&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
-  - titulo: "Capacete de Moto Pro Tork Stealth Solid Brilhante Viseira Fumê"
-    produtoSlug: "capacete-moto-pro-tork-stealth-solid-viseira-fume"
-    resumo: "O Capacete Fechado Pro Tork Stealth Solid com viseira fumê vale a pena para quem busca um modelo urbano de visual esportivo, casco em ABS, forro lavável e certificações Inmetro e DOT."
-    pros:
-      - "Casco injetado em ABS de alto impacto com certificações Inmetro e DOT e estabilizador aerodinâmico traseiro."
-      - "Forração antialérgica, removível e lavável, facilitando a higienização no uso diário."
-      - "Sistema de ventilação frontal com saídas de ar traseiras e cinta jugular com fecho micrométrico prático."
-    contras:
-      - "Viseira fumê não é permitida/indicada para pilotagem noturna — quem roda à noite precisará de viseira cristal reserva."
-      - "Por ser um modelo de entrada/intermediário em ABS, não traz viseira solar interna retrátil nem preparação detalhada para intercomunicador."
-    reviewSlug: "capacete-moto-pro-tork-stealth-solid-viseira-fume"
-    imagem: "@/assets/produtos/capacete-moto-pro-tork-stealth-solid-viseira-fume.jpg"
-    loja: "shopee"
-    avaliacao: 4.7
-    linkMl: "https://meli.la/2WEWM4z"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.436682589.19133256048&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 resumoPros:
   - "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
   - "Frontal 4K (3840x2160) com sensor Sony IMX415, 7 lentes ópticas (F1.75, 140°) e traseira 1080P rotativa 360°."
@@ -205,4 +206,4 @@ pinterestTitulo: "Top 10 Melhores de Automotivo — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Automotivo na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #automotivo #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Automotivo selecionados entre 11 produtos publicados.
+Top 10 de Automotivo selecionados entre 12 produtos publicados.
