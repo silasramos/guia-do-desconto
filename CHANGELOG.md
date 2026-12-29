@@ -85,3 +85,4 @@
 - 2026-12-28: Publicação dos 28 novos produtos inéditos e 28 reviews completos do lote `2026-12-28_11-54-28` (23 com link ML + Shopee, 5 apenas Shopee; pulados #23 USB Killer V3 por segurança e #26 W11 Pro Mini 41mm por duplicidade próxima).
 - 2026-12-28: Automação pós-lote — 10 guia(s) atualizado(s), 45 novo(s) comparativo(s) e sitemap validado.
 - 2026-12-29: Automação pós-lote — 10 guia(s) atualizado(s), 50 novo(s) comparativo(s) e sitemap validado.
+- 2026-12-29: Adiciona lembrete rápido no topo dos arquivos pinterest_pins.txt (gerador e limpador).

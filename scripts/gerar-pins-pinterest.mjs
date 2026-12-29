@@ -938,6 +938,11 @@ async function main() {
     `Pasta das imagens prontas (1000 x 1500 px): ${semImagens ? '(desativado)' : imagesDirFinal}`,
     '====================================================================',
     '',
+    'LEMBRETE RÁPIDO (PARA NÃO ESQUECER):',
+    '1. Postou um Pin no Pinterest? Apague logo a imagem .png dele dentro de imagens_pins\\.',
+    '2. Depois, dê dois cliques em limpar_ja_postados.bat para tirar o texto daqui.',
+    '   (Isso não apaga nada do site nem do historico_pins.txt.)',
+    '',
     'RESUMO POR PASTA:',
     ...Object.entries(contagemPorPasta)
       .sort((a, b) => b[1] - a[1])
