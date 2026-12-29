@@ -2,19 +2,19 @@
 title: "Melhores Eletrônicos — Shopee e Mercado Livre"
 description: "Top 10 achados de Eletrônicos, atualizados automaticamente."
 categoria: "eletronicos"
-atualizadoEm: "2026-12-28"
-totalProdutos: 26
+atualizadoEm: "2026-12-29"
+totalProdutos: 28
 produtosSlugs:
   - "caixa-som-sabala-dr-300-200w-bt54"
+  - "smartwatch-xiaomi-smart-band-10-amoled-5atm"
   - "smartwatch-microwear-ultra-5-49mm-series-11"
   - "smartwatch-huawei-watch-fit-5-amoled"
   - "projetor-vevshao-a24-zero-1700-ansi"
+  - "power-bank-hrebos-50000mah-65w-display-digital"
   - "smartwatch-microwear-s11-46mm"
   - "power-bank-basike-20000mah-65w"
   - "smartwatch-microwear-w11-pro-mini-42mm"
   - "smartwatch-bettdow-fb027-amoled-bluetooth"
-  - "smart-tv-toshiba-qled-4k-55-55m450ss"
-  - "smart-tv-philco-32-p32crb-roku"
 catalogoSlugs:
   - "caixa-som-amplificadora-mondial-cm-550-l"
   - "caixa-som-basike-80w-rad337"
@@ -27,6 +27,7 @@ catalogoSlugs:
   - "mini-projetor-portatil-durawell-n2-1080p"
   - "power-bank-basike-20000mah-65w"
   - "power-bank-hmaston-yd25-10000mah-inducao"
+  - "power-bank-hrebos-50000mah-65w-display-digital"
   - "power-bank-i2go-plus-10000mah-4-em-1"
   - "projetor-vevshao-a24-zero-1700-ansi"
   - "smart-tv-aoc-43-roku-43s5155-78g"
@@ -42,6 +43,7 @@ catalogoSlugs:
   - "smartwatch-microwear-w11-mini-41mm"
   - "smartwatch-microwear-w11-pro-mini-42mm"
   - "smartwatch-wl66-46mm-feminino-ip68"
+  - "smartwatch-xiaomi-smart-band-10-amoled-5atm"
 itens:
   - titulo: "Caixa de Som Sabala DR-300 200W RMS"
     produtoSlug: "caixa-som-sabala-dr-300-200w-bt54"
@@ -59,6 +61,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2fBBxD7"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1397110846.58211057742&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Xiaomi Smart Band 10"
+    produtoSlug: "smartwatch-xiaomi-smart-band-10-amoled-5atm"
+    resumo: "Análise editorial da pulseira inteligente Xiaomi Smart Band 10 (Global) com tela AMOLED de 1,72 polegadas e 1500 nits, sensores de saúde, 5ATM e Bluetooth 5.4."
+    pros:
+      - "Tela AMOLED de 1,72 polegadas com brilho automático de até 1.500 nits para leitura nítida sob sol forte."
+      - "Resistência à água 5ATM (até 50 m), adequada para natação em piscina e uso cotidiano."
+      - "Pacote completo de sensores: frequência cardíaca, SpO2, acelerômetro, giroscópio, bússola eletrônica e luz ambiente."
+    contras:
+      - "Não tem foco em chamadas telefônicas diretas no pulso como smartwatches maiores com alto-falante."
+      - "Não possui GPS integrado mencionado na ficha do anúncio (exige celular por perto para rotas precisas)."
+    reviewSlug: "smartwatch-xiaomi-smart-band-10-amoled-5atm"
+    imagem: "@/assets/produtos/smartwatch-xiaomi-smart-band-10-amoled-5atm.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1zX2395"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1669531950.23594664240&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
   - titulo: "Smartwatch Microwear Ultra 5 49mm Series 11"
     produtoSlug: "smartwatch-microwear-ultra-5-49mm-series-11"
     resumo: "Análise editorial do Smartwatch Microwear Ultra 5 49mm com 2 pulseiras, capa, película aplicada, carregamento por indução e alertas importantes antes de comprar."
@@ -107,6 +125,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1yirwyT"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1262273730.40230561970&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Power Bank Hrebos 50.000 mAh 65W"
+    produtoSlug: "power-bank-hrebos-50000mah-65w-display-digital"
+    resumo: "Análise editorial do Power Bank Hrebos 50.000 mAh com carga rápida de 65W, 3 saídas simultâneas, display digital LED e certificação ANATEL."
+    pros:
+      - "Capacidade muito elevada de 50.000 mAh com entrega rápida de até 65W, capaz de atender celulares, tablets e notebooks compatíveis."
+      - "Três portas de saída (2x USB-A e 1x USB-C) para carregar até 3 dispositivos ao mesmo tempo."
+      - "Display digital LED que mostra a carga restante em tempo real e alça integrada para transporte."
+    contras:
+      - "Corpo robusto de 890 g — pesado demais para levar no bolso diariamente; funciona melhor em mochila ou mala."
+      - "Anúncio não detalha os perfis exatos de tensão/corrente por porta (PDOs) nem se acompanha cabo 65W."
+    reviewSlug: "power-bank-hrebos-50000mah-65w-display-digital"
+    imagem: "@/assets/produtos/power-bank-hrebos-50000mah-65w-display-digital.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1SoPAD7"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1761876142.52809292357&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
   - titulo: "Smartwatch Microwear S11 46mm Series 11"
     produtoSlug: "smartwatch-microwear-s11-46mm"
     resumo: "O Smartwatch Microwear S11 46mm vale a pena para quem quer um relógio moderno e acessível com chamadas Bluetooth no pulso, modos esportivos e visual personalizável."
@@ -171,47 +205,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1GnDnMz"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1783784331.58265606803&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
-  - titulo: "Smart TV Toshiba QLED 4K 55\" Antirreflexo 55M450SS"
-    produtoSlug: "smart-tv-toshiba-qled-4k-55-55m450ss"
-    resumo: "A Smart TV Toshiba QLED 4K de 55 polegadas 55M450SS vale a pena para salas claras e uso versátil de filmes e consoles, oferecendo tela antirreflexo, HDR10+, Dolby Atmos, 3 HDMI 2.0 e sistema VIDAA rápido."
-    pros:
-      - "Painel QLED 4K (3840×2160) IPS de 55\" com camada antirreflexo, ótimo ângulo de visão (178°) e suporte a HDR10+ e HLG."
-      - "Recursos extras de imagem e jogos: processador ZR com IA, Filmmaker Mode, ALLM e VRR (48-60 Hz) nas 3 portas HDMI 2.0."
-      - "Conectividade completa: HDMI-eARC, 2 USB 2.0, Wi-Fi dual band (2.4/5 GHz), Bluetooth 5.3 e bivolt automático."
-    contras:
-      - "Taxa de atualização nativa de 60 Hz — atende jogos casuais com ALLM/VRR, mas não entrega 120 Hz para consoles competitivos."
-      - "Áudio integrado de 2× 8W (16W totais): embora traga Dolby Atmos por software, uma soundbar faz diferença em salas amplas."
-    reviewSlug: "smart-tv-toshiba-qled-4k-55-55m450ss"
-    imagem: "@/assets/produtos/smart-tv-toshiba-qled-4k-55-55m450ss.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/22AfhDy"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1388709282.58272239376&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
-  - titulo: "Smart TV Philco 32\" P32CRB Roku TV Dolby Audio HDR10"
-    produtoSlug: "smart-tv-philco-32-p32crb-roku"
-    resumo: "A Smart TV Philco 32\" P32CRB vale a pena para quartos, cozinhas ou salas pequenas que buscam uma tela compacta, bivolt e com sistema Roku TV fácil de usar no dia a dia."
-    pros:
-      - "Sistema Roku TV simples e fluido para acessar Netflix, YouTube, Disney+ e Prime Video."
-      - "Áudio de 20W RMS com Dolby Audio e imagem com suporte a HDR10 em corpo Slim de 32 polegadas."
-      - "Conectividade completa com Wi-Fi, HDMI, USB, entrada AV, rede RJ45 e antena."
-    contras:
-      - "Resolução HD (1366 x 768 pixels) atende bem em 32\", mas não entrega nitidez Full HD."
-      - "Tamanho compacto de 32 polegadas fica pequeno se instalado a grandes distâncias em salas amplas."
-    reviewSlug: "smart-tv-philco-32-p32crb-roku"
-    imagem: "@/assets/produtos/smart-tv-philco-32-p32crb-roku.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/1TowW1y"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.359168917.47709943869&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 resumoPros:
   - "Sistema de som de 3 vias com 200W RMS (subwoofer 100W, 2 midranges 30W e 2 tweeters 20W) e 3 amplificadores independentes."
+  - "Tela AMOLED de 1,72 polegadas com brilho automático de até 1.500 nits para leitura nítida sob sol forte."
   - "Kit generoso na caixa: 2 pulseiras, capa de proteção exclusiva, película já aplicada de fábrica e carregador por indução."
   - "Tela AMOLED brilhante e nítida para leitura confortável mesmo ao ar livre."
-  - "Brilho real de 1700 ANSI lúmens e resolução Full HD 1080p com contraste de 20.000:1."
 resumoContras:
   - "Peso elevado (6,5 kg na embalagem) e porte grande (50 × 15 × 30 cm) reduzem a portabilidade leve."
+  - "Não tem foco em chamadas telefônicas diretas no pulso como smartwatches maiores com alto-falante."
   - "O GPS informado é integrado no App (usa o sinal do celular), não sendo GPS autônomo embutido no relógio."
-  - "Preço fica bem acima dos smartwatches simples de entrada."
 tags:
   - "eletrônicos"
   - "melhores"
@@ -222,4 +224,4 @@ pinterestTitulo: "Top 10 Melhores de Eletrônicos — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Eletrônicos na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #eletronicos #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Eletrônicos selecionados entre 26 produtos publicados.
+Top 10 de Eletrônicos selecionados entre 28 produtos publicados.

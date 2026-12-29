@@ -2,8 +2,8 @@
 title: "Melhores Casa & Cozinha — Shopee e Mercado Livre"
 description: "Top 10 achados de Casa & Cozinha, atualizados automaticamente."
 categoria: "casa-cozinha"
-atualizadoEm: "2026-12-28"
-totalProdutos: 34
+atualizadoEm: "2026-12-29"
+totalProdutos: 37
 produtosSlugs:
   - "geladeira-panasonic-nr-bb65gv7b-467l-inverter"
   - "forno-embutir-electrolux-gas-80l-oe8gh"
@@ -23,10 +23,12 @@ catalogoSlugs:
   - "air-fryer-mondial-family-afn40fb-4l"
   - "air-fryer-oven-gaabor"
   - "air-fryer-oven-mondial-afo-12l-bi"
+  - "armario-escorredor-bancada-3-andares-aco-carbono"
   - "balcao-cooktop-80-2-portas-nicioli-carvalho"
   - "cafeteira-eletrica-black-decker-cm15-jarra-inox"
   - "cafeteira-eletrica-cadence-single-up"
   - "cafeteira-oster-ocaf300"
+  - "cobertor-resfriamento-colcha-dupla-face-verao"
   - "conjunto-16-potes-hermeticos-croix"
   - "cuba-gourmet-inox-50x40-torneira-monocomando"
   - "fogao-cooktop-4-bocas-itatiaia-essencial"
@@ -45,6 +47,7 @@ catalogoSlugs:
   - "liquidificador-electrolux-1000w-2-7l-ebl1000"
   - "liquidificador-mondial-easy-power-550w-l550"
   - "maquina-lavar-philco-14kg-plr14a"
+  - "motoventilador-refrigerador-electrolux-df56-if55"
   - "panela-eletrica-arroz-britania-pa5-prime"
   - "panela-eletrica-arroz-itatiaia-pamid2001"
   - "pastilha-lava-loucas-jimo-multicamadas-25-un"
@@ -230,4 +233,4 @@ pinterestTitulo: "Top 10 Melhores de Casa & Cozinha — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Casa & Cozinha na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #casacozinha #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Casa & Cozinha selecionados entre 34 produtos publicados.
+Top 10 de Casa & Cozinha selecionados entre 37 produtos publicados.

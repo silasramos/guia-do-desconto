@@ -2,8 +2,8 @@
 title: "Melhores Ferramentas — Shopee e Mercado Livre"
 description: "Top 10 achados de Ferramentas, atualizados automaticamente."
 categoria: "ferramentas"
-atualizadoEm: "2026-12-28"
-totalProdutos: 20
+atualizadoEm: "2026-12-29"
+totalProdutos: 21
 produtosSlugs:
   - "jogo-ferramentas-worker-110-pecas"
   - "furadeira-parafusadeira-oz-12v-pb3000k"
@@ -14,7 +14,7 @@ produtosSlugs:
   - "parafusadeira-furadeira-deko-20v-40nm"
   - "parafusadeira-furadeira-falasca-21v-pf21b2"
   - "martelete-rotativo-ecosen-800w-26mm"
-  - "kit-cinta-catraca-amarracao-ssk-9m-1500kg"
+  - "kit-marchas-drx-24v-bicicleta-rapid-fire"
 catalogoSlugs:
   - "alicate-corte-catraca-cabos-240mm"
   - "chave-impacto-ecosen-brushless-21v"
@@ -30,6 +30,7 @@ catalogoSlugs:
   - "kit-chave-catraca-deffer-soquetes"
   - "kit-cinta-catraca-amarracao-ssk-9m-1500kg"
   - "kit-ferramentas-ampcom-13-pecas-titanium"
+  - "kit-marchas-drx-24v-bicicleta-rapid-fire"
   - "martelete-rotativo-ecosen-800w-26mm"
   - "parafusadeira-furadeira-deko-20v-40nm"
   - "parafusadeira-furadeira-ecosen-21v-2-baterias"
@@ -179,22 +180,22 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1tYX8KQ"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1125005184.23293495255&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
-  - titulo: "Kit Cinta e Catraca SSK 1,5 Ton 9 m"
-    produtoSlug: "kit-cinta-catraca-amarracao-ssk-9m-1500kg"
-    resumo: "Análise editorial da Cinta e Catraca de Amarração SSK de 9 metros e 50 mm integralmente em poliéster, gancho J e capacidade declarada de até 1.500 kg para frete e carretinha."
+  - titulo: "Kit Marchas DRX 24v Rapid Fire"
+    produtoSlug: "kit-marchas-drx-24v-bicicleta-rapid-fire"
+    resumo: "Análise editorial do Kit de Marchas DRX 24 velocidades para bikes aro 26 e 29, com componentes Sunrun, PACO e GTA, e checklist obrigatório de compatibilidade."
     pros:
-      - "Comprimento generoso de 9 metros e largura de 50 mm, adequado para cargas volumosas em caminhonetes e carretinhas."
-      - "Fita fabricada integralmente em poliéster reforçado com capacidade declarada de até 1.500 kg."
-      - "Gancho tipo J prático para engate rápido em pontos de ancoragem veiculares."
+      - "Conjunto completo de 24 velocidades indexadas para atualizar ou repor a transmissão de bicicletas aro 26 e 29."
+      - "Alavancas passador Rapid Fire com maçaneta de freio integrada em alumínio para trocas a cada toque."
+      - "Combina marcas conhecidas no segmento de entrada/reposição (Sunrun, PACO e GTA)."
     contras:
-      - "O anúncio não especifica se a capacidade de 1.500 kg se refere à carga de trabalho linear, amarração ou ruptura mínima."
-      - "Não informa norma técnica certificada (como ABNT NBR 15883-2) nem se o kit contém uma ou mais cintas."
-    reviewSlug: "kit-cinta-catraca-amarracao-ssk-9m-1500kg"
-    imagem: "@/assets/produtos/kit-cinta-catraca-amarracao-ssk-9m-1500kg.jpg"
+      - "Não serve em qualquer quadro: exige cabo do câmbio dianteiro passando por cima e câmbio traseiro fixado direto na gancheira do quadro."
+      - "Anúncio não especifica se acompanha cabos/conduítes de troca, movimento central ou ferramentas de instalação."
+    reviewSlug: "kit-marchas-drx-24v-bicicleta-rapid-fire"
+    imagem: "@/assets/produtos/kit-marchas-drx-24v-bicicleta-rapid-fire.jpg"
     loja: "shopee"
     avaliacao: 4.9
-    linkMl: "https://meli.la/1PUrSxC"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.520623260.22499146366&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
+    linkMl: "https://meli.la/2tj6ye6"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.327269306.10460901407&affiliate_id=18374860190&sub_id=guiadodesconto-ferramentas"
 resumoPros:
   - "110 peças fabricadas em aço cromo-vanádio (CRV) com tratamento anticorrosão."
   - "Funcionamento a bateria de íon de lítio 12V elimina a necessidade de extensões e tomadas próximas."
@@ -214,4 +215,4 @@ pinterestTitulo: "Top 10 Melhores de Ferramentas — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Ferramentas na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #ferramentas #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Ferramentas selecionados entre 20 produtos publicados.
+Top 10 de Ferramentas selecionados entre 21 produtos publicados.

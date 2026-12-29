@@ -2,8 +2,8 @@
 title: "Melhores Automotivo — Shopee e Mercado Livre"
 description: "Top 10 achados de Automotivo, atualizados automaticamente."
 categoria: "automotivo"
-atualizadoEm: "2026-12-28"
-totalProdutos: 15
+atualizadoEm: "2026-12-29"
+totalProdutos: 19
 produtosSlugs:
   - "camera-veicular-ddpai-mini-2x-1440p"
   - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
@@ -14,7 +14,7 @@ produtosSlugs:
   - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "camera-veicular-ddpai-n1-dual-1296p"
-  - "multimidia-essgoo-10-carplay-android-auto"
+  - "capacete-norisk-ff302-soul-ii-grand-prix-italy"
 catalogoSlugs:
   - "camera-veicular-3-canais-70mai-t800e-1"
   - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
@@ -22,15 +22,19 @@ catalogoSlugs:
   - "camera-veicular-ddpai-n1-dual-1296p"
   - "camera-veicular-ddpai-n3-pro-gps"
   - "camera-veicular-ddpai-z50-dual-gps"
+  - "capacete-aberto-ebf-spark-jet-sting-preto-azul"
   - "capacete-articulado-ebf-xtroy-viseira-solar"
   - "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
+  - "capacete-fw3-gtx-star-preto-prata-grafite"
   - "capacete-moto-pro-tork-new-liberty-4-viseira-fume"
   - "capacete-moto-pro-tork-stealth-solid-viseira-fume"
+  - "capacete-norisk-ff302-soul-ii-grand-prix-italy"
   - "capacete-pro-tork-stealth-hawk"
   - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "intercomunicador-capacete-moto-s1-camera-ip67"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "multimidia-essgoo-10-carplay-android-auto"
+  - "multimidia-mp5-7-fiat-argo-2018-2024-moldura"
 itens:
   - titulo: "Câmera Veicular DDPAI Mini 2X 1440P 2K QHD"
     produtoSlug: "camera-veicular-ddpai-mini-2x-1440p"
@@ -175,21 +179,22 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1ojioLu"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1331140261.26789145021&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
-  - titulo: "Multimídia ESSGOO 10\" Sem Fio CarPlay e Android Auto"
-    produtoSlug: "multimidia-essgoo-10-carplay-android-auto"
-    resumo: "A Tela Multimídia ESSGOO 10\" vale a pena para motoristas que querem Apple CarPlay e Android Auto sem fio, tela grande IPS e câmera dupla no carro sem desmontar o painel original."
+  - titulo: "Capacete Norisk FF302 Soul II Grand Prix Italy"
+    produtoSlug: "capacete-norisk-ff302-soul-ii-grand-prix-italy"
+    resumo: "Análise editorial do capacete fechado Norisk FF302 Soul II Grand Prix Italy com casco em ABS, viseira antirrisco 2 mm, viseira solar interna e certificação Inmetro."
     pros:
-      - "Tela IPS 2.5D sensível ao toque de 10,26 polegadas facilita visualizar mapas, músicas e chamadas."
-      - "Apple CarPlay e Android Auto sem fio, Mirrorlink, Wi-Fi integrado e comando de voz."
-      - "Sistema de câmera dupla (frontal 2.5K + traseira 1080P inclusa) com gravação em loop."
+      - "Capacete integral (fechado) certificado pelo Inmetro, adequado tanto para trânsito urbano quanto para estrada."
+      - "Viseira externa de 2 mm com tratamento antirrisco e proteção UV, além de viseira solar interna retrátil lateral."
+      - "Forração interna hipoalergênica, removível e lavável, com fecho micrométrico prático."
     contras:
-      - "Instalação sobre o painel ou para-brisa exige posicionar bem para não atrapalhar o campo de visão."
-      - "Alto-falante interno de 4W é básico: para som forte, requer enviar áudio via AUX, FM ou Bluetooth ao carro."
-    reviewSlug: "multimidia-essgoo-10-carplay-android-auto"
-    imagem: "@/assets/produtos/multimidia-essgoo-10-carplay-android-auto.jpg"
+      - "Não há informação sobre inclusão de película Pinlock (antiembaçante) ou peso exato do casco na ficha."
+      - "A escolha errada de tamanho prejudica conforto e segurança — exige medir a circunferência da cabeça."
+    reviewSlug: "capacete-norisk-ff302-soul-ii-grand-prix-italy"
+    imagem: "@/assets/produtos/capacete-norisk-ff302-soul-ii-grand-prix-italy.jpg"
     loja: "shopee"
     avaliacao: 4.9
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.753427758.29253133494&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+    linkMl: "https://meli.la/246qEMc"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1578651585.23395376029&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 resumoPros:
   - "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
   - "Sensor frontal Sony Starvis 2 IMX678 em 4K (3840x2160) com abertura F1.7, HDR e ângulo amplo de 146 graus."
@@ -209,4 +214,4 @@ pinterestTitulo: "Top 10 Melhores de Automotivo — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Automotivo na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #automotivo #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Automotivo selecionados entre 15 produtos publicados.
+Top 10 de Automotivo selecionados entre 19 produtos publicados.

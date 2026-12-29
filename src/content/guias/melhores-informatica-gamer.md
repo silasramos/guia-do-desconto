@@ -2,31 +2,35 @@
 title: "Melhores Informática & Gamer — Shopee e Mercado Livre"
 description: "Top 10 achados de Informática & Gamer, atualizados automaticamente."
 categoria: "informatica-gamer"
-atualizadoEm: "2026-12-28"
-totalProdutos: 13
+atualizadoEm: "2026-12-29"
+totalProdutos: 17
 produtosSlugs:
   - "teclado-mecanico-tgt-sherman-compacto-v2"
   - "pc-gamer-i7-gt730-16gb-monitor-21-5"
+  - "monitor-gamer-pichau-athen-v3m-27-ips-200hz"
+  - "roteador-wifi-portatil-4g-lte-300mbps-4000mah"
   - "monitor-gamer-arzopa-m1rc-180hz"
   - "suporte-articulado-monitor-zinnia-rust-100"
   - "notebook-vaio-fe16-ryzen-7-16gb-512gb-linux"
   - "monitor-vst-22-full-hd-75hz-hdmi-vga"
   - "monitor-gamer-curvo-27-concordia-cz270f-100hz"
   - "mesa-escrivaninha-duna-108cm-gaveta-nichos"
-  - "kit-teclado-mouse-sem-fio-inova-kv800"
-  - "cadeira-gamer-tgt-heron-tc2"
 catalogoSlugs:
+  - "cadeira-gamer-ergonomica-reclinavel-apoio-pes"
   - "cadeira-gamer-orion-evolux"
   - "cadeira-gamer-tgt-heron-tc2"
+  - "hub-usb-c-allc-3-0-p2-p3-pd-dac"
   - "kit-teclado-mouse-sem-fio-inova-kv800"
   - "luz-monitor-desktop-rgb-coibeu"
   - "mesa-escrivaninha-duna-108cm-gaveta-nichos"
   - "monitor-gamer-arzopa-m1rc-180hz"
   - "monitor-gamer-curvo-27-concordia-cz270f-100hz"
+  - "monitor-gamer-pichau-athen-v3m-27-ips-200hz"
   - "monitor-selfie-sem-fio-bettdow"
   - "monitor-vst-22-full-hd-75hz-hdmi-vga"
   - "notebook-vaio-fe16-ryzen-7-16gb-512gb-linux"
   - "pc-gamer-i7-gt730-16gb-monitor-21-5"
+  - "roteador-wifi-portatil-4g-lte-300mbps-4000mah"
   - "suporte-articulado-monitor-zinnia-rust-100"
   - "teclado-mecanico-tgt-sherman-compacto-v2"
 itens:
@@ -62,6 +66,37 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2ByCAaW"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1935457207.58219933725&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
+  - titulo: "Monitor Gamer Pichau Athen V3M 27\" IPS 200 Hz"
+    produtoSlug: "monitor-gamer-pichau-athen-v3m-27-ips-200hz"
+    resumo: "Análise editorial do Monitor Gamer Pichau Athen V3M de 27 polegadas IPS Full HD, 1 ms, 200 Hz (OC), 100% sRGB, FreeSync, HDR e suporte VESA."
+    pros:
+      - "Painel IPS de 27 polegadas com ótima fidelidade de cores anunciada (100% sRGB, 75% DCI-P3) e ângulo de visão 178°/178°."
+      - "Fluidez elevada com 1 ms e até 200 Hz em overclock (OC), além de FreeSync, Game Mode e HDR."
+      - "Boas conexões para PC e console (2x HDMI, 1x DisplayPort e saída P2), mais padrão VESA 100 x 100 mm."
+    contras:
+      - "Resolução Full HD (1920 x 1080) em tela de 27 polegadas entrega densidade de pixels menor do que monitores QHD — visível de muito perto em textos."
+      - "A taxa de 200 Hz opera em modo overclock (OC) e normalmente exige DisplayPort ou HDMI compatível."
+    reviewSlug: "monitor-gamer-pichau-athen-v3m-27-ips-200hz"
+    imagem: "@/assets/produtos/monitor-gamer-pichau-athen-v3m-27-ips-200hz.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2B8xvZF"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.627750190.58272335861&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
+  - titulo: "Roteador Wi-Fi Portátil 4G LTE 300 Mbps"
+    produtoSlug: "roteador-wifi-portatil-4g-lte-300mbps-4000mah"
+    resumo: "Análise editorial do roteador Wi-Fi portátil 4G LTE (MiFi) de até 300 Mbps com bateria de 4.000 mAh e conexão simultânea para até 8 dispositivos."
+    pros:
+      - "Formato compacto de bolso com bateria integrada de 4.000 mAh, ideal para viagens, carro, camping e trabalho externo."
+      - "Permite compartilhar a conexão com até 8 dispositivos simultaneamente sem depender da bateria do celular."
+      - "Velocidade anunciada de até 300 Mbps para navegação, reuniões, streaming e uso remoto."
+    contras:
+      - "Título cita '4G/5G', mas a descrição técnica detalha operação em rede 4G LTE — não espere desempenho 5G real."
+      - "Anúncio não informa quais bandas 4G do Brasil (ex.: B3, B7, B28) são suportadas pelo modem nem marca/modelo exato."
+    reviewSlug: "roteador-wifi-portatil-4g-lte-300mbps-4000mah"
+    imagem: "@/assets/produtos/roteador-wifi-portatil-4g-lte-300mbps-4000mah.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.955905090.52069024914&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "Monitor Gamer Arzopa M1RC 180Hz 1440p sRGB USB-C HDMI DisplayPort"
     produtoSlug: "monitor-gamer-arzopa-m1rc-180hz"
     resumo: "O Monitor Gamer Arzopa M1RC 27\" vale a pena para jogadores e criadores que buscam painel Fast-IPS QHD (2560x1440p), 180Hz, brilho de 350 cd/m² e entrada USB-C com ótimo custo-benefício."
@@ -157,47 +192,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1bDNXPb"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1788730108.23899669704&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
-  - titulo: "Kit Teclado e Mouse Sem Fio Inova KV-800 ABNT2"
-    produtoSlug: "kit-teclado-mouse-sem-fio-inova-kv800"
-    resumo: "O Kit Teclado e Mouse Sem Fio Inova KV-800 vale a pena para home office, estudos e uso em notebook ou PC gastando pouco, oferecendo teclado completo ABNT2 silencioso e mouse ergonômico sem fios."
-    pros:
-      - "Teclado completo no padrão brasileiro ABNT2 (107 teclas + 13 atalhos + bloco numérico)."
-      - "Conexão sem fio 2.4G plug and play com alcance de até 12 metros para Windows e Mac OS."
-      - "Digitação silenciosa, caracteres gravados a laser e proteção contra pequenos respingos."
-    contras:
-      - "Funciona a pilhas (não inclusas na embalagem), sem bateria interna recarregável."
-      - "Voltado a produtividade e escritório, não a jogos competitivos."
-    reviewSlug: "kit-teclado-mouse-sem-fio-inova-kv800"
-    imagem: "@/assets/produtos/kit-teclado-mouse-sem-fio-inova-kv800.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/1gLmb7g"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1573953914.58255860212&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
-  - titulo: "Cadeira Gamer TGT Heron TC2 Reclinável — Fácil Limpeza, Preta"
-    produtoSlug: "cadeira-gamer-tgt-heron-tc2"
-    resumo: "A Cadeira Gamer TGT Heron TC2 vale a pena para quem busca uma cadeira preta discreta, reclinável até 135° e com espuma firme (40 kg/m³ no assento), suportando até 120 kg."
-    pros:
-      - "Assento moldado com espuma de alta densidade (40 kg/m³) que preserva melhor o formato."
-      - "Reclinação de 90° a 135° com modo balanço, braços reclináveis e pistão a gás Classe 4."
-      - "Base metálica de 320 mm suportando até 120 kg (usuários até 190 cm) em visual preto sóbrio."
-    contras:
-      - "Revestimento em couro PVC facilita a limpeza, mas esquenta mais em locais sem ar-condicionado."
-      - "Largura útil interna do assento é de 37 cm por conta das abas esportivas laterais."
-    reviewSlug: "cadeira-gamer-tgt-heron-tc2"
-    imagem: "@/assets/produtos/cadeira-gamer-tgt-heron-tc2.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/1SBKGvo"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.627750190.22393661739&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 resumoPros:
   - "Layout brasileiro ABNT2 completo com tecla Ç, facilitando digitação em português."
   - "Setup completo pronto para ligar: CPU com gabinete aquário RGB, monitor Full HD (HDMI/VGA), cabo HDMI, teclado, mouse e Wi-Fi USB."
-  - "Painel Fast-IPS de 27 polegadas com resolução QHD (2560x1440p) e 1ms (OD GTG) entrega alta nitidez."
-  - "Pistão a gás em estrutura de aço e alumínio com suporte a monitores de 17\" a 32\" e até 10 kg."
+  - "Painel IPS de 27 polegadas com ótima fidelidade de cores anunciada (100% sRGB, 75% DCI-P3) e ângulo de visão 178°/178°."
+  - "Formato compacto de bolso com bateria integrada de 4.000 mAh, ideal para viagens, carro, camping e trabalho externo."
 resumoContras:
   - "Switch Azul é naturalmente barulhento (clique audível), o que pode incomodar em ambientes silenciosos."
   - "Plataforma Intel Core i7 de 3ª geração e memória DDR3 são gerações antigas, limitando jogos pesados modernos e upgrades futuros."
-  - "A entrada HDMI limita a taxa de atualização a 144Hz (os 180Hz exigem DisplayPort ou USB-C)."
+  - "Resolução Full HD (1920 x 1080) em tela de 27 polegadas entrega densidade de pixels menor do que monitores QHD — visível de muito perto em textos."
 tags:
   - "informática & gamer"
   - "melhores"
@@ -208,4 +211,4 @@ pinterestTitulo: "Top 10 Melhores de Informática & Gamer — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Informática & Gamer na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #informaticagamer #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Informática & Gamer selecionados entre 13 produtos publicados.
+Top 10 de Informática & Gamer selecionados entre 17 produtos publicados.

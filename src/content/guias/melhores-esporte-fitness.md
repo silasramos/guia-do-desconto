@@ -2,10 +2,11 @@
 title: "Melhores Esporte & Fitness — Shopee e Mercado Livre"
 description: "Top 10 achados de Esporte & Fitness, atualizados automaticamente."
 categoria: "esporte-fitness"
-atualizadoEm: "2026-12-28"
-totalProdutos: 16
+atualizadoEm: "2026-12-29"
+totalProdutos: 18
 produtosSlugs:
   - "kettlebell-macio-joyfox-10kg"
+  - "bicicleta-infantil-athor-baby-girl-aro-16"
   - "bicicleta-gti-roma-aro-29-21v-v-brake"
   - "sapatilha-ciclismo-masculina-estrada-sem-trava"
   - "mini-bike-ergometrica-odin-fit-monitor"
@@ -14,7 +15,6 @@ produtosSlugs:
   - "bicicleta-scooter-eletrica-yoo-y200-350w"
   - "bicicleta-infantil-aro-12-track-rodinhas"
   - "barraca-camping-joyfox-12-16-pessoas-varanda"
-  - "barraca-camping-joyfox-5-8-pessoas-upf50-155cm"
 catalogoSlugs:
   - "barra-fixa-espaldar-gallant-ges01fe11a-pt"
   - "barraca-camping-automatica-forestdog-3-pessoas-upf50"
@@ -22,10 +22,12 @@ catalogoSlugs:
   - "barraca-camping-joyfox-5-8-pessoas-upf50-155cm"
   - "bicicleta-aro-29-krw-s41-shimano-24v-hidraulico"
   - "bicicleta-aro-29-ksw-xlt100-24v-disco"
+  - "bicicleta-avance-aro-26-freeride-disco"
   - "bicicleta-eletrica-honeywhale-k6s-1000w"
   - "bicicleta-ergometrica-spinning-allmind-10kg"
   - "bicicleta-gti-roma-aro-29-21v-v-brake"
   - "bicicleta-infantil-aro-12-track-rodinhas"
+  - "bicicleta-infantil-athor-baby-girl-aro-16"
   - "bicicleta-scooter-eletrica-yoo-y200-350w"
   - "kettlebell-macio-joyfox-10kg"
   - "kit-pedivela-single-170mm-34d-gta-pedal-central"
@@ -49,6 +51,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1T69TLC"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.44117220565&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Bicicleta Infantil Athor Baby Girl Aro 16"
+    produtoSlug: "bicicleta-infantil-athor-baby-girl-aro-16"
+    resumo: "Análise editorial da bicicleta infantil Athor Baby Girl Aro 16 com quadro em aço carbono, aros de alumínio, freio V-Brake, cobre-corrente, cestinha e rodinhas laterais."
+    pros:
+      - "Segurança completa para iniciantes: cobre-corrente envolvente, rodinhas laterais de apoio e freios V-Brake."
+      - "Aros em alumínio de 16 furos com pneus 16 x 1,75, quadro e garfo em aço carbono e cestinha frontal inclusa."
+      - "Visual infantil lúdico com guidão estilo Downhill e ótimo acabamento para aprender a pedalar."
+    contras:
+      - "Freios V-Brake em nylon e pedais em nylon — adequados para uso infantil leve, exigindo regulagem correta na montagem."
+      - "O vendedor informa que o produto pode ou não ser enviado na caixa original, conforme o lote do fornecedor."
+    reviewSlug: "bicicleta-infantil-athor-baby-girl-aro-16"
+    imagem: "@/assets/produtos/bicicleta-infantil-athor-baby-girl-aro-16.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/24ty6YP"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1659468653.23594661625&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
   - titulo: "Bicicleta GTI Roma Premium Aro 29 21V"
     produtoSlug: "bicicleta-gti-roma-aro-29-21v-v-brake"
     resumo: "Análise editorial da Bicicleta GTI Roma Premium aro 29 com 21 velocidades, cabeamento interno, trocadores grip-shift índex e alerta sobre divergência no material do quadro no anúncio."
@@ -176,30 +194,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2TGo3cf"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.23392655954&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Barraca de Camping Joyfox 5 a 8 Pessoas UPF 50+ 155 cm"
-    produtoSlug: "barraca-camping-joyfox-5-8-pessoas-upf50-155cm"
-    resumo: "A barraca Joyfox automática combina haste pré-montada em fibra de vidro, tecido Oxford 210D com proteção UPF 50+, impermeabilidade de 2.000 mm e malha B3 contra insetos."
-    pros:
-      - "Estrutura pré-montada automática em fibra de vidro: monta e guarda muito mais rápido que barracas manuais."
-      - "Tecido Oxford 210D com revestimento prateado, proteção solar UPF 50+ e coluna d'água de 2.000 mm."
-      - "Duas portas (dianteira e traseira) com malha B3 contra insetos, bolsos internos e gancho para lanterna."
-    contras:
-      - "A própria loja indica 2.000 mm como adequado apenas para chuva leve e moderada (não para temporais intensos)."
-      - "A capacidade varia bastante entre o título (5–8 pessoas) e o corpo da ficha (4–5 pessoas confortáveis)."
-    reviewSlug: "barraca-camping-joyfox-5-8-pessoas-upf50-155cm"
-    imagem: "@/assets/produtos/barraca-camping-joyfox-5-8-pessoas-upf50-155cm.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.23897147949&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
 resumoPros:
   - "Revestimento e base em PVC macio com preenchimento em areia de aço reduzem impactos e barulho no piso."
+  - "Segurança completa para iniciantes: cobre-corrente envolvente, rodinhas laterais de apoio e freios V-Brake."
   - "Aro 29 para maior estabilidade e rolagem em deslocamentos urbanos e trilhas leves."
   - "Formato sem trava (sem clip), prático para usar em pedais plataforma comuns e caminhar fora da bicicleta."
-  - "Estrutura dobrável e leve (2 kg) cabe embaixo da cama ou dentro do armário após o treino."
 resumoContras:
   - "O preço varia conforme o peso selecionado (4kg até 10kg)."
+  - "Freios V-Brake em nylon e pedais em nylon — adequados para uso infantil leve, exigindo regulagem correta na montagem."
   - "Contradição importante no anúncio: o título informa quadro de aço, enquanto a descrição cita alumínio 6061."
-  - "A descrição do anúncio é curta e traduzida automaticamente, sem detalhar material exato do cabedal ou rigidez do solado."
 tags:
   - "esporte & fitness"
   - "melhores"
@@ -210,4 +213,4 @@ pinterestTitulo: "Top 10 Melhores de Esporte & Fitness — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Esporte & Fitness na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #esportefitness #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Esporte & Fitness selecionados entre 16 produtos publicados.
+Top 10 de Esporte & Fitness selecionados entre 18 produtos publicados.

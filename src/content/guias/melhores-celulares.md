@@ -2,8 +2,8 @@
 title: "Melhores Celulares — Shopee e Mercado Livre"
 description: "Top 10 achados de Celulares, atualizados automaticamente."
 categoria: "celulares"
-atualizadoEm: "2026-12-28"
-totalProdutos: 22
+atualizadoEm: "2026-12-29"
+totalProdutos: 24
 produtosSlugs:
   - "xiaomi-poco-m8-pro-5g-global-50mp"
   - "smartphone-samsung-galaxy-a17-5g-128gb"
@@ -16,6 +16,7 @@ produtosSlugs:
   - "apple-iphone-17-512gb-preto-mobcom"
   - "apple-iphone-17-256gb-512gb-magalu"
 catalogoSlugs:
+  - "apple-iphone-13-5g-128gb-256gb-vitrine"
   - "apple-iphone-15-256gb-preto-seminovo-trocafy"
   - "apple-iphone-16e-6-1-48mp-5g"
   - "apple-iphone-17-256gb-512gb-magalu"
@@ -23,6 +24,7 @@ catalogoSlugs:
   - "samsung-galaxy-s24-ultra-256gb-seminovo-trocafy"
   - "samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy"
   - "smartphone-honor-x7d-256gb-snapdragon-6500mah"
+  - "smartphone-hotwav-a17-pro-max-dual-sim"
   - "smartphone-infinix-smart-10-4g-128gb"
   - "smartphone-infinix-smart-20-4g-128gb"
   - "smartphone-moto-g47-5g-256gb"
@@ -218,4 +220,4 @@ pinterestTitulo: "Top 10 Melhores de Celulares — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Celulares na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #celulares #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Celulares selecionados entre 22 produtos publicados.
+Top 10 de Celulares selecionados entre 24 produtos publicados.

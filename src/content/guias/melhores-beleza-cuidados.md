@@ -2,10 +2,12 @@
 title: "Melhores Beleza & Cuidados — Shopee e Mercado Livre"
 description: "Top 10 achados de Beleza & Cuidados, atualizados automaticamente."
 categoria: "beleza-cuidados"
-atualizadoEm: "2026-12-28"
-totalProdutos: 14
+atualizadoEm: "2026-12-29"
+totalProdutos: 18
 produtosSlugs:
   - "secador-cabelo-morina-1900w-difusor"
+  - "sandalia-feminina-modare-ortopedica-7142-124"
+  - "prancha-lizze-extreme-480-kit-renovador-lamina"
   - "maquina-corte-kemei-km-2608-sem-fio"
   - "kit-secador-mq-turbo-black-chapinha-pro-480"
   - "massageador-eletrico-pes-shiatsu-aquecimento-110v"
@@ -13,8 +15,6 @@ produtosSlugs:
   - "massageador-pescoco-ombros-3d-calor-portatil"
   - "massageador-eletrico-pernas-panturrilha"
   - "escova-secadora-revlon-root-booster"
-  - "chapinha-lizze-profissional-extreme-slim-cinza"
-  - "barbeador-aparador-philips-all-in-one-serie-3000"
 catalogoSlugs:
   - "barbeador-aparador-philips-all-in-one-serie-3000"
   - "barbeador-eletrico-kemei-km-2026-usb"
@@ -23,10 +23,14 @@ catalogoSlugs:
   - "escova-secadora-revlon-root-booster"
   - "kit-maquina-cortar-cabelo-lqt-4-em-1"
   - "kit-secador-mq-turbo-black-chapinha-pro-480"
+  - "maquina-cortar-cabelo-brcdip-brd-619-7500rpm"
   - "maquina-corte-kemei-km-2608-sem-fio"
   - "massageador-eletrico-pernas-panturrilha"
   - "massageador-eletrico-pes-shiatsu-aquecimento-110v"
+  - "massageador-eletrico-veicular-escritorio-aquecimento"
   - "massageador-pescoco-ombros-3d-calor-portatil"
+  - "prancha-lizze-extreme-480-kit-renovador-lamina"
+  - "sandalia-feminina-modare-ortopedica-7142-124"
   - "secador-cabelo-gaabor-ion-negativo"
   - "secador-cabelo-morina-1900w-difusor"
   - "secador-taiff-style-pro-2000w"
@@ -47,6 +51,38 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1DHxAXu"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.816064486.23897634216&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
+  - titulo: "Sandália Feminina Modare 7142.124"
+    produtoSlug: "sandalia-feminina-modare-ortopedica-7142-124"
+    resumo: "Análise editorial da sandália feminina Modare Ref."
+    pros:
+      - "Palmilha com tecnologia massageadora voltada para conforto prolongado em jornadas de trabalho ou caminhadas leves."
+      - "Solado em EVA leve e antiderrapante para melhor absorção de impacto no dia a dia."
+      - "Tira ajustável com fivela em combinação de cores neutras (pêssego/tan/creme) fácil de combinar."
+    contras:
+      - "A ficha do anúncio não detalha altura do salto, peso por pé nem tabela de medidas da palmilha em centímetros."
+      - "Não substitui calçado ortopédico sob prescrição médica para casos avançados de esporão ou fascite plantar."
+    reviewSlug: "sandalia-feminina-modare-ortopedica-7142-124"
+    imagem: "@/assets/produtos/sandalia-feminina-modare-ortopedica-7142-124.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1Zg5EfW"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.539398139.57000077253&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
+  - titulo: "Prancha Lizze Extreme Profissional 480°F"
+    produtoSlug: "prancha-lizze-extreme-480-kit-renovador-lamina"
+    resumo: "Análise editorial do kit Prancha Lizze Extreme Profissional até 250°C (480°F) com placas de Nano Titanium, aquecimento MCH e renovador de lâmina."
+    pros:
+      - "Alta performance térmica: atinge até 250 °C (480 °F) com sistema MCH de reposição rápida de calor."
+      - "Placas em Nano Titanium de 29 x 110 mm com amortecimento (floating plates) que se adaptam às mechas."
+      - "Visor LED de temperatura, cabo giratório longo (2,7 a 3 m) e desligamento automático de segurança após 1 hora."
+    contras:
+      - "Não é bivolt: exige atenção absoluta ao selecionar 127V ou 220V no carrinho."
+      - "Temperatura máxima de 250 °C é voltada para uso profissional — exige protetor térmico e controle cuidadoso em fios sensíveis."
+    reviewSlug: "prancha-lizze-extreme-480-kit-renovador-lamina"
+    imagem: "@/assets/produtos/prancha-lizze-extreme-480-kit-renovador-lamina.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2zfSCQE"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.343294157.58222038476&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
   - titulo: "Máquina de Corte Kemei KM-2608 Sem Fio Lâmina 45 mm"
     produtoSlug: "maquina-corte-kemei-km-2608-sem-fio"
     resumo: "A Máquina de Corte Kemei KM-2608 vale a pena como opção prática e versátil para cortes domésticos e manutenção de barba/cabelo com ou sem fio, trazendo lâmina de 45 mm e 4 pentes guia."
@@ -158,47 +194,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1iCXG2A"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1515212233.23293975025&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
-  - titulo: "Chapinha de Cabelo Lizze Profissional Extreme Slim Cinza"
-    produtoSlug: "chapinha-lizze-profissional-extreme-slim-cinza"
-    resumo: "A Lizze Profissional Extreme Slim Cinza aposta em placas de titânio de aquecimento rápido e tecnologia antiestática para alisar reduzindo o frizz, com forte aprovação de clientes na loja oficial da marca."
-    pros:
-      - "Placas de titânio com aquecimento rápido e boa resistência ao choque térmico e à corrosão."
-      - "Tecnologia antiestática que ajuda a controlar o frizz e manter os fios alinhados por mais tempo."
-      - "Opções de voltagem 127V e 220V para escolher conforme a região ou salão."
-    contras:
-      - "Não é bivolt: exige escolher corretamente 127V ou 220V antes da compra."
-      - "O anúncio na Shopee traz descrição enxuta, sem detalhar peso, dimensões das placas ou tabela completa de temperaturas."
-    reviewSlug: "chapinha-lizze-profissional-extreme-slim-cinza"
-    imagem: "@/assets/produtos/chapinha-lizze-profissional-extreme-slim-cinza.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2zyDzBj"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1254184335.22693731980&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
-  - titulo: "Aparador e Barbeador Philips All-in-One Série 3000 7 em 1 MG3911/15"
-    produtoSlug: "barbeador-aparador-philips-all-in-one-serie-3000"
-    resumo: "O aparador multifuncional Philips All-in-One Série 3000 MG3911/15 reúne 7 ferramentas para barba, cabelo e corpo, lâminas autoafiáveis sem lubrificação e até 60 minutos de uso sem fio."
-    pros:
-      - "Kit 7 em 1 versátil: rosto, cabelo, corpo, pente íntimo de 1 mm e aparador específico para nariz e orelhas."
-      - "Lâminas de aço autoafiáveis com pontas arredondadas que dispensam lubrificação com óleo."
-      - "Bateria Ni-MH com até 60 minutos de autonomia sem fio e acessórios laváveis em água corrente."
-    contras:
-      - "Tempo de recarga longo: aproximadamente 8 horas via USB-A 5V para carga completa."
-      - "Apenas os acessórios/parte superior são laváveis — o corpo do aparelho não é descrito como à prova d'água para usar no banho."
-    reviewSlug: "barbeador-aparador-philips-all-in-one-serie-3000"
-    imagem: "@/assets/produtos/barbeador-aparador-philips-all-in-one-serie-3000.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2axCJVw"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1937531063.58271565173&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 resumoPros:
   - "Potência de 1900W com motor CC leve, 2 velocidades, 3 níveis de temperatura e função jato de ar frio (cool shot)."
+  - "Palmilha com tecnologia massageadora voltada para conforto prolongado em jornadas de trabalho ou caminhadas leves."
+  - "Alta performance térmica: atinge até 250 °C (480 °F) com sistema MCH de reposição rápida de calor."
   - "Uso híbrido com ou sem fio, bivolt automático (100-240V) e recarga de 1,5 hora para até 60 minutos de uso."
-  - "Secador com motor AC profissional de 2400W (127V) ou 2500W (220V), tecnologia de íons e peso leve de 580 g."
-  - "18 cabeças giratórias Shiatsu cobrindo a planta dos pés com 2 níveis de velocidade e aquecimento opcional."
 resumoContras:
   - "Embora o título liste '127V-220V', a descrição técnica detalha '127V~60Hz' — exige confirmar a voltagem certa no carrinho (não é bivolt automático)."
-  - "Amostra de popularidade ainda baixa no anúncio (52 curtidas) em comparação a outros modelos Kemei já consagrados."
-  - "Produto não é bivolt: é obrigatório escolher entre 110V/127V ou 220V no momento da compra."
+  - "A ficha do anúncio não detalha altura do salto, peso por pé nem tabela de medidas da palmilha em centímetros."
+  - "Não é bivolt: exige atenção absoluta ao selecionar 127V ou 220V no carrinho."
 tags:
   - "beleza & cuidados"
   - "melhores"
@@ -209,4 +213,4 @@ pinterestTitulo: "Top 10 Melhores de Beleza & Cuidados — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Beleza & Cuidados na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #belezacuidados #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Beleza & Cuidados selecionados entre 14 produtos publicados.
+Top 10 de Beleza & Cuidados selecionados entre 18 produtos publicados.

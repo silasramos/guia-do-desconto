@@ -2,19 +2,19 @@
 title: "Melhores Pets — Shopee e Mercado Livre"
 description: "Top 10 achados de Pets, atualizados automaticamente."
 categoria: "pets"
-atualizadoEm: "2026-12-28"
-totalProdutos: 27
+atualizadoEm: "2026-12-29"
+totalProdutos: 31
 produtosSlugs:
   - "fonte-bebedouro-inox-newpet-3-2l-sensor"
   - "caixa-areia-grande-gato-61l"
   - "neakasa-m1-caixa-areia-autolimpante-gatos-app"
+  - "cadeirinha-dupla-pet-carro-15kg-cinto-duplo"
+  - "assento-pet-carro-cadeira-transporte-15kg"
   - "antipulgas-caes-simparic-80mg-20-a-40kg"
   - "antipulgas-caes-simparic-40mg-10-a-20kg"
   - "alimentador-automatico-wifi-newpet-tuya-tigela-inox"
   - "alimentador-automatico-elevado-newpet-np5109-6l"
   - "maquina-tosa-pet-newpet-6-pentes-bivolt"
-  - "kit-12-coleiras-antipulgas-dugs-world"
-  - "almofada-ninho-gato-inverno-pelucia"
 catalogoSlugs:
   - "alimentador-automatico-4l-gravador-voz-pets"
   - "alimentador-automatico-elevado-newpet-np5109-6l"
@@ -26,8 +26,12 @@ catalogoSlugs:
   - "aparador-pelos-pet-kemei-km1991"
   - "arranhador-gatos-songmics-toca-pompoms-64cm"
   - "arranhador-gatos-songmics-torre-2-tocas"
+  - "assento-pet-carro-cadeira-transporte-15kg"
+  - "bravecto-antipulgas-carrapatos-caes-1-comprimido"
+  - "cadeirinha-dupla-pet-carro-15kg-cinto-duplo"
   - "caixa-areia-grande-gato-61l"
   - "cama-box-bf-pet-lencol-impermeavel-60x60"
+  - "cama-pet-60x60-kit-3-pecas-manta-almofada"
   - "credeli-225mg-antipulgas-caes-5-5-a-11kg-3-comprimidos"
   - "credeli-450mg-antipulgas-caes-11-a-22kg-3-comprimidos"
   - "fonte-bebedouro-inox-newpet-3-2l-sensor"
@@ -92,6 +96,38 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1qFSh13"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.995716400.23697989314&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
+  - titulo: "Cadeirinha Dupla Pet 2 em 1 para Carro"
+    produtoSlug: "cadeirinha-dupla-pet-carro-15kg-cinto-duplo"
+    resumo: "Análise editorial da cadeirinha dupla pet 2 em 1 para carro em tecido Oxford impermeável, com capacidade anunciada para 2 cães ou gatos de até 15 kg cada."
+    pros:
+      - "Função 2 em 1: atua como assento de carro e também como bolsa de transporte fora do veículo."
+      - "Acompanha cinto de segurança duplo interno e 2 coleiras para prender os pets durante o trajeto."
+      - "Tecido Oxford impermeável, estrutura dobrável e fácil de limpar, ajudando a proteger o banco contra pelos e sujeiras."
+    contras:
+      - "As medidas (60 x 45 x 26 cm) podem ficar justas para dois cães de porte médio próximos dos 15 kg simultaneamente."
+      - "Marca do fabricante e detalhes de garantia não são informados na ficha do anúncio."
+    reviewSlug: "cadeirinha-dupla-pet-carro-15kg-cinto-duplo"
+    imagem: "@/assets/produtos/cadeirinha-dupla-pet-carro-15kg-cinto-duplo.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1mMDvp6"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.992401826.19097748632&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
+  - titulo: "Assento Pet de Carro até 15 kg"
+    produtoSlug: "assento-pet-carro-cadeira-transporte-15kg"
+    resumo: "Análise editorial do assento pet dobrável para transporte individual de cães ou gatos de até 15 kg no banco do carro, com cinto regulável e coleira."
+    pros:
+      - "Indicado para 1 cão ou gato de até 15 kg (filhotes, adultos e idosos de porte pequeno e médio)."
+      - "Estrutura dobrável e portátil para fácil armazenamento no porta-malas e instalação rápida no banco do carro."
+      - "Acompanha cinto de segurança regulável e coleira pet, ajudando a conter o animal e proteger o estofado contra pelos."
+    contras:
+      - "Largura de 50 cm e profundidade de 33 cm podem ficar justas para pets mais compridos próximos dos 15 kg."
+      - "Ficha não especifica o tecido exato nem se o forro é totalmente impermeável ou removível para lavagem."
+    reviewSlug: "assento-pet-carro-cadeira-transporte-15kg"
+    imagem: "@/assets/produtos/assento-pet-carro-cadeira-transporte-15kg.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1YAyEkC"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.992401826.19898293400&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
   - titulo: "Antipulgas Simparic 80 mg para Cães de 20,1 a 40 kg (1 comprimido)"
     produtoSlug: "antipulgas-caes-simparic-80mg-20-a-40kg"
     resumo: "O Simparic 80 mg (Zoetis) é um tablete mastigável para cães de grande porte entre 20,1 e 40 kg, com ação em 3 horas e proteção por até 35 dias contra pulgas, 11 espécies de carrapatos e três tipos de sarna."
@@ -172,42 +208,11 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2geoDWy"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.995716400.55864339927&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
-  - titulo: "Kit 12 Coleiras Antipulgas Dugs World"
-    produtoSlug: "kit-12-coleiras-antipulgas-dugs-world"
-    resumo: "Análise editorial das coleiras antiparasitárias Dugs World Veterinária para cães contra pulgas e carrapatos, com alerta importante sobre a quantidade informada na descrição."
-    pros:
-      - "Indicada contra pulgas (Ctenocephalides felis) e carrapatos (Rhipicephalus sanguineus / linnaei) em cães."
-      - "Efeito estimado em cerca de até 3 meses por coleira, com comprimento de 56 cm que pode ser cortado sob medida."
-      - "Avaliação máxima registrada no anúncio da Shopee (5,00/5)."
-    contras:
-      - "Alerta crítico: o título diz 'Kit com 12', mas o final da descrição menciona 'Cartucho contendo 1 unidade de 17g e 56cm' — confirme antes de comprar."
-      - "O anúncio não informa qual é o princípio ativo nem a dosagem exata ou idade/peso mínimo do cão."
-    reviewSlug: "kit-12-coleiras-antipulgas-dugs-world"
-    imagem: "@/assets/produtos/kit-12-coleiras-antipulgas-dugs-world.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkMl: "https://meli.la/233buuE"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.385342152.43865364530&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
-  - titulo: "Almofada Ninho de Gato Inverno Pelúcia"
-    produtoSlug: "almofada-ninho-gato-inverno-pelucia"
-    resumo: "Análise editorial da almofada ninho de inverno em pelúcia com base antiderrapante para gatos e cães pequenos (tamanhos M e L), com alerta sobre menção a 'aquecimento' sem cabo elétrico."
-    pros:
-      - "Revestimento em pelúcia macia com formato tipo ninho e fundo antiderrapante para dias frios."
-      - "Dois tamanhos disponíveis: M (60 x 48 cm) e L (73 x 52 cm), com opções de cores variadas."
-      - "Nota máxima registrada no anúncio da Shopee (5,00/5)."
-    contras:
-      - "Alerta de tradução: o título cita 'com aquecimento', mas não há cabo elétrico, plugue nem voltagem listados — trate como cama térmica passiva em pelúcia."
-      - "Descrição muito curta e traduzida automaticamente, sem informar espessura do enchimento, zíper real ou instruções de lavagem."
-    reviewSlug: "almofada-ninho-gato-inverno-pelucia"
-    imagem: "@/assets/produtos/almofada-ninho-gato-inverno-pelucia.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.594020473.52672123880&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 resumoPros:
   - "Sensor de aproximação: liga quando o pet chega perto e desliga após 1 minuto sem movimento."
   - "Capacidade de 61 litros (56 × 35,5 cm internos) dá folga até para gatos grandes girarem."
   - "Design aberto amplo (17 polegadas), facilitando a adaptação até de gatos maiores ou receosos."
-  - "Ação rápida (início em 3 horas) e proteção prolongada de até 35 dias em dose mensal."
+  - "Função 2 em 1: atua como assento de carro e também como bolsa de transporte fora do veículo."
 resumoContras:
   - "Exige troca periódica do filtro (1 a 2 vezes por mês, conforme a quantidade de pets), gerando custo contínuo."
   - "Tampa não inclusa (anúncio deixa explícito que funciona como bandeja aberta sem tampa)."
@@ -222,4 +227,4 @@ pinterestTitulo: "Top 10 Melhores de Pets — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Pets na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #pets #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Pets selecionados entre 27 produtos publicados.
+Top 10 de Pets selecionados entre 31 produtos publicados.
