@@ -86,3 +86,4 @@
 - 2026-12-28: Automação pós-lote — 10 guia(s) atualizado(s), 45 novo(s) comparativo(s) e sitemap validado.
 - 2026-12-29: Automação pós-lote — 10 guia(s) atualizado(s), 50 novo(s) comparativo(s) e sitemap validado.
 - 2026-12-29: Adiciona lembrete rápido no topo dos arquivos pinterest_pins.txt (gerador e limpador).
+- 2026-12-29: Ajusta regra pós-lote no GEMINI.md para rodar com --sem-push e executar git push separado.
