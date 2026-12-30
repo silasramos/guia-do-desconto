@@ -74,6 +74,7 @@ Curto e direto, em português simples:
 - **Gatilhos de conversa:**
   - `"gerar artigo do blog"` → `python "C:\Robo-Guia-Do-Desconto\gerar_artigo_blog.py"`
   - `"gerar artigo do blog sobre <categoria>"` → `python "C:\Robo-Guia-Do-Desconto\gerar_artigo_blog.py" --categoria "<categoria>"`
+  - Para forçar um tema específico dentro da categoria: acrescente `--tema "<tema_id>"` (ex.: `--categoria ferramentas --tema chave-impacto`).
   - Para apenas simular sem gravar: acrescente `--dry-run`.
 - **Fluxo obrigatório:** gerar **1 artigo**, rodar `npm run build`, conferir `/blog/`, o artigo, imagens, links, aviso `#publi` e `sitemap.xml`, mostrar o resumo (tema, título, produtos, fontes e divergências) e **só fazer `git commit` e `git push` após confirmação explícita do usuário**. Nem o script nem o `.bat` fazem commit ou push automaticamente.
 - **Proteção no `pos_lote_automatico.py`:** o script do `Publicar_Tudo.bat` ignora automaticamente `src/content/blog/` no `git add`, então rascunhos/artigos do blog nunca são publicados sem aprovação explícita.
