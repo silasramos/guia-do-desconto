@@ -2,8 +2,8 @@
 title: "Smartwatch: o que avaliar em tela, bateria e compatibilidade"
 description: "Guia prático para avaliar tela, bateria, compatibilidade e resistência à água em smartwatches e pulseiras inteligentes antes de escolher seu modelo."
 categoria: "eletronicos"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T10:25:07-03:00"
+atualizadoEm: "2026-12-30T10:25:07-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/smartwatch-bettdow-fb027-amoled-bluetooth.jpg"
 imagemCapaAlt: "Smartwatch Bettdow FB027 redondo preto com pulseira de silicone e tela AMOLED de 1,43 polegada"

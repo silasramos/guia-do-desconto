@@ -2,8 +2,8 @@
 title: "Máquina e kit de tosa para pets: como escolher o modelo certo"
 description: "Saiba como escolher máquina ou kit de tosa para cães e gatos: critérios práticos, comparação de três modelos do catálogo e dúvidas frequentes."
 categoria: "pets"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T13:02:02-03:00"
+atualizadoEm: "2026-12-30T13:02:02-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/kit-tosa-aspirador-newpet-2-5l-baixo-ruido.jpg"
 imagemCapaAlt: "Kit de tosa e aspirador de pelos pet Newpet 2,5 litros com 7 acessórios"

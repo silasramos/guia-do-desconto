@@ -2,8 +2,8 @@
 title: "Chave de impacto a bateria: o que avaliar antes de comprar"
 description: "Guia prático para escolher chave de impacto a bateria: entenda torque, motor brushless, encaixe de 1/2 pol., baterias e compare três modelos do catálogo."
 categoria: "ferramentas"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T13:00:58-03:00"
+atualizadoEm: "2026-12-30T13:00:58-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/chave-impacto-ecosen-brushless-21v.jpg"
 imagemCapaAlt: "Chave de Impacto Brushless Ecosen 21V azul e preta com duas baterias, carregador e soquetes"

@@ -2,8 +2,8 @@
 title: "Capacete de moto: o que avaliar antes de comprar"
 description: "Guia prático sobre o que avaliar ao escolher um capacete de moto: selo do Inmetro, tamanho, viseira, ventilação e análise de cinco modelos do catálogo."
 categoria: "automotivo"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T10:32:22-03:00"
+atualizadoEm: "2026-12-30T10:32:22-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/capacete-moto-pro-tork-stealth-solid-viseira-fume.jpg"
 imagemCapaAlt: "Capacete de moto fechado Pro Tork Stealth Solid preto brilhante com viseira fumê e estabilizador traseiro"

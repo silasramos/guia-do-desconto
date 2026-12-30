@@ -2,8 +2,8 @@
 title: "Linha Motorola Moto G: como escolher entre 5 modelos da família"
 description: "Compare cinco smartphones da linha Motorola Moto G e entenda diferenças de tela, RAM, armazenamento, câmeras, 5G e proteção antes de escolher o seu."
 categoria: "celulares"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T10:27:23-03:00"
+atualizadoEm: "2026-12-30T10:27:23-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/smartphone-motorola-moto-g35-5g-128gb.jpg"
 imagemCapaAlt: "Smartphone Motorola Moto G35 5G grafite 128GB com tela de 6,7 polegadas"

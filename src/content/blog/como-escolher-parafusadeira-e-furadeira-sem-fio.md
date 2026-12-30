@@ -2,8 +2,8 @@
 title: "Parafusadeira e furadeira sem fio: como escolher o modelo ideal"
 description: "Guia prático para escolher parafusadeira e furadeira sem fio: entenda voltagem, torque, impacto, baterias e veja a análise de 5 modelos do catálogo."
 categoria: "ferramentas"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T10:36:50-03:00"
+atualizadoEm: "2026-12-30T10:36:50-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/parafusadeira-furadeira-ecosen-21v-2-baterias.jpg"
 imagemCapaAlt: "Parafusadeira e furadeira sem fio Ecosen preta e vermelha com duas baterias, carregador, eixo flexível laranja, brocas e soquetes"

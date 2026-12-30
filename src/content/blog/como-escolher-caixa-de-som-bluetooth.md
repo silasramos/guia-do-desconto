@@ -2,8 +2,8 @@
 title: "Caixa de som Bluetooth: critérios práticos para escolher bem"
 description: "Guia editorial com os critérios essenciais para escolher caixa de som Bluetooth: potência, bateria, proteção IP, TWS e análise de cinco modelos."
 categoria: "eletronicos"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T12:59:17-03:00"
+atualizadoEm: "2026-12-30T12:59:17-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/caixa-som-bluetooth-basike-rad439-300w.jpg"
 imagemCapaAlt: "Caixa de som Bluetooth Basike BA-RAD439 300W boombox portátil"

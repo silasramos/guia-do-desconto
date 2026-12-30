@@ -2,8 +2,8 @@
 title: "Bicicleta aro 29: o que observar em freios, marchas e quadro antes de escolher"
 description: "Guia editorial sobre bicicleta aro 29: entenda freios, marchas e quadro, compare KRW S41, KSW XLT100 e GTI Roma e escolha conforme seu uso."
 categoria: "esporte-fitness"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T10:35:27-03:00"
+atualizadoEm: "2026-12-30T10:35:27-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/bicicleta-aro-29-krw-s41-shimano-24v-hidraulico.jpg"
 imagemCapaAlt: "Bicicleta mountain bike aro 29 KRW S41 de alumínio com freio hidráulico"

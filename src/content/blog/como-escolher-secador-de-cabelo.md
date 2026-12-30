@@ -2,8 +2,8 @@
 title: "Secador de cabelo: como escolher potência, motor e recursos certos"
 description: "Guia prático para escolher secador de cabelo por potência, motor, peso, ruído, cabo, íons e segurança elétrica. Compare quatro modelos do catálogo."
 categoria: "beleza-cuidados"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T10:34:00-03:00"
+atualizadoEm: "2026-12-30T10:34:00-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/kit-secador-mq-turbo-black-chapinha-pro-480.jpg"
 imagemCapaAlt: "Kit profissional MQ com secador Turbo Black Ion preto e chapinha Pro 480 Turbo LED com visor digital"

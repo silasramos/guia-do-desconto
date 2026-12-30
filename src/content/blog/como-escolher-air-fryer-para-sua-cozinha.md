@@ -2,8 +2,8 @@
 title: "Air fryer: como escolher capacidade e formato para sua cozinha"
 description: "Guia editorial para escolher air fryer pela capacidade em litros, formato de cesto ou oven e rede elétrica, com cinco modelos analisados por perfil de uso."
 categoria: "casa-cozinha"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T10:23:30-03:00"
+atualizadoEm: "2026-12-30T10:23:30-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/air-fryer-extream-big-family-8l-digital.jpg"
 imagemCapaAlt: "Air Fryer fritadeira elétrica digital Extream Big Family 8 litros"

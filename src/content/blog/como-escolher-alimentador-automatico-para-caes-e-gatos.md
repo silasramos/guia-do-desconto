@@ -2,8 +2,8 @@
 title: "Alimentador automático para cães e gatos: como escolher o modelo certo"
 description: "Guia prático para escolher alimentador automático para cães e gatos: capacidade, porções, energia, higiene e comparativo de três modelos."
 categoria: "pets"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T09:57:08-03:00"
+atualizadoEm: "2026-12-30T09:57:08-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/alimentador-automatico-wifi-newpet-tuya-tigela-inox.jpg"
 imagemCapaAlt: "Alimentador automático inteligente Wi-Fi Newpet com tigela em aço inox"

@@ -2,8 +2,8 @@
 title: "Carrinho organizador multiuso: como escolher o modelo ideal"
 description: "Saiba como escolher um carrinho organizador multiuso avaliando material, medidas, rodinhas e carga. Comparativo com 3 opções de 3 prateleiras."
 categoria: "utilidades"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T10:39:41-03:00"
+atualizadoEm: "2026-12-30T10:39:41-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/carrinho-organizador-brinox-suprema-inox.jpg"
 imagemCapaAlt: "Carrinho organizador Brinox Suprema em aço inox com três prateleiras perfuradas, frutas e rodinhas"

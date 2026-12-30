@@ -2,8 +2,8 @@
 title: "Monitor para PC e jogos: como escolher tamanho e taxa de atualização"
 description: "Guia editorial para escolher monitor para PC e jogos: entenda tamanho, resolução, taxa de atualização e painéis comparando quatro modelos do catálogo."
 categoria: "informatica-gamer"
-dataPublicacao: "2026-12-30"
-atualizadoEm: "2026-12-30"
+dataPublicacao: "2026-12-30T10:38:06-03:00"
+atualizadoEm: "2026-12-30T10:38:06-03:00"
 draft: false
 imagemCapa: "@/assets/produtos/monitor-gamer-pichau-athen-v3m-27-ips-200hz.jpg"
 imagemCapaAlt: "Monitor gamer Pichau Athen V3M 27 polegadas IPS Full HD 200Hz 1ms"
