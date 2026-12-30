@@ -16,6 +16,7 @@ contras:
   - "Armazenar 24 kg exige um cantinho seco para evitar umidade nos pacotes reserva."
 verdito: "Excelente opção natural e prática para lares com vários gatos ou quem quer abastecer o mês inteiro com pacotes manejáveis de 4 kg e descarte facilitado."
 produtoSlug: "areia-gatos-24kg-biodegradavel-mandioca-rastro-limpo"
+linkMl: "https://meli.la/1fEYC7P"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1765198908.23995283255&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 tag: "areia para gatos, areia biodegradavel, rastro limpo, mandioca, pets"
 imagens:

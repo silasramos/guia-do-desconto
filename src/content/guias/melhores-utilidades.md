@@ -7,11 +7,11 @@ totalProdutos: 26
 produtosSlugs:
   - "carrinho-organizador-gala-3-prateleiras"
   - "prateleira-organizadora-cozinha-3-camadas-50cm"
+  - "porta-facas-bancada-lumai-berna-madeira-5-canais"
   - "porta-cha-acrilico-3-divisorias-com-tampa"
+  - "livreiro-estante-multifuncional-5-prateleiras-2-portas"
   - "cesto-organizador-songmics-algodao"
   - "kit-100-200-porta-joias-portatil-couro-atacado"
-  - "porta-facas-bancada-lumai-berna-madeira-5-canais"
-  - "livreiro-estante-multifuncional-5-prateleiras-2-portas"
   - "organizador-mecolour-cricut-artesanato"
   - "estante-infantil-casinha-casatema-4-prateleiras"
   - "cozinha-portatil-dobravel-sotiay-camping-churrasco"
@@ -75,6 +75,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1WgxzBz"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1797638292.52069120796&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
+  - titulo: "Porta-Facas LUMAI Berna 5 Canais"
+    produtoSlug: "porta-facas-bancada-lumai-berna-madeira-5-canais"
+    resumo: "Análise editorial do porta-facas de bancada LUMAI modelo Berna em madeira maciça de pinus com acabamento em carvalho, 5 canais e fundo ventilado."
+    pros:
+      - "Madeira maciça de pinus com acabamento em lâmina de carvalho e peso firme de 1,3 kg."
+      - "5 canais individuais com fundo ventilado, evitando que as lâminas se choquem ou acumulem umidade."
+      - "Formato vertical compacto (22 x 14 x 7 cm) com 4 pés emborrachados antiderrapantes."
+    contras:
+      - "Acompanha apenas o cepo de madeira — as facas não estão inclusas no anúncio."
+      - "Limite de até 5 facas; cozinhas com coleções grandes ou cutelos muito largos precisam conferir largura dos canais."
+    reviewSlug: "porta-facas-bancada-lumai-berna-madeira-5-canais"
+    imagem: "@/assets/produtos/porta-facas-bancada-lumai-berna-madeira-5-canais.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1gX4WMn"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.304278646.45652195560&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
   - titulo: "Porta-Chá Acrílico 3 Divisórias com Tampa"
     produtoSlug: "porta-cha-acrilico-3-divisorias-com-tampa"
     resumo: "Análise editorial do porta-chá em acrílico cristal transparente com 3 divisórias, tampa articulada e medidas de 22,5 x 7 x 7 cm para sachês e cantinho do café."
@@ -91,6 +107,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1Y3L79P"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.508248951.58251848299&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
+  - titulo: "Livreiro Estante Gold Luxo 5 Prateleiras"
+    produtoSlug: "livreiro-estante-multifuncional-5-prateleiras-2-portas"
+    resumo: "Análise editorial do livreiro estante organizador modular 2 em 1 (Gold Luxo) Preto/Nature com 5 prateleiras, 6 nichos, 2 portas e 178 cm de altura."
+    pros:
+      - "Design modular 2 em 1: pode ser montado como 1 estante alta de 178 cm ou 2 módulos baixos separados."
+      - "Excelente aproveitamento vertical com apenas 51 cm de largura e 29 cm de profundidade."
+      - "Combina 6 nichos abertos com 2 portas fechadas para esconder itens menos bonitos."
+    contras:
+      - "O próprio anúncio avisa que as prateleiras têm pintura apenas na face visível (corte de custo-benefício)."
+      - "Material exato da chapa (MDP ou MDF) e peso suportado por prateleira não são informados na descrição."
+    reviewSlug: "livreiro-estante-multifuncional-5-prateleiras-2-portas"
+    imagem: "@/assets/produtos/livreiro-estante-multifuncional-5-prateleiras-2-portas.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1SKvTL5"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1926391394.58268680426&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
   - titulo: "Cesto Organizador de Roupas Songmics Algodão Trançado com Alças"
     produtoSlug: "cesto-organizador-songmics-algodao"
     resumo: "O Cesto Organizador Songmics de Algodão Trançado vale a pena para organizar roupas, mantas e brinquedos em quartos e salas com acabamento decorativo."
@@ -123,36 +155,6 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2RY5jRb"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1924699036.22195382785&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
-  - titulo: "Porta-Facas LUMAI Berna 5 Canais"
-    produtoSlug: "porta-facas-bancada-lumai-berna-madeira-5-canais"
-    resumo: "Análise editorial do porta-facas de bancada LUMAI modelo Berna em madeira maciça de pinus com acabamento em carvalho, 5 canais e fundo ventilado."
-    pros:
-      - "Madeira maciça de pinus com acabamento em lâmina de carvalho e peso firme de 1,3 kg."
-      - "5 canais individuais com fundo ventilado, evitando que as lâminas se choquem ou acumulem umidade."
-      - "Formato vertical compacto (22 x 14 x 7 cm) com 4 pés emborrachados antiderrapantes."
-    contras:
-      - "Acompanha apenas o cepo de madeira — as facas não estão inclusas no anúncio."
-      - "Limite de até 5 facas; cozinhas com coleções grandes ou cutelos muito largos precisam conferir largura dos canais."
-    reviewSlug: "porta-facas-bancada-lumai-berna-madeira-5-canais"
-    imagem: "@/assets/produtos/porta-facas-bancada-lumai-berna-madeira-5-canais.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.304278646.45652195560&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
-  - titulo: "Livreiro Estante Gold Luxo 5 Prateleiras"
-    produtoSlug: "livreiro-estante-multifuncional-5-prateleiras-2-portas"
-    resumo: "Análise editorial do livreiro estante organizador modular 2 em 1 (Gold Luxo) Preto/Nature com 5 prateleiras, 6 nichos, 2 portas e 178 cm de altura."
-    pros:
-      - "Design modular 2 em 1: pode ser montado como 1 estante alta de 178 cm ou 2 módulos baixos separados."
-      - "Excelente aproveitamento vertical com apenas 51 cm de largura e 29 cm de profundidade."
-      - "Combina 6 nichos abertos com 2 portas fechadas para esconder itens menos bonitos."
-    contras:
-      - "O próprio anúncio avisa que as prateleiras têm pintura apenas na face visível (corte de custo-benefício)."
-      - "Material exato da chapa (MDP ou MDF) e peso suportado por prateleira não são informados na descrição."
-    reviewSlug: "livreiro-estante-multifuncional-5-prateleiras-2-portas"
-    imagem: "@/assets/produtos/livreiro-estante-multifuncional-5-prateleiras-2-portas.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1926391394.58268680426&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
   - titulo: "Estante Organizadora Mecolour para Máquinas de Corte e Vinil"
     produtoSlug: "organizador-mecolour-cricut-artesanato"
     resumo: "A Estante Organizadora Mecolour vale a pena para quem trabalha com papelaria personalizada, vinil e máquinas de corte (Cricut ou Silhouette) e quer manter equipamento, 18 rolos e ferramentas em ordem."
@@ -201,12 +203,12 @@ itens:
 resumoPros:
   - "Estrutura feita em ferro (não é plástico frágil), garantindo firmeza e fácil limpeza."
   - "Estrutura vertical em 3 camadas que libera espaço valioso em bancadas pequenas."
+  - "Madeira maciça de pinus com acabamento em lâmina de carvalho e peso firme de 1,3 kg."
   - "Acrílico cristal transparente que permite identificar sabores e marcas sem abrir a caixa."
-  - "Produzido em algodão trançado de toque suave, seguro para quartos infantis, roupas delicadas e mantas."
 resumoContras:
   - "É enviado desmontado, exigindo montagem manual pelo comprador."
   - "Texto do anúncio apresenta inconsistência de tradução ao citar aço carbono em um trecho e acabamento inox polido em outro."
-  - "Capacidade limitada a 3 compartimentos — coleções muito grandes de chás pedem duas unidades ou caixa maior."
+  - "Acompanha apenas o cepo de madeira — as facas não estão inclusas no anúncio."
 tags:
   - "utilidades"
   - "melhores"

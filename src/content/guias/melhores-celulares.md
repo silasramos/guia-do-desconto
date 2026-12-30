@@ -11,10 +11,10 @@ produtosSlugs:
   - "smartphone-samsung-galaxy-a57-5g-256gb"
   - "smartphone-realme-c85-pro-4g-256gb-7000mah"
   - "smartphone-realme-c100x-256gb-8000mah"
+  - "smartphone-motorola-moto-g35-5g-128gb"
   - "smartphone-motorola-moto-g06-4g-128gb"
   - "smartphone-infinix-smart-10-4g-128gb"
   - "apple-iphone-17-512gb-preto-mobcom"
-  - "apple-iphone-17-256gb-512gb-magalu"
 catalogoSlugs:
   - "apple-iphone-13-5g-128gb-256gb-vitrine"
   - "apple-iphone-15-256gb-preto-seminovo-trocafy"
@@ -139,6 +139,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1oaZkm3"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1264129310.58216081006&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+  - titulo: "Motorola Moto G35 5G 128GB"
+    produtoSlug: "smartphone-motorola-moto-g35-5g-128gb"
+    resumo: "Análise editorial do smartphone Motorola Moto G35 5G 128GB com tela 6,7\" FHD+ 120Hz, RAM Boost até 12 GB, câmera de 50 MP + 8 MP e bateria 5000 mAh."
+    pros:
+      - "Tela ampla de 6,7\" FHD+ (1080 x 2400) com taxa de 120 Hz, brilho de até 1000 nits e proteção Gorilla Glass 3."
+      - "Conectividade 5G, Android 14 e bateria de 5000 mAh com carregador TurboPower de 20W citado no anúncio."
+      - "Conjunto fotográfico versátil para a categoria: 50 MP principal + 8 MP ultra-wide e frontal de 16 MP."
+    contras:
+      - "Os '12 GB RAM Boost' combinam RAM física com memória virtual do armazenamento — não equivale a 12 GB de RAM dedicada."
+      - "Processador Unisoc T760 é focado em uso cotidiano e redes sociais, não em jogos pesados no máximo."
+    reviewSlug: "smartphone-motorola-moto-g35-5g-128gb"
+    imagem: "@/assets/produtos/smartphone-motorola-moto-g35-5g-128gb.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/24DWFXN"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1083800536.58256404944&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
   - titulo: "Motorola Moto G06 4G 128GB Tela 6,9\" Câmera 50MP Bateria 5.200 mAh"
     produtoSlug: "smartphone-motorola-moto-g06-4g-128gb"
     resumo: "O Motorola Moto G06 4G aposta em tela gigante de 6,9\", 128 GB, câmera de 50 MP, bateria de 5.200 mAh, certificação IP64 e carregador na caixa."
@@ -187,22 +203,6 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1GjT9QZ"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1602856616.58257430995&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
-  - titulo: "Apple iPhone 17 256GB Tela 6,3\" ProMotion 48MP Chip A19"
-    produtoSlug: "apple-iphone-17-256gb-512gb-magalu"
-    resumo: "O iPhone 17 de 256 GB vendido pela Magalu traz tela de 6,3\" com ProMotion, Ceramic Shield 2, câmeras traseiras de 48 MP, frontal Center Stage, chip A19 e Wi-Fi 7."
-    pros:
-      - "Tela de 6,3\" com ProMotion (fluidez aprimorada) e frente em Ceramic Shield 2."
-      - "Câmeras traseiras de 48 MP, câmera frontal Center Stage e desempenho do chip A19."
-      - "Conectividade moderna com 5G, Wi-Fi 7, eSIM e recurso Detecção de Acidente."
-    contras:
-      - "Adaptador de tomada (carregador) e acessórios MagSafe são vendidos separadamente."
-      - "Recursos de Apple Intelligence citados em versão beta com disponibilidade variável por idioma/região."
-    reviewSlug: "apple-iphone-17-256gb-512gb-magalu"
-    imagem: "@/assets/produtos/apple-iphone-17-256gb-512gb-magalu.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkMl: "https://meli.la/2guQrEt"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1929663743.58269883550&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 resumoPros:
   - "Tela AMOLED CrystalRes de 6,83 polegadas (1,5K, 447 PPI, 120 Hz) protegida por Corning Gorilla Glass Victus 2."
   - "Tela Super AMOLED de 6,7\" Full HD+ a 90 Hz entrega ótimo contraste e fluidez na categoria."

@@ -5,6 +5,7 @@ categoria: "pets"
 atualizadoEm: "2026-12-30"
 totalProdutos: 36
 produtosSlugs:
+  - "racao-premier-shih-tzu-adultos-salmao-2-5kg"
   - "fonte-bebedouro-inox-newpet-3-2l-sensor"
   - "caixa-areia-grande-gato-61l"
   - "neakasa-m1-caixa-areia-autolimpante-gatos-app"
@@ -14,7 +15,6 @@ produtosSlugs:
   - "antipulgas-caes-simparic-40mg-10-a-20kg"
   - "alimentador-automatico-wifi-newpet-tuya-tigela-inox"
   - "alimentador-automatico-elevado-newpet-np5109-6l"
-  - "maquina-tosa-pet-newpet-6-pentes-bivolt"
 catalogoSlugs:
   - "alimentador-automatico-4l-gravador-voz-pets"
   - "alimentador-automatico-elevado-newpet-np5109-6l"
@@ -53,6 +53,22 @@ catalogoSlugs:
   - "tapete-higienico-blue-slim-90x60-30-unidades"
   - "tapete-higienico-ultra-pads-lavanda-80x60-60-unidades"
 itens:
+  - titulo: "Ração PremieR Shih Tzu Adultos Salmão 2,5 kg"
+    produtoSlug: "racao-premier-shih-tzu-adultos-salmao-2-5kg"
+    resumo: "Análise editorial da ração seca super premium PremieR Raças Específicas Shih Tzu Adultos sabor salmão (2,5 kg), com ômegas 3 e 6, biotina e zinco."
+    pros:
+      - "Categoria super premium sem corantes nem aromatizantes artificiais, formulada especificamente para Shih Tzu adulto (+12 meses)."
+      - "Formato de grão adaptado para cães braquicefálicos, facilitando a preensão e a mastigação."
+      - "Rica em ômegas 3 e 6, biotina e zinco para pele saudável e pelagem macia."
+    contras:
+      - "Pacote de 2,5 kg pode durar pouco para quem cria mais de um cão em casa (avalie pacotes maiores se for o caso)."
+      - "O anúncio não informa a data exata de validade no texto — vale confirmar com o vendedor se comprar para estocar."
+    reviewSlug: "racao-premier-shih-tzu-adultos-salmao-2-5kg"
+    imagem: "@/assets/produtos/racao-premier-shih-tzu-adultos-salmao-2-5kg.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1oxGZ78"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.546669970.21897785973&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
   - titulo: "Fonte Bebedouro Inox Newpet 3,2L com Sensor Automático"
     produtoSlug: "fonte-bebedouro-inox-newpet-3-2l-sensor"
     resumo: "A fonte bebedouro Newpet em acabamento inox entrega 3,2 litros, sensor de aproximação para economia de energia, bomba ultrassilenciosa e filtragem contra pelos."
@@ -197,31 +213,15 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/25HDHc1"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.995716400.41609569150&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
-  - titulo: "Máquina de Tosa Pet Newpet 6 Pentes"
-    produtoSlug: "maquina-tosa-pet-newpet-6-pentes-bivolt"
-    resumo: "Análise editorial da máquina de tosa pet Newpet sem fio bivolt para cães e gatos de pequeno e médio porte, com lâmina inox R-shape, até 120 min de uso e 6 pentes-guia."
-    pros:
-      - "Funciona sem fio com bateria de lítio (até 120 min declarados) e também pode ser usada ligada ao cabo."
-      - "Lâmina em aço inoxidável R-shape com ajuste de 0,5 a 1,0 mm mais 6 pentes-guia (3, 6, 9, 12, 15 e 18 mm)."
-      - "Kit completo com cortador e pente de inox, escova, óleo lubrificante e cabo USB — e nota máxima na Shopee (5,00/5)."
-    contras:
-      - "Potência modesta de 5W (5V / 1000 mA), recomendada para tosa comum em pets de pequeno e médio porte (não pelos embolados densos)."
-      - "O anúncio não especifica se a máquina é lavável ou resistente à água — limpe sempre a seco com escova e óleo."
-    reviewSlug: "maquina-tosa-pet-newpet-6-pentes-bivolt"
-    imagem: "@/assets/produtos/maquina-tosa-pet-newpet-6-pentes-bivolt.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkMl: "https://meli.la/2geoDWy"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.995716400.55864339927&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 resumoPros:
+  - "Categoria super premium sem corantes nem aromatizantes artificiais, formulada especificamente para Shih Tzu adulto (+12 meses)."
   - "Sensor de aproximação: liga quando o pet chega perto e desliga após 1 minuto sem movimento."
   - "Capacidade de 61 litros (56 × 35,5 cm internos) dá folga até para gatos grandes girarem."
   - "Design aberto amplo (17 polegadas), facilitando a adaptação até de gatos maiores ou receosos."
-  - "Função 2 em 1: atua como assento de carro e também como bolsa de transporte fora do veículo."
 resumoContras:
+  - "Pacote de 2,5 kg pode durar pouco para quem cria mais de um cão em casa (avalie pacotes maiores se for o caso)."
   - "Exige troca periódica do filtro (1 a 2 vezes por mês, conforme a quantidade de pets), gerando custo contínuo."
   - "Tampa não inclusa (anúncio deixa explícito que funciona como bandeja aberta sem tampa)."
-  - "Investimento elevado em comparação com caixas de areia manuais convencionais."
 tags:
   - "pets"
   - "melhores"

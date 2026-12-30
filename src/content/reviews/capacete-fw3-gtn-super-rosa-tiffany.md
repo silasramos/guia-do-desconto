@@ -15,6 +15,7 @@ contras:
   - "Descrição muito curta — não detalha peso, material interno, se o forro é removível ou tipo de fecho."
 verdito: "Boa opção de estilo para quem ama acabamento Rosa Tiffany e já quer receber viseira colorida e cristal juntas, sabendo que não há óculos solar interno."
 produtoSlug: "capacete-fw3-gtn-super-rosa-tiffany"
+linkMl: "https://meli.la/32xy2qQ"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1452475805.23598469324&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 tag: "capacete moto, fw3 gtn, rosa tiffany, viseira colorida, automotivo"
 imagens:

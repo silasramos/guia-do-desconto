@@ -15,6 +15,7 @@ contras:
   - "Limite de até 5 facas; cozinhas com coleções grandes ou cutelos muito largos precisam conferir largura dos canais."
 verdito: "Peça linda, sólida e funcional para preservar o fio das facas fora da gaveta ocupando pouquíssimo espaço na bancada, ótima para quem já tem um jogo de até 5 facas."
 produtoSlug: "porta-facas-bancada-lumai-berna-madeira-5-canais"
+linkMl: "https://meli.la/1gX4WMn"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.304278646.45652195560&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 tag: "porta facas, cepo de madeira, lumai, berna, cozinha organizada, utilidades"
 imagens:

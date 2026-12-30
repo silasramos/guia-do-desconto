@@ -16,6 +16,7 @@ contras:
   - "Descrição não informa o peso vazio das barras nem se possuem pegada recartilhada antiderrapante."
 verdito: "Excelente ponto de partida para montar um espaço de treino funcional e musculação leve a moderada em casa usando anilhas de 1 polegada, com ótima reputação dos compradores."
 produtoSlug: "kit-barra-reta-body-pump-1-20m-halteres-40cm"
+linkMl: "https://meli.la/1efFiZW"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.395937345.23598701615&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
 tag: "barra body pump, halteres, musculacao em casa, presilhas, esporte fitness"
 imagens:

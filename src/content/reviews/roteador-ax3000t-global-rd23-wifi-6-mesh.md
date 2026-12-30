@@ -16,6 +16,7 @@ contras:
   - "Para aproveitar todas as velocidades Wi-Fi 6 e streaming 4K, tanto a internet contratada quanto os aparelhos devem ser compatíveis."
 verdito: "Excelente upgrade para casas com muitos celulares, Smart TVs e consoles conectados ao mesmo tempo, combinando Wi-Fi 6, boa penetração em 5 GHz e opção de expansão Mesh futura."
 produtoSlug: "roteador-ax3000t-global-rd23-wifi-6-mesh"
+linkMl: "https://meli.la/2Hzhue8"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1478443928.58272407172&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 tag: "roteador wifi 6, ax3000t, rd23, dvb4423gl, rede mesh, informatica"
 imagens:

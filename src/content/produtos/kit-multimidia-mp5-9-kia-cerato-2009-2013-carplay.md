@@ -28,5 +28,6 @@ tags:
   - carplay
   - android auto
   - automotivo
+linkMl: "https://meli.la/1pU5FT3"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.815976072.56504677705&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 ---

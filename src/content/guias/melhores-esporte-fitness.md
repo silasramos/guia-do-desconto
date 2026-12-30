@@ -6,12 +6,12 @@ atualizadoEm: "2026-12-30"
 totalProdutos: 22
 produtosSlugs:
   - "kettlebell-macio-joyfox-10kg"
+  - "capacete-ciclismo-gta-rider-led-traseiro"
   - "bicicleta-infantil-athor-baby-girl-aro-16"
   - "bicicleta-infantil-aro-16-ultra-kids-t-rosa"
   - "acelerador-punho-bicicleta-eletrica-kavria"
   - "bicicleta-gti-roma-aro-29-21v-v-brake"
   - "sapatilha-ciclismo-masculina-estrada-sem-trava"
-  - "capacete-ciclismo-gta-rider-led-traseiro"
   - "mini-bike-ergometrica-odin-fit-monitor"
   - "mini-bicicleta-ergometrica-movit-pes-maos"
   - "kit-pedivela-single-170mm-34d-gta-pedal-central"
@@ -55,6 +55,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1T69TLC"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.44117220565&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Capacete Ciclismo GTA Rider com LED"
+    produtoSlug: "capacete-ciclismo-gta-rider-led-traseiro"
+    resumo: "Análise editorial do capacete de ciclismo GTA Rider tamanho M (54–58 cm) com luz LED traseira, EPS e almofadas removíveis."
+    pros:
+      - "Luz LED traseira integrada, aumentando a visibilidade do ciclista no fim da tarde e à noite."
+      - "Tiras ajustáveis e almofadas internas removíveis para facilitar a higienização pós-pedal."
+      - "Marca GTA reconhecida em acessórios acessíveis para ciclismo urbano e MTB leve."
+    contras:
+      - "Anúncio lista apenas o tamanho M (54–58 cm) — não atende quem precisa de tamanho G/GG acima de 58 cm."
+      - "Descrição não informa o peso em gramas nem se a luz traseira usa pilha substituível ou recarga USB."
+    reviewSlug: "capacete-ciclismo-gta-rider-led-traseiro"
+    imagem: "@/assets/produtos/capacete-ciclismo-gta-rider-led-traseiro.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2Lon62c"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1411246960.22398839798&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
   - titulo: "Bicicleta Infantil Athor Baby Girl Aro 16"
     produtoSlug: "bicicleta-infantil-athor-baby-girl-aro-16"
     resumo: "Análise editorial da bicicleta infantil Athor Baby Girl Aro 16 com quadro em aço carbono, aros de alumínio, freio V-Brake, cobre-corrente, cestinha e rodinhas laterais."
@@ -134,21 +150,6 @@ itens:
     loja: "shopee"
     avaliacao: 5.0
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1911167341.54415609228&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Capacete Ciclismo GTA Rider com LED"
-    produtoSlug: "capacete-ciclismo-gta-rider-led-traseiro"
-    resumo: "Análise editorial do capacete de ciclismo GTA Rider tamanho M (54–58 cm) com luz LED traseira, EPS e almofadas removíveis."
-    pros:
-      - "Luz LED traseira integrada, aumentando a visibilidade do ciclista no fim da tarde e à noite."
-      - "Tiras ajustáveis e almofadas internas removíveis para facilitar a higienização pós-pedal."
-      - "Marca GTA reconhecida em acessórios acessíveis para ciclismo urbano e MTB leve."
-    contras:
-      - "Anúncio lista apenas o tamanho M (54–58 cm) — não atende quem precisa de tamanho G/GG acima de 58 cm."
-      - "Descrição não informa o peso em gramas nem se a luz traseira usa pilha substituível ou recarga USB."
-    reviewSlug: "capacete-ciclismo-gta-rider-led-traseiro"
-    imagem: "@/assets/produtos/capacete-ciclismo-gta-rider-led-traseiro.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1411246960.22398839798&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
   - titulo: "Mini Bike Ergométrica Dobrável Odin Fit com Monitor"
     produtoSlug: "mini-bike-ergometrica-odin-fit-monitor"
     resumo: "A Mini Bike Ergométrica Dobrável Odin Fit vale a pena para exercícios leves e de baixo impacto em casa, no home office ou em reabilitação de pernas e braços."
@@ -199,13 +200,13 @@ itens:
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.289805978.58213188047&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
 resumoPros:
   - "Revestimento e base em PVC macio com preenchimento em areia de aço reduzem impactos e barulho no piso."
+  - "Luz LED traseira integrada, aumentando a visibilidade do ciclista no fim da tarde e à noite."
   - "Segurança completa para iniciantes: cobre-corrente envolvente, rodinhas laterais de apoio e freios V-Brake."
   - "Já vem completa para o aprendizado: rodinhas laterais auxiliares, cestinha dianteira, paralamas e pneus de borracha."
-  - "Encaixe universal de 2,3 cm de diâmetro interno, compatível com a maioria dos guidões de e-bike e scooter."
 resumoContras:
   - "O preço varia conforme o peso selecionado (4kg até 10kg)."
+  - "Anúncio lista apenas o tamanho M (54–58 cm) — não atende quem precisa de tamanho G/GG acima de 58 cm."
   - "Freios V-Brake em nylon e pedais em nylon — adequados para uso infantil leve, exigindo regulagem correta na montagem."
-  - "Chega parcialmente desmontada (selim, pedais, guidão e rodas) e exige montagem e regulagem de freios por oficina especializada."
 tags:
   - "esporte & fitness"
   - "melhores"

@@ -27,5 +27,6 @@ tags:
   - passeio cachorro
   - coleira pet
   - pets
+linkMl: "https://meli.la/1ixZLPU"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1623224487.23099174559&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 ---

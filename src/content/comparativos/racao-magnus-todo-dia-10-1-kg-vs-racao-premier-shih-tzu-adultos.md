@@ -40,6 +40,7 @@ produtoB:
   imagem: "@/assets/produtos/racao-premier-shih-tzu-adultos-salmao-2-5kg.jpg"
   avaliacao: 5.0
   lojaPrincipal: "shopee"
+  linkMl: "https://meli.la/1oxGZ78"
   linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.546669970.21897785973&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 tabelaComparativa:
   - criterio: "Marca"

@@ -27,5 +27,6 @@ tags:
   - electrolux
   - organizacao cozinha
   - casa cozinha
+linkMl: "https://meli.la/1WoYJJD"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.984932739.42829375361&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
 ---

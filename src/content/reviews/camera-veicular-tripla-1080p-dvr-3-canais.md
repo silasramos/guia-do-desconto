@@ -16,6 +16,7 @@ contras:
   - "Qualidade noturna e resolução exata das câmeras secundárias (VGA/1080P) costumam ser básicas nessa categoria compacta."
 verdito: "Boa opção acessível para registrar frente, cabine e traseira ao mesmo tempo — ideal para motoristas de app ou quem quer um kit simples plugado no 12V, lembrando de comprar cartão microSD de até 32 GB."
 produtoSlug: "camera-veicular-tripla-1080p-dvr-3-canais"
+linkMl: "https://meli.la/2JYXRa9"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1737953340.58220200017&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 tag: "camera veicular, dash cam, 3 canais, dvr automotivo, automotivo"
 imagens:

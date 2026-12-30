@@ -22,6 +22,7 @@ produtoA:
   imagem: "@/assets/produtos/roteador-ax3000t-global-rd23-wifi-6-mesh.jpg"
   avaliacao: 5.0
   lojaPrincipal: "shopee"
+  linkMl: "https://meli.la/2Hzhue8"
   linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1478443928.58272407172&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 produtoB:
   nome: "Roteador Wi-Fi Portátil 4G LTE 300 Mbps"

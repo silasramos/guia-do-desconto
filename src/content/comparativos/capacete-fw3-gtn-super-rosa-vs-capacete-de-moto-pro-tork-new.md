@@ -21,6 +21,7 @@ produtoA:
   imagem: "@/assets/produtos/capacete-fw3-gtn-super-rosa-tiffany.jpg"
   avaliacao: 4.8
   lojaPrincipal: "shopee"
+  linkMl: "https://meli.la/32xy2qQ"
   linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1452475805.23598469324&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 produtoB:
   nome: "Capacete de Moto Pro Tork New Liberty 4"

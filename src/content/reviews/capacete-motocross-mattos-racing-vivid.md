@@ -15,6 +15,7 @@ contras:
   - "Descrição não informa tipo de fecho (argola dupla D ou engate rápido) nem a tabela de centímetros dos tamanhos."
 verdito: "Boa escolha leve, ventilada e fácil de higienizar para pilotos de trilha, enduro e motocross que buscam custo-benefício em uma marca brasileira forte no off-road."
 produtoSlug: "capacete-motocross-mattos-racing-vivid"
+linkMl: "https://meli.la/23nb8yj"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.420381665.58273195990&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 tag: "capacete motocross, trilha enduro, off road, mattos racing, automotivo"
 imagens:

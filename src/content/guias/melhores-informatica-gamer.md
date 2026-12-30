@@ -6,15 +6,15 @@ atualizadoEm: "2026-12-30"
 totalProdutos: 22
 produtosSlugs:
   - "teclado-mecanico-tgt-sherman-compacto-v2"
+  - "roteador-ax3000t-global-rd23-wifi-6-mesh"
   - "pc-gamer-i7-gt730-16gb-monitor-21-5"
   - "monitor-gamer-pichau-athen-v3m-27-ips-200hz"
   - "roteador-wifi-portatil-4g-lte-300mbps-4000mah"
-  - "roteador-ax3000t-global-rd23-wifi-6-mesh"
   - "hd-externo-portatil-1tb-500gb-320gb-usb-3-0"
   - "monitor-gamer-arzopa-m1rc-180hz"
+  - "suporte-mesa-universal-tv-monitor-26-a-75"
   - "suporte-articulado-monitor-zinnia-rust-100"
   - "notebook-vaio-fe16-ryzen-7-16gb-512gb-linux"
-  - "monitor-vst-22-full-hd-75hz-hdmi-vga"
 catalogoSlugs:
   - "cadeira-gamer-ergonomica-reclinavel-apoio-pes"
   - "cadeira-gamer-orion-evolux"
@@ -55,6 +55,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1LU5M9Q"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.627750190.58200362396&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Roteador Wi-Fi 6 AX3000T Global RD23"
+    produtoSlug: "roteador-ax3000t-global-rd23-wifi-6-mesh"
+    resumo: "Análise editorial do roteador AX3000T Global RD23 DVB4423GL branco com Wi-Fi 6, tecnologia OFDMA, antena 5 GHz Xtra Range e suporte a rede Mesh."
+    pros:
+      - "Padrão Wi-Fi 6 com tecnologia OFDMA para atender vários aparelhos conectados simultaneamente sem engasgar."
+      - "Antena 5 GHz adicional (Xtra Range) voltada para melhorar o atravessamento de paredes e o alcance entre cômodos."
+      - "Suporte a rede Mesh híbrida permitindo integrar até 10 roteadores compatíveis na mesma rede."
+    contras:
+      - "Anúncio não especifica número de portas Gigabit, padrão da tomada (EU/BR) nem potência/voltagem da fonte."
+      - "Garantia informada de vendedor é de 3 meses (confirmar cobertura de fábrica se necessário)."
+    reviewSlug: "roteador-ax3000t-global-rd23-wifi-6-mesh"
+    imagem: "@/assets/produtos/roteador-ax3000t-global-rd23-wifi-6-mesh.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2Hzhue8"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1478443928.58272407172&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "PC Completo Gamer i7 3ª Geração GT 730 4GB"
     produtoSlug: "pc-gamer-i7-gt730-16gb-monitor-21-5"
     resumo: "Análise editorial do PC Completo Gamer ZTX com Core i7 3ª geração, GT 730 4GB GDDR5, opções até 16GB RAM e SSD 960GB, monitor Full HD e pontos de atenção."
@@ -102,21 +118,6 @@ itens:
     loja: "shopee"
     avaliacao: 5.0
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.955905090.52069024914&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
-  - titulo: "Roteador Wi-Fi 6 AX3000T Global RD23"
-    produtoSlug: "roteador-ax3000t-global-rd23-wifi-6-mesh"
-    resumo: "Análise editorial do roteador AX3000T Global RD23 DVB4423GL branco com Wi-Fi 6, tecnologia OFDMA, antena 5 GHz Xtra Range e suporte a rede Mesh."
-    pros:
-      - "Padrão Wi-Fi 6 com tecnologia OFDMA para atender vários aparelhos conectados simultaneamente sem engasgar."
-      - "Antena 5 GHz adicional (Xtra Range) voltada para melhorar o atravessamento de paredes e o alcance entre cômodos."
-      - "Suporte a rede Mesh híbrida permitindo integrar até 10 roteadores compatíveis na mesma rede."
-    contras:
-      - "Anúncio não especifica número de portas Gigabit, padrão da tomada (EU/BR) nem potência/voltagem da fonte."
-      - "Garantia informada de vendedor é de 3 meses (confirmar cobertura de fábrica se necessário)."
-    reviewSlug: "roteador-ax3000t-global-rd23-wifi-6-mesh"
-    imagem: "@/assets/produtos/roteador-ax3000t-global-rd23-wifi-6-mesh.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1478443928.58272407172&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "HD Externo Portátil USB 3.0 Case Transparente"
     produtoSlug: "hd-externo-portatil-1tb-500gb-320gb-usb-3-0"
     resumo: "Análise editorial do HD externo portátil USB 3.0 (320 GB, 500 GB ou 1 TB) com case transparente ou preta, plug & play para PC, notebook e consoles."
@@ -147,6 +148,22 @@ itens:
     loja: "shopee"
     avaliacao: 4.9
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1479426456.26831733224&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
+  - titulo: "Suporte de Mesa Universal TV/Monitor"
+    produtoSlug: "suporte-mesa-universal-tv-monitor-26-a-75"
+    resumo: "Análise editorial do par de pés universais de mesa em aço laminado a frio para TVs e monitores com furação VESA até 800 x 500 mm."
+    pros:
+      - "Par de pés em aço laminado a frio com estrutura triangular estável e pintura protetora."
+      - "Compatibilidade ampla com furações VESA de até 800 x 500 mm."
+      - "Excelente solução para quem perdeu os pés originais da TV ou não quer furar a parede."
+    contras:
+      - "Título cita 26\" a 75\", enquanto a descrição detalhada recomenda 32\" a 75\" — confira a furação traseira da sua tela antes."
+      - "Não informa peso máximo suportado em quilos nem altura de elevação em centímetros."
+    reviewSlug: "suporte-mesa-universal-tv-monitor-26-a-75"
+    imagem: "@/assets/produtos/suporte-mesa-universal-tv-monitor-26-a-75.jpg"
+    loja: "shopee"
+    avaliacao: 4.9
+    linkMl: "https://meli.la/1kWdpyy"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1500550976.58253808875&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "Suporte Articulado para Monitor Zinnia Rust 100 com Pistão a Gás"
     produtoSlug: "suporte-articulado-monitor-zinnia-rust-100"
     resumo: "O Suporte Articulado Zinnia Rust 100 vale a pena para quem quer liberar espaço na mesa e ganhar ergonomia com um toque visual diferenciado em efeito madeira."
@@ -179,31 +196,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2TEExo2"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.688161501.22398441022&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
-  - titulo: "Monitor VST 22\" Full HD 75Hz 5ms HDMI/VGA VST-VST22-BL01"
-    produtoSlug: "monitor-vst-22-full-hd-75hz-hdmi-vga"
-    resumo: "O Monitor VST 22\" Full HD 75Hz (VST-VST22-BL01) vale a pena para home office, estudos, planilhas e segundo monitor gastando pouco, com garantia de loja tradicional como a Pichau."
-    pros:
-      - "Tela de 22 polegadas Full HD (1920x1080) com 75Hz e 5ms entrega nitidez superior a monitores HD antigos."
-      - "Entradas HDMI 1.4 e VGA permitem conectar tanto notebooks novos quanto computadores antigos."
-      - "Suporte VESA 75x75 mm, baixo consumo (13,7W) e cabo HDMI 1.4 já incluso na caixa."
-    contras:
-      - "Painel TN tem ângulos de visão mais estreitos (85°/85°) do que painéis IPS ou VA."
-      - "Não possui alto-falantes integrados nem entrada DisplayPort."
-    reviewSlug: "monitor-vst-22-full-hd-75hz-hdmi-vga"
-    imagem: "@/assets/produtos/monitor-vst-22-full-hd-75hz-hdmi-vga.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2V755Co"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.627750190.22198078619&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 resumoPros:
   - "Layout brasileiro ABNT2 completo com tecla Ç, facilitando digitação em português."
+  - "Padrão Wi-Fi 6 com tecnologia OFDMA para atender vários aparelhos conectados simultaneamente sem engasgar."
   - "Setup completo pronto para ligar: CPU com gabinete aquário RGB, monitor Full HD (HDMI/VGA), cabo HDMI, teclado, mouse e Wi-Fi USB."
   - "Painel IPS de 27 polegadas com ótima fidelidade de cores anunciada (100% sRGB, 75% DCI-P3) e ângulo de visão 178°/178°."
-  - "Formato compacto de bolso com bateria integrada de 4.000 mAh, ideal para viagens, carro, camping e trabalho externo."
 resumoContras:
   - "Switch Azul é naturalmente barulhento (clique audível), o que pode incomodar em ambientes silenciosos."
+  - "Anúncio não especifica número de portas Gigabit, padrão da tomada (EU/BR) nem potência/voltagem da fonte."
   - "Plataforma Intel Core i7 de 3ª geração e memória DDR3 são gerações antigas, limitando jogos pesados modernos e upgrades futuros."
-  - "Resolução Full HD (1920 x 1080) em tela de 27 polegadas entrega densidade de pixels menor do que monitores QHD — visível de muito perto em textos."
 tags:
   - "informática & gamer"
   - "melhores"

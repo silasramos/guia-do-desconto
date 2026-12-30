@@ -40,6 +40,7 @@ produtoB:
   imagem: "@/assets/produtos/suporte-mesa-universal-tv-monitor-26-a-75.jpg"
   avaliacao: 4.9
   lojaPrincipal: "shopee"
+  linkMl: "https://meli.la/1kWdpyy"
   linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1500550976.58253808875&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 tabelaComparativa:
   - criterio: "Marca"

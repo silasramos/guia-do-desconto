@@ -15,6 +15,7 @@ contras:
   - "Para cães muito reativos ou puxadores extremos acima de grande porte, o uso na cintura exige adaptação gradual."
 verdito: "Excelente acessório para tutores que gostam de caminhar, correr ou passear com cães ativos sem carregar celular e chaves nas mãos, com ótimo controle e segurança noturna."
 produtoSlug: "coleira-guia-maos-livres-2-em-1-pochete"
+linkMl: "https://meli.la/1ixZLPU"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1623224487.23099174559&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 tag: "guia maos livres, passeio cachorro, pochete pet, corrida com cao, pets"
 imagens:

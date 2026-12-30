@@ -16,6 +16,7 @@ contras:
   - "O anúncio lista câmera de ré nos itens inclusos e também como 'opcional' no bloco técnico — confirme o envio completo."
 verdito: "Upgrade muito bem-vindo para modernizar o Kia Cerato 2009–2013 com tela de 9\", CarPlay/Android Auto e visual integrado ao painel, bastando confirmar a cor da moldura após o pedido."
 produtoSlug: "kit-multimidia-mp5-9-kia-cerato-2009-2013-carplay"
+linkMl: "https://meli.la/1pU5FT3"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.815976072.56504677705&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 tag: "central multimidia, kia cerato, carplay, android auto, mp5, automotivo"
 imagens:

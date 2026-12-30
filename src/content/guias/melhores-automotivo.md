@@ -7,11 +7,11 @@ totalProdutos: 25
 produtosSlugs:
   - "camera-veicular-ddpai-mini-2x-1440p"
   - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
+  - "camera-veicular-tripla-1080p-dvr-3-canais"
   - "camera-veicular-ddpai-z50-dual-gps"
   - "camera-veicular-3-canais-70mai-t800e-1"
   - "capacete-articulado-ebf-xtroy-viseira-solar"
   - "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
-  - "camera-veicular-tripla-1080p-dvr-3-canais"
   - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "camera-veicular-ddpai-n1-dual-1296p"
@@ -74,6 +74,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2pQ6uG5"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1645033694.58253108266&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Câmera Veicular Tripla 1080P DVR 3 Canais"
+    produtoSlug: "camera-veicular-tripla-1080p-dvr-3-canais"
+    resumo: "Análise editorial da dash cam veicular tripla 1080P com gravação frontal, interna e traseira, tela de 2 polegadas, G-sensor e monitoramento de estacionamento."
+    pros:
+      - "Gravação simultânea de 3 canais (frontal 170°, interna e traseira 120°), útil para motoristas de aplicativo e segurança no trânsito."
+      - "Sensor gravitacional (G-sensor) que bloqueia automaticamente o vídeo em freadas bruscas ou colisões."
+      - "Kit completo de instalação: cabo veicular 12V, câmera traseira com cabo, ventosa, dupla face e parafusos."
+    contras:
+      - "Título menciona Wi-Fi e Flash Digital, mas a ficha técnica detalhada não especifica aplicativo nem recursos Wi-Fi — confirme com o vendedor."
+      - "Suporta cartão microSD (TF) de apenas até 32 GB, que não acompanha o produto."
+    reviewSlug: "camera-veicular-tripla-1080p-dvr-3-canais"
+    imagem: "@/assets/produtos/camera-veicular-tripla-1080p-dvr-3-canais.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2JYXRa9"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1737953340.58220200017&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "Câmera Veicular DDPAI Z50 Dual 4K+1080P com Wi-Fi e GPS"
     produtoSlug: "camera-veicular-ddpai-z50-dual-gps"
     resumo: "A Câmera Veicular DDPAI Z50 Dual vale a pena para quem busca imagem frontal 4K com sensor Sony IMX415, tela IPS de 2,3\", GPS e memória interna de segurança D²Save."
@@ -138,21 +154,6 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2s5W3RD"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1877771109.58267175987&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
-  - titulo: "Câmera Veicular Tripla 1080P DVR 3 Canais"
-    produtoSlug: "camera-veicular-tripla-1080p-dvr-3-canais"
-    resumo: "Análise editorial da dash cam veicular tripla 1080P com gravação frontal, interna e traseira, tela de 2 polegadas, G-sensor e monitoramento de estacionamento."
-    pros:
-      - "Gravação simultânea de 3 canais (frontal 170°, interna e traseira 120°), útil para motoristas de aplicativo e segurança no trânsito."
-      - "Sensor gravitacional (G-sensor) que bloqueia automaticamente o vídeo em freadas bruscas ou colisões."
-      - "Kit completo de instalação: cabo veicular 12V, câmera traseira com cabo, ventosa, dupla face e parafusos."
-    contras:
-      - "Título menciona Wi-Fi e Flash Digital, mas a ficha técnica detalhada não especifica aplicativo nem recursos Wi-Fi — confirme com o vendedor."
-      - "Suporta cartão microSD (TF) de apenas até 32 GB, que não acompanha o produto."
-    reviewSlug: "camera-veicular-tripla-1080p-dvr-3-canais"
-    imagem: "@/assets/produtos/camera-veicular-tripla-1080p-dvr-3-canais.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1737953340.58220200017&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "Compressor de Ar Portátil Digital Sem Fio 150 PSI com LED"
     produtoSlug: "compressor-ar-portatil-digital-sem-fio-150psi"
     resumo: "O Compressor de Ar Portátil Sem Fio 150 PSI vale a pena para manter no porta-malas ou mochila e calibrar pneus de bike, moto, bolas e emergências em carros sem depender de fios."
@@ -203,12 +204,12 @@ itens:
 resumoPros:
   - "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
   - "Sensor frontal Sony Starvis 2 IMX678 em 4K (3840x2160) com abertura F1.7, HDR e ângulo amplo de 146 graus."
+  - "Gravação simultânea de 3 canais (frontal 170°, interna e traseira 120°), útil para motoristas de aplicativo e segurança no trânsito."
   - "Frontal 4K (3840x2160) com sensor Sony IMX415, 7 lentes ópticas (F1.75, 140°) e traseira 1080P rotativa 360°."
-  - "Cobertura de 3 canais no kit T800E-1: frontal 4K UHD (3840x2160P), interior 1080P e traseira RC21 1080P."
 resumoContras:
   - "A versão base vem sem cartão de memória — é preciso escolher um kit com cartão SD ou comprar separado."
   - "Cartão de memória microSD não vem incluso (precisa comprar à parte, de 32 GB a 512 GB, Classe U3/10)."
-  - "Investimento elevado e pacote padrão não acompanha cartão SD nem Hardwire Kit."
+  - "Título menciona Wi-Fi e Flash Digital, mas a ficha técnica detalhada não especifica aplicativo nem recursos Wi-Fi — confirme com o vendedor."
 tags:
   - "automotivo"
   - "melhores"

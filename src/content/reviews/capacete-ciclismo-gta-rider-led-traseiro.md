@@ -15,6 +15,7 @@ contras:
   - "Descrição não informa o peso em gramas nem se a luz traseira usa pilha substituível ou recarga USB."
 verdito: "Excelente capacete custo-benefício para ciclistas urbanos e passeios de MTB com circunferência de cabeça entre 54 e 58 cm, com o bônus importante da sinalização LED traseira."
 produtoSlug: "capacete-ciclismo-gta-rider-led-traseiro"
+linkMl: "https://meli.la/2Lon62c"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1411246960.22398839798&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 tag: "capacete ciclismo, gta rider, led traseiro, bike, esporte fitness"
 imagens:

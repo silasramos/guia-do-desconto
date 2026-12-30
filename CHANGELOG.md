@@ -89,3 +89,4 @@
 - 2026-12-29: Ajusta regra pós-lote no GEMINI.md para rodar com --sem-push e executar git push separado.
 - 2026-12-30: Publicação dos 29 novos produtos inéditos e 29 reviews completos do lote `2026-12-29_15-17-53` (pulado #28 camisetas de Natal a pedido do usuário; 11 com link ML + Shopee e 18 apenas Shopee; `datas-publicacao.json` atualizado).
 - 2026-12-30: Automação pós-lote — 9 guia(s) atualizado(s), 67 novo(s) comparativo(s), lote de Pins `2026-12-30_09-36-24`, build OK e sitemap validado (346/346, 895 URLs no total).
+- 2026-12-30: Adição dos 15 links de afiliado do Mercado Livre (`meli.la/...`) extraídos de `ofertas_prontas.txt` do lote `2026-12-29_15-17-53` nos produtos, reviews e 39 comparativos correspondentes (totalizando 26/29 produtos com ML + Shopee; pendentes #8, #13 sem link e #25 com código `4J1WEL-2S8A`).

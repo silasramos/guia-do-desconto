@@ -27,5 +27,6 @@ tags:
   - ax3000t
   - rede mesh
   - informatica
+linkMl: "https://meli.la/2Hzhue8"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1478443928.58272407172&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 ---

@@ -15,6 +15,7 @@ contras:
   - "Não informa peso máximo suportado em quilos nem altura de elevação em centímetros."
 verdito: "Ótimo quebra-galho sólido em aço para recolocar TVs e monitores sobre racks e bancadas sem furar a parede, desde que você valide o padrão VESA e os parafusos corretos da sua tela."
 produtoSlug: "suporte-mesa-universal-tv-monitor-26-a-75"
+linkMl: "https://meli.la/1kWdpyy"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1500550976.58253808875&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 tag: "suporte tv, base pe universal, suporte monitor, vesa, informatica"
 imagens:

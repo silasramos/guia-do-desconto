@@ -15,6 +15,7 @@ contras:
   - "O anúncio não informa a data exata de validade no texto — vale confirmar com o vendedor se comprar para estocar."
 verdito: "Excelente escolha nutricional para tutores de Shih Tzu adulto que buscam pelagem saudável, facilidade na mastigação e ingredientes naturais sem corantes artificiais."
 produtoSlug: "racao-premier-shih-tzu-adultos-salmao-2-5kg"
+linkMl: "https://meli.la/1oxGZ78"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.546669970.21897785973&affiliate_id=18374860190&sub_id=guiadodesconto-pets"
 tag: "racao premier, shih tzu, racao super premium, salmao, pets"
 imagens:

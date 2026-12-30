@@ -27,5 +27,6 @@ tags:
   - dash cam
   - 3 canais
   - automotivo
+linkMl: "https://meli.la/2JYXRa9"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1737953340.58220200017&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 ---

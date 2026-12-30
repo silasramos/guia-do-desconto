@@ -27,5 +27,6 @@ tags:
   - halteres
   - musculacao em casa
   - esporte fitness
+linkMl: "https://meli.la/1efFiZW"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.395937345.23598701615&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
 ---

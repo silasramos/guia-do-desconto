@@ -28,5 +28,6 @@ tags:
   - lumai
   - cozinha organizada
   - utilidades
+linkMl: "https://meli.la/1gX4WMn"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.304278646.45652195560&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 ---

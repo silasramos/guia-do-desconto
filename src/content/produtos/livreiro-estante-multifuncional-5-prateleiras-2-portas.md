@@ -27,5 +27,6 @@ tags:
   - estante organizadora
   - moveis compactos
   - utilidades
+linkMl: "https://meli.la/1SKvTL5"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1926391394.58268680426&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 ---

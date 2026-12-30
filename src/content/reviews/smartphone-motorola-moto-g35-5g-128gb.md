@@ -16,6 +16,7 @@ contras:
   - "Painel é IPS LCD (não OLED/AMOLED), embora compense com boa nitidez FHD+ e fluidez de 120 Hz."
 verdito: "Intermediário 5G muito equilibrado para quem prioriza tela grande e nítida de 120 Hz, câmera ultra-wide de 8 MP e bateria para o dia inteiro sem subir demais de categoria."
 produtoSlug: "smartphone-motorola-moto-g35-5g-128gb"
+linkMl: "https://meli.la/24DWFXN"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1083800536.58256404944&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
 tag: "motorola, moto g35 5g, smartphone 5g, 128gb, celulares"
 imagens:

@@ -16,6 +16,7 @@ contras:
   - "Montagem e içamento ficam por conta do comprador."
 verdito: "Móvel muito versátil e compacto para organizar livros, papelaria e decoração em apartamentos pequenos, desde que você esteja ciente da pintura de face única nas prateleiras."
 produtoSlug: "livreiro-estante-multifuncional-5-prateleiras-2-portas"
+linkMl: "https://meli.la/1SKvTL5"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1926391394.58268680426&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 tag: "livreiro, estante organizadora, moveis compactos, nichos, utilidades"
 imagens:

@@ -2,7 +2,7 @@
 title: "Melhores Ferramentas — Shopee e Mercado Livre"
 description: "Top 10 achados de Ferramentas, atualizados automaticamente."
 categoria: "ferramentas"
-atualizadoEm: "2026-12-29"
+atualizadoEm: "2026-12-30"
 totalProdutos: 21
 produtosSlugs:
   - "jogo-ferramentas-worker-110-pecas"
