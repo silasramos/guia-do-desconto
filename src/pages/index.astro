@@ -57,7 +57,7 @@ for (const r of reviewsOrdenados) {
 }
 
 const cuponsAtivos = listarCuponsValidos();
-const LIMITE_INICIAL_VITRINE = 16;
+const LIMITE_INICIAL_VITRINE = 18;
 ---
 
 <BaseLayout
@@ -303,7 +303,7 @@ const LIMITE_INICIAL_VITRINE = 16;
 
       const cards = fixos.concat(rotativos);
 
-      const step = Number(moreBtn?.dataset.step || '16');
+      const step = Number(moreBtn?.dataset.step || '18');
       let visibleLimit = step;
       let currentCategory = 'todas';
 
