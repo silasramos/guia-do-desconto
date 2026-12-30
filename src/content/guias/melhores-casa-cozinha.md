@@ -2,8 +2,8 @@
 title: "Melhores Casa & Cozinha — Shopee e Mercado Livre"
 description: "Top 10 achados de Casa & Cozinha, atualizados automaticamente."
 categoria: "casa-cozinha"
-atualizadoEm: "2026-12-29"
-totalProdutos: 37
+atualizadoEm: "2026-12-30"
+totalProdutos: 39
 produtosSlugs:
   - "geladeira-panasonic-nr-bb65gv7b-467l-inverter"
   - "forno-embutir-electrolux-gas-80l-oe8gh"
@@ -40,6 +40,8 @@ catalogoSlugs:
   - "geladeira-hq-side-by-side-460l-hq-460sbsff"
   - "geladeira-panasonic-nr-bb65gv7b-467l-inverter"
   - "kit-18-imas-turisticos-brasil-geladeira"
+  - "kit-8-potes-hermeticos-acrilico-cristal-1-1l"
+  - "kit-8-potes-hermeticos-electrolux-bpa-free"
   - "kit-liquidificador-batedeira-mondial-l99-b44"
   - "lava-loucas-brastemp-8-servicos-blf08bb-branca"
   - "liquidificador-britania-diamante-1050w"
@@ -233,4 +235,4 @@ pinterestTitulo: "Top 10 Melhores de Casa & Cozinha — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Casa & Cozinha na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #casacozinha #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Casa & Cozinha selecionados entre 37 produtos publicados.
+Top 10 de Casa & Cozinha selecionados entre 39 produtos publicados.

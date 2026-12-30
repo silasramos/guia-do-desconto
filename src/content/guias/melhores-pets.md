@@ -2,8 +2,8 @@
 title: "Melhores Pets — Shopee e Mercado Livre"
 description: "Top 10 achados de Pets, atualizados automaticamente."
 categoria: "pets"
-atualizadoEm: "2026-12-29"
-totalProdutos: 31
+atualizadoEm: "2026-12-30"
+totalProdutos: 36
 produtosSlugs:
   - "fonte-bebedouro-inox-newpet-3-2l-sensor"
   - "caixa-areia-grande-gato-61l"
@@ -24,14 +24,18 @@ catalogoSlugs:
   - "antipulgas-caes-simparic-80mg-20-a-40kg"
   - "antipulgas-carrapatos-nexgard-10-a-25kg-68mg"
   - "aparador-pelos-pet-kemei-km1991"
+  - "areia-gatos-24kg-biodegradavel-mandioca-rastro-limpo"
   - "arranhador-gatos-songmics-toca-pompoms-64cm"
   - "arranhador-gatos-songmics-torre-2-tocas"
   - "assento-pet-carro-cadeira-transporte-15kg"
+  - "banheira-agua-circulante-passaros-usb"
   - "bravecto-antipulgas-carrapatos-caes-1-comprimido"
   - "cadeirinha-dupla-pet-carro-15kg-cinto-duplo"
   - "caixa-areia-grande-gato-61l"
   - "cama-box-bf-pet-lencol-impermeavel-60x60"
   - "cama-pet-60x60-kit-3-pecas-manta-almofada"
+  - "coleira-guia-maos-livres-2-em-1-pochete"
+  - "colete-salva-vidas-cachorro-animaux-m-7-10kg"
   - "credeli-225mg-antipulgas-caes-5-5-a-11kg-3-comprimidos"
   - "credeli-450mg-antipulgas-caes-11-a-22kg-3-comprimidos"
   - "fonte-bebedouro-inox-newpet-3-2l-sensor"
@@ -44,6 +48,7 @@ catalogoSlugs:
   - "neakasa-m1-caixa-areia-autolimpante-gatos-app"
   - "racao-golden-selecao-natural-gatos-castrados-10kg"
   - "racao-magnus-todo-dia-10-1kg-caes-pequeno-porte"
+  - "racao-premier-shih-tzu-adultos-salmao-2-5kg"
   - "racao-quatree-supreme-filhote-medias-grandes-10-1kg"
   - "tapete-higienico-blue-slim-90x60-30-unidades"
   - "tapete-higienico-ultra-pads-lavanda-80x60-60-unidades"
@@ -227,4 +232,4 @@ pinterestTitulo: "Top 10 Melhores de Pets — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Pets na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #pets #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Pets selecionados entre 31 produtos publicados.
+Top 10 de Pets selecionados entre 36 produtos publicados.

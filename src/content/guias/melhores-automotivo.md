@@ -2,8 +2,8 @@
 title: "Melhores Automotivo — Shopee e Mercado Livre"
 description: "Top 10 achados de Automotivo, atualizados automaticamente."
 categoria: "automotivo"
-atualizadoEm: "2026-12-29"
-totalProdutos: 19
+atualizadoEm: "2026-12-30"
+totalProdutos: 25
 produtosSlugs:
   - "camera-veicular-ddpai-mini-2x-1440p"
   - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
@@ -11,10 +11,10 @@ produtosSlugs:
   - "camera-veicular-3-canais-70mai-t800e-1"
   - "capacete-articulado-ebf-xtroy-viseira-solar"
   - "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
+  - "camera-veicular-tripla-1080p-dvr-3-canais"
   - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
   - "camera-veicular-ddpai-n1-dual-1296p"
-  - "capacete-norisk-ff302-soul-ii-grand-prix-italy"
 catalogoSlugs:
   - "camera-veicular-3-canais-70mai-t800e-1"
   - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
@@ -22,17 +22,23 @@ catalogoSlugs:
   - "camera-veicular-ddpai-n1-dual-1296p"
   - "camera-veicular-ddpai-n3-pro-gps"
   - "camera-veicular-ddpai-z50-dual-gps"
+  - "camera-veicular-tripla-1080p-dvr-3-canais"
   - "capacete-aberto-ebf-spark-jet-sting-preto-azul"
   - "capacete-articulado-ebf-xtroy-viseira-solar"
   - "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
+  - "capacete-fw3-gtn-super-rosa-tiffany"
   - "capacete-fw3-gtx-star-preto-prata-grafite"
+  - "capacete-moto-fw3-gt-gt5-preto-fosco-viseira-fume"
   - "capacete-moto-pro-tork-new-liberty-4-viseira-fume"
   - "capacete-moto-pro-tork-stealth-solid-viseira-fume"
+  - "capacete-motocross-mattos-racing-vivid"
   - "capacete-norisk-ff302-soul-ii-grand-prix-italy"
   - "capacete-pro-tork-stealth-hawk"
   - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "intercomunicador-capacete-moto-s1-camera-ip67"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
+  - "kit-central-multimidia-ford-ka-2din-7-camera-re"
+  - "kit-multimidia-mp5-9-kia-cerato-2009-2013-carplay"
   - "multimidia-essgoo-10-carplay-android-auto"
   - "multimidia-mp5-7-fiat-argo-2018-2024-moldura"
 itens:
@@ -132,6 +138,21 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2s5W3RD"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1877771109.58267175987&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Câmera Veicular Tripla 1080P DVR 3 Canais"
+    produtoSlug: "camera-veicular-tripla-1080p-dvr-3-canais"
+    resumo: "Análise editorial da dash cam veicular tripla 1080P com gravação frontal, interna e traseira, tela de 2 polegadas, G-sensor e monitoramento de estacionamento."
+    pros:
+      - "Gravação simultânea de 3 canais (frontal 170°, interna e traseira 120°), útil para motoristas de aplicativo e segurança no trânsito."
+      - "Sensor gravitacional (G-sensor) que bloqueia automaticamente o vídeo em freadas bruscas ou colisões."
+      - "Kit completo de instalação: cabo veicular 12V, câmera traseira com cabo, ventosa, dupla face e parafusos."
+    contras:
+      - "Título menciona Wi-Fi e Flash Digital, mas a ficha técnica detalhada não especifica aplicativo nem recursos Wi-Fi — confirme com o vendedor."
+      - "Suporta cartão microSD (TF) de apenas até 32 GB, que não acompanha o produto."
+    reviewSlug: "camera-veicular-tripla-1080p-dvr-3-canais"
+    imagem: "@/assets/produtos/camera-veicular-tripla-1080p-dvr-3-canais.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1737953340.58220200017&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "Compressor de Ar Portátil Digital Sem Fio 150 PSI com LED"
     produtoSlug: "compressor-ar-portatil-digital-sem-fio-150psi"
     resumo: "O Compressor de Ar Portátil Sem Fio 150 PSI vale a pena para manter no porta-malas ou mochila e calibrar pneus de bike, moto, bolas e emergências em carros sem depender de fios."
@@ -179,22 +200,6 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1ojioLu"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1331140261.26789145021&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
-  - titulo: "Capacete Norisk FF302 Soul II Grand Prix Italy"
-    produtoSlug: "capacete-norisk-ff302-soul-ii-grand-prix-italy"
-    resumo: "Análise editorial do capacete fechado Norisk FF302 Soul II Grand Prix Italy com casco em ABS, viseira antirrisco 2 mm, viseira solar interna e certificação Inmetro."
-    pros:
-      - "Capacete integral (fechado) certificado pelo Inmetro, adequado tanto para trânsito urbano quanto para estrada."
-      - "Viseira externa de 2 mm com tratamento antirrisco e proteção UV, além de viseira solar interna retrátil lateral."
-      - "Forração interna hipoalergênica, removível e lavável, com fecho micrométrico prático."
-    contras:
-      - "Não há informação sobre inclusão de película Pinlock (antiembaçante) ou peso exato do casco na ficha."
-      - "A escolha errada de tamanho prejudica conforto e segurança — exige medir a circunferência da cabeça."
-    reviewSlug: "capacete-norisk-ff302-soul-ii-grand-prix-italy"
-    imagem: "@/assets/produtos/capacete-norisk-ff302-soul-ii-grand-prix-italy.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/246qEMc"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1578651585.23395376029&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
 resumoPros:
   - "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
   - "Sensor frontal Sony Starvis 2 IMX678 em 4K (3840x2160) com abertura F1.7, HDR e ângulo amplo de 146 graus."
@@ -214,4 +219,4 @@ pinterestTitulo: "Top 10 Melhores de Automotivo — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Automotivo na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #automotivo #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Automotivo selecionados entre 19 produtos publicados.
+Top 10 de Automotivo selecionados entre 25 produtos publicados.

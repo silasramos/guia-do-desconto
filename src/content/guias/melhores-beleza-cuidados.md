@@ -2,8 +2,8 @@
 title: "Melhores Beleza & Cuidados — Shopee e Mercado Livre"
 description: "Top 10 achados de Beleza & Cuidados, atualizados automaticamente."
 categoria: "beleza-cuidados"
-atualizadoEm: "2026-12-29"
-totalProdutos: 18
+atualizadoEm: "2026-12-30"
+totalProdutos: 19
 produtosSlugs:
   - "secador-cabelo-morina-1900w-difusor"
   - "sandalia-feminina-modare-ortopedica-7142-124"
@@ -18,6 +18,7 @@ produtosSlugs:
 catalogoSlugs:
   - "barbeador-aparador-philips-all-in-one-serie-3000"
   - "barbeador-eletrico-kemei-km-2026-usb"
+  - "barbeador-wahl-sem-fio-travel-shaver"
   - "chapinha-lizze-profissional-extreme-slim-cinza"
   - "chapinha-maimeite-nano-titanium-ceramica"
   - "escova-secadora-revlon-root-booster"
@@ -213,4 +214,4 @@ pinterestTitulo: "Top 10 Melhores de Beleza & Cuidados — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Beleza & Cuidados na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #belezacuidados #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Beleza & Cuidados selecionados entre 18 produtos publicados.
+Top 10 de Beleza & Cuidados selecionados entre 19 produtos publicados.

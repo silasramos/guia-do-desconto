@@ -2,27 +2,29 @@
 title: "Melhores Informática & Gamer — Shopee e Mercado Livre"
 description: "Top 10 achados de Informática & Gamer, atualizados automaticamente."
 categoria: "informatica-gamer"
-atualizadoEm: "2026-12-29"
-totalProdutos: 17
+atualizadoEm: "2026-12-30"
+totalProdutos: 22
 produtosSlugs:
   - "teclado-mecanico-tgt-sherman-compacto-v2"
   - "pc-gamer-i7-gt730-16gb-monitor-21-5"
   - "monitor-gamer-pichau-athen-v3m-27-ips-200hz"
   - "roteador-wifi-portatil-4g-lte-300mbps-4000mah"
+  - "roteador-ax3000t-global-rd23-wifi-6-mesh"
+  - "hd-externo-portatil-1tb-500gb-320gb-usb-3-0"
   - "monitor-gamer-arzopa-m1rc-180hz"
   - "suporte-articulado-monitor-zinnia-rust-100"
   - "notebook-vaio-fe16-ryzen-7-16gb-512gb-linux"
   - "monitor-vst-22-full-hd-75hz-hdmi-vga"
-  - "monitor-gamer-curvo-27-concordia-cz270f-100hz"
-  - "mesa-escrivaninha-duna-108cm-gaveta-nichos"
 catalogoSlugs:
   - "cadeira-gamer-ergonomica-reclinavel-apoio-pes"
   - "cadeira-gamer-orion-evolux"
   - "cadeira-gamer-tgt-heron-tc2"
+  - "hd-externo-portatil-1tb-500gb-320gb-usb-3-0"
   - "hub-usb-c-allc-3-0-p2-p3-pd-dac"
   - "kit-teclado-mouse-sem-fio-inova-kv800"
   - "luz-monitor-desktop-rgb-coibeu"
   - "mesa-escrivaninha-duna-108cm-gaveta-nichos"
+  - "monitor-duplo-portatil-16-grasep-d-tela08"
   - "monitor-gamer-arzopa-m1rc-180hz"
   - "monitor-gamer-curvo-27-concordia-cz270f-100hz"
   - "monitor-gamer-pichau-athen-v3m-27-ips-200hz"
@@ -30,8 +32,11 @@ catalogoSlugs:
   - "monitor-vst-22-full-hd-75hz-hdmi-vga"
   - "notebook-vaio-fe16-ryzen-7-16gb-512gb-linux"
   - "pc-gamer-i7-gt730-16gb-monitor-21-5"
+  - "roteador-ax3000t-global-rd23-wifi-6-mesh"
   - "roteador-wifi-portatil-4g-lte-300mbps-4000mah"
+  - "servidor-intel-xeon-e5-2660-64gb-ssd-480gb"
   - "suporte-articulado-monitor-zinnia-rust-100"
+  - "suporte-mesa-universal-tv-monitor-26-a-75"
   - "teclado-mecanico-tgt-sherman-compacto-v2"
 itens:
   - titulo: "Teclado Mecânico Gamer TGT Sherman Compacto V2 Rainbow ABNT2"
@@ -97,6 +102,36 @@ itens:
     loja: "shopee"
     avaliacao: 5.0
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.955905090.52069024914&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
+  - titulo: "Roteador Wi-Fi 6 AX3000T Global RD23"
+    produtoSlug: "roteador-ax3000t-global-rd23-wifi-6-mesh"
+    resumo: "Análise editorial do roteador AX3000T Global RD23 DVB4423GL branco com Wi-Fi 6, tecnologia OFDMA, antena 5 GHz Xtra Range e suporte a rede Mesh."
+    pros:
+      - "Padrão Wi-Fi 6 com tecnologia OFDMA para atender vários aparelhos conectados simultaneamente sem engasgar."
+      - "Antena 5 GHz adicional (Xtra Range) voltada para melhorar o atravessamento de paredes e o alcance entre cômodos."
+      - "Suporte a rede Mesh híbrida permitindo integrar até 10 roteadores compatíveis na mesma rede."
+    contras:
+      - "Anúncio não especifica número de portas Gigabit, padrão da tomada (EU/BR) nem potência/voltagem da fonte."
+      - "Garantia informada de vendedor é de 3 meses (confirmar cobertura de fábrica se necessário)."
+    reviewSlug: "roteador-ax3000t-global-rd23-wifi-6-mesh"
+    imagem: "@/assets/produtos/roteador-ax3000t-global-rd23-wifi-6-mesh.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1478443928.58272407172&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
+  - titulo: "HD Externo Portátil USB 3.0 Case Transparente"
+    produtoSlug: "hd-externo-portatil-1tb-500gb-320gb-usb-3-0"
+    resumo: "Análise editorial do HD externo portátil USB 3.0 (320 GB, 500 GB ou 1 TB) com case transparente ou preta, plug & play para PC, notebook e consoles."
+    pros:
+      - "Opções de capacidade flexíveis (320 GB, 500 GB ou 1 TB) com interface USB 3.0 plug & play."
+      - "Compacto e fino (12,5 x 8 x 1,3 cm), fácil de levar na mochila com o cabo USB 3.0 incluso."
+      - "Visual diferenciado com case transparente ou preta já incluída no kit."
+    contras:
+      - "Marca e modelo interno do HD variam conforme disponibilidade em estoque (não é unidade selada de uma marca fixa)."
+      - "Atenção: não tem proteção contra quedas — HDs mecânicos internos são sensíveis a impactos enquanto estão girando."
+    reviewSlug: "hd-externo-portatil-1tb-500gb-320gb-usb-3-0"
+    imagem: "@/assets/produtos/hd-externo-portatil-1tb-500gb-320gb-usb-3-0.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.351566251.20899610900&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
   - titulo: "Monitor Gamer Arzopa M1RC 180Hz 1440p sRGB USB-C HDMI DisplayPort"
     produtoSlug: "monitor-gamer-arzopa-m1rc-180hz"
     resumo: "O Monitor Gamer Arzopa M1RC 27\" vale a pena para jogadores e criadores que buscam painel Fast-IPS QHD (2560x1440p), 180Hz, brilho de 350 cd/m² e entrada USB-C com ótimo custo-benefício."
@@ -160,38 +195,6 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2V755Co"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.627750190.22198078619&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
-  - titulo: "Monitor Gamer Curvo 27\" Concórdia CZ270F Full HD 100Hz"
-    produtoSlug: "monitor-gamer-curvo-27-concordia-cz270f-100hz"
-    resumo: "O Concórdia CZ270F entrega painel VA curvo R1500 de 27 polegadas Full HD, 100 Hz, FreeSync e cobertura sRGB 99% com cabo HDMI incluso."
-    pros:
-      - "Tela curva R1500 de 27\" em painel VA com contraste de 4000:1, cobertura sRGB 99% e 100 Hz com FreeSync."
-      - "Acompanha cabo HDMI, fonte bivolt, parafusos, manual e pano para limpeza."
-      - "Recursos de conforto visual: acabamento antirreflexo, filtro de luz azul e ângulo de visão de 178°."
-    contras:
-      - "Não possui entrada DisplayPort nem caixas de som integradas (mas traz saída Audio Out)."
-      - "Embora liste furação VESA 100 × 100 mm, o próprio anúncio informa não recomendar o uso em suporte articulado."
-    reviewSlug: "monitor-gamer-curvo-27-concordia-cz270f-100hz"
-    imagem: "@/assets/produtos/monitor-gamer-curvo-27-concordia-cz270f-100hz.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2JtGuxN"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1217917949.22292960344&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
-  - titulo: "Mesa Escrivaninha Duna 108 cm"
-    produtoSlug: "mesa-escrivaninha-duna-108cm-gaveta-nichos"
-    resumo: "Análise editorial da Mesa Escrivaninha Duna compacta de 108 x 45 x 75 cm em MDP 15 mm com gaveta telescópica, puxador de alumínio, 3 nichos e 2 prateleiras."
-    pros:
-      - "Produzida em MDP 15 mm, oferecendo mais firmeza estrutural do que opções finas de 12 mm."
-      - "Boa organização em pouco espaço: 1 gaveta com corrediça telescópica, puxador em alumínio, 3 nichos e 2 prateleiras."
-      - "Dimensões compactas (108 x 45 x 75 cm) fáceis de encaixar em quartos e apartamentos pequenos."
-    contras:
-      - "Profundidade de 45 cm é limitada para setups gamers com monitor grande, teclado mecânico e mouse pad estendido."
-      - "O anúncio não informa capacidade máxima de peso em quilos, marca do fabricante nem se inclui manual/parafusos."
-    reviewSlug: "mesa-escrivaninha-duna-108cm-gaveta-nichos"
-    imagem: "@/assets/produtos/mesa-escrivaninha-duna-108cm-gaveta-nichos.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/1bDNXPb"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1788730108.23899669704&affiliate_id=18374860190&sub_id=guiadodesconto-informatica_gamer"
 resumoPros:
   - "Layout brasileiro ABNT2 completo com tecla Ç, facilitando digitação em português."
   - "Setup completo pronto para ligar: CPU com gabinete aquário RGB, monitor Full HD (HDMI/VGA), cabo HDMI, teclado, mouse e Wi-Fi USB."
@@ -211,4 +214,4 @@ pinterestTitulo: "Top 10 Melhores de Informática & Gamer — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Informática & Gamer na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #informaticagamer #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Informática & Gamer selecionados entre 17 produtos publicados.
+Top 10 de Informática & Gamer selecionados entre 22 produtos publicados.

@@ -2,20 +2,21 @@
 title: "Melhores Esporte & Fitness — Shopee e Mercado Livre"
 description: "Top 10 achados de Esporte & Fitness, atualizados automaticamente."
 categoria: "esporte-fitness"
-atualizadoEm: "2026-12-29"
-totalProdutos: 18
+atualizadoEm: "2026-12-30"
+totalProdutos: 22
 produtosSlugs:
   - "kettlebell-macio-joyfox-10kg"
   - "bicicleta-infantil-athor-baby-girl-aro-16"
+  - "bicicleta-infantil-aro-16-ultra-kids-t-rosa"
+  - "acelerador-punho-bicicleta-eletrica-kavria"
   - "bicicleta-gti-roma-aro-29-21v-v-brake"
   - "sapatilha-ciclismo-masculina-estrada-sem-trava"
+  - "capacete-ciclismo-gta-rider-led-traseiro"
   - "mini-bike-ergometrica-odin-fit-monitor"
   - "mini-bicicleta-ergometrica-movit-pes-maos"
   - "kit-pedivela-single-170mm-34d-gta-pedal-central"
-  - "bicicleta-scooter-eletrica-yoo-y200-350w"
-  - "bicicleta-infantil-aro-12-track-rodinhas"
-  - "barraca-camping-joyfox-12-16-pessoas-varanda"
 catalogoSlugs:
+  - "acelerador-punho-bicicleta-eletrica-kavria"
   - "barra-fixa-espaldar-gallant-ges01fe11a-pt"
   - "barraca-camping-automatica-forestdog-3-pessoas-upf50"
   - "barraca-camping-joyfox-12-16-pessoas-varanda"
@@ -27,9 +28,12 @@ catalogoSlugs:
   - "bicicleta-ergometrica-spinning-allmind-10kg"
   - "bicicleta-gti-roma-aro-29-21v-v-brake"
   - "bicicleta-infantil-aro-12-track-rodinhas"
+  - "bicicleta-infantil-aro-16-ultra-kids-t-rosa"
   - "bicicleta-infantil-athor-baby-girl-aro-16"
   - "bicicleta-scooter-eletrica-yoo-y200-350w"
+  - "capacete-ciclismo-gta-rider-led-traseiro"
   - "kettlebell-macio-joyfox-10kg"
+  - "kit-barra-reta-body-pump-1-20m-halteres-40cm"
   - "kit-pedivela-single-170mm-34d-gta-pedal-central"
   - "mini-bicicleta-ergometrica-movit-pes-maos"
   - "mini-bike-ergometrica-odin-fit-monitor"
@@ -67,6 +71,38 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/24ty6YP"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1659468653.23594661625&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Bicicleta Infantil Aro 16 Ultra Kids T"
+    produtoSlug: "bicicleta-infantil-aro-16-ultra-kids-t-rosa"
+    resumo: "Análise editorial da bicicleta infantil feminina Ultra Bikes Ultra Kids T aro 16 rosa com cestinha, paralamas e rodinhas auxiliares."
+    pros:
+      - "Já vem completa para o aprendizado: rodinhas laterais auxiliares, cestinha dianteira, paralamas e pneus de borracha."
+      - "Dimensões claras divulgadas na ficha (quadro 10\", altura mínima do banco 50 cm e guidão a 70 cm)."
+      - "Marca Ultra Bikes conhecida no segmento de passeio infantil."
+    contras:
+      - "Chega parcialmente desmontada (selim, pedais, guidão e rodas) e exige montagem e regulagem de freios por oficina especializada."
+      - "Anúncio não informa o tipo de freio nem o material do quadro (aço ou alumínio) na ficha."
+    reviewSlug: "bicicleta-infantil-aro-16-ultra-kids-t-rosa"
+    imagem: "@/assets/produtos/bicicleta-infantil-aro-16-ultra-kids-t-rosa.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1sT6MS6"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1273580563.58257740708&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Acelerador Punho KAVRIA Bike Elétrica"
+    produtoSlug: "acelerador-punho-bicicleta-eletrica-kavria"
+    resumo: "Análise editorial do acelerador emborrachado universal KAVRIA para bicicletas elétricas e scooters com encaixe de 2,3 cm e cabo de 35 cm."
+    pros:
+      - "Encaixe universal de 2,3 cm de diâmetro interno, compatível com a maioria dos guidões de e-bike e scooter."
+      - "Punho emborrachado com textura antiderrapante e formato ergonômico para firmeza mesmo em uso frequente."
+      - "Cabo de 35 cm com conector simplificado para facilitar a substituição da peça antiga."
+    contras:
+      - "Título lista 12V a 72V (faixa do sistema da bike), enquanto a ficha técnica indica tensão de operação de 5V (sinal do sensor) — confirme a pinagem antes de ligar."
+      - "Garantia informada de 30 dias contra defeitos de fabricação; não deve ficar exposto a água direta nas partes elétricas."
+    reviewSlug: "acelerador-punho-bicicleta-eletrica-kavria"
+    imagem: "@/assets/produtos/acelerador-punho-bicicleta-eletrica-kavria.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1npsXAa"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1832298064.23394995444&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
   - titulo: "Bicicleta GTI Roma Premium Aro 29 21V"
     produtoSlug: "bicicleta-gti-roma-aro-29-21v-v-brake"
     resumo: "Análise editorial da Bicicleta GTI Roma Premium aro 29 com 21 velocidades, cabeamento interno, trocadores grip-shift índex e alerta sobre divergência no material do quadro no anúncio."
@@ -98,6 +134,21 @@ itens:
     loja: "shopee"
     avaliacao: 5.0
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1911167341.54415609228&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
+  - titulo: "Capacete Ciclismo GTA Rider com LED"
+    produtoSlug: "capacete-ciclismo-gta-rider-led-traseiro"
+    resumo: "Análise editorial do capacete de ciclismo GTA Rider tamanho M (54–58 cm) com luz LED traseira, EPS e almofadas removíveis."
+    pros:
+      - "Luz LED traseira integrada, aumentando a visibilidade do ciclista no fim da tarde e à noite."
+      - "Tiras ajustáveis e almofadas internas removíveis para facilitar a higienização pós-pedal."
+      - "Marca GTA reconhecida em acessórios acessíveis para ciclismo urbano e MTB leve."
+    contras:
+      - "Anúncio lista apenas o tamanho M (54–58 cm) — não atende quem precisa de tamanho G/GG acima de 58 cm."
+      - "Descrição não informa o peso em gramas nem se a luz traseira usa pilha substituível ou recarga USB."
+    reviewSlug: "capacete-ciclismo-gta-rider-led-traseiro"
+    imagem: "@/assets/produtos/capacete-ciclismo-gta-rider-led-traseiro.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1411246960.22398839798&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
   - titulo: "Mini Bike Ergométrica Dobrável Odin Fit com Monitor"
     produtoSlug: "mini-bike-ergometrica-odin-fit-monitor"
     resumo: "A Mini Bike Ergométrica Dobrável Odin Fit vale a pena para exercícios leves e de baixo impacto em casa, no home office ou em reabilitação de pernas e braços."
@@ -146,63 +197,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2M4eMwN"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.289805978.58213188047&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Bicicleta Scooter Elétrica Yoo Y200 350W 48V Sem CNH"
-    produtoSlug: "bicicleta-scooter-eletrica-yoo-y200-350w"
-    resumo: "A Yoo Y200 350W aposta em mobilidade urbana econômica até 32 km/h, autonomia de até 35 km, dois assentos, cestinha frontal e dispensa de CNH ou IPVA."
-    pros:
-      - "Dispensa CNH, IPVA, licenciamento e emplacamento, podendo circular em ciclovias (limite de 32 km/h)."
-      - "Equipada com suspensão dianteira e traseira, faróis, buzina, painel digital, cestinha frontal e dois assentos."
-      - "Montada no Brasil (Zona Franca de Manaus) com suporte de carga de até 120 kg e pneus tubeless aro 14×2,5."
-    contras:
-      - "Usa 4 baterias de chumbo (12V – 13Ah), que são mais pesadas e têm vida útil geralmente menor que lítio."
-      - "Novo modelo sem pedal: se a bateria acabar longe de casa, não é possível pedalar para retornar."
-    reviewSlug: "bicicleta-scooter-eletrica-yoo-y200-350w"
-    imagem: "@/assets/produtos/bicicleta-scooter-eletrica-yoo-y200-350w.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2Knd1KC"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1640908297.51207119341&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Bicicleta Infantil Aro 12 Track"
-    produtoSlug: "bicicleta-infantil-aro-12-track-rodinhas"
-    resumo: "Análise editorial da Bicicleta Infantil Aro 12 Track para crianças de 3 a 5 anos (até 28 kg) com selo Inmetro, aço carbono, pneus em EVA antifuro, limitador de giro e rodinhas."
-    pros:
-      - "Segurança reforçada: certificada por órgão acreditado pelo Inmetro, limitador de giro no guidão e freio traseiro."
-      - "Pneus em EVA que não furam e quadro/guidão em aço carbono resistente para uso intenso no lazer."
-      - "Leve (4,31 kg) com rodinhas de apoio e garrafinha com suporte — ótimo para a faixa de 3 a 5 anos (até 28 kg)."
-    contras:
-      - "Atenção à versão escolhida: cestinha acompanha SOMENTE a versão feminina; plaquinha acompanha SOMENTE a masculina."
-      - "Pneus em EVA têm menor aderência em pisos lisos molhados do que pneus de borracha infláveis."
-    reviewSlug: "bicicleta-infantil-aro-12-track-rodinhas"
-    imagem: "@/assets/produtos/bicicleta-infantil-aro-12-track-rodinhas.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2eXgrwD"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.659727139.58207068405&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Barraca de Camping Joyfox 12 a 16 Pessoas com Varanda 200 cm"
-    produtoSlug: "barraca-camping-joyfox-12-16-pessoas-varanda"
-    resumo: "A barraca familiar Joyfox para 12 a 16 pessoas aposta em 200 cm de altura, divisão interna em duas salas e porta conversível em toldo."
-    pros:
-      - "Espaço interno muito amplo (200 cm de altura), com cortina divisória formando duas salas, 3 portas e 3 janelas."
-      - "Cortina da porta apoiada em 2 postes que vira toldo/varanda para área de sombra."
-      - "Poliéster Oxford de camada dupla, malha de alta densidade e opção em combo com colchão inflável com bomba."
-    contras:
-      - "Não é barraca automática pop-up — o próprio anúncio alerta que exige montagem manual cuidadosa com estacas e cordas."
-      - "O texto não detalha o índice de impermeabilidade (coluna d'água em mm) nem o peso total embalado."
-    reviewSlug: "barraca-camping-joyfox-12-16-pessoas-varanda"
-    imagem: "@/assets/produtos/barraca-camping-joyfox-12-16-pessoas-varanda.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2TGo3cf"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1063922972.23392655954&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
 resumoPros:
   - "Revestimento e base em PVC macio com preenchimento em areia de aço reduzem impactos e barulho no piso."
   - "Segurança completa para iniciantes: cobre-corrente envolvente, rodinhas laterais de apoio e freios V-Brake."
-  - "Aro 29 para maior estabilidade e rolagem em deslocamentos urbanos e trilhas leves."
-  - "Formato sem trava (sem clip), prático para usar em pedais plataforma comuns e caminhar fora da bicicleta."
+  - "Já vem completa para o aprendizado: rodinhas laterais auxiliares, cestinha dianteira, paralamas e pneus de borracha."
+  - "Encaixe universal de 2,3 cm de diâmetro interno, compatível com a maioria dos guidões de e-bike e scooter."
 resumoContras:
   - "O preço varia conforme o peso selecionado (4kg até 10kg)."
   - "Freios V-Brake em nylon e pedais em nylon — adequados para uso infantil leve, exigindo regulagem correta na montagem."
-  - "Contradição importante no anúncio: o título informa quadro de aço, enquanto a descrição cita alumínio 6061."
+  - "Chega parcialmente desmontada (selim, pedais, guidão e rodas) e exige montagem e regulagem de freios por oficina especializada."
 tags:
   - "esporte & fitness"
   - "melhores"
@@ -213,4 +216,4 @@ pinterestTitulo: "Top 10 Melhores de Esporte & Fitness — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Esporte & Fitness na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #esportefitness #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Esporte & Fitness selecionados entre 18 produtos publicados.
+Top 10 de Esporte & Fitness selecionados entre 22 produtos publicados.
