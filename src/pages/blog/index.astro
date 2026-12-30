@@ -53,11 +53,21 @@ const formatarDataBr = (iso?: string): string => {
   return `${dia}/${mes}/${ano}`;
 };
 
+const calcularMinutosLeitura = (corpo?: string): number => {
+  const limpo = (corpo || '')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/[#>*_`|~-]+/g, ' ');
+  const palavras = limpo.trim().split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(palavras / 200));
+};
+
 const posts = await Promise.all(
   postsRaw.map(async (post) => ({
     ...post,
     capaWebp: await otimizarWebp(post.data.imagemCapa, 560),
     dataBr: formatarDataBr(post.data.dataPublicacao),
+    minutosLeitura: calcularMinutosLeitura(post.body),
   }))
 );
 
@@ -127,11 +137,14 @@ const site = siteConfig.url;
                   <div class="blog-card-body">
                     <div class="blog-card-meta">
                       <span class="badge-categoria">{nomeCategoria(post.data.categoria)}</span>
-                      {post.dataBr && (
-                        <time datetime={post.data.dataPublicacao.slice(0, 10)} class="blog-data">
-                          {post.dataBr}
-                        </time>
-                      )}
+                      <span class="blog-meta-info">
+                        {post.dataBr && (
+                          <time datetime={post.data.dataPublicacao.slice(0, 10)} class="blog-data">
+                            {post.dataBr}
+                          </time>
+                        )}
+                        <span class="blog-leitura">· {post.minutosLeitura} min de leitura</span>
+                      </span>
                     </div>
                     <h2>
                       <a href={`/blog/${post.slug}/`}>{post.data.title}</a>
@@ -300,10 +313,18 @@ const site = siteConfig.url;
     font-weight: 700;
   }
 
-  .blog-data {
+  .blog-data,
+  .blog-leitura {
     font-size: 0.75rem;
     color: var(--color-text-light);
     font-weight: 500;
+  }
+
+  .blog-meta-info {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    white-space: nowrap;
   }
 
   .blog-card h2 {

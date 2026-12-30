@@ -35,7 +35,7 @@ interface Props {
 }
 
 const { post } = Astro.props;
-const { Content } = await post.render();
+const { Content, headings } = await post.render();
 const {
   title,
   description,
@@ -47,6 +47,19 @@ const {
   produtosSlugs = [],
   guiaSlug,
 } = post.data;
+
+const topicosArtigo = (headings || []).filter((h: { depth: number; slug: string; text: string }) => h.depth === 2);
+
+const calcularMinutosLeitura = (corpo?: string): number => {
+  const limpo = (corpo || '')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/[#>*_`|~-]+/g, ' ');
+  const palavras = limpo.trim().split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(palavras / 200));
+};
+
+const minutosLeitura = calcularMinutosLeitura(post.body);
 
 const nomeCat = nomeCategoria(categoria);
 const site = siteConfig.url;
@@ -61,6 +74,10 @@ const formatarDataBr = (iso?: string): string => {
 
 const dataBr = formatarDataBr(dataPublicacao);
 const dataAtualizacaoIso = (atualizadoEm || dataPublicacao || '').slice(0, 10);
+const dataAtualizacaoBr =
+  dataAtualizacaoIso && dataAtualizacaoIso !== (dataPublicacao || '').slice(0, 10)
+    ? formatarDataBr(dataAtualizacaoIso)
+    : '';
 
 const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
 const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/reviews/*', { eager: true });
@@ -108,6 +125,38 @@ const reviewsCategoria = todosReviews
   .filter((r) => r.data.categoria === categoria && !produtosSlugs.includes(r.slug))
   .slice(0, 3);
 
+// Outros posts do blog para Anterior / Próximo e "Mais artigos"
+let todosPostsBlog: any[] = [];
+try {
+  todosPostsBlog = await getCollection(
+    'blog',
+    ({ data }) => !data.draft && Boolean(data.title && !data.title.includes('[['))
+  );
+} catch {
+  todosPostsBlog = [];
+}
+todosPostsBlog.sort(
+  (a, b) =>
+    (b.data.dataPublicacao || '').localeCompare(a.data.dataPublicacao || '') ||
+    a.slug.localeCompare(b.slug, 'pt-BR')
+);
+const idxAtual = todosPostsBlog.findIndex((p) => p.slug === post.slug);
+const postAnterior = idxAtual >= 0 && idxAtual + 1 < todosPostsBlog.length ? todosPostsBlog[idxAtual + 1] : undefined;
+const postProximo = idxAtual > 0 ? todosPostsBlog[idxAtual - 1] : undefined;
+
+const maisArtigosRaw = todosPostsBlog.filter((p) => p.slug !== post.slug).slice(0, 3);
+const maisArtigos = await Promise.all(
+  maisArtigosRaw.map(async (p) => ({
+    slug: p.slug,
+    title: p.data.title,
+    categoria: p.data.categoria,
+    dataBr: formatarDataBr(p.data.dataPublicacao),
+    minutosLeitura: calcularMinutosLeitura(p.body),
+    capaWebp: await otimizarWebp(p.data.imagemCapa, 420),
+    alt: p.data.imagemCapaAlt || p.data.title,
+  }))
+);
+
 const jsonLdBlogPosting = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
@@ -153,6 +202,9 @@ const jsonLdBreadcrumb = {
   canonicalURL={`/blog/${post.slug}/`}
   ogType="article"
 >
+  <div class="reading-progress-wrap" aria-hidden="true">
+    <div id="reading-progress-bar" class="reading-progress-bar"></div>
+  </div>
   <Header currentPage="blog" />
   <main id="main-content">
     <nav class="breadcrumb" aria-label="Navegação estrutural">
@@ -177,9 +229,16 @@ const jsonLdBreadcrumb = {
                 Publicado em {dataBr}
               </time>
             )}
+            {dataAtualizacaoBr && (
+              <span class="blog-meta-data">· Atualizado em {dataAtualizacaoBr}</span>
+            )}
+            <span class="blog-meta-data">· {minutosLeitura} min de leitura</span>
           </div>
           <h1>{title}</h1>
           <p class="blog-lead">{description}</p>
+          <p class="blog-autor">
+            Por <strong>Equipe Guia dos Descontos</strong> · Análise editorial independente
+          </p>
         </div>
       </section>
 
@@ -200,9 +259,64 @@ const jsonLdBreadcrumb = {
           rotulo="Compartilhe este artigo:"
         />
 
+        {topicosArtigo.length >= 2 && (
+          <nav class="blog-indice" aria-label="Índice do artigo">
+            <span class="blog-indice-titulo">Neste artigo</span>
+            <ul class="blog-indice-lista">
+              {topicosArtigo.map((topico: { slug: string; text: string }) => (
+                <li>
+                  <a href={`#${topico.slug}`} class="blog-indice-pill">{topico.text}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+
         <div class="blog-corpo">
           <Content />
         </div>
+
+        <section
+          class="blog-feedback"
+          data-feedback-root
+          data-post-slug={post.slug}
+          data-post-cat={categoria}
+          aria-labelledby="feedback-titulo"
+        >
+          <div class="blog-feedback-bloco">
+            <h2 id="feedback-titulo">Gostou deste artigo?</h2>
+            <p>Sua opinião ajuda a melhorar nossos próximos guias — sem cadastro e sem anúncios.</p>
+          </div>
+          <div class="blog-feedback-acoes">
+            <button
+              type="button"
+              class="fb-btn fb-btn-like"
+              data-fb-like
+              aria-pressed="false"
+            >
+              <span aria-hidden="true" class="fb-heart">♡</span>
+              <span data-fb-like-label>Curtir artigo</span>
+            </button>
+            <div class="fb-util-grupo" role="group" aria-label="Este artigo foi útil?">
+              <span class="fb-util-label">Foi útil?</span>
+              <button type="button" class="fb-btn fb-btn-util" data-fb-util="sim" aria-pressed="false">
+                👍 Sim
+              </button>
+              <button type="button" class="fb-btn fb-btn-util" data-fb-util="nao" aria-pressed="false">
+                👎 Não
+              </button>
+            </div>
+          </div>
+          <p class="fb-status" role="status" aria-live="polite" data-fb-status></p>
+        </section>
+
+        <aside class="blog-metodologia" aria-label="Como este artigo foi feito">
+          <strong>Como fazemos nossos artigos</strong>
+          <p>
+            Nosso conteúdo editorial cruza especificações do catálogo com referências públicas confiáveis, com apoio de Inteligência Artificial e revisão antes da publicação — sem testes físicos próprios e sem preços fixos no texto.{' '}
+            <a href="/sobre/#metodologia">Conheça nossa metodologia</a>.
+          </p>
+        </aside>
 
         {produtosRelacionados.length > 0 && (
           <section class="blog-produtos-resumo" aria-labelledby="produtos-citados-titulo">
@@ -261,6 +375,49 @@ const jsonLdBreadcrumb = {
           </div>
           <a href={guiaUrl} class="blog-guia-btn">Ver Top 10 de {nomeCat} →</a>
         </section>
+
+        {(postAnterior || postProximo) && (
+          <nav class="blog-prev-next" aria-label="Artigos anterior e próximo">
+            {postAnterior ? (
+              <a href={`/blog/${postAnterior.slug}/`} class="blog-pn-card">
+                <span class="blog-pn-label">← Artigo anterior</span>
+                <strong>{postAnterior.data.title}</strong>
+              </a>
+            ) : <div />}
+            {postProximo ? (
+              <a href={`/blog/${postProximo.slug}/`} class="blog-pn-card blog-pn-next">
+                <span class="blog-pn-label">Próximo artigo →</span>
+                <strong>{postProximo.data.title}</strong>
+              </a>
+            ) : <div />}
+          </nav>
+        )}
+
+        {maisArtigos.length > 0 && (
+          <section class="blog-mais" aria-labelledby="mais-artigos-titulo">
+            <div class="blog-mais-topo">
+              <h2 id="mais-artigos-titulo">Mais artigos do Blog</h2>
+              <a href="/blog/" class="blog-mais-todos">Ver todos →</a>
+            </div>
+            <div class="blog-mais-grid">
+              {maisArtigos.map((item) => (
+                <a href={`/blog/${item.slug}/`} class="blog-mais-card">
+                  {item.capaWebp && (
+                    <div class="blog-mais-thumb">
+                      <img src={item.capaWebp} alt={item.alt} width="420" height="220" loading="lazy" />
+                    </div>
+                  )}
+                  <div class="blog-mais-body">
+                    <span class="blog-mais-meta">
+                      {nomeCategoria(item.categoria)} · {item.minutosLeitura} min
+                    </span>
+                    <strong>{item.title}</strong>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
       </div>
     </article>
 
@@ -271,6 +428,107 @@ const jsonLdBreadcrumb = {
     />
   </main>
   <Footer />
+
+  <script is:inline>
+    (() => {
+      // Barra de progresso de leitura
+      const bar = document.getElementById('reading-progress-bar');
+      const artigo = document.querySelector('.blog-corpo');
+      if (bar && artigo) {
+        const atualizarBarra = () => {
+          const rect = artigo.getBoundingClientRect();
+          const inicio = window.scrollY + rect.top - 100;
+          const total = Math.max(1, artigo.offsetHeight - window.innerHeight * 0.65);
+          const pct = Math.min(100, Math.max(0, ((window.scrollY - inicio) / total) * 100));
+          bar.style.width = `${pct.toFixed(1)}%`;
+        };
+        window.addEventListener('scroll', atualizarBarra, { passive: true });
+        window.addEventListener('resize', atualizarBarra, { passive: true });
+        atualizarBarra();
+      }
+
+      // Curtir + "Foi útil?" (localStorage + evento no GA4)
+      const root = document.querySelector('[data-feedback-root]');
+      if (!root) return;
+      const slug = root.getAttribute('data-post-slug') || '';
+      const categoria = root.getAttribute('data-post-cat') || '';
+      const likeBtn = root.querySelector('[data-fb-like]');
+      const likeHeart = root.querySelector('.fb-heart');
+      const likeLabel = root.querySelector('[data-fb-like-label]');
+      const utilBtns = Array.from(root.querySelectorAll('[data-fb-util]'));
+      const statusEl = root.querySelector('[data-fb-status]');
+
+      const keyLike = `gd_blog_like_${slug}`;
+      const keyUtil = `gd_blog_util_${slug}`;
+
+      const ler = (k) => {
+        try { return localStorage.getItem(k) || ''; } catch { return ''; }
+      };
+      const gravar = (k, v) => {
+        try { localStorage.setItem(k, v); } catch {}
+      };
+      const remover = (k) => {
+        try { localStorage.removeItem(k); } catch {}
+      };
+      const track = (evento, params) => {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', evento, params);
+        }
+      };
+
+      const renderLike = (ativo) => {
+        if (!likeBtn) return;
+        likeBtn.classList.toggle('is-active', ativo);
+        likeBtn.setAttribute('aria-pressed', ativo ? 'true' : 'false');
+        if (likeHeart) likeHeart.textContent = ativo ? '❤️' : '♡';
+        if (likeLabel) likeLabel.textContent = ativo ? 'Curtido!' : 'Curtir artigo';
+      };
+
+      const renderUtil = (valor) => {
+        utilBtns.forEach((btn) => {
+          const ativo = btn.getAttribute('data-fb-util') === valor;
+          btn.classList.toggle('is-active', ativo);
+          btn.setAttribute('aria-pressed', ativo ? 'true' : 'false');
+        });
+      };
+
+      let curtido = ler(keyLike) === '1';
+      let util = ler(keyUtil);
+      renderLike(curtido);
+      if (util) renderUtil(util);
+
+      if (likeBtn) {
+        likeBtn.addEventListener('click', () => {
+          curtido = !curtido;
+          if (curtido) {
+            gravar(keyLike, '1');
+            track('curtir_artigo', { slug, categoria });
+            if (statusEl) statusEl.textContent = 'Obrigado por curtir este artigo!';
+          } else {
+            remover(keyLike);
+            if (statusEl) statusEl.textContent = '';
+          }
+          renderLike(curtido);
+        });
+      }
+
+      utilBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const resposta = btn.getAttribute('data-fb-util') || '';
+          util = resposta;
+          gravar(keyUtil, resposta);
+          renderUtil(resposta);
+          track('artigo_util', { slug, categoria, resposta });
+          if (statusEl) {
+            statusEl.textContent =
+              resposta === 'sim'
+                ? 'Que bom que ajudou! Obrigado pelo feedback.'
+                : 'Obrigado pelo feedback! Vamos melhorar nos próximos artigos.';
+          }
+        });
+      });
+    })();
+  </script>
 </BaseLayout>
 
 <style>
@@ -396,6 +654,7 @@ const jsonLdBreadcrumb = {
     margin: var(--space-8) 0 var(--space-3);
     padding-bottom: var(--space-2);
     border-bottom: 2px solid var(--color-border);
+    scroll-margin-top: 5.5rem;
   }
 
   .blog-corpo :global(h2:first-child) {
@@ -406,6 +665,7 @@ const jsonLdBreadcrumb = {
     font-size: clamp(1.1rem, 2vw, 1.28rem);
     margin: var(--space-6) 0 var(--space-2);
     color: var(--color-text);
+    scroll-margin-top: 5.5rem;
   }
 
   .blog-corpo :global(p) {
@@ -651,8 +911,347 @@ const jsonLdBreadcrumb = {
     color: #ffffff;
   }
 
+  .reading-progress-wrap {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: transparent;
+    z-index: 1100;
+    pointer-events: none;
+  }
+
+  .reading-progress-bar {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #fb923c 0%, var(--color-primary) 100%);
+    transition: width 0.08s linear;
+  }
+
+  .blog-autor {
+    margin: var(--space-3) 0 0;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+  }
+
+  .blog-autor strong {
+    color: var(--color-text);
+  }
+
+  .blog-indice {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4) var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .blog-indice-titulo {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-text-muted);
+  }
+
+  .blog-indice-lista {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+  }
+
+  .blog-indice-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.75rem;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--color-border);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-size: 0.84375rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+  }
+
+  .blog-indice-pill:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background: #fff7ed;
+  }
+
+  .blog-feedback {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-5) var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .blog-feedback-bloco h2 {
+    font-size: 1.1875rem;
+    margin: 0 0 0.25rem;
+  }
+
+  .blog-feedback-bloco p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+
+  .blog-feedback-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+  }
+
+  .fb-util-grupo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .fb-util-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+  }
+
+  .fb-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 42px;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-full);
+    border: 1.5px solid var(--color-border);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease, transform 0.12s ease;
+  }
+
+  .fb-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background: #fff7ed;
+  }
+
+  .fb-btn:active {
+    transform: scale(0.97);
+  }
+
+  .fb-btn-like.is-active {
+    border-color: #ef4444;
+    background: #fef2f2;
+    color: #b91c1c;
+  }
+
+  .fb-btn-util.is-active {
+    border-color: var(--color-primary);
+    background: #fff7ed;
+    color: #c2410c;
+  }
+
+  .fb-heart {
+    font-size: 1.05rem;
+    line-height: 1;
+  }
+
+  .fb-status {
+    margin: 0;
+    min-height: 1.2em;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-success);
+  }
+
+  .blog-metodologia {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-text-light);
+    border-radius: var(--radius-md);
+    padding: var(--space-4) var(--space-5);
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+  }
+
+  .blog-metodologia strong {
+    display: block;
+    color: var(--color-text);
+    margin-bottom: 0.25rem;
+  }
+
+  .blog-metodologia p {
+    margin: 0;
+  }
+
+  .blog-metodologia a {
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  .blog-prev-next {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  .blog-pn-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: var(--space-4);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+    color: var(--color-text);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .blog-pn-card:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+    color: var(--color-text);
+  }
+
+  .blog-pn-next {
+    text-align: right;
+  }
+
+  .blog-pn-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  .blog-pn-card strong {
+    font-size: 0.9375rem;
+    line-height: 1.35;
+  }
+
+  .blog-mais {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .blog-mais-topo {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-3);
+  }
+
+  .blog-mais-topo h2 {
+    font-size: 1.35rem;
+    margin: 0;
+  }
+
+  .blog-mais-todos {
+    font-size: 0.9rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .blog-mais-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  .blog-mais-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--color-text);
+    transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .blog-mais-card:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    color: var(--color-text);
+  }
+
+  .blog-mais-thumb {
+    height: 140px;
+    background: #ffffff;
+    border-bottom: 1px solid var(--color-border);
+    padding: var(--space-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .blog-mais-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .blog-mais-body {
+    padding: var(--space-3) var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .blog-mais-meta {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+    font-weight: 600;
+  }
+
+  .blog-mais-body strong {
+    font-size: 0.9375rem;
+    line-height: 1.35;
+  }
+
+  @media (max-width: 768px) {
+    .blog-mais-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .blog-prev-next {
+      grid-template-columns: 1fr;
+    }
+
+    .blog-pn-next {
+      text-align: left;
+    }
+  }
+
   @media (max-width: 640px) {
     .blog-corpo {
+      padding: var(--space-4);
+    }
+
+    .blog-feedback {
       padding: var(--space-4);
     }
 
