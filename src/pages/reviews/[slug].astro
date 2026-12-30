@@ -83,6 +83,12 @@ const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicad
 const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
 
 const produtoRelacionado = encontrarProdutoDoReview(review, todosProdutos);
+const precoJsonLd =
+  typeof precoAtual === 'number' && precoAtual > 0
+    ? precoAtual
+    : typeof produtoRelacionado?.data?.precoMedio === 'number' && produtoRelacionado.data.precoMedio > 0
+      ? produtoRelacionado.data.precoMedio
+      : undefined;
 
 // Foto principal do produto: primeiro item válido de `imagens`, depois `imagemFundo`, depois imagem do produto vinculado, depois `/og-default.jpg`
 const imagensArray = imagens || [];
@@ -173,24 +179,26 @@ const temVejaTambem = Boolean(guiaCategoria || comparativosRelacionados.length >
           "brand": produtoMarca ? { "@type": "Brand", "name": produtoMarca } : undefined,
           "category": nomeCategoria(categoria),
           "image": `${site}${ogReviewUrl}`,
-          "offers": [
-            ...(temMl ? [{
-              "@type": "Offer",
-              "name": "Mercado Livre",
-              "url": linkMl,
-              "priceCurrency": "BRL",
-              "price": precoAtual?.toFixed(2),
-              "availability": "https://schema.org/InStock"
-            }] : []),
-            ...(temShopee ? [{
-              "@type": "Offer",
-              "name": "Shopee",
-              "url": linkShopeeFinal,
-              "priceCurrency": "BRL",
-              "price": precoAtual?.toFixed(2),
-              "availability": "https://schema.org/InStock"
-            }] : [])
-          ].filter(Boolean)
+          ...(precoJsonLd !== undefined ? {
+            "offers": [
+              ...(temMl ? [{
+                "@type": "Offer",
+                "name": "Mercado Livre",
+                "url": linkMl,
+                "priceCurrency": "BRL",
+                "price": precoJsonLd.toFixed(2),
+                "availability": "https://schema.org/InStock"
+              }] : []),
+              ...(temShopee ? [{
+                "@type": "Offer",
+                "name": "Shopee",
+                "url": linkShopeeFinal,
+                "priceCurrency": "BRL",
+                "price": precoJsonLd.toFixed(2),
+                "availability": "https://schema.org/InStock"
+              }] : [])
+            ]
+          } : {})
         },
         "author": {
           "@type": "Organization",
