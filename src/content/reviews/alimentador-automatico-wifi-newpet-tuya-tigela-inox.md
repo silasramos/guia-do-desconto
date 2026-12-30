@@ -16,7 +16,7 @@ pros:
   - "Excelente reputação na NEWPET Oficial: nota 4,95/5 com 5.028 curtidas (loja 4,93/5)."
 contras:
   - "As pilhas de backup para queda de energia não vêm inclusas no pacote."
-  - "O texto do anúncio não informa a litragem exata do reservatório de ração."
+  - "O texto do anúncio da Shopee não informa a litragem exata (no Mercado Livre consta reservatório de 5 L — confira a variação ao comprar)."
   - "Não indica suporte a ração úmida — voltado para ração seca."
 verdito: >-
   Um comedouro automático prático, higiênico e muito bem avaliado para manter
@@ -51,13 +51,14 @@ As dimensões são compactas (**19 × 19 × 30 cm**) e a alimentação é dupla:
 Antes de deixar o alimentador cuidando sozinho da rotina, revise três detalhes práticos:
 
 1. **Compre as pilhas de backup:** em caso de queda de energia, as pilhas (não inclusas) garantem que os horários continuem funcionando.
-2. **Atenção ao tamanho do grão e litragem:** o anúncio da Shopee não informa a litragem exata nem o diâmetro máximo da ração (ao comparar ofertas, alguns anúncios similares da marca listam 5L). Use sempre **ração seca** e faça um teste assistido antes de viajar.
+2. **Atenção ao tamanho do grão e litragem:** no anúncio do Mercado Livre consta reservatório de **5 L** (o texto da Shopee não informa a litragem exata nem o diâmetro máximo da ração — confira a variação antes de fechar o pedido). Use sempre **ração seca** e faça um teste assistido antes de viajar.
 3. **Wi-Fi e estabilidade:** como a maioria dos aparelhos do ecossistema Tuya, configure na rede **2,4 GHz** do roteador para conexão estável.
 
 ## Ficha técnica verificada
 
 | Especificação | Informação |
 | --- | --- |
+| Capacidade | 5 L (anúncio do Mercado Livre; confirme na Shopee) |
 | Dimensões | 19×19×30cm |
 | Material | ABS + aço inoxidável |
 

@@ -48,11 +48,11 @@ Aparelhos com Wi-Fi e aplicativo facilitam ajustes à distância. Já versões p
 
 | Modelo | Capacidade | Programação | Energia e backup | Indicado para |
 | --- | --- | --- | --- | --- |
-| Newpet Wi-Fi Tuya Inox | Não informada | Até 4 refeições/dia (1 a 20 porções), app Tuya | Bivolt (100–240V); pilhas não inclusas | Controle por app e tigela em inox |
+| Newpet Wi-Fi Tuya Inox | 5 L | Até 4 refeições/dia (1 a 20 porções), app Tuya | Bivolt (100–240V); pilhas não inclusas | Controle por app e tigela em inox |
 | Newpet NP5109 Elevado | 6 L (tigela dupla) | 1 a 10 refeições/dia (~10 g/porção), Wi-Fi + BT | USB 5W (127/220V); backup não informado | Dois pets e base elevada |
 | Newpet 4L Gravador | 4 L | 1 a 40 porções (~5 g), ajuste direto | Adaptador + 3 pilhas D não inclusas | Uso simples sem internet |
 
-Os dados acima refletem apenas as especificações confirmadas no catálogo. Campos marcados como “não informada” ou “não informado” indicam ausência dessa informação na ficha consultada. Antes da compra, confirme tamanho do grão, voltagem da tomada e disponibilidade de pilhas de backup conforme a sua rotina.
+Os dados acima refletem as especificações confirmadas no catálogo e no anúncio do Mercado Livre (5 L para o Newpet Wi-Fi Tuya Inox). Campos marcados como “não informado” indicam ausência dessa informação na ficha consultada. Antes da compra, confirme tamanho do grão, voltagem da tomada e disponibilidade de pilhas de backup conforme a sua rotina.
 
 ## Modelos comparados
 
@@ -62,7 +62,7 @@ Os dados acima refletem apenas as especificações confirmadas no catálogo. Cam
 
 **Indicado para:** Tutores de um cão ou gato que desejam programar refeições pelo celular e priorizam tigela removível em aço inox.
 
-Integrado ao app Tuya, o modelo programa até 4 refeições diárias, de 1 a 20 porções cada. Traz corpo compacto em ABS (19 × 19 × 30 cm), tampa vedada, sensor infravermelho antitransbordo e gravador de voz de 10 segundos. A tigela removível em aço inox facilita a limpeza no dia a dia. Funciona com adaptador bivolt (AC 100–240V, saída 5V / 0,2A) e aceita baterias de reserva. No catálogo, registra nota 4,95/5 na loja oficial.
+Integrado ao app Tuya, o modelo tem reservatório de 5 litros e programa até 4 refeições diárias, de 1 a 20 porções cada. Traz corpo compacto em ABS (19 × 19 × 30 cm), tampa vedada, sensor infravermelho antitransbordo e gravador de voz de 10 segundos. A tigela removível em aço inox facilita a limpeza no dia a dia. Funciona com adaptador bivolt (AC 100–240V, saída 5V / 0,2A) e aceita baterias de reserva. No catálogo, registra nota 4,95/5 na loja oficial.
 
 **Pontos fortes:**
 - App Tuya com até 4 refeições diárias e 1 a 20 porções.
@@ -71,8 +71,8 @@ Integrado ao app Tuya, o modelo programa até 4 refeições diárias, de 1 a 20 
 
 **Pontos de atenção:**
 - Pilhas de backup não vêm inclusas.
-- Litragem exata do reservatório não informada.
-- Voltado apenas para ração seca.
+- Diâmetro máximo do grão não informado; voltado apenas para ração seca.
+- Confirme a capacidade (5 L no anúncio do Mercado Livre) se comprar em outra loja.
 
 → [Ler review completo de Alimentador Automático Wi-Fi Newpet Tuya Tigela Inox](/reviews/alimentador-automatico-wifi-newpet-tuya-tigela-inox/)
 
@@ -118,7 +118,7 @@ Este alimentador de 4 litros da NEWPET prioriza operação simples, dispensando 
 
 A escolha ideal depende de quantos pets dividem a casa e do quanto você valoriza o controle remoto:
 
-- **Para um pet e gestão pelo celular:** o **Newpet Wi-Fi Tuya Tigela Inox** se destaca pelo controle no app, sensor infravermelho antitransbordo, gravador de voz de 10 segundos e tigela removível em aço inox. Apenas garanta as pilhas de backup à parte e avalie a ausência da litragem exata na ficha.
+- **Para um pet e gestão pelo celular:** o **Newpet Wi-Fi Tuya Tigela Inox (5 L)** se destaca pelo controle no app, sensor infravermelho antitransbordo, gravador de voz de 10 segundos e tigela removível em aço inox. Apenas garanta as pilhas de backup à parte e confira a variação antes de fechar o pedido.
 - **Para dois pets ou postura elevada:** o **Newpet NP5109 6L** reúne reservatório amplo, duas tigelas separadas, base ergonômica ajustável, desumidificador interno e ampla programação via Wi-Fi e Bluetooth. Vale confirmar se os grãos da sua ração ficam entre 3 e 12 mm e se a falta de detalhes sobre backup atende à sua casa.
 - **Para simplicidade sem depender de internet:** o **Alimentador 4L com Gravador de Voz** oferece operação direta, porções menores (~5 g), voz de 12 segundos e backup por 3 pilhas tipo D.
 

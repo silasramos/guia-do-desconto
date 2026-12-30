@@ -2,11 +2,14 @@
 title: "Alimentador Automático Wi-Fi Newpet Tuya Tigela Inox"
 description: >-
   Alimentador inteligente Wi-Fi compatível com app Tuya para cães e gatos, com
-  programação de até 4 refeições diárias (1 a 20 porções), sensor infravermelho
-  antitransbordo, gravador de voz de 10 s e tigela em aço inox removível.
+  reservatório de 5 L (anúncio do Mercado Livre), programação de até 4
+  refeições diárias (1 a 20 porções), sensor infravermelho antitransbordo,
+  gravador de voz de 10 s e tigela em aço inox removível.
 
 
   🔹 Principais características:
+
+  • Reservatório de 5 L no Mercado Livre (confira a variação na Shopee)
 
   • Alimentação dupla por adaptador bivolt (100–240V) ou pilhas (não inclusas)
 
