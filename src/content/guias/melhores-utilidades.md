@@ -3,21 +3,23 @@ title: "Melhores Utilidades — Shopee e Mercado Livre"
 description: "Top 10 achados de Utilidades, atualizados automaticamente."
 categoria: "utilidades"
 atualizadoEm: "2026-12-30"
-totalProdutos: 26
+totalProdutos: 36
 produtosSlugs:
   - "carrinho-organizador-gala-3-prateleiras"
   - "prateleira-organizadora-cozinha-3-camadas-50cm"
   - "porta-facas-bancada-lumai-berna-madeira-5-canais"
   - "porta-cha-acrilico-3-divisorias-com-tampa"
   - "livreiro-estante-multifuncional-5-prateleiras-2-portas"
+  - "estante-modular-bipartida-sanmartino-180cm"
   - "cesto-organizador-songmics-algodao"
   - "kit-100-200-porta-joias-portatil-couro-atacado"
+  - "necessaire-organizadora-viena-baby-liffe"
   - "organizador-mecolour-cricut-artesanato"
-  - "estante-infantil-casinha-casatema-4-prateleiras"
-  - "cozinha-portatil-dobravel-sotiay-camping-churrasco"
 catalogoSlugs:
   - "armario-aereo-moveis-bonatto-3-portas"
   - "armario-banheiro-gaveta-multiuso-rodinhas"
+  - "armario-organizador-lavanderia-rodinhas-2-portas"
+  - "bandeja-gaveta-porta-capsulas-nespresso-35"
   - "caixa-organizadora-joias-kodi-3-camadas"
   - "carrinho-organizador-brinox-suprema-inox"
   - "carrinho-organizador-gala-3-prateleiras"
@@ -29,15 +31,23 @@ catalogoSlugs:
   - "estante-aco-3-prateleiras-60cm-romero"
   - "estante-casinha-infantil-daisy-lumil-branco"
   - "estante-infantil-casinha-casatema-4-prateleiras"
+  - "estante-metalica-vonder-25-gavetas-n3"
+  - "estante-modular-bipartida-sanmartino-180cm"
   - "estante-prateleira-aco-multiuso"
+  - "estante-prateleira-modular-6-andares-plastico"
   - "kit-100-200-porta-joias-portatil-couro-atacado"
+  - "kit-2-estantes-aco-romero-6-prateleiras-90cm"
+  - "kit-30-luminaria-led-spot-5w-embutir"
+  - "kit-armario-catarina-buffet-retro-pe-palito"
   - "livreiro-estante-multifuncional-5-prateleiras-2-portas"
+  - "necessaire-organizadora-viena-baby-liffe"
   - "organizador-mecolour-cricut-artesanato"
   - "porta-cha-acrilico-3-divisorias-com-tampa"
   - "porta-facas-bancada-lumai-berna-madeira-5-canais"
   - "porta-joias-grande-couro-sintetico"
   - "porta-joias-organizador-5-gavetas-visor-acrilico"
   - "prateleira-organizadora-cozinha-3-camadas-50cm"
+  - "sapateira-elegance-mdf-15mm-montada"
   - "sapateira-giratoria-esthela-espelho-lopas"
   - "sapateira-moveis-bonatto-basculante"
   - "suporte-microondas-32l-suspenso-nicho-vitoria"
@@ -123,6 +133,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/1SKvTL5"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1926391394.58268680426&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
+  - titulo: "Estante Modular Bipartida Sanmartino 90 cm ou 180 cm em MDP"
+    produtoSlug: "estante-modular-bipartida-sanmartino-180cm"
+    resumo: "Análise editorial da estante modular bipartida Sanmartino em MDP (1 módulo de 90 cm ou torre de 180 cm), nicho central slim e 30 dias de garantia."
+    pros:
+      - "Montagem versátil: pode ser usada como módulo de 90 cm (3 prateleiras) ou torre de 180 cm (6 prateleiras)."
+      - "Design vertical slim (54,5 cm L × 30,5 cm P) que aproveita cantos estreitos sem poluir a circulação."
+      - "Produzida em MDP com visual discreto para cozinha, área de serviço, sala ou escritório."
+    contras:
+      - "A garantia anunciada cobre apenas 30 dias contra defeitos de fabricação."
+      - "Não informa o limite de peso suportado por prateleira na ficha técnica do anúncio."
+    reviewSlug: "estante-modular-bipartida-sanmartino-180cm"
+    imagem: "@/assets/produtos/estante-modular-bipartida-sanmartino-180cm.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2LXq4uv"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.836479815.23199420848&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
   - titulo: "Cesto Organizador de Roupas Songmics Algodão Trançado com Alças"
     produtoSlug: "cesto-organizador-songmics-algodao"
     resumo: "O Cesto Organizador Songmics de Algodão Trançado vale a pena para organizar roupas, mantas e brinquedos em quartos e salas com acabamento decorativo."
@@ -155,6 +181,21 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2RY5jRb"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1924699036.22195382785&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
+  - titulo: "Necessaire Organizadora Impermeável Viena Baby Liffe"
+    produtoSlug: "necessaire-organizadora-viena-baby-liffe"
+    resumo: "Análise editorial da necessaire organizadora impermeável Viena Baby Liffe em corano sintético (20 × 10 × 12 cm), voltada para maternidade, bolsa e viagem."
+    pros:
+      - "Acabamento em corano sintético impermeável, fácil de higienizar e resistente a pequenos respingos."
+      - "Dimensões compactas (20 × 10 × 12 cm) que cabem facilmente em bolsas de maternidade, mochilas e malas."
+      - "Visual limpo e coordenado com outras bolsas da linha Viena, sendo também boa opção para presentear."
+    contras:
+      - "Por ser compacta, não comporta frascos grandes ou grandes volumes de roupas."
+      - "A ficha do anúncio não detalha divisórias internas, tipo de zíper ou forro."
+    reviewSlug: "necessaire-organizadora-viena-baby-liffe"
+    imagem: "@/assets/produtos/necessaire-organizadora-viena-baby-liffe.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.623216010.45168762069&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
   - titulo: "Estante Organizadora Mecolour para Máquinas de Corte e Vinil"
     produtoSlug: "organizador-mecolour-cricut-artesanato"
     resumo: "A Estante Organizadora Mecolour vale a pena para quem trabalha com papelaria personalizada, vinil e máquinas de corte (Cricut ou Silhouette) e quer manter equipamento, 18 rolos e ferramentas em ordem."
@@ -170,36 +211,6 @@ itens:
     loja: "shopee"
     avaliacao: 5.0
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1049850872.48666360681&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
-  - titulo: "Estante Infantil Casinha Casatema 4 Prateleiras Madeira/MDF"
-    produtoSlug: "estante-infantil-casinha-casatema-4-prateleiras"
-    resumo: "A Estante Infantil Casinha Casatema com 4 prateleiras vale a pena para organizar livros, pelúcias e brinquedos ao alcance da criança com pintura atóxica e visual decorativo em branco e madeira natural."
-    pros:
-      - "Estrutura em MDF e madeira com visual de casinha branco e natural que decora o quarto."
-      - "Quatro prateleiras abertas sem portas mantêm livros e brinquedos ao alcance da criança."
-      - "Pintura UV semi-brilho com acabamento atóxico em poliéster e laca traz mais segurança no dia a dia."
-    contras:
-      - "Enviada desmontada com montagem de complexidade média, podendo exigir duas pessoas."
-      - "Suporta até 5 kg por prateleira, limitando o armazenamento de itens muito pesados."
-    reviewSlug: "estante-infantil-casinha-casatema-4-prateleiras"
-    imagem: "@/assets/produtos/estante-infantil-casinha-casatema-4-prateleiras.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.855489892.23593499193&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
-  - titulo: "Cozinha Portátil Dobrável Sotiay"
-    produtoSlug: "cozinha-portatil-dobravel-sotiay-camping-churrasco"
-    resumo: "Análise editorial da cozinha portátil dobrável Sotiay para camping e churrasco, com estrutura em ferro e alumínio, para-vento 3 lados, altura ajustável e 3 variações."
-    pros:
-      - "Estação completa dobrável em ferro e alumínio com armário de tecido, prateleiras laterais e cesto central removível."
-      - "Para-vento de 3 lados para proteger o fogareiro e altura ajustável de 70 a 110 cm para cozinhar em pé ou sentado."
-      - "Montagem intuitiva sem ferramentas e acompanha bolsa de transporte."
-    contras:
-      - "Três variações bem diferentes no anúncio (146 cm, 175 cm e versão básica compacta 57x12x81 cm) — exige cuidado ao selecionar."
-      - "Não acompanha fogareiro, panelas ou utensílios; o foco é apenas a estrutura móvel."
-    reviewSlug: "cozinha-portatil-dobravel-sotiay-camping-churrasco"
-    imagem: "@/assets/produtos/cozinha-portatil-dobravel-sotiay-camping-churrasco.jpg"
-    loja: "shopee"
-    avaliacao: 5.0
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1656825844.58263742933&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 resumoPros:
   - "Estrutura feita em ferro (não é plástico frágil), garantindo firmeza e fácil limpeza."
   - "Estrutura vertical em 3 camadas que libera espaço valioso em bancadas pequenas."
@@ -219,4 +230,4 @@ pinterestTitulo: "Top 10 Melhores de Utilidades — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Utilidades na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #utilidades #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Utilidades selecionados entre 26 produtos publicados.
+Top 10 de Utilidades selecionados entre 36 produtos publicados.
