@@ -196,4 +196,36 @@ const comparativos = defineCollection({
     .strict(),
 });
 
-export const collections = { produtos, reviews, guias, comparativos };
+// Coleção de Blog (Artigos e Guias de Escolha)
+const blog = defineCollection({
+  type: 'content',
+  schema: z
+    .object({
+      title: z.string(),
+      description: z.string(),
+      categoria: z.enum([
+        'casa-cozinha',
+        'ferramentas',
+        'eletronicos',
+        'celulares',
+        'utilidades',
+        'automotivo',
+        'beleza-cuidados',
+        'esporte-fitness',
+        'informatica-gamer',
+        'pets',
+      ]),
+      dataPublicacao: z.string(),
+      atualizadoEm: z.string().optional(),
+      draft: z.boolean().optional().default(false),
+      imagemCapa: z.string().optional(),
+      imagemCapaAlt: z.string().optional(),
+      tema: z.string().optional(),
+      tags: z.array(z.string()).optional(),
+      produtosSlugs: z.array(z.string()).optional(),
+      guiaSlug: z.string().optional(),
+    })
+    .strict(),
+});
+
+export const collections = { produtos, reviews, guias, comparativos, blog };

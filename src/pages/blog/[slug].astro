@@ -1,0 +1,668 @@
+---
+import { getImage } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
+import ContinueExplorando from '../../components/ContinueExplorando.astro';
+import { getCollection } from 'astro:content';
+import {
+  itemPublicado,
+  linkAfiliadoValido,
+  nomeCategoria,
+  normalizarLinkShopee,
+  siteConfig,
+} from '../../data/site';
+
+export async function getStaticPaths() {
+  let posts: any[] = [];
+  try {
+    posts = await getCollection(
+      'blog',
+      ({ data }) => !data.draft && Boolean(data.title && !data.title.includes('[['))
+    );
+  } catch {
+    posts = [];
+  }
+  return posts.map((post) => ({
+    params: { slug: post.slug },
+    props: { post },
+  }));
+}
+
+interface Props {
+  post: any;
+}
+
+const { post } = Astro.props;
+const { Content } = await post.render();
+const {
+  title,
+  description,
+  categoria,
+  dataPublicacao,
+  atualizadoEm,
+  imagemCapa,
+  imagemCapaAlt,
+  produtosSlugs = [],
+  guiaSlug,
+} = post.data;
+
+const nomeCat = nomeCategoria(categoria);
+const site = siteConfig.url;
+
+const formatarDataBr = (iso?: string): string => {
+  if (!iso) return '';
+  const parteData = iso.slice(0, 10);
+  const [ano, mes, dia] = parteData.split('-');
+  if (!ano || !mes || !dia) return iso;
+  return `${dia}/${mes}/${ano}`;
+};
+
+const dataBr = formatarDataBr(dataPublicacao);
+const dataAtualizacaoIso = (atualizadoEm || dataPublicacao || '').slice(0, 10);
+
+const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
+const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/reviews/*', { eager: true });
+const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
+
+const resolveImagemMeta = (caminho?: string): ImageMetadata | undefined => {
+  if (!caminho || caminho.includes('[[')) return undefined;
+  const nomeArquivo = caminho.split('/').pop()?.split('\\').pop();
+  if (!nomeArquivo) return undefined;
+  const chave = Object.keys(allImageFiles).find((k) => k.endsWith(`/${nomeArquivo}`));
+  return chave ? allImageFiles[chave]?.default : undefined;
+};
+
+const otimizarWebp = async (caminho?: string, maxWidth = 760): Promise<string | undefined> => {
+  const meta = resolveImagemMeta(caminho);
+  if (!meta) return undefined;
+  if (meta.format === 'svg') return meta.src;
+  const opt = await getImage({
+    src: meta,
+    width: Math.min(meta.width, maxWidth),
+    format: 'webp',
+    quality: 82,
+  });
+  return opt.src;
+};
+
+const todosProdutos = await getCollection('produtos', ({ data }) => itemPublicado(data));
+const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(data));
+
+const produtosRelacionados = produtosSlugs
+  .map((slug: string) => todosProdutos.find((p) => p.slug === slug))
+  .filter(Boolean) as any[];
+
+const imagemCapaResolvida =
+  (await otimizarWebp(imagemCapa, 760)) ||
+  (produtosRelacionados[0] ? await otimizarWebp(produtosRelacionados[0].data.imagem, 760) : undefined);
+
+const ogImage = imagemCapaResolvida && !imagemCapaResolvida.endsWith('.svg')
+  ? imagemCapaResolvida
+  : '/og-default.jpg';
+
+const guiaUrl = guiaSlug ? `/guias/${guiaSlug}/` : `/guias/melhores-${categoria}/`;
+
+const reviewsCategoria = todosReviews
+  .filter((r) => r.data.categoria === categoria && !produtosSlugs.includes(r.slug))
+  .slice(0, 3);
+
+const jsonLdBlogPosting = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": title,
+  "description": description,
+  "datePublished": dataPublicacao.slice(0, 10),
+  "dateModified": dataAtualizacaoIso || dataPublicacao.slice(0, 10),
+  "articleSection": nomeCat,
+  "inLanguage": "pt-BR",
+  "image": ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`,
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": `${site}/blog/${post.slug}/`,
+  },
+  "author": {
+    "@type": "Organization",
+    "name": siteConfig.nome,
+    "url": site,
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": siteConfig.nome,
+    "url": site,
+  },
+};
+
+const jsonLdBreadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": `${site}/` },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": `${site}/blog/` },
+    { "@type": "ListItem", "position": 3, "name": nomeCat, "item": `${site}/categorias/${categoria}/` },
+    { "@type": "ListItem", "position": 4, "name": title, "item": `${site}/blog/${post.slug}/` },
+  ],
+};
+---
+
+<BaseLayout
+  title={`${title} — Guia dos Descontos`}
+  description={description}
+  ogImage={ogImage}
+  canonicalURL={`/blog/${post.slug}/`}
+  ogType="article"
+>
+  <Header currentPage="blog" />
+  <main id="main-content">
+    <nav class="breadcrumb" aria-label="Navegação estrutural">
+      <div class="container">
+        <a href="/">Home</a> <span aria-hidden="true">›</span>
+        <a href="/blog/">Blog</a> <span aria-hidden="true">›</span>
+        <a href={`/categorias/${categoria}/`}>{nomeCat}</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">{title}</span>
+      </div>
+    </nav>
+
+    <article class="blog-article">
+      <script type="application/ld+json" set:html={JSON.stringify(jsonLdBlogPosting)} />
+      <script type="application/ld+json" set:html={JSON.stringify(jsonLdBreadcrumb)} />
+
+      <section class="blog-hero">
+        <div class="container">
+          <div class="blog-meta-topo">
+            <a href={`/categorias/${categoria}/`} class="badge-categoria">{nomeCat}</a>
+            {dataBr && (
+              <time datetime={dataPublicacao.slice(0, 10)} class="blog-meta-data">
+                Publicado em {dataBr}
+              </time>
+            )}
+          </div>
+          <h1>{title}</h1>
+          <p class="blog-lead">{description}</p>
+        </div>
+      </section>
+
+      <div class="container blog-conteudo">
+        <aside class="aviso-publi" role="note" aria-label="Aviso de publicidade e afiliados">
+          <span class="aviso-publi-tag">#publi</span>
+          <p>
+            <strong>Aviso de transparência:</strong> este artigo pode conter links de afiliados da Shopee e do Mercado Livre.
+            Se você comprar por eles, o Guia dos Descontos pode receber uma comissão sem custo adicional para você.
+            Não informamos preços nem estoque no texto — consulte sempre os valores atualizados diretamente nas lojas.{' '}
+            <a href="/sobre/#afiliados">Saiba mais</a>.
+          </p>
+        </aside>
+
+        <ShareButtons
+          titulo={title}
+          url={`${site}/blog/${post.slug}/`}
+          rotulo="Compartilhe este artigo:"
+        />
+
+        <div class="blog-corpo">
+          <Content />
+        </div>
+
+        {produtosRelacionados.length > 0 && (
+          <section class="blog-produtos-resumo" aria-labelledby="produtos-citados-titulo">
+            <h2 id="produtos-citados-titulo">Onde conferir os produtos citados</h2>
+            <p class="blog-produtos-nota">
+              Links de afiliados (<span class="nota-publi">#publi</span>). Preços e disponibilidade mudam nos marketplaces — confira diretamente na loja.
+            </p>
+            <div class="blog-produtos-grid">
+              {produtosRelacionados.map((prod) => {
+                const review = todosReviews.find(
+                  (r) => r.slug === prod.data.reviewSlug || r.data.produtoSlug === prod.slug || r.slug === prod.slug
+                );
+                const shopeeUrl = normalizarLinkShopee(prod.data.linkShopee || review?.data.linkShopee);
+                const mlUrl = prod.data.linkMl || review?.data.linkMl;
+                return (
+                  <div class="blog-prod-item">
+                    <h3>{prod.data.title}</h3>
+                    <div class="blog-prod-links">
+                      {review && (
+                        <a href={`/reviews/${review.slug}/`} class="blog-prod-review">
+                          Ler review completo →
+                        </a>
+                      )}
+                      {linkAfiliadoValido(mlUrl) && (
+                        <a
+                          href={mlUrl}
+                          class="btn-afiliado btn-ml"
+                          target="_blank"
+                          rel="sponsored nofollow noopener noreferrer"
+                        >
+                          Mercado Livre ↗
+                        </a>
+                      )}
+                      {linkAfiliadoValido(shopeeUrl) && (
+                        <a
+                          href={shopeeUrl}
+                          class="btn-afiliado btn-shopee"
+                          target="_blank"
+                          rel="sponsored nofollow noopener noreferrer"
+                        >
+                          Shopee ↗
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
+        <section class="blog-guia-cta" aria-label="Ver Top 10 da categoria">
+          <div>
+            <strong>Quer ver mais opções em {nomeCat}?</strong>
+            <p>Confira a lista Top 10 atualizada automaticamente na seção Guias.</p>
+          </div>
+          <a href={guiaUrl} class="blog-guia-btn">Ver Top 10 de {nomeCat} →</a>
+        </section>
+      </div>
+    </article>
+
+    <ContinueExplorando
+      categoriaAtual={categoria}
+      reviews={reviewsCategoria}
+      subtitulo={`Veja mais análises individuais e achadinhos em ${nomeCat}.`}
+    />
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .breadcrumb {
+    padding: var(--space-4) 0;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .breadcrumb a {
+    color: var(--color-text-muted);
+  }
+
+  .breadcrumb a:hover {
+    color: var(--color-primary);
+  }
+
+  .blog-hero {
+    padding: var(--space-6) 0 var(--space-5);
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .blog-meta-topo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-3);
+  }
+
+  .badge-categoria {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #c2410c;
+    font-size: 0.8125rem;
+    font-weight: 700;
+  }
+
+  .blog-meta-data {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+  }
+
+  .blog-hero h1 {
+    margin-bottom: var(--space-3);
+    font-size: clamp(1.625rem, 3.4vw, 2.35rem);
+    max-width: 860px;
+    line-height: 1.22;
+  }
+
+  .blog-lead {
+    font-size: 1.0625rem;
+    color: var(--color-text-muted);
+    max-width: 780px;
+    line-height: 1.6;
+  }
+
+  .blog-conteudo {
+    max-width: 880px;
+    padding-top: var(--space-6);
+    padding-bottom: var(--space-10);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .aviso-publi {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-3);
+    background: #fff7ed;
+    border: 1px solid #fdba74;
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4) var(--space-5);
+    font-size: 0.875rem;
+    color: var(--color-text);
+    line-height: 1.55;
+  }
+
+  .aviso-publi-tag {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.15rem 0.55rem;
+    border-radius: var(--radius-full);
+    background: var(--color-primary);
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    margin-top: 0.1rem;
+  }
+
+  .aviso-publi p {
+    margin: 0;
+  }
+
+  .aviso-publi a {
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  .blog-corpo {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    color: var(--color-text);
+    font-size: 1rem;
+    line-height: 1.75;
+    overflow-wrap: break-word;
+  }
+
+  .blog-corpo :global(h2) {
+    font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+    margin: var(--space-8) 0 var(--space-3);
+    padding-bottom: var(--space-2);
+    border-bottom: 2px solid var(--color-border);
+  }
+
+  .blog-corpo :global(h2:first-child) {
+    margin-top: 0;
+  }
+
+  .blog-corpo :global(h3) {
+    font-size: clamp(1.1rem, 2vw, 1.28rem);
+    margin: var(--space-6) 0 var(--space-2);
+    color: var(--color-text);
+  }
+
+  .blog-corpo :global(p) {
+    margin-bottom: var(--space-4);
+    color: var(--color-text);
+  }
+
+  .blog-corpo :global(ul),
+  .blog-corpo :global(ol) {
+    margin: 0 0 var(--space-4) 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .blog-corpo :global(li) {
+    color: var(--color-text);
+  }
+
+  .blog-corpo :global(a) {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .blog-corpo :global(a:hover) {
+    color: var(--color-primary-hover);
+  }
+
+  .blog-corpo :global(img) {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    max-height: 320px;
+    height: auto;
+    margin: var(--space-4) auto;
+    padding: var(--space-3);
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    object-fit: contain;
+  }
+
+  .blog-corpo :global(blockquote) {
+    margin: var(--space-4) 0;
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-bg);
+    border-left: 4px solid var(--color-primary);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    color: var(--color-text-muted);
+  }
+
+  .blog-corpo :global(.table-wrap) {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: var(--space-4) 0 var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+  }
+
+  .blog-corpo :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: var(--space-4) 0 var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+  }
+
+  .blog-corpo :global(thead) {
+    background: var(--color-bg);
+  }
+
+  .blog-corpo :global(th),
+  .blog-corpo :global(td) {
+    text-align: left;
+    padding: 0.65rem 0.85rem;
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: top;
+    min-width: 120px;
+  }
+
+  .blog-corpo :global(th) {
+    font-weight: 700;
+    color: var(--color-text);
+    white-space: nowrap;
+  }
+
+  .blog-corpo :global(tbody tr:last-child td) {
+    border-bottom: none;
+  }
+
+  .blog-corpo :global(tbody tr:nth-child(even)) {
+    background: #f8fafc;
+  }
+
+  .blog-corpo :global(hr) {
+    border: none;
+    border-top: 1px solid var(--color-border);
+    margin: var(--space-6) 0;
+  }
+
+  .blog-produtos-resumo {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+  }
+
+  .blog-produtos-resumo h2 {
+    font-size: 1.35rem;
+    margin-bottom: var(--space-2);
+  }
+
+  .blog-produtos-nota {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-4);
+  }
+
+  .nota-publi {
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+
+  .blog-produtos-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .blog-prod-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+  }
+
+  .blog-prod-item h3 {
+    font-size: 1rem;
+    line-height: 1.35;
+    margin: 0;
+  }
+
+  .blog-prod-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .blog-prod-review {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-right: var(--space-2);
+  }
+
+  .btn-afiliado {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    padding: 0.45rem 0.9rem;
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.15s ease;
+  }
+
+  .btn-ml {
+    background: #ffe600;
+    color: #0f172a;
+  }
+
+  .btn-ml:hover {
+    background: #ffd700;
+    color: #0f172a;
+  }
+
+  .btn-shopee {
+    background: #ee4d2d;
+    color: #ffffff;
+  }
+
+  .btn-shopee:hover {
+    background: #dc3d24;
+    color: #ffffff;
+  }
+
+  .blog-guia-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+    border: 1.5px solid #fb923c;
+    border-radius: var(--radius-xl);
+    padding: var(--space-5) var(--space-6);
+  }
+
+  .blog-guia-cta strong {
+    display: block;
+    font-size: 1.0625rem;
+    color: var(--color-text);
+    margin-bottom: 0.25rem;
+  }
+
+  .blog-guia-cta p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+
+  .blog-guia-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.65rem 1.25rem;
+    border-radius: var(--radius-md);
+    background: var(--color-primary);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.9375rem;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.15s ease;
+  }
+
+  .blog-guia-btn:hover {
+    background: var(--color-primary-hover);
+    color: #ffffff;
+  }
+
+  @media (max-width: 640px) {
+    .blog-corpo {
+      padding: var(--space-4);
+    }
+
+    .aviso-publi {
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .blog-guia-btn {
+      width: 100%;
+    }
+  }
+</style>

@@ -1,6 +1,6 @@
 ---
 interface Props {
-  currentPage?: 'home' | 'reviews' | 'cupons' | 'categorias' | 'sobre' | 'guias' | 'comparativos';
+  currentPage?: 'home' | 'reviews' | 'cupons' | 'categorias' | 'sobre' | 'guias' | 'blog' | 'comparativos';
 }
 const { currentPage = 'home' } = Astro.props;
 ---
@@ -44,13 +44,13 @@ const { currentPage = 'home' } = Astro.props;
           </a>
         </li>
         <li>
-          <a href="/comparativos/" class={currentPage === 'comparativos' ? 'active' : ''} aria-current={currentPage === 'comparativos' ? 'page' : undefined}>
-            Comparativos
+          <a href="/blog/" class={currentPage === 'blog' ? 'active' : ''} aria-current={currentPage === 'blog' ? 'page' : undefined}>
+            Blog
           </a>
         </li>
         <li>
-          <a href="/cupons/" class={currentPage === 'cupons' ? 'active' : ''} aria-current={currentPage === 'cupons' ? 'page' : undefined}>
-            Cupons
+          <a href="/comparativos/" class={currentPage === 'comparativos' ? 'active' : ''} aria-current={currentPage === 'comparativos' ? 'page' : undefined}>
+            Comparativos
           </a>
         </li>
         <li>
@@ -137,8 +137,8 @@ const { currentPage = 'home' } = Astro.props;
       <li><a href="/" class={currentPage === 'home' ? 'active' : ''}>Home</a></li>
       <li><a href="/reviews/" class={currentPage === 'reviews' ? 'active' : ''}>Reviews</a></li>
       <li><a href="/guias/" class={currentPage === 'guias' ? 'active' : ''}>Guias</a></li>
+      <li><a href="/blog/" class={currentPage === 'blog' ? 'active' : ''}>Blog</a></li>
       <li><a href="/comparativos/" class={currentPage === 'comparativos' ? 'active' : ''}>Comparativos</a></li>
-      <li><a href="/cupons/" class={currentPage === 'cupons' ? 'active' : ''}>Cupons</a></li>
       <li><a href="/categorias/" class={currentPage === 'categorias' ? 'active' : ''}>Categorias</a></li>
       <li><a href="/sobre/" class={currentPage === 'sobre' ? 'active' : ''}>Sobre & Transparência</a></li>
     </ul>
@@ -768,6 +768,20 @@ const { currentPage = 'home' } = Astro.props;
     color: var(--color-primary);
   }
 
+  @media (max-width: 1060px) and (min-width: 901px) {
+    .logo-text {
+      font-size: 1.15rem;
+    }
+
+    .nav-list {
+      gap: 0.72rem;
+    }
+
+    .nav-list a {
+      font-size: 0.875rem;
+    }
+  }
+
   @media (max-width: 900px) {
     .nav {
       display: none;
@@ -802,6 +816,26 @@ const { currentPage = 'home' } = Astro.props;
     .mobile-nav-list a.active {
       background: var(--color-bg);
       color: var(--color-primary);
+    }
+  }
+
+  @media (max-width: 420px) {
+    .header-inner {
+      gap: 0.5rem;
+    }
+
+    .logo {
+      gap: 0.45rem;
+      min-width: 0;
+    }
+
+    .logo-icon {
+      width: 28px;
+      height: 28px;
+    }
+
+    .logo-text {
+      font-size: 1.0625rem;
     }
   }
 </style>

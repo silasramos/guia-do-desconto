@@ -65,3 +65,15 @@ Curto e direto, em português simples:
 - **Build:** ok ou erro.
 - **Para você ver:** o que conferir no navegador (se aplicável).
 - **Próximo passo:** qual bloco vamos fazer agora.
+
+## 7. Blog do Guia dos Descontos (regras e gatilhos)
+- A seção **Blog** (`/blog/` e `/blog/<slug>/`) fica separada de **Guias** (`src/content/blog/` + `src/pages/blog/`). **Nunca altere a seção Guias** (rotas, templates, dados, textos, ordenação ou lógica Top 10).
+- Todo artigo exibe aviso **#publi** no topo, reutiliza layouts/componentes do site, usa links de afiliado com `rel="sponsored nofollow noopener noreferrer"`, marcação estruturada `BlogPosting` e `BreadcrumbList` (sem notas inventadas) e entra no `sitemap.xml` automaticamente (rascunhos com `draft: true` ficam fora).
+- O gerador fica em `C:\Robo-Guia-Do-Desconto\gerar_artigo_blog.py` (atalho `gerar_artigo_blog.bat`), mantém histórico em `temas_blog.json` e salva fontes em `fontes_blog/<slug>.json`.
+- Regras editoriais do gerador: máximo **1 artigo por execução**; tema específico com **3 a 5 produtos comparáveis** com review publicado e foto real do catálogo; pesquisa na web via `agy -p` (sem raspagem de Shopee/Mercado Livre, sem chave de API, sem `modelProvider: "gemini"` e mantendo `useG1Credits: false`); meta de **1.100 a 1.800 palavras** (aceito 900 a 2.000); **zero preços, `R$`, descontos, cupons, parcelas, estoque ou "o mais barato"**; nunca afirmar que testamos o produto salvo se o review disser isso; nunca sobrescrever artigo existente; em Pets, orientar a consultar um veterinário quando cabível.
+- **Gatilhos de conversa:**
+  - `"gerar artigo do blog"` → `python "C:\Robo-Guia-Do-Desconto\gerar_artigo_blog.py"`
+  - `"gerar artigo do blog sobre <categoria>"` → `python "C:\Robo-Guia-Do-Desconto\gerar_artigo_blog.py" --categoria "<categoria>"`
+  - Para apenas simular sem gravar: acrescente `--dry-run`.
+- **Fluxo obrigatório:** gerar **1 artigo**, rodar `npm run build`, conferir `/blog/`, o artigo, imagens, links, aviso `#publi` e `sitemap.xml`, mostrar o resumo (tema, título, produtos, fontes e divergências) e **só fazer `git commit` e `git push` após confirmação explícita do usuário**. Nem o script nem o `.bat` fazem commit ou push automaticamente.
+- **Proteção no `pos_lote_automatico.py`:** o script do `Publicar_Tudo.bat` ignora automaticamente `src/content/blog/` no `git add`, então rascunhos/artigos do blog nunca são publicados sem aprovação explícita.

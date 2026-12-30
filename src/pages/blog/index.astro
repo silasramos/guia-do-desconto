@@ -1,0 +1,397 @@
+---
+import { getImage } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import CategoriaFilter from '../../components/CategoriaFilter.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
+import { getCollection } from 'astro:content';
+import { nomeCategoria, siteConfig } from '../../data/site';
+
+let postsRaw: any[] = [];
+try {
+  postsRaw = await getCollection(
+    'blog',
+    ({ data }) => !data.draft && Boolean(data.title && !data.title.includes('[['))
+  );
+} catch {
+  postsRaw = [];
+}
+
+postsRaw.sort((a, b) => (b.data.dataPublicacao || '').localeCompare(a.data.dataPublicacao || ''));
+
+const produtoImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/produtos/*', { eager: true });
+const reviewImageFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/reviews/*', { eager: true });
+const allImageFiles = { ...reviewImageFiles, ...produtoImageFiles };
+
+const resolveImagemMeta = (caminho?: string): ImageMetadata | undefined => {
+  if (!caminho || caminho.includes('[[')) return undefined;
+  const nomeArquivo = caminho.split('/').pop()?.split('\\').pop();
+  if (!nomeArquivo) return undefined;
+  const chave = Object.keys(allImageFiles).find((k) => k.endsWith(`/${nomeArquivo}`));
+  return chave ? allImageFiles[chave]?.default : undefined;
+};
+
+const otimizarWebp = async (caminho?: string, maxWidth = 560): Promise<string | undefined> => {
+  const meta = resolveImagemMeta(caminho);
+  if (!meta) return undefined;
+  if (meta.format === 'svg') return meta.src;
+  const opt = await getImage({
+    src: meta,
+    width: Math.min(meta.width, maxWidth),
+    format: 'webp',
+    quality: 80,
+  });
+  return opt.src;
+};
+
+const formatarDataBr = (iso?: string): string => {
+  if (!iso) return '';
+  const parteData = iso.slice(0, 10);
+  const [ano, mes, dia] = parteData.split('-');
+  if (!ano || !mes || !dia) return iso;
+  return `${dia}/${mes}/${ano}`;
+};
+
+const posts = await Promise.all(
+  postsRaw.map(async (post) => ({
+    ...post,
+    capaWebp: await otimizarWebp(post.data.imagemCapa, 560),
+    dataBr: formatarDataBr(post.data.dataPublicacao),
+  }))
+);
+
+const site = siteConfig.url;
+---
+
+<BaseLayout
+  title="Blog — Guias de Escolha e Dicas de Compra — Guia dos Descontos"
+  description="Artigos práticos para escolher melhor na Shopee e no Mercado Livre: critérios de compra, comparações diretas entre modelos e dúvidas frequentes respondidas com transparência."
+  canonicalURL="/blog/"
+>
+  <Header currentPage="blog" />
+  <main id="main-content">
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": `${site}/` },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": `${site}/blog/` },
+      ],
+    })} />
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>Blog Guia dos Descontos</h1>
+        <p>Artigos práticos com critérios de compra, comparativos claros e dicas para escolher sem errar.</p>
+      </div>
+    </section>
+
+    <section class="section blog-list">
+      <div class="container">
+        <div class="blog-share-wrap">
+          <ShareButtons
+            titulo="Blog Guia dos Descontos"
+            url="/blog/"
+            rotulo="Compartilhe nosso blog:"
+          />
+        </div>
+
+        {posts.length > 0 ? (
+          <>
+            <div class="blog-filters" role="search" aria-label="Filtrar artigos do blog">
+              <CategoriaFilter ativa="todas" alvo=".blog-card" />
+            </div>
+            <div class="blog-grid" id="blog-grid">
+              {posts.map((post) => (
+                <article
+                  class="blog-card"
+                  data-category={post.data.categoria}
+                  data-categoria={post.data.categoria}
+                >
+                  {post.capaWebp && (
+                    <a
+                      href={`/blog/${post.slug}/`}
+                      class="blog-card-thumb"
+                      aria-label={`Ler artigo: ${post.data.title}`}
+                    >
+                      <img
+                        src={post.capaWebp}
+                        alt={post.data.imagemCapaAlt || post.data.title}
+                        width="560"
+                        height="320"
+                        loading="lazy"
+                      />
+                    </a>
+                  )}
+                  <div class="blog-card-body">
+                    <div class="blog-card-meta">
+                      <span class="badge-categoria">{nomeCategoria(post.data.categoria)}</span>
+                      {post.dataBr && (
+                        <time datetime={post.data.dataPublicacao.slice(0, 10)} class="blog-data">
+                          {post.dataBr}
+                        </time>
+                      )}
+                    </div>
+                    <h2>
+                      <a href={`/blog/${post.slug}/`}>{post.data.title}</a>
+                    </h2>
+                    <p class="blog-desc">{post.data.description}</p>
+                    <a href={`/blog/${post.slug}/`} class="blog-cta">
+                      Ler artigo →
+                    </a>
+                  </div>
+                </article>
+              ))}
+            </div>
+            <p id="no-blog-posts" class="no-results" hidden>
+              Nenhum artigo publicado nessa categoria ainda.
+            </p>
+          </>
+        ) : (
+          <div class="empty-state">
+            <h2>Em breve, novos artigos por aqui</h2>
+            <p>
+              Estamos preparando guias práticos para ajudar você a comparar produtos com transparência.
+              Enquanto isso, confira nossos guias por categoria e reviews completos.
+            </p>
+            <div class="empty-actions">
+              <a href="/guias/" class="blog-cta">Ver Guias por Categoria →</a>
+              <a href="/reviews/" class="blog-cta blog-cta-sec">Ver Reviews →</a>
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  </main>
+  <Footer />
+
+  <script is:inline>
+    document.addEventListener('DOMContentLoaded', () => {
+      const cards = Array.from(document.querySelectorAll('#blog-grid .blog-card'));
+      const noResults = document.getElementById('no-blog-posts');
+      if (!cards.length) return;
+
+      const normalizar = (str) =>
+        (str || '')
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .toLowerCase()
+          .replace(/&/g, '')
+          .replace(/\s+/g, '-');
+
+      document.addEventListener('categoryChanged', (e) => {
+        const cat = e.detail?.categoria || 'todas';
+        let visible = 0;
+        cards.forEach((card) => {
+          const cardCat = normalizar(card.dataset.category || card.dataset.categoria || '');
+          const show = cat === 'todas' || cardCat === cat;
+          card.style.display = show ? '' : 'none';
+          if (show) visible++;
+        });
+        if (noResults) noResults.hidden = visible > 0;
+      });
+    });
+  </script>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: var(--space-6) 0 var(--space-5);
+    text-align: left;
+    background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-card) 100%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .page-hero h1 {
+    margin-bottom: var(--space-1);
+    font-size: clamp(1.5rem, 3vw, 2.15rem);
+  }
+
+  .page-hero p {
+    color: var(--color-text-muted);
+    font-size: 0.96875rem;
+    line-height: 1.45;
+    max-width: 760px;
+    margin: 0;
+  }
+
+  .blog-list {
+    padding: var(--space-5) 0 var(--space-10);
+  }
+
+  .blog-share-wrap {
+    margin-bottom: var(--space-6);
+  }
+
+  .blog-filters {
+    margin-bottom: var(--space-6);
+  }
+
+  .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    gap: var(--space-6);
+  }
+
+  .blog-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .blog-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
+  }
+
+  .blog-card-thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border-bottom: 1px solid var(--color-border);
+    height: 210px;
+    padding: var(--space-4);
+    overflow: hidden;
+  }
+
+  .blog-card-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+  }
+
+  .blog-card:hover .blog-card-thumb img {
+    transform: scale(1.04);
+  }
+
+  .blog-card-body {
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    flex: 1;
+  }
+
+  .blog-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+  }
+
+  .badge-categoria {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.625rem;
+    border-radius: var(--radius-full);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #c2410c;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  .blog-data {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+    font-weight: 500;
+  }
+
+  .blog-card h2 {
+    font-size: 1.1875rem;
+    line-height: 1.35;
+  }
+
+  .blog-card h2 a {
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .blog-card h2 a:hover {
+    color: var(--color-primary);
+  }
+
+  .blog-desc {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    flex: 1;
+  }
+
+  .blog-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.625rem 1rem;
+    border-radius: var(--radius-md);
+    background: #fff7ed;
+    border: 1px solid #fdba74;
+    color: #c2410c;
+    font-weight: 700;
+    font-size: 0.9375rem;
+    text-decoration: none;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .blog-cta:hover {
+    background: #ffedd5;
+    border-color: var(--color-primary);
+    color: #9a3412;
+  }
+
+  .blog-cta-sec {
+    background: var(--color-card);
+    border-color: var(--color-border);
+    color: var(--color-text);
+  }
+
+  .blog-cta-sec:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background: #fff7ed;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: var(--space-10) var(--space-6);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-4);
+  }
+
+  .empty-state h2 {
+    font-size: 1.375rem;
+  }
+
+  .empty-state p {
+    color: var(--color-text-muted);
+    max-width: 560px;
+  }
+
+  .empty-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+  }
+
+  .no-results {
+    text-align: center;
+    color: var(--color-text-muted);
+    padding: var(--space-8);
+  }
+</style>
