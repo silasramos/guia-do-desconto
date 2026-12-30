@@ -29,6 +29,8 @@ linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.c
 tag: "aparador de pelos, maquina de tosa, kemei, cachorro, pets"
 imagens:
   - "@/assets/produtos/aparador-pelos-pet-kemei-km1991.jpg"
+seoTitle: "Kemei KM-1991 é boa para pets? Review e Prós/Contras"
+seoDescription: "Review do aparador Kemei KM-1991 para cães e gatos: autonomia, kit e limitações em pelos embolados. Ficha e links de afiliado (#publi)."
 ---
 
 ## Visão geral e proposta da Kemei KM-1991

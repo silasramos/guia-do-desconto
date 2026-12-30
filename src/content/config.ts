@@ -30,6 +30,8 @@ const produtos = defineCollection({
       reviewSlug: z.string().optional(),
       linkMl: z.string().optional(),
       linkShopee: z.string().optional(),
+      seoTitle: z.string().optional(),
+      seoDescription: z.string().optional(),
     })
     .strict()
     .refine(
@@ -73,6 +75,8 @@ const reviews = defineCollection({
       tag: z.string().optional(),
       imagemFundo: z.string().optional(),
       imagens: z.array(z.string()).optional(),
+      seoTitle: z.string().optional(),
+      seoDescription: z.string().optional(),
     })
     .strict()
     .refine(

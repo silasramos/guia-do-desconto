@@ -150,3 +150,41 @@ export function encontrarProdutoDoReview<
     produtos.find((p) => p.slug === review.slug)
   );
 }
+
+/**
+ * Gera uma meta description limpa (<= maxLen caracteres), sem emojis, bullets
+ * ou preços fixos em R$, e mantendo transparência de afiliado (#publi).
+ */
+export function gerarMetaDescriptionLimpa(texto?: string, maxLen = 155): string {
+  const sufixoPubli = ' (#publi)';
+  let limpo = (texto || '')
+    // Mantém apenas o resumo introdutório antes de listas/características
+    .split(/(?:🔹|\bPrincipais características\s*:|\n\s*[•\-*]\s+)/i)[0]
+    // Remove emojis, símbolos gráficos e bullets
+    .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\uFE0F]/gu, ' ')
+    .replace(/[•▪▸►◆◇★☆✓✔→↗]/g, ' ')
+    // Remove qualquer menção acidental a preços fixos em R$
+    .replace(/\bR\$\s*[\d.,]+/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  if (!limpo) {
+    limpo = 'Confira análise, prós, contras e ficha técnica antes de comprar.';
+  }
+
+  const jaTemPubli = /#publi/i.test(limpo);
+  const sufixo = jaTemPubli ? '' : sufixoPubli;
+
+  if (limpo.length + sufixo.length <= maxLen) {
+    return `${limpo}${sufixo}`;
+  }
+
+  const limiteBase = Math.max(20, maxLen - sufixo.length - 1);
+  let corte = limpo.slice(0, limiteBase);
+  const espaco = corte.lastIndexOf(' ');
+  if (espaco > limiteBase * 0.55) {
+    corte = corte.slice(0, espaco);
+  }
+  corte = corte.replace(/[,;:\-–—.(]+$/, '').trim();
+  return `${corte}…${sufixo}`;
+}

@@ -29,4 +29,6 @@ tags:
   - kit cozinha
 linkMl: "https://meli.la/2SxpHXn"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F489001115%2F22994673009&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
+seoTitle: "Kit Mondial L-99-FR + B-44-R: Ficha, Prós e Contras"
+seoDescription: "Analisamos o Kit Mondial (liquidificador 550W + batedeira 400W): prós, contras, voltagens e ficha técnica. Links de afiliado (#publi), sem preço fixo."
 ---

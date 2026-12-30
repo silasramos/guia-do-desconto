@@ -37,4 +37,6 @@ tags:
   - ipx6
 linkMl: "https://meli.la/2gWqzPT"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F992612253%2F41368657771&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+seoTitle: "Caixa de Som Basike 80W Ba-RAD337 é boa? Ficha e Análise"
+seoDescription: "Som Basike 80W Ba-RAD337 é bom? Veja prós, contras e ficha: bateria 8000mAh, Bluetooth 5.3, TWS, IPX6 e RGB. Links de afiliado (#publi), sem preço fixo."
 ---

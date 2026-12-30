@@ -30,4 +30,6 @@ tags:
   - cozinha
 linkMl: "https://meli.la/2DsYYLM"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F342086228%2F45871012637&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
+seoTitle: "Panela de Arroz Itatiaia PAMID2001: Ficha, Prós e Contras"
+seoDescription: "A panela Itatiaia El Mid PAMID2001 (1,5L, 8 xícaras, 500W) vale a pena? Veja prós, contras, voltagens e ficha. Conteúdo com afiliado (#publi)."
 ---

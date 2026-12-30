@@ -10,7 +10,7 @@ import CupomBadge from '../../components/CupomBadge.astro';
 import LightboxImagem from '../../components/LightboxImagem.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, nomeCategoria, linkAfiliadoValido, encontrarProdutoDoReview, normalizarLinkShopee, siteConfig } from '../../data/site';
+import { itemPublicado, nomeCategoria, linkAfiliadoValido, encontrarProdutoDoReview, normalizarLinkShopee, gerarMetaDescriptionLimpa, siteConfig } from '../../data/site';
 import { obterMelhorCupom } from '../../utils/cupons';
 
 // Generate static paths for all reviews
@@ -149,11 +149,15 @@ const comparativosRelacionados = todosComparativos
   })
   .slice(0, 3);
 const temVejaTambem = Boolean(guiaCategoria || comparativosRelacionados.length > 0);
+const seoTitleFinal = review.data.seoTitle?.trim() || title;
+const metaDescFinal = review.data.seoDescription?.trim()
+  ? review.data.seoDescription.trim().slice(0, 155)
+  : gerarMetaDescriptionLimpa(description, 155);
 ---
 
 <BaseLayout
-  title={title}
-  description={description}
+  title={seoTitleFinal}
+  description={metaDescFinal}
   ogImage={ogReviewUrl}
   canonicalURL={`/reviews/${review.slug}/`}
   ogType="article"

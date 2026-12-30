@@ -29,4 +29,6 @@ tags:
   - celulares
 linkMl: "https://meli.la/1y2Rydo"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1083800536%2F23195061274&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
+seoTitle: "Motorola Moto G47 5G 256GB: Ficha Técnica, Prós e Contras"
+seoDescription: "Moto G47 5G 256GB é bom? Tela 6,7\" 120 Hz, câmera Sony 50 MP, 5.200 mAh e NFC. Veja prós, contras e ficha antes de comprar (#publi)."
 ---

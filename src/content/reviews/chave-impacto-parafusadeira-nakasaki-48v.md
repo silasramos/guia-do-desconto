@@ -26,6 +26,8 @@ linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.c
 tag: "chave de impacto, parafusadeira, brushless, nakasaki, ferramentas"
 imagens:
   - "@/assets/produtos/chave-impacto-parafusadeira-nakasaki-48v.jpg"
+seoTitle: "Chave de Impacto Nakasaki 48V é boa? Prós, Contras e Ficha"
+seoDescription: "Review da Chave de Impacto Nakasaki 48V Brushless: veja prós, contras, o que observar no torque e ficha técnica. Análise com link de afiliado (#publi)."
 ---
 
 ## Visão geral e proposta da Chave de Impacto Nakasaki 48V

@@ -1,4 +1,5 @@
 ---
+import { getImage } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -10,7 +11,7 @@ import Botao from '../components/Botao.astro';
 import SelosConfianca from '../components/SelosConfianca.astro';
 import CardCupom from '../components/CardCupom.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, linkAfiliadoValido } from '../data/site';
+import { itemPublicado, linkAfiliadoValido, nomeCategoria } from '../data/site';
 import { listarCuponsValidos } from '../utils/cupons';
 import datasPublicacaoRaw from '../data/datas-publicacao.json';
 
@@ -58,6 +59,71 @@ for (const r of reviewsOrdenados) {
 
 const cuponsAtivos = listarCuponsValidos();
 const LIMITE_INICIAL_VITRINE = 18;
+
+// Últimos 3 artigos publicados do Blog
+let blogRaw: any[] = [];
+try {
+  blogRaw = await getCollection(
+    'blog',
+    ({ data }) => !data.draft && Boolean(data.title && !data.title.includes('[['))
+  );
+} catch {
+  blogRaw = [];
+}
+blogRaw.sort(
+  (a, b) =>
+    (b.data.dataPublicacao || '').localeCompare(a.data.dataPublicacao || '') ||
+    a.slug.localeCompare(b.slug, 'pt-BR')
+);
+
+const blogProdutoImgs = import.meta.glob<{ default: ImageMetadata }>('../assets/produtos/*', { eager: true });
+const blogReviewImgs = import.meta.glob<{ default: ImageMetadata }>('../assets/reviews/*', { eager: true });
+const allBlogImgs = { ...blogReviewImgs, ...blogProdutoImgs };
+
+const resolverCapaBlog = async (caminho?: string): Promise<string | undefined> => {
+  if (!caminho || caminho.includes('[[')) return undefined;
+  const nome = caminho.split('/').pop()?.split('\\').pop();
+  if (!nome) return undefined;
+  const chave = Object.keys(allBlogImgs).find((k) => k.endsWith(`/${nome}`));
+  const meta = chave ? allBlogImgs[chave]?.default : undefined;
+  if (!meta) return undefined;
+  if (meta.format === 'svg') return meta.src;
+  const opt = await getImage({
+    src: meta,
+    width: Math.min(meta.width, 480),
+    format: 'webp',
+    quality: 80,
+  });
+  return opt.src;
+};
+
+const formatarDataBr = (iso?: string): string => {
+  const [ano, mes, dia] = (iso || '').slice(0, 10).split('-');
+  return ano && mes && dia ? `${dia}/${mes}/${ano}` : '';
+};
+
+const calcularMinutosLeitura = (corpo?: string): number => {
+  const limpo = (corpo || '')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/[#>*_`|~-]+/g, ' ');
+  const palavras = limpo.trim().split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(palavras / 200));
+};
+
+const ultimosBlog = await Promise.all(
+  blogRaw.slice(0, 3).map(async (post) => ({
+    slug: post.slug,
+    title: post.data.title,
+    description: post.data.description,
+    categoria: post.data.categoria,
+    dataIso: (post.data.dataPublicacao || '').slice(0, 10),
+    dataBr: formatarDataBr(post.data.dataPublicacao),
+    minutosLeitura: calcularMinutosLeitura(post.body),
+    capaWebp: await resolverCapaBlog(post.data.imagemCapa),
+    alt: post.data.imagemCapaAlt || post.data.title,
+  }))
+);
 ---
 
 <BaseLayout
@@ -165,6 +231,55 @@ const LIMITE_INICIAL_VITRINE = 18;
         <Botao href="/reviews/" variant="primary" fullWidth>Ver Todos os Reviews</Botao>
       </div>
     </section>
+
+    {ultimosBlog.length > 0 && (
+      <section class="section secao-blog-home" aria-labelledby="titulo-blog-home">
+        <div class="container">
+          <SectionHeader
+            titulo="Últimos do Blog"
+            subtitulo="Guias práticos e critérios claros para escolher melhor antes de comprar"
+          />
+          <div class="blog-home-grid">
+            {ultimosBlog.map((post) => (
+              <article class="blog-home-card">
+                {post.capaWebp && (
+                  <a
+                    href={`/blog/${post.slug}/`}
+                    class="blog-home-thumb"
+                    aria-label={`Ler artigo: ${post.title}`}
+                  >
+                    <img
+                      src={post.capaWebp}
+                      alt={post.alt}
+                      width="480"
+                      height="260"
+                      loading="lazy"
+                    />
+                  </a>
+                )}
+                <div class="blog-home-body">
+                  <div class="blog-home-meta">
+                    <span class="blog-home-cat">{nomeCategoria(post.categoria)}</span>
+                    <span class="blog-home-info">
+                      {post.dataBr && <time datetime={post.dataIso}>{post.dataBr}</time>}
+                      {' · '}{post.minutosLeitura} min
+                    </span>
+                  </div>
+                  <h3>
+                    <a href={`/blog/${post.slug}/`}>{post.title}</a>
+                  </h3>
+                  <p>{post.description}</p>
+                  <a href={`/blog/${post.slug}/`} class="blog-home-link">
+                    Ler artigo →
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+          <Botao href="/blog/" variant="outline" fullWidth>Ver Todos os Artigos do Blog</Botao>
+        </div>
+      </section>
+    )}
 
     {cuponsAtivos.length > 0 && (
       <section class="section secao-cupons" aria-label="Cupons de desconto ativos">
@@ -632,6 +747,136 @@ const LIMITE_INICIAL_VITRINE = 18;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
     gap: var(--space-6);
     margin-bottom: var(--space-6);
+  }
+
+  /* Últimos do Blog */
+  .secao-blog-home {
+    background: var(--color-card);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .blog-home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+  }
+
+  .blog-home-card {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .blog-home-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-primary);
+  }
+
+  .blog-home-thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border-bottom: 1px solid var(--color-border);
+    height: 185px;
+    padding: var(--space-3);
+  }
+
+  .blog-home-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+  }
+
+  .blog-home-card:hover .blog-home-thumb img {
+    transform: scale(1.04);
+  }
+
+  .blog-home-body {
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    flex: 1;
+  }
+
+  .blog-home-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+  }
+
+  .blog-home-cat {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.15rem 0.6rem;
+    border-radius: var(--radius-full);
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #c2410c;
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+
+  .blog-home-info {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+    font-weight: 500;
+  }
+
+  .blog-home-body h3 {
+    font-size: 1.0625rem;
+    line-height: 1.35;
+    margin: 0;
+  }
+
+  .blog-home-body h3 a {
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .blog-home-body h3 a:hover {
+    color: var(--color-primary);
+  }
+
+  .blog-home-body p {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    line-height: 1.55;
+    margin: 0;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .blog-home-link {
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-decoration: none;
+  }
+
+  .blog-home-link:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 960px) {
+    .blog-home-grid {
+      grid-template-columns: 1fr;
+    }
   }
 
   /* Transparência */

@@ -29,6 +29,8 @@ linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.c
 tag: "chapinha, beleza, cuidados pessoais"
 imagens:
   - "@/assets/produtos/chapinha-maimeite-nano-titanium-ceramica.jpg"
+seoTitle: "Prancha Maimeite 2 em 1 é boa? Review, Prós e Contras"
+seoDescription: "Review da Prancha Maimeite 2 em 1 bivolt: 5 temperaturas, placas cerâmicas e para quem compensa. Veja ficha técnica e links (#publi)."
 ---
 ## Visão geral e proposta da Prancha Maimeite 2 em 1
 

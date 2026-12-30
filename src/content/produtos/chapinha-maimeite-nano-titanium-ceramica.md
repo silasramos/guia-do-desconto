@@ -32,4 +32,6 @@ tags:
   - beleza
 linkMl: ""
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1720990350%2F58211876022&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
+seoTitle: "Prancha Maimeite 2 em 1 é boa? Ficha, Prós e Contras"
+seoDescription: "Chapinha/Prancha Maimeite 2 em 1 (140°C a 220°C, cerâmica, bivolt): veja prós, contras e ficha técnica. Links de afiliado (#publi)."
 ---

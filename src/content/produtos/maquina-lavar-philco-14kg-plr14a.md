@@ -32,4 +32,6 @@ tags:
   - 14kg
 linkMl: "https://meli.la/1wo9Yde"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F554629856%2F23598063627&affiliate_id=18374860190&sub_id=guiadodesconto-casa_cozinha"
+seoTitle: "Máquina de Lavar Philco 14kg PLR14A: Ficha, Prós e Contras"
+seoDescription: "Vale a pena a Philco 14kg PLR14A? Veja prós, contras e ficha: 12 programas, cesto inox e versões 127V/220V. Conteúdo com links de afiliado (#publi)."
 ---

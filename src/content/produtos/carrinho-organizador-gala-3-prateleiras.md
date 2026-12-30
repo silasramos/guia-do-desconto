@@ -35,4 +35,6 @@ tags:
   - organização
 linkMl: "https://meli.la/1LHjoz3"
 linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F582386382%2F21199567200&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
+seoTitle: "Carrinho Organizador Gala 3 Prateleiras: Medidas e Análise"
+seoDescription: "Veja prós, contras e ficha do Carrinho Organizador Gala em ferro: 82,5×42,5×33 cm, 3 cestos e rodinhas. Confira oferta via afiliado (#publi) na loja."
 ---

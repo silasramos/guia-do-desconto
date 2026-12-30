@@ -26,6 +26,8 @@ linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.c
 tag: "smartphone, motorola, moto g37, celular 5g, celulares"
 imagens:
   - "@/assets/produtos/smartphone-motorola-moto-g37-5g-128gb.jpg"
+seoTitle: "Moto G37 5G 128GB é bom? Review, Prós e Contras"
+seoDescription: "Review do Motorola Moto G37 5G 128GB: tela 120 Hz, bateria 5.200 mAh e câmera 50 MP. Veja prós, contras e para quem vale (#publi)."
 ---
 
 ## Visão geral e proposta do Motorola Moto G37 5G

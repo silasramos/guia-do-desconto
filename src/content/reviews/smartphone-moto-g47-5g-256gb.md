@@ -27,6 +27,8 @@ linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.c
 tag: "motorola, moto g47, 256gb, 5g, celulares"
 imagens:
   - "@/assets/produtos/smartphone-moto-g47-5g-256gb.jpg"
+seoTitle: "Moto G47 5G 256GB é bom? Review, Prós e Contras"
+seoDescription: "Análise do Motorola Moto G47 5G 256GB: tela 120 Hz, Sony LYTIA 600 e onde os 4 GB de RAM pesam. Veja ficha técnica e links (#publi)."
 ---
 ## Visão geral e proposta do Motorola Moto G47 5G
 

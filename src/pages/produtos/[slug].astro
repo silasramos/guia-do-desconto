@@ -11,7 +11,7 @@ import CupomBadge from '../../components/CupomBadge.astro';
 import LightboxImagem from '../../components/LightboxImagem.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection } from 'astro:content';
-import { itemPublicado, nomeCategoria, linkAfiliadoValido, encontrarReviewDoProduto, normalizarLinkShopee, siteConfig } from '../../data/site';
+import { itemPublicado, nomeCategoria, linkAfiliadoValido, encontrarReviewDoProduto, normalizarLinkShopee, gerarMetaDescriptionLimpa, siteConfig } from '../../data/site';
 import { obterMelhorCupom } from '../../utils/cupons';
 
 export async function getStaticPaths() {
@@ -78,6 +78,32 @@ const todosReviews = await getCollection('reviews', ({ data }) => itemPublicado(
 
 const reviewRelacionado = encontrarReviewDoProduto(produto, todosReviews);
 
+const seoTitleFinal = produto.data.seoTitle?.trim() || `${title} — Guia dos Descontos`;
+const metaDescFinal = produto.data.seoDescription?.trim()
+  ? produto.data.seoDescription.trim().slice(0, 155)
+  : gerarMetaDescriptionLimpa(description, 155);
+
+let todosComparativos: any[] = [];
+try {
+  todosComparativos = await getCollection('comparativos');
+} catch {
+  todosComparativos = [];
+}
+const comparativosDiretos = todosComparativos
+  .filter(
+    (c) =>
+      c.data.produtoA?.slug === produto.slug ||
+      c.data.produtoB?.slug === produto.slug ||
+      Boolean(
+        reviewRelacionado &&
+          (c.data.produtoA?.reviewSlug === reviewRelacionado.slug ||
+            c.data.produtoB?.reviewSlug === reviewRelacionado.slug)
+      )
+  )
+  // Ordenação inversa ao review (que exibe os primeiros) para cobrir mais comparativos diretos sem repetir os mesmos 3
+  .sort((a, b) => b.slug.localeCompare(a.slug, 'pt-BR'))
+  .slice(0, 3);
+
 const outrosProdutos = todosProdutos
   .filter((p) => p.slug !== produto.slug)
   .sort((a, b) => Number(b.data.categoria === categoria) - Number(a.data.categoria === categoria))
@@ -90,8 +116,8 @@ const outrosReviews = todosReviews
 ---
 
 <BaseLayout
-  title={`${title} — Guia dos Descontos`}
-  description={description}
+  title={seoTitleFinal}
+  description={metaDescFinal}
   ogImage={ogProdutoUrl}
   canonicalURL={`/produtos/${produto.slug}/`}
 >
@@ -198,6 +224,21 @@ const outrosReviews = todosReviews
             </div>
           </div>
         </div>
+
+        {comparativosDiretos.length > 0 && (
+          <section class="produto-comparativos" aria-labelledby="comp-diretos-titulo">
+            <h2 id="comp-diretos-titulo">Compare este produto lado a lado</h2>
+            <div class="produto-comp-grid">
+              {comparativosDiretos.map((comp) => (
+                <a href={`/comparativos/${comp.slug}/`} class="produto-comp-card">
+                  <span class="produto-comp-tag">Comparativo</span>
+                  <strong>{comp.data.title}</strong>
+                  <span class="produto-comp-link">Ver comparação →</span>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
 
         <div class="produto-share-wrap">
           <ShareButtons
@@ -511,6 +552,63 @@ const outrosReviews = todosReviews
 
   .produto-transparencia p {
     margin: 0;
+  }
+
+  .produto-comparativos {
+    margin-top: var(--space-8);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .produto-comparativos h2 {
+    font-size: 1.35rem;
+    margin: 0 0 var(--space-4);
+  }
+
+  .produto-comp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    gap: var(--space-4);
+  }
+
+  .produto-comp-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: var(--space-4);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+    color: var(--color-text);
+    transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .produto-comp-card:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+    color: var(--color-text);
+  }
+
+  .produto-comp-tag {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-primary);
+  }
+
+  .produto-comp-card strong {
+    font-size: 0.96875rem;
+    line-height: 1.35;
+  }
+
+  .produto-comp-link {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-top: auto;
   }
 
   .produto-share-wrap {
