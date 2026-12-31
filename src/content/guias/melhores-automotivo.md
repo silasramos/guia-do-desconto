@@ -2,8 +2,8 @@
 title: "Melhores Automotivo — Shopee e Mercado Livre"
 description: "Top 10 achados de Automotivo, atualizados automaticamente."
 categoria: "automotivo"
-atualizadoEm: "2026-12-30"
-totalProdutos: 25
+atualizadoEm: "2026-12-31"
+totalProdutos: 27
 produtosSlugs:
   - "camera-veicular-ddpai-mini-2x-1440p"
   - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
@@ -34,6 +34,7 @@ catalogoSlugs:
   - "capacete-motocross-mattos-racing-vivid"
   - "capacete-norisk-ff302-soul-ii-grand-prix-italy"
   - "capacete-pro-tork-stealth-hawk"
+  - "central-multimidia-carplay-hilux-sw4-2006-2015"
   - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "intercomunicador-capacete-moto-s1-camera-ip67"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
@@ -41,6 +42,7 @@ catalogoSlugs:
   - "kit-multimidia-mp5-9-kia-cerato-2009-2013-carplay"
   - "multimidia-essgoo-10-carplay-android-auto"
   - "multimidia-mp5-7-fiat-argo-2018-2024-moldura"
+  - "multimidia-mp5-hyundai-tucson-2006-2017-carplay"
 itens:
   - titulo: "Câmera Veicular DDPAI Mini 2X 1440P 2K QHD"
     produtoSlug: "camera-veicular-ddpai-mini-2x-1440p"
@@ -220,4 +222,4 @@ pinterestTitulo: "Top 10 Melhores de Automotivo — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Automotivo na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #automotivo #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Automotivo selecionados entre 25 produtos publicados.
+Top 10 de Automotivo selecionados entre 27 produtos publicados.

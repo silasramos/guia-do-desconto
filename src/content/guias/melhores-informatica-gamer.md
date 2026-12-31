@@ -2,8 +2,8 @@
 title: "Melhores Informática & Gamer — Shopee e Mercado Livre"
 description: "Top 10 achados de Informática & Gamer, atualizados automaticamente."
 categoria: "informatica-gamer"
-atualizadoEm: "2026-12-30"
-totalProdutos: 22
+atualizadoEm: "2026-12-31"
+totalProdutos: 25
 produtosSlugs:
   - "teclado-mecanico-tgt-sherman-compacto-v2"
   - "roteador-ax3000t-global-rd23-wifi-6-mesh"
@@ -26,12 +26,15 @@ catalogoSlugs:
   - "mesa-escrivaninha-duna-108cm-gaveta-nichos"
   - "monitor-duplo-portatil-16-grasep-d-tela08"
   - "monitor-gamer-arzopa-m1rc-180hz"
+  - "monitor-gamer-asus-rog-strix-27-220hz-xg27acsr"
   - "monitor-gamer-curvo-27-concordia-cz270f-100hz"
   - "monitor-gamer-pichau-athen-v3m-27-ips-200hz"
   - "monitor-selfie-sem-fio-bettdow"
   - "monitor-vst-22-full-hd-75hz-hdmi-vga"
   - "notebook-vaio-fe16-ryzen-7-16gb-512gb-linux"
+  - "pc-gamer-amd-ryzen-5-3400g-8-32gb-ssd-rx580"
   - "pc-gamer-i7-gt730-16gb-monitor-21-5"
+  - "pc-gamer-mancer-forge-ryzen-7-5700g-16gb-1tb"
   - "roteador-ax3000t-global-rd23-wifi-6-mesh"
   - "roteador-wifi-portatil-4g-lte-300mbps-4000mah"
   - "servidor-intel-xeon-e5-2660-64gb-ssd-480gb"
@@ -215,4 +218,4 @@ pinterestTitulo: "Top 10 Melhores de Informática & Gamer — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Informática & Gamer na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #informaticagamer #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Informática & Gamer selecionados entre 22 produtos publicados.
+Top 10 de Informática & Gamer selecionados entre 25 produtos publicados.

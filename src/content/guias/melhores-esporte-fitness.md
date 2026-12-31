@@ -2,9 +2,10 @@
 title: "Melhores Esporte & Fitness — Shopee e Mercado Livre"
 description: "Top 10 achados de Esporte & Fitness, atualizados automaticamente."
 categoria: "esporte-fitness"
-atualizadoEm: "2026-12-30"
-totalProdutos: 22
+atualizadoEm: "2026-12-31"
+totalProdutos: 27
 produtosSlugs:
+  - "suporte-transbike-2-bicicletas-porta-malas-rbt01"
   - "kettlebell-macio-joyfox-10kg"
   - "capacete-ciclismo-gta-rider-led-traseiro"
   - "bicicleta-infantil-athor-baby-girl-aro-16"
@@ -14,7 +15,6 @@ produtosSlugs:
   - "sapatilha-ciclismo-masculina-estrada-sem-trava"
   - "mini-bike-ergometrica-odin-fit-monitor"
   - "mini-bicicleta-ergometrica-movit-pes-maos"
-  - "kit-pedivela-single-170mm-34d-gta-pedal-central"
 catalogoSlugs:
   - "acelerador-punho-bicicleta-eletrica-kavria"
   - "barra-fixa-espaldar-gallant-ges01fe11a-pt"
@@ -30,15 +30,36 @@ catalogoSlugs:
   - "bicicleta-infantil-aro-12-track-rodinhas"
   - "bicicleta-infantil-aro-16-ultra-kids-t-rosa"
   - "bicicleta-infantil-athor-baby-girl-aro-16"
+  - "bicicleta-montadinha-aro-20-24-26-banco-mobilete"
   - "bicicleta-scooter-eletrica-yoo-y200-350w"
   - "capacete-ciclismo-gta-rider-led-traseiro"
+  - "ciclocomputador-gps-xoss-g-g2-ipx7-ant"
   - "kettlebell-macio-joyfox-10kg"
   - "kit-barra-reta-body-pump-1-20m-halteres-40cm"
   - "kit-pedivela-single-170mm-34d-gta-pedal-central"
   - "mini-bicicleta-ergometrica-movit-pes-maos"
   - "mini-bike-ergometrica-odin-fit-monitor"
   - "sapatilha-ciclismo-masculina-estrada-sem-trava"
+  - "suporte-telefone-guiador-bike-moto-impermeavel"
+  - "suporte-transbike-2-bicicletas-pop-vermelho"
+  - "suporte-transbike-2-bicicletas-porta-malas-rbt01"
 itens:
+  - titulo: "Suporte Transbike 2 Bicicletas Porta-Malas RBT01"
+    produtoSlug: "suporte-transbike-2-bicicletas-porta-malas-rbt01"
+    resumo: "Análise editorial do suporte transbike RBT01 para 2 bicicletas em carros sedan e hatch, com borrachas protetoras, sistema de catraca e pontos de atenção do anúncio."
+    pros:
+      - "Avaliação muito alta na Shopee (nota 4,97/5), reforçando boa aceitação de quem já usa."
+      - "Alças de borracha e ganchos/pontas emborrachadas ajudam a proteger quadro da bike e lataria do carro."
+      - "Peso leve (3 kg) e estrutura dobrável facilitam guardar no porta-malas quando fora de uso."
+    contras:
+      - "Inconsistência na descrição do anúncio: o título/lista fala em aço, 4 fitas e 40 kg, enquanto outro trecho cita alumínio, 6 fitas e 55 kg."
+      - "Não serve em caminhonetes nem em veículos com estepe na tampa do porta-malas (como EcoSport)."
+    reviewSlug: "suporte-transbike-2-bicicletas-porta-malas-rbt01"
+    imagem: "@/assets/produtos/suporte-transbike-2-bicicletas-porta-malas-rbt01.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2XLTRuR"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.594388996.22794962970&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
   - titulo: "Kettlebell Macio Joyfox Treino Funcional (4kg a 10kg) + Luvas"
     produtoSlug: "kettlebell-macio-joyfox-10kg"
     resumo: "O Kettlebell Macio Joyfox vale a pena para quem treina em casa ou apartamento e precisa de um peso seguro contra impactos no piso, com revestimento em PVC macio e luvas inclusas."
@@ -182,31 +203,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1Ge6zFW"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1768728309.58259516785&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
-  - titulo: "Kit Pedivela Single 34D + Pedal GTA + Central"
-    produtoSlug: "kit-pedivela-single-170mm-34d-gta-pedal-central"
-    resumo: "Análise editorial do kit completo para bicicletas ponta quadrada com pedivela single 170 mm 34D em aço, pedais plataforma GTA Full Send 9/16 em nylon e movimento central selado 34,7 mm."
-    pros:
-      - "Kit pronto para reposição ou conversão single com 3 peças compatíveis entre si (pedivela, par de pedais e central selado)."
-      - "Pedais GTA Full Send em nylon com fibra de vidro, eixo Cr-Mo 4130 e 16 cravos de aderência por lado."
-      - "Movimento central de rolamento selado (34,7 mm, caixa 68 mm, eixo 122 mm, rosca inglesa) dispensa manutenção frequente."
-    contras:
-      - "Pedivela em aço com coroa fixa de 34D pesa cerca de 600 g — mais pesado que versões em alumínio."
-      - "Compatível apenas com padrão ponta quadrada e rosca grossa 9/16 (não serve em bicicletas com central monobloco ou Hollowtech)."
-    reviewSlug: "kit-pedivela-single-170mm-34d-gta-pedal-central"
-    imagem: "@/assets/produtos/kit-pedivela-single-170mm-34d-gta-pedal-central.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/2M4eMwN"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.289805978.58213188047&affiliate_id=18374860190&sub_id=guiadodesconto-esporte_fitness"
 resumoPros:
+  - "Avaliação muito alta na Shopee (nota 4,97/5), reforçando boa aceitação de quem já usa."
   - "Revestimento e base em PVC macio com preenchimento em areia de aço reduzem impactos e barulho no piso."
   - "Luz LED traseira integrada, aumentando a visibilidade do ciclista no fim da tarde e à noite."
   - "Segurança completa para iniciantes: cobre-corrente envolvente, rodinhas laterais de apoio e freios V-Brake."
-  - "Já vem completa para o aprendizado: rodinhas laterais auxiliares, cestinha dianteira, paralamas e pneus de borracha."
 resumoContras:
+  - "Inconsistência na descrição do anúncio: o título/lista fala em aço, 4 fitas e 40 kg, enquanto outro trecho cita alumínio, 6 fitas e 55 kg."
   - "O preço varia conforme o peso selecionado (4kg até 10kg)."
   - "Anúncio lista apenas o tamanho M (54–58 cm) — não atende quem precisa de tamanho G/GG acima de 58 cm."
-  - "Freios V-Brake em nylon e pedais em nylon — adequados para uso infantil leve, exigindo regulagem correta na montagem."
 tags:
   - "esporte & fitness"
   - "melhores"
@@ -217,4 +222,4 @@ pinterestTitulo: "Top 10 Melhores de Esporte & Fitness — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Esporte & Fitness na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #esportefitness #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Esporte & Fitness selecionados entre 22 produtos publicados.
+Top 10 de Esporte & Fitness selecionados entre 27 produtos publicados.
