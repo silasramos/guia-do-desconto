@@ -77,7 +77,7 @@ Curto e direto, em português simples:
   - Para forçar um tema específico dentro da categoria: acrescente `--tema "<tema_id>"` (ex.: `--categoria ferramentas --tema chave-impacto`).
   - Para apenas simular sem gravar: acrescente `--dry-run`.
 - **Fluxo manual:** gerar **1 artigo**, rodar `npm run build`, conferir `/blog/`, o artigo, imagens, links, aviso `#publi` e `sitemap.xml`, mostrar o resumo (tema, título, produtos, fontes e divergências) e **só fazer `git commit` e `git push` após confirmação explícita do usuário**. O `gerar_artigo_blog.py` e o `gerar_artigo_blog.bat` nunca fazem commit ou push.
-- **Automação agendada autorizada (2026-12-31):** 3 tarefas no Agendador de Tarefas do Windows rodando **segunda a sábado** (com `StartWhenAvailable`), chamando `C:\Robo-Guia-Do-Desconto\auto_blog_diario.bat` → `auto_blog_diario.py`:
+- **Automação agendada autorizada (2026-12-31):** 3 tarefas no Agendador de Tarefas do Windows rodando **segunda a sábado** (sem `StartWhenAvailable`: se o PC estiver desligado em feriado/folga, pula o dia), chamando `C:\Robo-Guia-Do-Desconto\auto_blog_diario.bat` → `auto_blog_diario.py`:
   - `Guia dos Descontos - Blog Diario` (**10:00**): `--tipo comparativo --slot 10h` → `gerar_artigo_blog.py` (**33 temas prontos**, 900–2.000 palavras).
   - `Guia dos Descontos - Blog Dicas 14h` (**14:00**): `--tipo dicas --slot 14h` → `gerar_artigo_dicas.py` (dicas/tutoriais/cuidados com 2–3 produtos relacionados, histórico em `temas_dicas.json`, 850–1.900 palavras).
   - `Guia dos Descontos - Blog Dicas 17h` (**17:00**): `--tipo dicas --slot 17h` → `gerar_artigo_dicas.py` (segundo artigo educativo do dia).
