@@ -1,0 +1,67 @@
+---
+export interface AcaoProdutoBlog {
+  reviewSlug: string;
+  produtoSlug: string;
+  mlUrl?: string;
+  shopeeUrl?: string;
+}
+
+interface Props {
+  acoes: AcaoProdutoBlog[];
+}
+
+const { acoes = [] } = Astro.props;
+
+const escHtml = (valor: string): string =>
+  valor
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+
+const mapaPorSlug = new Map<string, AcaoProdutoBlog>();
+for (const acao of acoes) {
+  if (acao.reviewSlug) mapaPorSlug.set(acao.reviewSlug, acao);
+  if (acao.produtoSlug) mapaPorSlug.set(acao.produtoSlug, acao);
+}
+
+const htmlBruto = await Astro.slots.render('default');
+
+const htmlFinal = htmlBruto.replace(
+  /<p>\s*→\s*<a\s+href="\/reviews\/([^/"#?]+)\/?">([\s\S]*?)<\/a>\s*<\/p>/gi,
+  (match, slugRaw: string, labelRaw: string) => {
+    const slug = slugRaw.trim();
+    const acao = mapaPorSlug.get(slug);
+    if (!acao) return match;
+
+    const botoes: string[] = [];
+    if (acao.mlUrl) {
+      botoes.push(
+        `<a href="${escHtml(acao.mlUrl)}" class="btn-afiliado btn-ml" target="_blank" rel="sponsored nofollow noopener noreferrer">Mercado Livre ↗</a>`
+      );
+    }
+    if (acao.shopeeUrl) {
+      botoes.push(
+        `<a href="${escHtml(acao.shopeeUrl)}" class="btn-afiliado btn-shopee" target="_blank" rel="sponsored nofollow noopener noreferrer">Shopee ↗</a>`
+      );
+    }
+    if (botoes.length === 0) return match;
+
+    const reviewHref = `/reviews/${encodeURIComponent(acao.reviewSlug || slug)}/`;
+    const labelLimpo = labelRaw.replace(/\s*→\s*$/, '').trim() || 'Ler review completo';
+
+    return [
+      `<div class="blog-prod-inline-cta">`,
+      `<div class="blog-prod-inline-topo">`,
+      `<a href="${reviewHref}" class="blog-prod-inline-review">${labelLimpo} →</a>`,
+      `<div class="blog-prod-inline-botoes">${botoes.join('')}</div>`,
+      `</div>`,
+      `<span class="blog-prod-inline-nota"><span class="nota-publi">#publi</span> · Confira o preço e a disponibilidade atualizados na loja.</span>`,
+      `</div>`,
+    ].join('');
+  }
+);
+---
+
+<Fragment set:html={htmlFinal} />
