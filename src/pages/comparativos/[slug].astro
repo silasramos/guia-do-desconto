@@ -138,14 +138,6 @@ const site = siteConfig.url;
           <h1>{produtoA.nome} vs {produtoB.nome}</h1>
           <p class="comp-lead">Comparativo direto em {nomeCategoria(categoria)} na Shopee e Mercado Livre.</p>
 
-          <div class="comp-share-top">
-            <ShareButtons
-              titulo={title}
-              url={`${site}/comparativos/${comp.slug}/`}
-              rotulo="Compartilhe este comparativo:"
-            />
-          </div>
-
           <div class="duelo-grid">
             <div class={`duelo-card ${vencedorSugerido === 'A' ? 'destaque' : ''}`}>
               {vencedorSugerido === 'A' && <span class="selo-vencedor">Melhor escolha geral</span>}
@@ -284,6 +276,14 @@ const site = siteConfig.url;
           )}
         </section>
 
+        <div class="comp-share-wrap">
+          <ShareButtons
+            titulo={title}
+            url={`${site}/comparativos/${comp.slug}/`}
+            rotulo="Compartilhe este comparativo:"
+          />
+        </div>
+
         {guiaCategoria && (
           <div class="guia-cta-faixa">
             <div>
@@ -365,8 +365,8 @@ const site = siteConfig.url;
     line-height: 1.45;
   }
 
-  .comp-share-top {
-    margin-bottom: var(--space-5);
+  .comp-share-wrap {
+    margin: 0;
   }
 
   .duelo-grid {

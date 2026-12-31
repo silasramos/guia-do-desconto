@@ -348,13 +348,6 @@ const metaDescFinal = review.data.seoDescription?.trim()
       <!-- Conteúdo Principal -->
       <div class="review-content">
         <div class="container">
-          <div class="review-share-top">
-            <ShareButtons
-              titulo={title}
-              url={`${site}/reviews/${review.slug}/`}
-              rotulo="Compartilhe esta análise:"
-            />
-          </div>
           <div class="content-grid">
             <div class="content-main">
               {temProsContras && (
@@ -459,6 +452,14 @@ const metaDescFinal = review.data.seoDescription?.trim()
                   </div>
                 )}
               </section>
+
+              <div class="review-share-wrap">
+                <ShareButtons
+                  titulo={title}
+                  url={`${site}/reviews/${review.slug}/`}
+                  rotulo="Compartilhe esta análise:"
+                />
+              </div>
             </div>
 
             <aside class="content-sidebar">
@@ -849,8 +850,8 @@ const metaDescFinal = review.data.seoDescription?.trim()
     padding: var(--space-6) 0 var(--space-10);
   }
 
-  .review-share-top {
-    margin-bottom: var(--space-6);
+  .review-share-wrap {
+    margin-top: var(--space-6);
   }
 
   .content-grid {

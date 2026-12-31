@@ -57,14 +57,6 @@ const iconeCategoria = (id: string) =>
 
     <section class="section guias-list">
       <div class="container">
-        <div class="guias-share-wrap">
-          <ShareButtons
-            titulo="Guias: Melhores por Categoria"
-            url="/guias/"
-            rotulo="Compartilhe nossos guias:"
-          />
-        </div>
-
         {guias.length > 0 ? (
           <>
             <div class="guias-search-row" role="search" aria-label="Buscar guias e produtos">
@@ -114,6 +106,14 @@ const iconeCategoria = (id: string) =>
             <a href="/reviews/" class="guia-cta">Ver todos os Reviews →</a>
           </div>
         )}
+
+        <div class="guias-share-wrap">
+          <ShareButtons
+            titulo="Guias: Melhores por Categoria"
+            url="/guias/"
+            rotulo="Compartilhe nossos guias:"
+          />
+        </div>
       </div>
     </section>
   </main>
@@ -288,7 +288,8 @@ const iconeCategoria = (id: string) =>
   }
 
   .guias-share-wrap {
-    margin-bottom: var(--space-6);
+    margin-top: var(--space-8);
+    margin-bottom: 0;
   }
 
   .guias-search-row {

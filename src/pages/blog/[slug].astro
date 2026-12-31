@@ -282,12 +282,6 @@ const jsonLdBreadcrumb = {
           </p>
         </aside>
 
-        <ShareButtons
-          titulo={title}
-          url={`${site}/blog/${post.slug}/`}
-          rotulo="Compartilhe este artigo:"
-        />
-
         {topicosArtigo.length >= 2 && (
           <nav class="blog-indice" aria-label="Índice do artigo">
             <span class="blog-indice-titulo">Neste artigo</span>
@@ -306,6 +300,12 @@ const jsonLdBreadcrumb = {
             <Content />
           </BlogCorpoComBotoes>
         </div>
+
+        <ShareButtons
+          titulo={title}
+          url={`${site}/blog/${post.slug}/`}
+          rotulo="Compartilhe este artigo:"
+        />
 
         <section
           class="blog-feedback"

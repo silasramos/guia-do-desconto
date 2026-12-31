@@ -142,12 +142,6 @@ const ogImage = itensComImagem
       </section>
 
       <div class="container guia-conteudo">
-        <ShareButtons
-          titulo={title}
-          url={`${site}/guias/${guia.slug}/`}
-          rotulo="Compartilhe este guia:"
-        />
-
         <section class="lista-achados" aria-labelledby="achados-titulo">
           <div class="achados-topo">
             <h2 id="achados-titulo">
@@ -248,6 +242,12 @@ const ogImage = itensComImagem
           </div>
           <p id="no-guia-itens" class="no-results" hidden>Nenhum produto encontrado neste guia para essa busca.</p>
         </section>
+
+        <ShareButtons
+          titulo={title}
+          url={`${site}/guias/${guia.slug}/`}
+          rotulo="Compartilhe este guia:"
+        />
 
         {comparativosCategoria.length > 0 && (
           <section class="bloco-comparativos" aria-labelledby="comp-cat-titulo">
