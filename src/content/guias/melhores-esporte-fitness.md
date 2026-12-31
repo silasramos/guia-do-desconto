@@ -3,7 +3,7 @@ title: "Melhores Esporte & Fitness — Shopee e Mercado Livre"
 description: "Top 10 achados de Esporte & Fitness, atualizados automaticamente."
 categoria: "esporte-fitness"
 atualizadoEm: "2026-12-31"
-totalProdutos: 27
+totalProdutos: 28
 produtosSlugs:
   - "suporte-transbike-2-bicicletas-porta-malas-rbt01"
   - "kettlebell-macio-joyfox-10kg"
@@ -33,6 +33,7 @@ catalogoSlugs:
   - "bicicleta-montadinha-aro-20-24-26-banco-mobilete"
   - "bicicleta-scooter-eletrica-yoo-y200-350w"
   - "capacete-ciclismo-gta-rider-led-traseiro"
+  - "carregador-67-2v-5a-bivolt-scooter-citycoco-60v"
   - "ciclocomputador-gps-xoss-g-g2-ipx7-ant"
   - "kettlebell-macio-joyfox-10kg"
   - "kit-barra-reta-body-pump-1-20m-halteres-40cm"
@@ -222,4 +223,4 @@ pinterestTitulo: "Top 10 Melhores de Esporte & Fitness — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Esporte & Fitness na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #esportefitness #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Esporte & Fitness selecionados entre 27 produtos publicados.
+Top 10 de Esporte & Fitness selecionados entre 28 produtos publicados.

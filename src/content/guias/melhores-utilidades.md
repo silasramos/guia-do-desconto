@@ -3,7 +3,7 @@ title: "Melhores Utilidades — Shopee e Mercado Livre"
 description: "Top 10 achados de Utilidades, atualizados automaticamente."
 categoria: "utilidades"
 atualizadoEm: "2026-12-31"
-totalProdutos: 44
+totalProdutos: 45
 produtosSlugs:
   - "carrinho-organizador-gala-3-prateleiras"
   - "prateleira-organizadora-cozinha-3-camadas-50cm"
@@ -60,6 +60,7 @@ catalogoSlugs:
   - "sapateira-moveis-bonatto-basculante"
   - "suporte-microondas-32l-suspenso-nicho-vitoria"
   - "suporte-panelas-ajustavel-aco-carbono-vertical"
+  - "ventilador-mesa-portatil-basike-ba-fan343-100-niveis"
 itens:
   - titulo: "Carrinho Organizador Multiuso Gala 3 Prateleiras"
     produtoSlug: "carrinho-organizador-gala-3-prateleiras"
@@ -240,4 +241,4 @@ pinterestTitulo: "Top 10 Melhores de Utilidades — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Utilidades na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #utilidades #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Utilidades selecionados entre 44 produtos publicados.
+Top 10 de Utilidades selecionados entre 45 produtos publicados.

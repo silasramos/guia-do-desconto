@@ -2,10 +2,11 @@
 title: "Melhores Eletrônicos — Shopee e Mercado Livre"
 description: "Top 10 achados de Eletrônicos, atualizados automaticamente."
 categoria: "eletronicos"
-atualizadoEm: "2026-12-30"
-totalProdutos: 29
+atualizadoEm: "2026-12-31"
+totalProdutos: 32
 produtosSlugs:
   - "caixa-som-sabala-dr-300-200w-bt54"
+  - "oculos-inteligente-microwear-w93-pro-camera-ia"
   - "smartwatch-xiaomi-smart-band-10-amoled-5atm"
   - "smartwatch-microwear-ultra-5-49mm-series-11"
   - "smartwatch-huawei-watch-fit-5-amoled"
@@ -14,7 +15,6 @@ produtosSlugs:
   - "smartwatch-microwear-s11-46mm"
   - "power-bank-basike-20000mah-65w"
   - "smartwatch-microwear-w11-pro-mini-42mm"
-  - "smartwatch-bettdow-fb027-amoled-bluetooth"
 catalogoSlugs:
   - "caixa-som-amplificadora-mondial-cm-550-l"
   - "caixa-som-basike-80w-rad337"
@@ -22,14 +22,17 @@ catalogoSlugs:
   - "caixa-som-inova-go5-bluetooth-ip67"
   - "caixa-som-sabala-dr-300-200w-bt54"
   - "kit-2-suporte-tripe-caixa-som-ibox-tr3"
+  - "microfone-sem-fio-dinamico-su-038-uhf-karaoke"
   - "mini-projetor-betec-bt810-1200-lumens"
   - "mini-projetor-portatil-byintek-p70x-book-1"
   - "mini-projetor-portatil-durawell-n2-1080p"
+  - "oculos-inteligente-microwear-w93-pro-camera-ia"
   - "power-bank-20000mah-66w-fy-117-4-cabos"
   - "power-bank-basike-20000mah-65w"
   - "power-bank-hmaston-yd25-10000mah-inducao"
   - "power-bank-hrebos-50000mah-65w-display-digital"
   - "power-bank-i2go-plus-10000mah-4-em-1"
+  - "projetor-aoc-4k-wifi-6-bluetooth-5-0-10000-lumens"
   - "projetor-vevshao-a24-zero-1700-ansi"
   - "smart-tv-aoc-43-roku-43s5155-78g"
   - "smart-tv-philco-32-p32crb-roku"
@@ -62,6 +65,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2fBBxD7"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1397110846.58211057742&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
+  - titulo: "Óculos Inteligente Microwear W93 Pro"
+    produtoSlug: "oculos-inteligente-microwear-w93-pro-camera-ia"
+    resumo: "Análise editorial do óculos inteligente Microwear W93 Pro com câmera 13 MP (vídeo até 1080p), 16 GB internos, tradução via app Heycyan, áudio Bluetooth e kit com 3 lentes."
+    pros:
+      - "Câmera POV integrada (13 MP / vídeo até 1080p) com 16 GB de memória interna para gravações em primeira pessoa."
+      - "Áudio Bluetooth com microfone duplo, chamadas e tradução simultânea via aplicativo Heycyan."
+      - "Acompanha kit com 3 lentes intercambiáveis para diferentes ambientes (sol e uso casual)."
+    contras:
+      - "Título cita '4K', mas a ficha técnica especifica vídeo até 1080p (Full HD) — não grava em 4K."
+      - "Descrição se contradiz na bateria: promete 'até 8 horas' em um trecho e lista apenas '65 mAh' (carga em ~1 h) em outro."
+    reviewSlug: "oculos-inteligente-microwear-w93-pro-camera-ia"
+    imagem: "@/assets/produtos/oculos-inteligente-microwear-w93-pro-camera-ia.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1DEaPnh"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.242801819.58266504374&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
   - titulo: "Xiaomi Smart Band 10"
     produtoSlug: "smartwatch-xiaomi-smart-band-10-amoled-5atm"
     resumo: "Análise editorial da pulseira inteligente Xiaomi Smart Band 10 (Global) com tela AMOLED de 1,72 polegadas e 1500 nits, sensores de saúde, 5ATM e Bluetooth 5.4."
@@ -190,31 +209,15 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/32atUhT"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.242801819.18899900330&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
-  - titulo: "Smartwatch Bettdow FB027 Tela AMOLED 1,43\" com Chamada Bluetooth"
-    produtoSlug: "smartwatch-bettdow-fb027-amoled-bluetooth"
-    resumo: "O Smartwatch Bettdow FB027 vale a pena para quem quer tela AMOLED de 1,43\" com visual clássico redondo, chamadas via Bluetooth, 52 modos esportivos e boa autonomia de bateria."
-    pros:
-      - "Tela AMOLED sensível ao toque de 1,43\" com visualização nítida, mostradores personalizáveis e modo Always-On."
-      - "Chamadas Bluetooth e notificações de mensagens direto no pulso, compatível com Android e iOS via aplicativo."
-      - "52 modos esportivos, certificação IP68 contra chuva e lavagem das mãos, e bateria de 7 a 15 dias em uso típico."
-    contras:
-      - "Não pode ser usado no banho quente, sauna ou mergulho — o próprio anúncio destaca esse alerta."
-      - "Sensores ópticos como oxigenação e suposta leitura de 'açúcar no sangue' não têm validade médica nem substituem exames."
-    reviewSlug: "smartwatch-bettdow-fb027-amoled-bluetooth"
-    imagem: "@/assets/produtos/smartwatch-bettdow-fb027-amoled-bluetooth.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/1GnDnMz"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1783784331.58265606803&affiliate_id=18374860190&sub_id=guiadodesconto-eletronicos"
 resumoPros:
   - "Sistema de som de 3 vias com 200W RMS (subwoofer 100W, 2 midranges 30W e 2 tweeters 20W) e 3 amplificadores independentes."
+  - "Câmera POV integrada (13 MP / vídeo até 1080p) com 16 GB de memória interna para gravações em primeira pessoa."
   - "Tela AMOLED de 1,72 polegadas com brilho automático de até 1.500 nits para leitura nítida sob sol forte."
   - "Kit generoso na caixa: 2 pulseiras, capa de proteção exclusiva, película já aplicada de fábrica e carregador por indução."
-  - "Tela AMOLED brilhante e nítida para leitura confortável mesmo ao ar livre."
 resumoContras:
   - "Peso elevado (6,5 kg na embalagem) e porte grande (50 × 15 × 30 cm) reduzem a portabilidade leve."
+  - "Título cita '4K', mas a ficha técnica especifica vídeo até 1080p (Full HD) — não grava em 4K."
   - "Não tem foco em chamadas telefônicas diretas no pulso como smartwatches maiores com alto-falante."
-  - "O GPS informado é integrado no App (usa o sinal do celular), não sendo GPS autônomo embutido no relógio."
 tags:
   - "eletrônicos"
   - "melhores"
@@ -225,4 +228,4 @@ pinterestTitulo: "Top 10 Melhores de Eletrônicos — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Eletrônicos na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #eletronicos #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Eletrônicos selecionados entre 29 produtos publicados.
+Top 10 de Eletrônicos selecionados entre 32 produtos publicados.

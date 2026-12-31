@@ -2,8 +2,8 @@
 title: "Melhores Ferramentas — Shopee e Mercado Livre"
 description: "Top 10 achados de Ferramentas, atualizados automaticamente."
 categoria: "ferramentas"
-atualizadoEm: "2026-12-30"
-totalProdutos: 21
+atualizadoEm: "2026-12-31"
+totalProdutos: 22
 produtosSlugs:
   - "jogo-ferramentas-worker-110-pecas"
   - "furadeira-parafusadeira-oz-12v-pb3000k"
@@ -17,6 +17,7 @@ produtosSlugs:
   - "kit-marchas-drx-24v-bicicleta-rapid-fire"
 catalogoSlugs:
   - "alicate-corte-catraca-cabos-240mm"
+  - "chave-impacto-brushless-frch030-68v-380nm-2-baterias"
   - "chave-impacto-ecosen-brushless-21v"
   - "chave-impacto-genai-brushless-700nm"
   - "chave-impacto-parafusadeira-nakasaki-48v"
@@ -215,4 +216,4 @@ pinterestTitulo: "Top 10 Melhores de Ferramentas — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Ferramentas na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #ferramentas #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Ferramentas selecionados entre 21 produtos publicados.
+Top 10 de Ferramentas selecionados entre 22 produtos publicados.

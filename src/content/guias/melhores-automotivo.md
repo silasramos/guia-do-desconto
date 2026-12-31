@@ -3,7 +3,7 @@ title: "Melhores Automotivo — Shopee e Mercado Livre"
 description: "Top 10 achados de Automotivo, atualizados automaticamente."
 categoria: "automotivo"
 atualizadoEm: "2026-12-31"
-totalProdutos: 27
+totalProdutos: 30
 produtosSlugs:
   - "camera-veicular-ddpai-mini-2x-1440p"
   - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
@@ -11,11 +11,12 @@ produtosSlugs:
   - "camera-veicular-ddpai-z50-dual-gps"
   - "camera-veicular-3-canais-70mai-t800e-1"
   - "capacete-articulado-ebf-xtroy-viseira-solar"
+  - "vigomot-auxiliar-partida-veicular-4-em-1-6000mah"
   - "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
   - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "kit-2-capacetes-pro-tork-r8-viseira-fume"
-  - "camera-veicular-ddpai-n1-dual-1296p"
 catalogoSlugs:
+  - "auxiliar-partida-emergencia-5000a-28000mah-compressor"
   - "camera-veicular-3-canais-70mai-t800e-1"
   - "camera-veicular-70mai-a810s-4k-sony-starvis-2"
   - "camera-veicular-ddpai-mini-2x-1440p"
@@ -34,6 +35,7 @@ catalogoSlugs:
   - "capacete-motocross-mattos-racing-vivid"
   - "capacete-norisk-ff302-soul-ii-grand-prix-italy"
   - "capacete-pro-tork-stealth-hawk"
+  - "carregador-bateria-trafotron-cf5ahe-12v-5a-bivolt"
   - "central-multimidia-carplay-hilux-sw4-2006-2015"
   - "compressor-ar-portatil-digital-sem-fio-150psi"
   - "intercomunicador-capacete-moto-s1-camera-ip67"
@@ -43,6 +45,7 @@ catalogoSlugs:
   - "multimidia-essgoo-10-carplay-android-auto"
   - "multimidia-mp5-7-fiat-argo-2018-2024-moldura"
   - "multimidia-mp5-hyundai-tucson-2006-2017-carplay"
+  - "vigomot-auxiliar-partida-veicular-4-em-1-6000mah"
 itens:
   - titulo: "Câmera Veicular DDPAI Mini 2X 1440P 2K QHD"
     produtoSlug: "camera-veicular-ddpai-mini-2x-1440p"
@@ -140,6 +143,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2htnMWn"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.869268288.22898909966&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
+  - titulo: "Auxiliar de Partida Veicular VIGOMOT 4 em 1 6000 mAh"
+    produtoSlug: "vigomot-auxiliar-partida-veicular-4-em-1-6000mah"
+    resumo: "Análise editorial do auxiliar de partida veicular VIGOMOT 4 em 1 com pico de 1000A, compressor digital 3–150 PSI, power bank 6000 mAh e lanterna LED."
+    pros:
+      - "Reúne quatro funções úteis no porta-malas: partida de emergência, compressor digital, power bank e lanterna LED."
+      - "Compressor de 3–150 PSI com visor LCD e desligamento automático na pressão configurada (±1 PSI)."
+      - "Conta com 10 proteções de segurança e bolsa de armazenamento com cabo jumper inclusos."
+    contras:
+      - "Capacidade de 6000 mAh e corrente de partida de 300A (pico 1000A) são voltadas para emergências pontuais em veículos leves."
+      - "Garantia do vendedor informada é curta (30 dias) e exige recarga periódica mesmo sem uso."
+    reviewSlug: "vigomot-auxiliar-partida-veicular-4-em-1-6000mah"
+    imagem: "@/assets/produtos/vigomot-auxiliar-partida-veicular-4-em-1-6000mah.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/2bgdXox"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1660775286.56822440506&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
   - titulo: "Capacete Helt Hippo Glass Preto Fosco"
     produtoSlug: "capacete-escamoteavel-helt-hippo-glass-preto-fosco"
     resumo: "Análise editorial do Capacete Articulado Helt Hippo Glass Black Matt com queixeira escamoteável, óculos interno fumê, sistema de ventilação e alerta sobre política de troca de tamanho."
@@ -187,22 +206,6 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/2gqW3gb"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.436682589.58200150824&affiliate_id=18374860190&sub_id=guiadodesconto-automotivo"
-  - titulo: "Câmera Veicular DDPAI N1 Dual 1296p + 1080p"
-    produtoSlug: "camera-veicular-ddpai-n1-dual-1296p"
-    resumo: "A Câmera Veicular DDPAI N1 Dual vale a pena para motoristas de aplicativo e viajantes que querem gravação simultânea frontal (1296p) e traseira/interna (1080p) com visão noturna e Wi-Fi gastando pouco."
-    pros:
-      - "Gravação dupla simultânea em 1296p (135°, F1.8) na frente e 1080p (125°, F2.0) na segunda lente, com áudio em ambas."
-      - "Tecnologia NightVIS e compressão AI.265 que economiza espaço no cartão sem perder definição noturna."
-      - "Supercapacitor substitui baterias de lítio, oferecendo maior segurança térmica em carros ao sol."
-    contras:
-      - "Não inclui cartão microSD nem o Hardwire Kit DDPAI na versão básica (ambos precisam ser selecionados ou comprados à parte)."
-      - "Não possui tela nem GPS integrado, concentrando a visualização e ajustes no aplicativo via Wi-Fi 2.4GHz."
-    reviewSlug: "camera-veicular-ddpai-n1-dual-1296p"
-    imagem: "@/assets/produtos/camera-veicular-ddpai-n1-dual-1296p.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/1ojioLu"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1331140261.26789145021&affiliate_id=18374860190&sub_id=guiadodesconto-utilidades"
 resumoPros:
   - "Resolução 1440P 2K QHD com visão noturna superior ajuda a registrar placas e detalhes à noite."
   - "Sensor frontal Sony Starvis 2 IMX678 em 4K (3840x2160) com abertura F1.7, HDR e ângulo amplo de 146 graus."
@@ -222,4 +225,4 @@ pinterestTitulo: "Top 10 Melhores de Automotivo — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Automotivo na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #automotivo #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Automotivo selecionados entre 27 produtos publicados.
+Top 10 de Automotivo selecionados entre 30 produtos publicados.

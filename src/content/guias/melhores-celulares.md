@@ -2,8 +2,8 @@
 title: "Melhores Celulares — Shopee e Mercado Livre"
 description: "Top 10 achados de Celulares, atualizados automaticamente."
 categoria: "celulares"
-atualizadoEm: "2026-12-30"
-totalProdutos: 26
+atualizadoEm: "2026-12-31"
+totalProdutos: 36
 produtosSlugs:
   - "xiaomi-poco-m8-pro-5g-global-50mp"
   - "smartphone-samsung-galaxy-a17-5g-128gb"
@@ -21,7 +21,11 @@ catalogoSlugs:
   - "apple-iphone-16e-6-1-48mp-5g"
   - "apple-iphone-17-256gb-512gb-magalu"
   - "apple-iphone-17-512gb-preto-mobcom"
+  - "capa-magnetica-couro-crossbody-iphone-alca"
+  - "capa-protetora-teclado-mouse-bluetooth-ipad-10-11"
   - "celular-flip-lg-g360-3g-idosos-dual-sim"
+  - "power-bank-20000mah-sem-fio-inducao-iphone-android"
+  - "power-bank-h-maston-yd-58-10000mah-inducao-22-5w"
   - "samsung-galaxy-s24-ultra-256gb-seminovo-trocafy"
   - "samsung-galaxy-s25-plus-512gb-prata-seminovo-trocafy"
   - "smartphone-honor-x7d-256gb-snapdragon-6500mah"
@@ -41,6 +45,12 @@ catalogoSlugs:
   - "smartphone-realme-c85-pro-4g-256gb-7000mah"
   - "smartphone-samsung-galaxy-a17-5g-128gb"
   - "smartphone-samsung-galaxy-a57-5g-256gb"
+  - "smartphone-samsung-galaxy-s25-ultra-5g-256gb-titanio-cinza"
+  - "tablet-android-s9-16gb-512gb-12-pol-aulas-zoom"
+  - "tablet-s12-11-6-12-8-pol-android-16-combo-teclado"
+  - "tablet-s12-plus-12-8-pol-16gb-512gb-teclado-caneta"
+  - "tela-frontal-touch-display-moto-g8-power-lite-xt2055"
+  - "tela-touch-frontal-display-vivid-galaxy-a11-a115"
   - "xiaomi-poco-m8-pro-5g-global-50mp"
 itens:
   - titulo: "Xiaomi Poco M8 Pro 5G Versão Global"
@@ -222,4 +232,4 @@ pinterestTitulo: "Top 10 Melhores de Celulares — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Celulares na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #celulares #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Celulares selecionados entre 26 produtos publicados.
+Top 10 de Celulares selecionados entre 36 produtos publicados.

@@ -2,19 +2,19 @@
 title: "Melhores Beleza & Cuidados — Shopee e Mercado Livre"
 description: "Top 10 achados de Beleza & Cuidados, atualizados automaticamente."
 categoria: "beleza-cuidados"
-atualizadoEm: "2026-12-30"
-totalProdutos: 19
+atualizadoEm: "2026-12-31"
+totalProdutos: 20
 produtosSlugs:
   - "secador-cabelo-morina-1900w-difusor"
   - "sandalia-feminina-modare-ortopedica-7142-124"
   - "prancha-lizze-extreme-480-kit-renovador-lamina"
   - "maquina-corte-kemei-km-2608-sem-fio"
+  - "luminaria-meia-lua-led-24-hd-m6x-36w-suporte-celular"
   - "kit-secador-mq-turbo-black-chapinha-pro-480"
   - "massageador-eletrico-pes-shiatsu-aquecimento-110v"
   - "secador-taiff-style-pro-2000w"
   - "massageador-pescoco-ombros-3d-calor-portatil"
   - "massageador-eletrico-pernas-panturrilha"
-  - "escova-secadora-revlon-root-booster"
 catalogoSlugs:
   - "barbeador-aparador-philips-all-in-one-serie-3000"
   - "barbeador-eletrico-kemei-km-2026-usb"
@@ -24,6 +24,7 @@ catalogoSlugs:
   - "escova-secadora-revlon-root-booster"
   - "kit-maquina-cortar-cabelo-lqt-4-em-1"
   - "kit-secador-mq-turbo-black-chapinha-pro-480"
+  - "luminaria-meia-lua-led-24-hd-m6x-36w-suporte-celular"
   - "maquina-cortar-cabelo-brcdip-brd-619-7500rpm"
   - "maquina-corte-kemei-km-2608-sem-fio"
   - "massageador-eletrico-pernas-panturrilha"
@@ -100,6 +101,22 @@ itens:
     avaliacao: 5.0
     linkMl: "https://meli.la/2DHeXRL"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.450997010.17479094872&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
+  - titulo: "Luminária Meia Lua LED 24\" HD-M6X 36W"
+    produtoSlug: "luminaria-meia-lua-led-24-hd-m6x-36w-suporte-celular"
+    resumo: "Análise editorial da luminária meia lua LED 24\\\" HD-M6X (36W, 238 LEDs, 2.800 lm), bivolt, com altura ajustável, controle remoto e suporte de celular para maquiagem, cílios e gravações."
+    pros:
+      - "Formato meia lua de 24\" com 238 LEDs (36W, 2.800 lm) que reduz sombras em rosto e sobrancelhas."
+      - "3 temperaturas de cor (quente, mista e fria), brilho regulável e rotação 360°."
+      - "Acompanha controle remoto sem fio, suporte de celular integrado e adaptador bivolt (110–240V)."
+    contras:
+      - "Cabo de alimentação informado tem apenas 1,20 m, podendo exigir extensão próxima à maca ou bancada."
+      - "Índice de reprodução de cor (CRI/IRC) e garantia não são informados na descrição."
+    reviewSlug: "luminaria-meia-lua-led-24-hd-m6x-36w-suporte-celular"
+    imagem: "@/assets/produtos/luminaria-meia-lua-led-24-hd-m6x-36w-suporte-celular.jpg"
+    loja: "shopee"
+    avaliacao: 5.0
+    linkMl: "https://meli.la/1JneT5r"
+    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1515205824.22599455980&affiliate_id=18374860190&sub_id=guiadodesconto-celulares"
   - titulo: "Kit MQ Secador Turbo Black Ion 2400 + Chapinha Pro 480 Turbo LED"
     produtoSlug: "kit-secador-mq-turbo-black-chapinha-pro-480"
     resumo: "O Kit MQ Professional (Secador Turbo Black Ion 2400/2500W e Chapinha Pro 480 Turbo LED) vale a pena para salões, cabeleireiros e uso doméstico exigente que buscam secagem rápida, controle digital de..."
@@ -179,22 +196,6 @@ itens:
     avaliacao: 4.9
     linkMl: "https://meli.la/1CqUhEd"
     linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1333507062.58216590315&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
-  - titulo: "Escova Secadora e Modeladora Revlon One-Step Root Booster"
-    produtoSlug: "escova-secadora-revlon-root-booster"
-    resumo: "A Escova Secadora Revlon One-Step Root Booster vale a pena para quem quer secar, dar volume na raiz e modelar cabelos curtos, médios, longos ou franjas com agilidade."
-    pros:
-      - "Tambor redondo de 1,5 polegada alcança facilmente a raiz, franjas e fios curtos ou repicados."
-      - "Potência de 1000W com Tecnologia Iônica (até 30% menos frizz) e acabamento em cerâmica."
-      - "3 configurações de temperatura, cerdas desembaraçantes, ponta fria e cabo giratório de 1,80 m."
-    contras:
-      - "Não é bivolt: o modelo ofertado no anúncio é 127V, incompatível com tomadas 220V sem transformador."
-      - "Nível de ruído informado de 83 dB(A), semelhante ao de um secador convencional."
-    reviewSlug: "escova-secadora-revlon-root-booster"
-    imagem: "@/assets/produtos/escova-secadora-revlon-root-booster.jpg"
-    loja: "shopee"
-    avaliacao: 4.9
-    linkMl: "https://meli.la/1iCXG2A"
-    linkShopee: "https://s.shopee.com.br/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct-i.1515212233.23293975025&affiliate_id=18374860190&sub_id=guiadodesconto-beleza_cuidados"
 resumoPros:
   - "Potência de 1900W com motor CC leve, 2 velocidades, 3 níveis de temperatura e função jato de ar frio (cool shot)."
   - "Palmilha com tecnologia massageadora voltada para conforto prolongado em jornadas de trabalho ou caminhadas leves."
@@ -214,4 +215,4 @@ pinterestTitulo: "Top 10 Melhores de Beleza & Cuidados — Vale a Pena?"
 pinterestDescricao: "Separamos os 10 achadinhos mais bem avaliados de Beleza & Cuidados na Shopee e no Mercado Livre! Veja o resumo de prós, contras e links verificados. #belezacuidados #achadinhos #guiadosdescontos"
 ---
 
-Top 10 de Beleza & Cuidados selecionados entre 19 produtos publicados.
+Top 10 de Beleza & Cuidados selecionados entre 20 produtos publicados.
