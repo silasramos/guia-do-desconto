@@ -94,3 +94,4 @@
 - 2026-12-31: Publicação dos 30 novos produtos e 30 reviews completos do lote `2026-12-31_10-05-56` (23 com link ML + Shopee e 7 apenas Shopee), atualização de 6 guias Top 10, 53 novos comparativos, lote de Pins `2026-12-31_11-04-46` e sitemap validado (418/418, 1.061 URLs no total).
 - 2026-12-31: Publicação do artigo do blog `como-escolher-caminha-e-ninho-para-pets` (categoria **Pets**, 1.415 palavras, 3 produtos comparados e 4 fontes verificadas).
 - 2026-12-31: Automação diária do blog configurada (seg–sex às 10h no Agendador de Tarefas do Windows via `auto_blog_diario.bat`), +7 temas extras e ajuste do filtro `power-bank` no `gerar_artigo_blog.py` (33 artigos prontos).
+- 2026-12-31: Blog ampliado para **3 horários de segunda a sábado** (10h comparativos + 14h e 17h artigos educativos/dicas via `gerar_artigo_dicas.py` com 40 temas curados e links internos naturais para reviews).
